@@ -24,6 +24,7 @@ PROG = PROJET / "brand" / "programme.csv"
 JOURNAL = PROJET / "journal.csv"
 PY = sys.executable
 COLS = ["date", "jour", "format", "brique", "mot", "metier", "angle", "accroche", "statut", "slug"]
+PROG_ROWS = []
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 
 
@@ -360,12 +361,19 @@ def journal_ajouter(slug, ligne, statut):
 
 def faire(ligne, deposer=True):
     print(f"== {ligne['date']} · {ligne['format']} · {ligne['brique']} · {ligne['accroche']}")
-    rep = ecrire(ligne)
-    if not rep:
-        return "a_revoir", "", "le script n'atteint pas 8/10 et 90/100 après 4 tours"
-    mot = re.sub(r"[^a-z0-9]+", "-", sans_accents(str(rep.get("mot") or "reel").lower())).strip("-")[:24] or "reel"
-    slug = f"{ligne['date']}-{mot}"
-    poser(slug, rep)
+    deja = ROOT / "reels" / (ligne.get("slug") or "_") / "publication.json"
+    if ligne.get("slug") and deja.exists() and (json.loads(deja.read_text(encoding="utf-8")).get("viralite") or {}).get("note", 0) >= 90:
+        slug = ligne["slug"]  # script déjà écrit et validé lors d'un passage précédent : on reprend à la fabrication
+        print(f"  reprise de {slug} (script déjà validé)")
+    else:
+        rep = ecrire(ligne)
+        if not rep:
+            return "a_revoir", "", "le script n'atteint pas 8/10 et 90/100 après 4 tours"
+        mot = re.sub(r"[^a-z0-9]+", "-", sans_accents(str(rep.get("mot") or "reel").lower())).strip("-")[:24] or "reel"
+        slug = f"{ligne['date']}-{mot}"
+        poser(slug, rep)
+        ligne["slug"] = slug
+        prog_ecrire(PROG_ROWS)
     pub = fabriquer(slug)
     if pub.get("statut") != "pret":
         return "a_revoir", slug, "paquet à corriger : " + "; ".join(pub.get("controle", {}).get("problemes", []))
@@ -390,9 +398,10 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--max", type=int, default=2); ap.add_argument("--sans-depot", action="store_true")
     a = ap.parse_args()
     jour0 = aujourdhui()
-    rows = prog_lire()
+    global PROG_ROWS
+    rows = PROG_ROWS = prog_lire()
     try:
-        rows = completer_programme(rows, jour0)
+        rows = PROG_ROWS = completer_programme(rows, jour0)
     except Epuise as e:
         print("programme non complété :", e)
     a_faire = [r for r in rows if r["statut"] == "a_faire" and r["date"] >= jour0.isoformat()][:a.max]
