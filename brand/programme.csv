@@ -1,6 +1,6 @@
 date,jour,format,brique,mot,metier,angle,accroche,statut,slug
 2026-11-23,lundi,explicatif calcul,B2,AVIS,electricien,la perte,Ton concurrent mieux noté : tu perds trois mille euros par mois.,a_valider,avis-explique
-2026-11-24,mardi,3D identification,B1,APPEL,electricien,la scène vécue,Si t'es électricien et que ton téléphone sonne quand t'es sur l'échelle… regarde ça.,erreur,
+2026-11-24,mardi,3D identification,B1,APPEL,electricien,la scène vécue,Si t'es électricien et que ton téléphone sonne quand t'es sur l'échelle… regarde ça.,a_faire,
 2026-11-25,mercredi,explicatif astuce,B2,AVIS,electricien,l'astuce,"Copie ce message, envoie-le à tes cinq derniers clients ce soir. (le lien « demander des avis » de la fiche Google + un message prêt à copier)",a_faire,
 2026-11-26,jeudi,explicatif mythe,B3,DEVIS,electricien,l'idée reçue,"Ton devis sans réponse, c'est pas un non. (le client a juste oublié : la relance à J+3, J+7)",a_faire,
 2026-11-27,vendredi,3D identification,B3,DEVIS,plombier,la scène vécue,Plombier : t'envoies le devis lundi… il signe chez un autre jeudi.,a_faire,
