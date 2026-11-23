@@ -1,0 +1,26 @@
+== s1
+VOLT [face caméra, direct et sérieux]: Électricien, ça sonne sur ton *échelle* ?
+Regarde ça.
+== s2
+MARC [agacé, les mains prises]: Je vais pas lâcher mes câbles pour *décrocher* !
+== s3
+VOLT [calme, lucide]: Disons que le client n'attend pas et appelle le *suivant*.
+== s4
+VOLT [posé, confiant]: Alors on règle le *problème*.
+Regarde ton téléphone.
+== s5
+VOLT [clair, posé]: Tu rates l'appel ?
+Un *message* part dans la minute.
+== s6
+VOLT [doux]: Le client clique et décrit sa *panne*.
+== s7
+MARC [surpris, curieux]: Et moi, je le rappelle *quand* ?
+== s8
+VOLT [souriant, précis]: Quand tu descends de ton *échelle*.
+Tu sais déjà tout.
+== s9
+MARC [soulagé, sourire en coin]: Fini de *jongler* là-haut.
+Installe-moi ça.
+== cta
+VOLT [chaleureux et direct]: Écris *APPEL* en commentaire.
+Je t'envoie la démo en vidéo.

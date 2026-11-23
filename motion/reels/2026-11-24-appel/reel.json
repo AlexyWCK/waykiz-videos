@@ -1,0 +1,414 @@
+{
+  "voix": {
+    "marc": "artisan",
+    "volt": "volt"
+  },
+  "theme": {
+    "handover": 0.05
+  },
+  "musique": {
+    "humeur": "nuit",
+    "volume": 0.16
+  },
+  "miniature": {
+    "plan": "s1",
+    "moment": 0.2,
+    "cam": {
+      "on": "volt",
+      "cadre": "gros_plan",
+      "angle": 0,
+      "move": "fixe"
+    },
+    "titre": "Ça sonne sur l'échelle ?<br/>*Ne rate plus l'appel*",
+    "texte": "Électricien, ça sonne sur ton échelle ? Regarde ça."
+  },
+  "shots": {
+    "s1": {
+      "set": "appart_nuit",
+      "transition": "coupe",
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": -0.78,
+          "z": -1.3,
+          "rot": 35,
+          "pose": "assis",
+          "mood": "neutre"
+        },
+        {
+          "id": "volt",
+          "who": "volt",
+          "x": 0.15,
+          "z": -1.0,
+          "y": 0.74,
+          "rot": 0,
+          "mood": "neutre"
+        }
+      ],
+      "cam": {
+        "on": "volt",
+        "cadre": "gros_plan",
+        "angle": 0,
+        "move": "avance",
+        "punch": "échelle"
+      },
+      "textes": [
+        {
+          "texte": "SUR L'ÉCHELLE",
+          "style": "impact",
+          "quand": "échelle"
+        }
+      ]
+    },
+    "s2": {
+      "set": "appart_nuit",
+      "transition": "coupe",
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": -0.78,
+          "z": -1.3,
+          "rot": 35,
+          "pose": "assis",
+          "mood": "fache",
+          "regarde": "volt",
+          "actions": [
+            {
+              "quand": "décrocher",
+              "reaction": "non",
+              "emote": "⚡"
+            }
+          ]
+        },
+        {
+          "id": "volt",
+          "who": "volt",
+          "x": 0.15,
+          "z": -1.0,
+          "y": 0.74,
+          "rot": -30
+        }
+      ],
+      "cam": {
+        "on": "marc",
+        "cadre": "gros_plan",
+        "angle": -18,
+        "move": "fixe"
+      }
+    },
+    "s3": {
+      "set": "appart_nuit",
+      "transition": "coupe",
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": -0.78,
+          "z": -1.3,
+          "rot": 35,
+          "pose": "assis",
+          "mood": "triste"
+        },
+        {
+          "id": "volt",
+          "who": "volt",
+          "x": 0.15,
+          "z": -1.0,
+          "y": 0.74,
+          "rot": -30,
+          "mood": "neutre",
+          "regarde": "marc",
+          "actions": [
+            {
+              "quand": "suivant",
+              "reaction": "hoche"
+            }
+          ]
+        }
+      ],
+      "cam": {
+        "on": "volt",
+        "cadre": "gros_plan",
+        "angle": 10,
+        "move": "recule"
+      },
+      "textes": [
+        {
+          "texte": "APPEL NON DÉCROCHÉ",
+          "style": "tampon",
+          "quand": "suivant",
+          "y": 1200
+        }
+      ]
+    },
+    "s4": {
+      "set": "appart_nuit",
+      "transition": "coupe",
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": -0.78,
+          "z": -1.3,
+          "rot": 35,
+          "pose": "assis",
+          "mood": "neutre",
+          "regarde": "volt"
+        },
+        {
+          "id": "volt",
+          "who": "volt",
+          "x": 0.15,
+          "z": -1.0,
+          "y": 0.74,
+          "rot": -30,
+          "mood": "content",
+          "regarde": "marc",
+          "actions": [
+            {
+              "quand": "problème",
+              "reaction": "hoche"
+            }
+          ]
+        }
+      ],
+      "cam": {
+        "on": [
+          "marc",
+          "volt"
+        ],
+        "cadre": "deux",
+        "move": "avance"
+      }
+    },
+    "s5": {
+      "set": "appart_nuit",
+      "transition": "zoom",
+      "flou": 0.3,
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": -0.78,
+          "z": -1.3,
+          "rot": 35,
+          "pose": "assis"
+        },
+        {
+          "id": "volt",
+          "who": "volt",
+          "x": 0.15,
+          "z": -1.0,
+          "y": 0.74,
+          "rot": -30
+        }
+      ],
+      "cam": {
+        "on": [
+          "marc",
+          "volt"
+        ],
+        "cadre": "large",
+        "move": "fixe",
+        "visee": 0.75
+      },
+      "card": {
+        "type": "fenetre",
+        "titre": "EvoRating · Zéro appel perdu",
+        "holo": true,
+        "lignes": [
+          {
+            "icone": "📵",
+            "texte": "Appel non décroché",
+            "sous": "Sur le chantier",
+            "etat": "rate",
+            "quand": "rates"
+          },
+          {
+            "icone": "💬",
+            "texte": "SMS automatique envoyé",
+            "sous": "Dans la minute",
+            "etat": "ok",
+            "quand": "message"
+          }
+        ]
+      }
+    },
+    "s6": {
+      "set": "appart_nuit",
+      "transition": "zoom",
+      "flou": 0.85,
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": -0.78,
+          "z": -1.3,
+          "rot": 35,
+          "pose": "assis"
+        },
+        {
+          "id": "volt",
+          "who": "volt",
+          "x": 0.15,
+          "z": -1.0,
+          "y": 0.74,
+          "rot": -30
+        }
+      ],
+      "cam": {
+        "on": [
+          "marc",
+          "volt"
+        ],
+        "cadre": "large",
+        "move": "gauche"
+      },
+      "card": {
+        "type": "sms",
+        "plein": true,
+        "contact": "Marc Électricité",
+        "sous": "Téléphone du client",
+        "messages": [
+          {
+            "sens": "recu",
+            "texte": "Bonjour, je suis actuellement en intervention. Décrivez votre besoin ici pour que je vous rappelle : evorating.com/panne",
+            "quand": "clique"
+          }
+        ]
+      }
+    },
+    "s7": {
+      "set": "appart_nuit",
+      "transition": "coupe",
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": -0.78,
+          "z": -1.3,
+          "rot": 35,
+          "pose": "assis",
+          "mood": "surpris",
+          "regarde": "volt",
+          "actions": [
+            {
+              "quand": "quand",
+              "reaction": "sursaut"
+            }
+          ]
+        },
+        {
+          "id": "volt",
+          "who": "volt",
+          "x": 0.15,
+          "z": -1.0,
+          "y": 0.74,
+          "rot": -30
+        }
+      ],
+      "cam": {
+        "on": "marc",
+        "cadre": "gros_plan",
+        "angle": -20,
+        "move": "avance"
+      }
+    },
+    "s8": {
+      "set": "appart_nuit",
+      "transition": "coupe",
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": -0.78,
+          "z": -1.3,
+          "rot": 35,
+          "pose": "assis",
+          "mood": "neutre"
+        },
+        {
+          "id": "volt",
+          "who": "volt",
+          "x": 0.15,
+          "z": -1.0,
+          "y": 0.74,
+          "rot": -30,
+          "mood": "content",
+          "regarde": "marc",
+          "actions": [
+            {
+              "quand": "échelle",
+              "reaction": "hoche"
+            }
+          ]
+        }
+      ],
+      "cam": {
+        "on": "volt",
+        "cadre": "gros_plan",
+        "angle": 15,
+        "move": "recule"
+      }
+    },
+    "s9": {
+      "set": "appart_nuit",
+      "transition": "coupe",
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": -0.78,
+          "z": -1.3,
+          "rot": 35,
+          "pose": "assis",
+          "mood": "content",
+          "regarde": "volt",
+          "actions": [
+            {
+              "quand": "jongler",
+              "reaction": "soupir"
+            }
+          ]
+        },
+        {
+          "id": "volt",
+          "who": "volt",
+          "x": 0.15,
+          "z": -1.0,
+          "y": 0.74,
+          "rot": -30,
+          "mood": "content"
+        }
+      ],
+      "cam": {
+        "on": [
+          "marc",
+          "volt"
+        ],
+        "cadre": "deux",
+        "move": "droite",
+        "punch": "Installe"
+      }
+    },
+    "cta": {
+      "set": "appart_nuit",
+      "transition": "flash",
+      "flou": 1,
+      "cast": [],
+      "cam": {
+        "on": "marc",
+        "cadre": "large",
+        "move": "fixe"
+      },
+      "card": {
+        "type": "fin",
+        "mot": "APPEL",
+        "quand": "APPEL",
+        "promesse": "Je t'envoie la démo en vidéo"
+      }
+    }
+  }
+}
