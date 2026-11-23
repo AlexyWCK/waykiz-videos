@@ -84,8 +84,10 @@ def main():
             else:
                 utts.append({"spk": line["spk"], "scene": si, "text": text, "ton": line.get("ton")})
 
-    import torch, soundfile as sf
+    import soundfile as sf
     moteur = a.moteur or cfg.get("moteur", "gemini")
+    if moteur in ("qwen",):  # carte graphique seulement pour Qwen (l'usine GitHub n'a pas torch)
+        import torch
     def ref_of(spk):
         v = vmap.get(spk, spk)
         ref = ROOT / "voices" / f"{v}.wav"
