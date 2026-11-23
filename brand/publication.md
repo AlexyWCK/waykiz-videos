@@ -68,3 +68,11 @@ Le dossier `reels/` public d'evorating.com (`https://evorating.com/reels/<slug>/
 - LinkedIn : au bouton (traité par LI_06 comme les Reels, ligne `linkedin-<slug>` dans `reels_publication`), n8n envoie la vidéo par morceaux à l'API LinkedIn (credential « LinkedIn Alexy », version d'API `202609` à monter quand LinkedIn la retire) puis publie le post sur le profil d'Alexy et confirme avec le lien.
 - Alertes dans 🎬 : « stock faible » sous 3 vidéos d'avance, « stock vide » si rien à envoyer.
 - Envoyer tout de suite la vidéo due (test ou rattrapage) : GET `N8N_REELS_DU_JOUR_URL` (dans `motion/.env`).
+
+## 7. L'usine sans PC (depuis le 23/11/2026, remplace la tâche du PC)
+- **Où** : dépôt privé github.com/AlexyWCK/waykiz-videos, workflow « Usine à reels » (`.github/workflows/usine.yml`), chaque nuit à 2h15 (2 vidéos, environ 1 h). Lancer à la main : onglet Actions > Usine à reels > Run workflow.
+- **Quoi** (`motion/scripts/usine.py`) : complète `brand/programme.csv` à 14 jours (Gemini, grille de `strategie-contenu.md`) ; pour chaque ligne, Gemini écrit avec les consignes du scénariste, relit avec la grille du relecteur (≥ 8/10, ≥ 90/100) et vérifie les faits contre `brand/faits.md` ; voix Gemini ; rendu Remotion sur processeur (`REMOTION_GL=swiftshader`) ; Gemini regarde 8 images + la couverture (une retouche possible) ; `publier.py programmer`. Programme et journal recommités dans le dépôt.
+- **Photos** : banque fixe `motion/public/banque/` (40 photos SDXL, décrites dans `banque.json`) ; reel.json > photos = `"banque:<nom>"`. Pour l'agrandir : ajouter une ligne dans banque.json puis `photos.py --banque` sur le PC.
+- **Secrets** : clés Gemini, clé SSH du serveur et adresses n8n dans les secrets du dépôt (jamais dans le code).
+- **Pannes** : message dans 🚨 Alertes (quota Gemini, script refusé, image ratée, dépôt impossible). La ligne passe en `a_revoir` / `erreur` ; le serveur envoie quand même la vidéo suivante du stock.
+- Modèles Gemini « flash » seulement (les « pro » n'ont pas de quota gratuit), liste dans `motion/scripts/gemini.py`.

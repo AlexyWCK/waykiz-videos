@@ -1,11 +1,11 @@
 # Waykiz-Videos : la machine à courts-métrages Instagram
 
-1 Reel par jour, 30-45 s : un **court-métrage 3D dialogué** (personnages 3D Quaternius, Volt la mascotte, bandeau + compteur, cartes, sous-titres pilule, CTA) pour attirer des artisans vers les offres Waykiz / EvoRating. Tout est local et gratuit. Rien n'est publié sans la validation d'Alexy.
+1 Reel par jour, 30-45 s : un **court-métrage 3D dialogué** (personnages 3D Quaternius, Volt la mascotte, bandeau + compteur, cartes, sous-titres pilule, CTA) pour attirer des artisans vers les offres Waykiz / EvoRating. Tout est gratuit : l'usine tourne chaque nuit sur GitHub Actions (Gemini écrit, GitHub fabrique, n8n envoie), sans PC ni tokens Claude. Rien n'est publié sans la validation d'Alexy.
 
 ## Le cycle
 | Quand | Skill | Tokens |
 |---|---|---|
-| Chaque jour 7h et 19h (PC allumé) | tâche programmée « Reels : fabriquer les vidéos d'avance » : prochaines lignes de `brand/programme.csv` → scénariste → relecteur (≥ 90) → voix → rendu → `publier.py programmer` (stock 14 jours sur le serveur) | moyen |
+| Chaque nuit 2h15 (GitHub, sans PC ni Claude) | **usine** `.github/workflows/usine.yml` → `motion/scripts/usine.py` : programme 14 jours, Gemini écrit + relit (≥ 8/10, ≥ 90) + vérifie les faits (`brand/faits.md`), voix Gemini, rendu sur processeur, contrôle des images par Gemini, dépôt dans le stock du serveur. Dépôt privé github.com/AlexyWCK/waykiz-videos | 0 |
 | Chaque jour 11h30 (serveur, PC éteint OK) | n8n `WAYKIZ_Reels_Programmation` : vidéo du jour dans 🎬 Reels (Oui/Non) et 💼 LinkedIn (bouton Publier) | 0 |
 | Lundi | `reel-semaine` : 7 pitchs → Alexy valide → agent `scenariste` (Sonnet) écrit 7 reels → agent `relecteur` note → `fabrique.py` (local) | moyen, une fois |
 | À la demande | `court-metrage` : un seul reel de bout en bout | faible |

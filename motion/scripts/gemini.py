@@ -58,7 +58,10 @@ def demander(consigne, json_out=False, images=(), systeme=None, temperature=0.8,
                         txt = txt.strip()
                         if txt.startswith("```"):
                             txt = txt.split("\n", 1)[1].rsplit("```", 1)[0]
-                        return json.loads(txt)
+                        o = json.loads(txt)
+                        while isinstance(o, list) and len(o) >= 1 and isinstance(o[0], (dict, list)):
+                            o = o[0]  # Gemini enveloppe parfois l'objet dans une liste
+                        return o
                     return txt
                 except urllib.error.HTTPError as e:
                     derniere = f"{m} {e.code}"
