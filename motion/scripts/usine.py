@@ -301,7 +301,8 @@ def fabriquer(slug, garder_voix=False):
     r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
     print(r.stdout[-2500:])
     if r.returncode != 0:
-        raise RuntimeError((r.stdout + r.stderr)[-1500:])
+        print(r.stderr[:4000])
+        raise RuntimeError(r.stderr.strip()[:700])
     pub = json.loads((PROJET / "sortie" / slug / "publication.json").read_text(encoding="utf-8"))
     return pub
 

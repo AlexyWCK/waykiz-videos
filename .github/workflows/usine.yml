@@ -26,7 +26,7 @@ jobs:
         working-directory: motion
     env:
       PYTHONIOENCODING: utf-8
-      REMOTION_GL: swiftshader
+      REMOTION_GL: swangle
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
       GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}

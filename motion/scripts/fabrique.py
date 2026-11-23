@@ -17,7 +17,8 @@ def step(cmd, what):
     print(f"  - {what}", flush=True)
     r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace", shell=SHELL and cmd[0] == "node")
     if r.returncode != 0:
-        sys.exit(f"échec ({what}) :\n{r.stdout[-1500:]}\n{r.stderr[-1500:]}")
+        err = "\n".join(l for l in r.stderr.splitlines() if not l.strip().startswith(("columnNumber", "fileName", "functionName", "lineNumber", "{", "}", "at ")))
+        sys.exit(f"échec ({what}) :\n{r.stdout[-1500:]}\n{err[:3000]}")
     return r.stdout
 
 
