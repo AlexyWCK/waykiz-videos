@@ -1,0 +1,18 @@
+{
+ "_explication": "Voix Gemini TTS pour chaque voix de personnage (noms de voix Google). _perso = qui est le personnage, pour diriger le jeu.",
+ "artisan": "Algenib",
+ "cliente": "Sulafat",
+ "client": "Gacrux",
+ "volt": "Puck",
+ "concurrent": "Fenrir",
+ "narrateur": "Charon",
+ "patron": "Iapetus",
+ "_perso": {
+  "artisan": "un électricien de 45 ans, voix grave, parle simplement, un peu bourru",
+  "cliente": "une femme de 50 ans, chaleureuse, au téléphone chez elle",
+  "client": "un homme de 65 ans, calme, un peu las",
+  "volt": "une mascotte vive et complice, sourire dans la voix, jamais commerciale",
+  "concurrent": "un artisan de 35 ans, dynamique, commercial",
+  "narrateur": "un narrateur posé de documentaire"
+ }
+}

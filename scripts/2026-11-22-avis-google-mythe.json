@@ -1,0 +1,51 @@
+{
+  "id": "2026-11-22-avis-google-mythe",
+  "titre": "Les avis Google ne viennent pas tout seuls",
+  "brique": "B2",
+  "pilier": "mythe",
+  "scenes": [
+    {
+      "dit": "Bien bosser, ça fait pas des avis.",
+      "pose": "surpris",
+      "visuel": { "type": "titre", "texte": "Bien bosser =\n*avis Google* ?\nFaux." }
+    },
+    {
+      "dit": "Ton client est content. Il rentre chez lui, et il oublie complètement.",
+      "pose": "inquiet",
+      "visuel": { "type": "liste", "items": ["Chantier nickel", "Client content", "Avis Google : *oublié*"] }
+    },
+    {
+      "dit": "Faut lui demander, au bon moment : juste après le chantier.",
+      "pose": "pointe",
+      "visuel": { "type": "titre", "texte": "*Demande* l'avis\nau bon moment" }
+    },
+    {
+      "dit": "Avec Waykiz, tu déclares ton chantier terminé, et le client reçoit un SMS.",
+      "pose": "explique",
+      "visuel": {
+        "type": "sms",
+        "messages": [
+          { "sens": "recu", "texte": "Merci pour le chantier ! Un avis ?" },
+          { "sens": "recu", "texte": "Laissez votre avis en un clic : [lien]" }
+        ]
+      }
+    },
+    {
+      "dit": "Un clic, et il arrive direct sur ta page d'avis Google.",
+      "pose": "content",
+      "visuel": { "type": "avant_apres", "avant": "Il cherche ta fiche sur Google", "apres": "Lien direct vers la page d'avis" }
+    },
+    {
+      "dit": "S'il a pas cliqué, une seule relance trois jours plus tard. Pas de harcèlement.",
+      "pose": "serieux",
+      "visuel": { "type": "liste", "items": ["Pas de clic ? *1 relance*", "3 jours après, c'est tout"] }
+    },
+    {
+      "dit": "Écris AVIS en commentaire, et je te montre la démo.",
+      "pose": "pouce",
+      "visuel": { "type": "cta", "texte": "Écris *AVIS*\nen commentaire", "bouton": "Je te montre 👇" }
+    }
+  ],
+  "legende": "Les avis Google ne tombent pas tout seuls : un client content oublie. Il faut lui demander au bon moment. Après chaque chantier que tu déclares, il reçoit un SMS avec le lien direct, et une seule relance trois jours plus tard s'il n'a pas cliqué. Écris AVIS en commentaire et je te montre la démo.",
+  "hashtags": ["electricien", "artisan", "avisgoogle", "avisclients", "chantier"]
+}

@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="fr" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #0B1630;
+        --ground-2: #14254D;
+        --ink: #FFFFFF;
+        --muted: #A9B6D3;
+        --accent: #FFC93C;
+        --bad: #FF5A5F;
+        --good: #34D399;
+        --blue: #2F6BFF;
+        --font-display: "Archivo Black", sans-serif;
+        --font-body: "Inter", sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 1080px; height: 1920px; font-family: var(--font-body); color: var(--ink); overflow: hidden; }
+      .clip { position: absolute; inset: 0; }
+
+      /* fond */
+      #bg { background: radial-gradient(1200px 900px at 50% 38%, var(--ground-2), var(--ground) 70%); }
+      #bg-grid { position: absolute; inset: -200px; opacity: .10;
+        background-image: linear-gradient(#5B7BD6 2px, transparent 2px), linear-gradient(90deg, #5B7BD6 2px, transparent 2px);
+        background-size: 120px 120px; }
+      #bg-bolt { position: absolute; right: -140px; top: 1180px; width: 620px; opacity: .06; }
+
+      /* zone des cartes : 200 -> 760 px */
+      .card { position: absolute; left: 72px; right: 72px; top: 210px; height: 540px;
+        display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+      .hl { color: var(--accent); }
+      .t-titre { font-family: var(--font-display); font-size: 92px; line-height: 1.05; letter-spacing: -0.01em; }
+      .t-titre .line { display: block; }
+      .t-val { font-family: var(--font-display); font-size: 230px; line-height: 1; color: var(--accent); }
+      .t-label { font-family: var(--font-display); font-size: 58px; line-height: 1.1; margin-top: 18px; }
+      .t-src { font-size: 28px; color: var(--muted); margin-top: 26px; }
+      .t-list { display: flex; flex-direction: column; gap: 26px; align-items: stretch; width: 100%; }
+      .t-item { display: flex; align-items: center; gap: 26px; text-align: left; font-family: var(--font-display); font-size: 56px; line-height: 1.1;
+        background: rgba(255,255,255,.06); border: 3px solid rgba(255,255,255,.12); border-radius: 28px; padding: 22px 30px; }
+      .t-check { flex: none; width: 70px; height: 70px; border-radius: 50%; background: var(--accent); color: var(--ground);
+        display: flex; align-items: center; justify-content: center; font-size: 44px; }
+      .phone { width: 640px; background: #0F172A; border: 6px solid #334155; border-radius: 48px; padding: 34px 28px; display: flex; flex-direction: column; gap: 20px; }
+      .bubble { font-size: 40px; line-height: 1.2; text-align: left; padding: 22px 28px; border-radius: 28px; background: #1E293B; }
+      .bubble.miss { background: rgba(255,90,95,.16); border: 3px solid var(--bad); font-weight: 700; }
+      .bubble.out { background: var(--blue); align-self: flex-end; border-bottom-right-radius: 8px; }
+      .bubble.in { background: #334155; align-self: flex-start; border-bottom-left-radius: 8px; }
+      .aa { display: flex; flex-direction: column; gap: 34px; width: 100%; }
+      .aa-row { border-radius: 30px; padding: 28px 34px; text-align: left; font-family: var(--font-display); font-size: 54px; line-height: 1.12; }
+      .aa-row .tag { display: inline-block; font-size: 30px; padding: 6px 18px; border-radius: 12px; margin-bottom: 14px; color: var(--ground); }
+      .aa-avant { background: rgba(255,90,95,.12); border: 3px solid var(--bad); }
+      .aa-avant .tag { background: var(--bad); }
+      .aa-apres { background: rgba(52,211,153,.12); border: 3px solid var(--good); }
+      .aa-apres .tag { background: var(--good); }
+      .t-cta { font-family: var(--font-display); font-size: 84px; line-height: 1.08; }
+      .t-btn { margin-top: 40px; font-family: var(--font-display); font-size: 48px; color: var(--ground); background: var(--accent);
+        padding: 24px 48px; border-radius: 999px; }
+
+      /* mascotte : 720 -> 1344 px */
+      #mascot { position: absolute; left: 300px; top: 724px; width: 480px; height: 624px; }
+      #m-svg { width: 100%; height: 100%; overflow: visible; }
+
+      /* sous-titres */
+      .cap.clip { inset: auto; position: absolute; left: 80px; right: 80px; top: 1168px; height: 180px; display: flex; justify-content: center; align-items: flex-start; }
+      .cap-in { display: inline-flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 0 22px; max-width: 920px;
+        background: rgba(11,22,48,.82); border-radius: 26px; padding: 14px 30px;
+        font-family: var(--font-display); font-size: 66px; line-height: 1.15; text-transform: uppercase; }
+      .w { display: inline-block; color: var(--ink); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="24.51" data-width="1080" data-height="1920">
+      <div id="bg" class="clip" data-start="0" data-duration="24.51" data-track-index="0" data-track-kind="graphics">
+        <div id="bg-grid"></div>
+        <svg id="bg-bolt" viewBox="0 0 100 160"><path d="M62 0 L8 92 H46 L32 160 L92 60 H54 Z" fill="#FFC93C"/></svg>
+      </div>
+
+      <div id="s0" class="clip" data-start="0.000" data-duration="1.925" data-track-index="1" data-track-kind="graphics">
+        <div class="card"><div class="t-titre"><span class="line">Bien bosser =</span><span class="line"><span class="hl">avis Google</span> ?</span><span class="line">Faux.</span></div></div>
+      </div>
+      <div id="s1" class="clip" data-start="1.925" data-duration="4.183" data-track-index="1" data-track-kind="graphics">
+        <div class="card"><div class="t-list"><div class="t-item" id="s1i0"><span class="t-check">✓</span><span>Chantier nickel</span></div><div class="t-item" id="s1i1"><span class="t-check">✓</span><span>Client content</span></div><div class="t-item" id="s1i2"><span class="t-check">✓</span><span>Avis Google : <span class="hl">oublié</span></span></div></div></div>
+      </div>
+      <div id="s2" class="clip" data-start="6.108" data-duration="3.001" data-track-index="1" data-track-kind="graphics">
+        <div class="card"><div class="t-titre"><span class="line"><span class="hl">Demande</span> l&#x27;avis</span><span class="line">au bon moment</span></div></div>
+      </div>
+      <div id="s3" class="clip" data-start="9.109" data-duration="4.470" data-track-index="1" data-track-kind="graphics">
+        <div class="card"><div class="phone"><div class="bubble in" id="s3i0">Merci pour le chantier ! Un avis ?</div><div class="bubble in" id="s3i1">Laissez votre avis en un clic : [lien]</div></div></div>
+      </div>
+      <div id="s4" class="clip" data-start="13.580" data-duration="2.989" data-track-index="1" data-track-kind="graphics">
+        <div class="card"><div class="aa"><div class="aa-row aa-avant" id="s4i0"><span class="tag">AVANT</span><br>Il cherche ta fiche sur Google</div><div class="aa-row aa-apres" id="s4i1"><span class="tag">APRÈS</span><br>Lien direct vers la page d&#x27;avis</div></div></div>
+      </div>
+      <div id="s5" class="clip" data-start="16.569" data-duration="4.616" data-track-index="1" data-track-kind="graphics">
+        <div class="card"><div class="t-list"><div class="t-item" id="s5i0"><span class="t-check">✓</span><span>Pas de clic ? <span class="hl">1 relance</span></span></div><div class="t-item" id="s5i1"><span class="t-check">✓</span><span>3 jours après, c&#x27;est tout</span></div></div></div>
+      </div>
+      <div id="s6" class="clip" data-start="21.185" data-duration="3.325" data-track-index="1" data-track-kind="graphics">
+        <div class="card"><div class="t-cta">Écris <span class="hl">AVIS</span>
+en commentaire</div><div class="t-btn">Je te montre 👇</div></div>
+      </div>
+
+      <div id="mascot-host" class="clip" data-start="0" data-duration="24.51" data-track-index="2" data-track-kind="graphics" data-layout-allow-overlap>
+        <div id="mascot">
+<svg id="m-svg" viewBox="0 0 400 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="m-hat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE066"/><stop offset="1" stop-color="#FFB703"/>
+    </linearGradient>
+    <linearGradient id="m-suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2F6BFF"/><stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <g id="m-root">
+    <ellipse cx="200" cy="505" rx="120" ry="12" fill="#000" opacity=".25"/>
+    
+    <rect x="150" y="430" width="40" height="70" rx="14" fill="#1E3A8A"/>
+    <rect x="210" y="430" width="40" height="70" rx="14" fill="#1E3A8A"/>
+    <rect x="140" y="485" width="56" height="20" rx="10" fill="#111827"/>
+    <rect x="204" y="485" width="56" height="20" rx="10" fill="#111827"/>
+    
+    <g id="m-arm-l">
+      <rect x="92" y="300" width="36" height="110" rx="18" fill="#FFB703"/>
+      <circle cx="110" cy="415" r="22" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+    </g>
+    
+    <g id="m-arm-r">
+      <g id="m-tool">
+        <rect x="284" y="410" width="12" height="70" rx="3" fill="#9CA3AF"/>
+        <rect x="278" y="384" width="24" height="40" rx="8" fill="#EF4444" stroke="#1F2937" stroke-width="3"/>
+      </g>
+      <rect x="272" y="300" width="36" height="110" rx="18" fill="#FFB703"/>
+      <circle cx="290" cy="415" r="22" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+    </g>
+    
+    <rect x="120" y="280" width="160" height="170" rx="40" fill="#FFB703" stroke="#1F2937" stroke-width="5"/>
+    <path d="M132 330 H268 V420 Q268 452 236 452 H164 Q132 452 132 420 Z" fill="url(#m-suit)" stroke="#1F2937" stroke-width="5"/>
+    <rect x="150" y="290" width="14" height="50" rx="5" fill="#1D4ED8"/>
+    <rect x="236" y="290" width="14" height="50" rx="5" fill="#1D4ED8"/>
+    <circle cx="157" cy="338" r="6" fill="#FFE066"/><circle cx="243" cy="338" r="6" fill="#FFE066"/>
+    
+    <rect x="172" y="350" width="56" height="48" rx="10" fill="#1E40AF" stroke="#1F2937" stroke-width="4"/>
+    <path d="M204 356 L186 380 H199 L194 394 L214 368 H201 Z" fill="#FFE066"/>
+    
+    <g id="m-head">
+      <circle cx="200" cy="185" r="108" fill="#F4C9A0" stroke="#1F2937" stroke-width="6"/>
+      <circle cx="96" cy="195" r="18" fill="#EDB98A" stroke="#1F2937" stroke-width="5"/>
+      <circle cx="304" cy="195" r="18" fill="#EDB98A" stroke="#1F2937" stroke-width="5"/>
+      
+      <path d="M100 150 Q100 62 200 58 Q300 62 300 150 Z" fill="url(#m-hat)" stroke="#1F2937" stroke-width="6"/>
+      <rect x="80" y="140" width="240" height="24" rx="12" fill="#FFB703" stroke="#1F2937" stroke-width="6"/>
+      <rect x="188" y="62" width="24" height="80" rx="8" fill="#FFE066" opacity=".7"/>
+      <path d="M210 82 L188 112 H203 L196 132 L220 100 H205 Z" fill="#1F2937"/>
+      
+      <ellipse cx="128" cy="232" rx="18" ry="10" fill="#F28B82" opacity=".55"/>
+      <ellipse cx="272" cy="232" rx="18" ry="10" fill="#F28B82" opacity=".55"/>
+      
+      <rect id="m-brow-l" x="138" y="168" width="44" height="10" rx="5" fill="#1F2937"/>
+      <rect id="m-brow-r" x="218" y="168" width="44" height="10" rx="5" fill="#1F2937"/>
+      
+      <g id="m-eyes">
+        <ellipse cx="160" cy="205" rx="22" ry="25" fill="#fff" stroke="#1F2937" stroke-width="5"/>
+        <ellipse cx="240" cy="205" rx="22" ry="25" fill="#fff" stroke="#1F2937" stroke-width="5"/>
+        <g id="m-pupils">
+          <circle cx="164" cy="209" r="11" fill="#1F2937"/><circle cx="244" cy="209" r="11" fill="#1F2937"/>
+          <circle cx="168" cy="204" r="4" fill="#fff"/><circle cx="248" cy="204" r="4" fill="#fff"/>
+        </g>
+        
+        <g id="m-lids">
+          <ellipse cx="160" cy="205" rx="24" ry="27" fill="#F4C9A0" stroke="#1F2937" stroke-width="5"/>
+          <ellipse cx="240" cy="205" rx="24" ry="27" fill="#F4C9A0" stroke="#1F2937" stroke-width="5"/>
+        </g>
+      </g>
+      
+      <g transform="translate(200 254)">
+        <path id="m-mouth-X" d="M-26 0 Q0 16 26 0" fill="none" stroke="#1F2937" stroke-width="6" stroke-linecap="round"/>
+        <path id="m-mouth-A" d="M-22 -3 Q0 20 22 -3 Q0 5 -22 -3 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="5" stroke-linejoin="round"/>
+        <g id="m-mouth-B">
+          <path d="M-28 -6 Q0 32 28 -6 Q0 2 -28 -6 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M-12 12 Q0 4 12 12 Q0 20 -12 12 Z" fill="#F87171"/>
+        </g>
+        <g id="m-mouth-C">
+          <path d="M-30 -10 Q0 48 30 -10 Q0 -2 -30 -10 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M-14 20 Q0 10 14 20 Q0 30 -14 20 Z" fill="#F87171"/>
+          <path d="M-24 -7 Q0 -1 24 -7 L22 0 Q0 5 -22 0 Z" fill="#fff"/>
+        </g>
+        <ellipse id="m-mouth-O" cx="0" cy="6" rx="13" ry="18" fill="#7F1D1D" stroke="#1F2937" stroke-width="5"/>
+        <g id="m-mouth-E">
+          <path d="M-32 -4 Q0 24 32 -4 Q0 -10 -32 -4 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M-27 -3 Q0 -7 27 -3 L25 4 Q0 1 -25 4 Z" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
+        </div>
+      </div>
+
+      <div id="caps" class="clip" data-start="0" data-duration="24.51" data-track-index="3" data-track-kind="captions" data-layout-allow-overlap>
+        <div id="c0" class="cap clip" data-start="0.000" data-duration="0.894" data-track-index="3"><div class="cap-in"><span class="w" id="w0">Bien</span> <span class="w" id="w1">bosser,</span></div></div>
+        <div id="c1" class="cap clip" data-start="0.894" data-duration="0.428" data-track-index="3"><div class="cap-in"><span class="w" id="w2">ça</span> <span class="w" id="w3">fait</span> <span class="w" id="w4">pas</span></div></div>
+        <div id="c2" class="cap clip" data-start="1.322" data-duration="0.713" data-track-index="3"><div class="cap-in"><span class="w" id="w5">des</span> <span class="w" id="w6">avis.</span></div></div>
+        <div id="c3" class="cap clip" data-start="2.035" data-duration="0.466" data-track-index="3"><div class="cap-in"><span class="w" id="w7">Ton</span> <span class="w" id="w8">client</span> <span class="w" id="w9">est</span></div></div>
+        <div id="c4" class="cap clip" data-start="2.501" data-duration="1.223" data-track-index="3"><div class="cap-in"><span class="w" id="w10">content.</span></div></div>
+        <div id="c5" class="cap clip" data-start="3.724" data-duration="0.636" data-track-index="3"><div class="cap-in"><span class="w" id="w11">Il</span> <span class="w" id="w12">rentre</span> <span class="w" id="w13">chez</span></div></div>
+        <div id="c6" class="cap clip" data-start="4.360" data-duration="0.556" data-track-index="3"><div class="cap-in"><span class="w" id="w14">lui,</span></div></div>
+        <div id="c7" class="cap clip" data-start="4.916" data-duration="0.394" data-track-index="3"><div class="cap-in"><span class="w" id="w15">et</span> <span class="w" id="w16">il</span> <span class="w" id="w17">oublie</span></div></div>
+        <div id="c8" class="cap clip" data-start="5.310" data-duration="0.908" data-track-index="3"><div class="cap-in"><span class="w" id="w18">complètement.</span></div></div>
+        <div id="c9" class="cap clip" data-start="6.218" data-duration="0.982" data-track-index="3"><div class="cap-in"><span class="w" id="w19">Faut</span> <span class="w" id="w20">lui</span> <span class="w" id="w21">demander,</span></div></div>
+        <div id="c10" class="cap clip" data-start="7.200" data-duration="0.220" data-track-index="3"><div class="cap-in"><span class="w" id="w22">au</span> <span class="w" id="w23">bon</span> <span class="w" id="w24">moment</span></div></div>
+        <div id="c11" class="cap clip" data-start="7.420" data-duration="0.486" data-track-index="3"><div class="cap-in"><span class="w" id="w25">:</span></div></div>
+        <div id="c12" class="cap clip" data-start="7.906" data-duration="0.475" data-track-index="3"><div class="cap-in"><span class="w" id="w26">juste</span> <span class="w" id="w27">après</span> <span class="w" id="w28">le</span></div></div>
+        <div id="c13" class="cap clip" data-start="8.381" data-duration="0.838" data-track-index="3"><div class="cap-in"><span class="w" id="w29">chantier.</span></div></div>
+        <div id="c14" class="cap clip" data-start="9.219" data-duration="0.953" data-track-index="3"><div class="cap-in"><span class="w" id="w30">Avec</span> <span class="w" id="w31">Waykiz,</span></div></div>
+        <div id="c15" class="cap clip" data-start="10.172" data-duration="0.625" data-track-index="3"><div class="cap-in"><span class="w" id="w32">tu</span> <span class="w" id="w33">déclares</span> <span class="w" id="w34">ton</span></div></div>
+        <div id="c16" class="cap clip" data-start="10.797" data-duration="1.135" data-track-index="3"><div class="cap-in"><span class="w" id="w35">chantier</span> <span class="w" id="w36">terminé,</span></div></div>
+        <div id="c17" class="cap clip" data-start="11.932" data-duration="0.451" data-track-index="3"><div class="cap-in"><span class="w" id="w37">et</span> <span class="w" id="w38">le</span> <span class="w" id="w39">client</span></div></div>
+        <div id="c18" class="cap clip" data-start="12.383" data-duration="1.307" data-track-index="3"><div class="cap-in"><span class="w" id="w40">reçoit</span> <span class="w" id="w41">un</span> <span class="w" id="w42">SMS.</span></div></div>
+        <div id="c19" class="cap clip" data-start="13.690" data-duration="0.734" data-track-index="3"><div class="cap-in"><span class="w" id="w43">Un</span> <span class="w" id="w44">clic,</span></div></div>
+        <div id="c20" class="cap clip" data-start="14.424" data-duration="0.347" data-track-index="3"><div class="cap-in"><span class="w" id="w45">et</span> <span class="w" id="w46">il</span> <span class="w" id="w47">arrive</span></div></div>
+        <div id="c21" class="cap clip" data-start="14.771" data-duration="0.683" data-track-index="3"><div class="cap-in"><span class="w" id="w48">direct</span> <span class="w" id="w49">sur</span> <span class="w" id="w50">ta</span></div></div>
+        <div id="c22" class="cap clip" data-start="15.454" data-duration="1.225" data-track-index="3"><div class="cap-in"><span class="w" id="w51">page</span> <span class="w" id="w52">d&#x27;avis</span> <span class="w" id="w53">Google.</span></div></div>
+        <div id="c23" class="cap clip" data-start="16.679" data-duration="0.398" data-track-index="3"><div class="cap-in"><span class="w" id="w54">S&#x27;il</span> <span class="w" id="w55">a</span> <span class="w" id="w56">pas</span></div></div>
+        <div id="c24" class="cap clip" data-start="17.077" data-duration="0.740" data-track-index="3"><div class="cap-in"><span class="w" id="w57">cliqué,</span></div></div>
+        <div id="c25" class="cap clip" data-start="17.817" data-duration="0.637" data-track-index="3"><div class="cap-in"><span class="w" id="w58">une</span> <span class="w" id="w59">seule</span> <span class="w" id="w60">relance</span></div></div>
+        <div id="c26" class="cap clip" data-start="18.454" data-duration="0.567" data-track-index="3"><div class="cap-in"><span class="w" id="w61">trois</span> <span class="w" id="w62">jours</span> <span class="w" id="w63">plus</span></div></div>
+        <div id="c27" class="cap clip" data-start="19.021" data-duration="1.258" data-track-index="3"><div class="cap-in"><span class="w" id="w64">tard.</span></div></div>
+        <div id="c28" class="cap clip" data-start="20.279" data-duration="1.016" data-track-index="3"><div class="cap-in"><span class="w" id="w65">Pas</span> <span class="w" id="w66">de</span> <span class="w" id="w67">harcèlement.</span></div></div>
+        <div id="c29" class="cap clip" data-start="21.295" data-duration="0.554" data-track-index="3"><div class="cap-in"><span class="w" id="w68">Écris</span> <span class="w" id="w69">AVIS</span> <span class="w" id="w70">en</span></div></div>
+        <div id="c30" class="cap clip" data-start="21.849" data-duration="0.891" data-track-index="3"><div class="cap-in"><span class="w" id="w71">commentaire,</span></div></div>
+        <div id="c31" class="cap clip" data-start="22.740" data-duration="0.301" data-track-index="3"><div class="cap-in"><span class="w" id="w72">et</span> <span class="w" id="w73">je</span> <span class="w" id="w74">te</span></div></div>
+        <div id="c32" class="cap clip" data-start="23.041" data-duration="1.152" data-track-index="3"><div class="cap-in"><span class="w" id="w75">montre</span> <span class="w" id="w76">la</span> <span class="w" id="w77">démo.</span></div></div>
+      </div>
+
+      <audio id="voice" src="assets/voice.wav" data-start="0" data-duration="23.814" data-track-index="4" data-volume="1"></audio>
+      <audio id="sfx0" src="assets/sfx/whoosh-short.mp3" data-start="1.925" data-duration="0.57" data-track-index="5" data-volume="0.35"></audio>
+      <audio id="sfx1" src="assets/sfx/pop.mp3" data-start="2.175" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx2" src="assets/sfx/pop.mp3" data-start="3.012" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx3" src="assets/sfx/pop.mp3" data-start="3.849" data-duration="0.72" data-track-index="8" data-volume="0.3"></audio>
+      <audio id="sfx4" src="assets/sfx/whoosh-short.mp3" data-start="6.108" data-duration="0.57" data-track-index="9" data-volume="0.35"></audio>
+      <audio id="sfx5" src="assets/sfx/whoosh-short.mp3" data-start="9.109" data-duration="0.57" data-track-index="10" data-volume="0.35"></audio>
+      <audio id="sfx6" src="assets/sfx/notification.mp3" data-start="9.359" data-duration="1.2" data-track-index="11" data-volume="0.3"></audio>
+      <audio id="sfx7" src="assets/sfx/notification.mp3" data-start="10.700" data-duration="1.2" data-track-index="12" data-volume="0.3"></audio>
+      <audio id="sfx8" src="assets/sfx/whoosh-short.mp3" data-start="13.580" data-duration="0.57" data-track-index="13" data-volume="0.35"></audio>
+      <audio id="sfx9" src="assets/sfx/pop.mp3" data-start="13.830" data-duration="0.72" data-track-index="14" data-volume="0.3"></audio>
+      <audio id="sfx10" src="assets/sfx/pop.mp3" data-start="14.726" data-duration="0.72" data-track-index="15" data-volume="0.3"></audio>
+      <audio id="sfx11" src="assets/sfx/whoosh-short.mp3" data-start="16.569" data-duration="0.57" data-track-index="16" data-volume="0.35"></audio>
+      <audio id="sfx12" src="assets/sfx/pop.mp3" data-start="16.819" data-duration="0.72" data-track-index="17" data-volume="0.3"></audio>
+      <audio id="sfx13" src="assets/sfx/pop.mp3" data-start="18.204" data-duration="0.72" data-track-index="18" data-volume="0.3"></audio>
+      <audio id="sfx14" src="assets/sfx/whoosh-short.mp3" data-start="21.185" data-duration="0.57" data-track-index="19" data-volume="0.35"></audio>
+    </div>
+
+    <script>
+      const DATA = {"duration": 24.51, "fps": 30, "scenes": [{"start": 0.0, "end": 1.925, "type": "titre", "pose": "surpris", "items": []}, {"start": 1.925, "end": 6.108, "type": "liste", "pose": "inquiet", "items": [{"sel": "#s1i0", "t": 2.175}, {"sel": "#s1i1", "t": 3.012}, {"sel": "#s1i2", "t": 3.849}]}, {"start": 6.108, "end": 9.109, "type": "titre", "pose": "pointe", "items": []}, {"start": 9.109, "end": 13.58, "type": "sms", "pose": "explique", "items": [{"sel": "#s3i0", "t": 9.359}, {"sel": "#s3i1", "t": 10.7}]}, {"start": 13.58, "end": 16.569, "type": "avant_apres", "pose": "content", "items": [{"sel": "#s4i0", "t": 13.83}, {"sel": "#s4i1", "t": 14.726}]}, {"start": 16.569, "end": 21.185, "type": "liste", "pose": "serieux", "items": [{"sel": "#s5i0", "t": 16.819}, {"sel": "#s5i1", "t": 18.204}]}, {"start": 21.185, "end": 24.51, "type": "cta", "pose": "pouce", "items": []}], "mouth": "XBBBCCCCCCCCCCCCCCCCXXXXXXXXEECCCCCCCCCCCCCCCCCCCCAAXXXXXXXXXXXCCCAACCCCCCCCCCCCCCCCCCCXXXXXXXXXXXXXXXXXXXXXXXXXXXXCCCCCCCCCCCCCEEEEECCCCCCXXXXXXXXXCCCCCCCCCCCCCCCCCCCCCCCAACCCCXXXXXXXXXXXAACCCCCCCCCCCCCCCCCCCCXXXXXXXCCCCCCCCCCCCCCCCXXXXXXXCCEEEEEEEAACCCCCEECCCCAABBBXXXXXXXXXXCCCCCCCCCCCCCCCCCCCEEEEXXXXXXXXXXXCCCCCCCCCCCCCCCEECCCAACCCCCCCCCCCCCCCCCXXXXXXXXXCCCCAAACCCCCCCCCCEEECCCCCCEEECCCBBBBBEEEEEXXXXXXXXXXXCCCAAACCCCXXAAXXXXXXXCCCCCCCCCCBBEECCCCCXXXXEEEEEECCCCCCCCCCCCCBBBBBCCBBCCCAAXXXXXXXXXXXXXXXXCCCCCCCCCCCCCCCCCCCCCXXXXXXXXXXCCEEEECCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCAAAXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXCCCCCCCCEEECCCCCCXXXXXXXXXXXCCAAAACCCCCCCCCCCCCCCCCCCCCCCCCCCCCXXXXXXXXCCEECCCCCCCCCAAACCCCBBCCCCCCCXXXXXXXXXXXXXXXXXXXXXXXX", "blinks": [1.4, 4.17, 7.11, 10.22, 13.5, 16.95, 20.57], "words": [{"id": "w0", "start": 0.0, "end": 0.223}, {"id": "w1", "start": 0.234, "end": 0.628}, {"id": "w2", "start": 0.894, "end": 1.033}, {"id": "w3", "start": 1.044, "end": 1.172}, {"id": "w4", "start": 1.183, "end": 1.311}, {"id": "w5", "start": 1.322, "end": 1.415}, {"id": "w6", "start": 1.426, "end": 1.785}, {"id": "w7", "start": 2.035, "end": 2.13}, {"id": "w8", "start": 2.142, "end": 2.42}, {"id": "w9", "start": 2.431, "end": 2.489}, {"id": "w10", "start": 2.501, "end": 2.929}, {"id": "w11", "start": 3.724, "end": 3.921}, {"id": "w12", "start": 3.932, "end": 4.222}, {"id": "w13", "start": 4.233, "end": 4.349}, {"id": "w14", "start": 4.36, "end": 4.603}, {"id": "w15", "start": 4.916, "end": 4.974}, {"id": "w16", "start": 4.985, "end": 5.09}, {"id": "w17", "start": 5.101, "end": 5.298}, {"id": "w18", "start": 5.31, "end": 5.946}, {"id": "w19", "start": 6.218, "end": 6.218}, {"id": "w20", "start": 6.218, "end": 6.356}, {"id": "w21", "start": 6.356, "end": 7.2}, {"id": "w22", "start": 7.2, "end": 7.2}, {"id": "w23", "start": 7.2, "end": 7.27}, {"id": "w24", "start": 7.27, "end": 7.42}, {"id": "w25", "start": 7.42, "end": 7.906}, {"id": "w26", "start": 7.906, "end": 7.906}, {"id": "w27", "start": 7.906, "end": 8.161}, {"id": "w28", "start": 8.161, "end": 8.381}, {"id": "w29", "start": 8.381, "end": 8.96}, {"id": "w30", "start": 9.219, "end": 9.443}, {"id": "w31", "start": 9.455, "end": 9.929}, {"id": "w32", "start": 10.172, "end": 10.288}, {"id": "w33", "start": 10.3, "end": 10.647}, {"id": "w34", "start": 10.658, "end": 10.786}, {"id": "w35", "start": 10.797, "end": 11.121}, {"id": "w36", "start": 11.133, "end": 11.642}, {"id": "w37", "start": 11.932, "end": 11.955}, {"id": "w38", "start": 11.966, "end": 12.059}, {"id": "w39", "start": 12.071, "end": 12.371}, {"id": "w40", "start": 12.383, "end": 12.684}, {"id": "w41", "start": 12.696, "end": 12.742}, {"id": "w42", "start": 12.753, "end": 13.413}, {"id": "w43", "start": 13.69, "end": 13.787}, {"id": "w44", "start": 13.799, "end": 14.123}, {"id": "w45", "start": 14.424, "end": 14.458}, {"id": "w46", "start": 14.47, "end": 14.562}, {"id": "w47", "start": 14.574, "end": 14.759}, {"id": "w48", "start": 14.771, "end": 15.164}, {"id": "w49", "start": 15.176, "end": 15.315}, {"id": "w50", "start": 15.326, "end": 15.442}, {"id": "w51", "start": 15.454, "end": 15.662}, {"id": "w52", "start": 15.674, "end": 15.905}, {"id": "w53", "start": 15.917, "end": 16.426}, {"id": "w54", "start": 16.679, "end": 16.868}, {"id": "w55", "start": 16.88, "end": 16.926}, {"id": "w56", "start": 16.938, "end": 17.065}, {"id": "w57", "start": 17.077, "end": 17.505}, {"id": "w58", "start": 17.817, "end": 17.921}, {"id": "w59", "start": 17.933, "end": 18.13}, {"id": "w60", "start": 18.141, "end": 18.442}, {"id": "w61", "start": 18.454, "end": 18.628}, {"id": "w62", "start": 18.639, "end": 18.836}, {"id": "w63", "start": 18.847, "end": 19.009}, {"id": "w64", "start": 19.021, "end": 19.472}, {"id": "w65", "start": 20.279, "end": 20.429}, {"id": "w66", "start": 20.441, "end": 20.534}, {"id": "w67", "start": 20.545, "end": 21.02}, {"id": "w68", "start": 21.295, "end": 21.571}, {"id": "w69", "start": 21.582, "end": 21.756}, {"id": "w70", "start": 21.768, "end": 21.837}, {"id": "w71", "start": 21.849, "end": 22.462}, {"id": "w72", "start": 22.74, "end": 22.786}, {"id": "w73", "start": 22.798, "end": 22.913}, {"id": "w74", "start": 22.925, "end": 23.029}, {"id": "w75", "start": 23.041, "end": 23.295}, {"id": "w76", "start": 23.307, "end": 23.388}, {"id": "w77", "start": 23.399, "end": 23.793}], "groups": [{"id": "c0", "start": 0.0}, {"id": "c1", "start": 0.894}, {"id": "c2", "start": 1.322}, {"id": "c3", "start": 2.035}, {"id": "c4", "start": 2.501}, {"id": "c5", "start": 3.724}, {"id": "c6", "start": 4.36}, {"id": "c7", "start": 4.916}, {"id": "c8", "start": 5.31}, {"id": "c9", "start": 6.218}, {"id": "c10", "start": 7.2}, {"id": "c11", "start": 7.42}, {"id": "c12", "start": 7.906}, {"id": "c13", "start": 8.381}, {"id": "c14", "start": 9.219}, {"id": "c15", "start": 10.172}, {"id": "c16", "start": 10.797}, {"id": "c17", "start": 11.932}, {"id": "c18", "start": 12.383}, {"id": "c19", "start": 13.69}, {"id": "c20", "start": 14.424}, {"id": "c21", "start": 14.771}, {"id": "c22", "start": 15.454}, {"id": "c23", "start": 16.679}, {"id": "c24", "start": 17.077}, {"id": "c25", "start": 17.817}, {"id": "c26", "start": 18.454}, {"id": "c27", "start": 19.021}, {"id": "c28", "start": 20.279}, {"id": "c29", "start": 21.295}, {"id": "c30", "start": 21.849}, {"id": "c31", "start": 22.74}, {"id": "c32", "start": 23.041}]};
+      const tl = gsap.timeline({ paused: true });
+      const D = DATA.duration;
+
+      // --- fond qui dérive lentement
+      tl.fromTo("#bg-grid", { x: 0, y: 0 }, { x: -120, y: -240, duration: D, ease: "none" }, 0);
+      tl.fromTo("#bg-bolt", { rotation: -6 }, { rotation: 6, duration: D, ease: "sine.inOut" }, 0);
+
+      // --- cartes : entrée / sortie de chaque scène
+      DATA.scenes.forEach((s, i) => {
+        const card = `#s${i} .card`;
+        if (i === 0) {
+          tl.fromTo(card, { scale: 0.9 }, { scale: 1, duration: 0.35, ease: "back.out(2)" }, 0);
+        } else {
+          tl.fromTo(card, { opacity: 0, y: 60, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.32, ease: "power3.out" }, s.start);
+        }
+        // éléments qui arrivent les uns après les autres
+        s.items.forEach((it) => {
+          tl.fromTo(it.sel, { opacity: 0, x: -50 }, { opacity: 1, x: 0, duration: 0.28, ease: "power3.out" }, it.t);
+        });
+        if (s.type === "chiffre") {
+          tl.fromTo(`#s${i} .t-val`, { scale: 0.6 }, { scale: 1, duration: 0.45, ease: "back.out(2.2)" }, s.start + 0.05);
+        }
+        if (s.type === "cta") {
+          const n = Math.max(1, Math.floor((s.end - s.start - 0.6) / 0.9));
+          tl.fromTo(`#s${i} .t-btn`, { scale: 1 }, { scale: 1.07, duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: n * 2 - 1 }, s.start + 0.5);
+        }
+        // sortie légère, posée juste avant la fin du clip
+        if (i < DATA.scenes.length - 1) {
+          tl.to(card, { opacity: 0, y: -40, duration: 0.18, ease: "power2.in" }, s.end - 0.2);
+        }
+      });
+
+      // --- mascotte : poses par scène (bras décalés, jamais en même temps)
+      const POSES = {
+        neutre:   { l: 8,   r: -8,   brow: [0, 0],   by: 0,   py: 0,  eyes: 1 },
+        explique: { l: 14,  r: -105, brow: [0, 0],   by: -4,  py: 0,  eyes: 1 },
+        pointe:   { l: 10,  r: -165, brow: [0, 0],   by: -8,  py: -8, eyes: 1 },
+        inquiet:  { l: 150, r: -150, brow: [-14, 14], by: -6, py: 4,  eyes: 1.08 },
+        surpris:  { l: 40,  r: -40,  brow: [0, 0],   by: -18, py: 0,  eyes: 1.15 },
+        content:  { l: 135, r: -135, brow: [0, 0],   by: -8,  py: -4, eyes: 1 },
+        pouce:    { l: 10,  r: -95,  brow: [0, 0],   by: -6,  py: 0,  eyes: 1 },
+        serieux:  { l: 20,  r: -20,  brow: [12, -12], by: 4,  py: 0,  eyes: 0.96 },
+      };
+      gsap.set("#m-arm-l", { svgOrigin: "110 306" });
+      gsap.set("#m-arm-r", { svgOrigin: "290 306" });
+      gsap.set("#m-lids", { svgOrigin: "200 205", scaleY: 0 });
+      gsap.set("#m-head", { svgOrigin: "200 290" });
+      gsap.set("#m-root", { svgOrigin: "200 505" });
+      gsap.set("#m-brow-l", { svgOrigin: "160 173" });
+      gsap.set("#m-brow-r", { svgOrigin: "240 173" });
+      gsap.set("#m-eyes", { svgOrigin: "200 205" });
+
+      DATA.scenes.forEach((s, i) => {
+        const p = POSES[s.pose] || POSES.neutre;
+        const t = i === 0 ? 0 : s.start - 0.12;
+        const d = i === 0 ? 0.01 : 0.42;
+        // anticipation : petit écrasement avant la nouvelle pose
+        if (i > 0) {
+          tl.to("#m-root", { scaleY: 0.95, scaleX: 1.03, duration: 0.1, ease: "power2.in" }, t - 0.1);
+          tl.to("#m-root", { scaleY: 1, scaleX: 1, duration: 0.35, ease: "elastic.out(1, 0.5)" }, t);
+        }
+        tl.to("#m-arm-r", { rotation: p.r, duration: d, ease: "back.out(1.8)" }, t);
+        tl.to("#m-arm-l", { rotation: p.l, duration: d, ease: "back.out(1.6)" }, t + (i === 0 ? 0 : 0.08));
+        tl.to("#m-brow-l", { rotation: p.brow[0], y: p.by, duration: d * 0.8, ease: "power2.out" }, t + 0.03);
+        tl.to("#m-brow-r", { rotation: p.brow[1], y: p.by, duration: d * 0.8, ease: "power2.out" }, t + 0.05);
+        tl.to("#m-pupils", { y: p.py, duration: d, ease: "power2.out" }, t);
+        tl.to("#m-eyes", { scale: p.eyes, duration: d, ease: "back.out(2)" }, t);
+      });
+
+      // clignements, à des moments fixes
+      DATA.blinks.forEach((b) => {
+        tl.to("#m-lids", { scaleY: 1, duration: 0.06, ease: "none" }, b);
+        tl.to("#m-lids", { scaleY: 0, duration: 0.08, ease: "none" }, b + 0.1);
+      });
+
+      // bouche synchronisée sur la voix + tête qui bouge en parlant (fonction du temps seulement)
+      const MOUTHS = ["X", "A", "B", "C", "O", "E"].map((k) => document.getElementById("m-mouth-" + k));
+      const IDX = { X: 0, A: 1, B: 2, C: 3, O: 4, E: 5 };
+      const LEVEL = { X: 0, A: 1, B: 2, C: 3, O: 2, E: 2 };
+      MOUTHS.forEach((el, k) => { el.style.opacity = k === 0 ? 1 : 0; });
+      tl.to({ v: 0 }, {
+        v: 1, duration: D, ease: "none",
+        onUpdate() {
+          const time = tl.time();
+          const f = Math.min(DATA.mouth.length - 1, Math.max(0, Math.floor(time * DATA.fps)));
+          const m = DATA.mouth[f] || "X";
+          MOUTHS.forEach((el, k) => { el.style.opacity = k === IDX[m] ? 1 : 0; });
+          const lv = LEVEL[m];
+          gsap.set("#m-head", { rotation: Math.sin(time * 2.3) * 2.2 + lv * 0.6, y: -lv * 1.5 });
+        },
+      }, 0);
+
+      // respiration (répétitions finies)
+      const br = Math.max(1, Math.floor(D / 1.8));
+      tl.fromTo("#mascot", { y: 0 }, { y: -8, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: br * 2 - 1 }, 0);
+
+      // sous-titres : mot actif en jaune
+      DATA.words.forEach((w) => {
+        tl.fromTo(`#${w.id}`, { color: "#FFFFFF", scale: 1 }, { color: "#FFC93C", scale: 1.08, duration: 0.08, ease: "power2.out" }, w.start);
+        tl.to(`#${w.id}`, { color: "#FFFFFF", scale: 1, duration: 0.1, ease: "power2.out" }, Math.max(w.start + 0.09, w.end));
+      });
+      DATA.groups.forEach((g) => {
+        tl.fromTo(`#${g.id} .cap-in`, { scale: 0.86, opacity: 0.4 }, { scale: 1, opacity: 1, duration: 0.14, ease: "back.out(2.5)" }, g.start);
+      });
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

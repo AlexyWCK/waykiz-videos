@@ -1,0 +1,31 @@
+# Court-métrage dialogué (B3 Relance devis). Une ligne = un sous-titre. "NOM: texte" = qui parle.
+== s1
+MARC: Vingt-deux heures…
+Et il me reste *douze* devis à relancer.
+== s2
+VOLT: Douze ? Moi, j'en ai relancé *trente*.
+Ce matin.
+== s3
+MARC: Toi ? T'es un *cube*.
+== s4
+VOLT: Deux jours après le devis, je relance.
+Une semaine après, je relance.
+Quinze jours après… *encore*.
+== s5
+MARC: Et si le client *répond* ?
+== s6
+VOLT: Ton téléphone vibre.
+Tu rappelles. Tu *signes*.
+== s7
+MARC: Et moi, je fais quoi, le *soir* ?
+== s8
+VOLT: Tu *dors*.
+Demain, t'as un chantier.
+== s9
+MARC: Et toi, tu dors *quand* ?
+== s10
+VOLT: Jamais.
+C'est pour ça que tu m'as *embauché*.
+== cta
+VOLT: Tu veux le même ?
+Écris *DEVIS* en commentaire.

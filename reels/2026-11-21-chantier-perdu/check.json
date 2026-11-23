@@ -1,0 +1,1719 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 15,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 4 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 657 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split coherent scenes or layers into separate .html files under compositions/, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 46 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sh0\"> is a timeline element that contains nested <div id=\"sh0-cam\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sh0",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sh0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sh1\"> is a timeline element that contains nested <div id=\"sh1-cam\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sh1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sh1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sh2\"> is a timeline element that contains nested <div id=\"sh2-cam\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sh2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sh2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sh3\"> is a timeline element that contains nested <div id=\"sh3-cam\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sh3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sh3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sh4\"> is a timeline element that contains nested <div id=\"sh4-cam\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sh4",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sh4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sh5\"> is a timeline element that contains nested <div id=\"sh5-cam\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sh5",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sh5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sh6\"> is a timeline element that contains nested <div id=\"sh6-cam\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sh6",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sh6\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sh7\"> is a timeline element that contains nested <div id=\"sh7-cam\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sh7",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sh7\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sh8\"> is a timeline element that contains nested <div id=\"sh8-cam\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sh8",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sh8\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sh9\"> is a timeline element that contains nested <div id=\"sh9-cam\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sh9",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sh9\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"caps\"> is a timeline element that contains nested <div id=\"c0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#caps",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"caps\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "console_warning",
+        "severity": "warning",
+        "message": "GSAP target #sh1p0-tool not found. https://gsap.com",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.84",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js",
+        "line": 9
+      },
+      {
+        "code": "console_warning",
+        "severity": "warning",
+        "message": "GSAP target #sh1p0-tool not found. https://gsap.com",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.84",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js",
+        "line": 9
+      },
+      {
+        "code": "console_warning",
+        "severity": "warning",
+        "message": "GSAP target #sh4p0-tool not found. https://gsap.com",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.84",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js",
+        "line": 9
+      }
+    ]
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 3,
+    "warningCount": 23,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 8.011,
+        "selector": "div.st1",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 395.88,
+          "top": 466,
+          "right": 684.13,
+          "bottom": 510,
+          "width": 288.25,
+          "height": 44
+        },
+        "containerSelector": "#sh3-cam > img:nth-of-type(1)",
+        "text": "Appel en cours…",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 6.63,
+          "end": 8.15
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 395.88,
+          "y": 466,
+          "width": 288.25,
+          "height": 44
+        },
+        "firstSeen": 8.011,
+        "lastSeen": 8.011,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.011
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 8.011,
+        "selector": "div.nm",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 487.06,
+          "top": 546,
+          "right": 592.92,
+          "bottom": 632,
+          "width": 105.86,
+          "height": 86
+        },
+        "containerSelector": "#sh3-cam > img:nth-of-type(1)",
+        "text": "Toi",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 6.63,
+          "end": 8.15
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 487.06,
+          "y": 546,
+          "width": 105.86,
+          "height": 86
+        },
+        "firstSeen": 8.011,
+        "lastSeen": 8.011,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.011
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 8.011,
+        "selector": "div.av",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 457.61,
+          "top": 787.5,
+          "right": 622.38,
+          "bottom": 932.5,
+          "width": 164.77,
+          "height": 145
+        },
+        "containerSelector": "#sh3-cam > img:nth-of-type(1)",
+        "text": "📞",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 6.63,
+          "end": 8.15
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 457.61,
+          "y": 787.5,
+          "width": 164.77,
+          "height": 145
+        },
+        "firstSeen": 8.011,
+        "lastSeen": 8.011,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.011
+        ]
+      },
+      {
+        "selector": "#sh0p0-wrap > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 505.7,
+          "y": 1335.94,
+          "width": 68.6,
+          "height": 48.57
+        },
+        "time": 1.602,
+        "rect": {
+          "left": 505.7,
+          "top": 1335.94,
+          "right": 574.3,
+          "bottom": 1384.51,
+          "width": 68.6,
+          "height": 48.57
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "TOI",
+        "message": "<div> \"TOI\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.602,
+        "lastSeen": 1.602,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.602
+        ]
+      },
+      {
+        "selector": "#w4",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 672.19,
+          "y": 1107,
+          "width": 136.62,
+          "height": 111
+        },
+        "time": 1.602,
+        "rect": {
+          "left": 672.19,
+          "top": 1107,
+          "right": 808.81,
+          "bottom": 1218,
+          "width": 136.62,
+          "height": 111
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "un",
+        "message": "<span> \"un\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.602,
+        "lastSeen": 1.602,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.602
+        ]
+      },
+      {
+        "selector": "#w5",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 287.19,
+          "y": 1193.91,
+          "width": 505.62,
+          "height": 111
+        },
+        "time": 1.602,
+        "rect": {
+          "left": 287.19,
+          "top": 1193.91,
+          "right": 792.81,
+          "bottom": 1304.91,
+          "width": 505.62,
+          "height": 111
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "chantier.",
+        "message": "<span> \"chantier.\" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.602,
+        "lastSeen": 1.602,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.602
+        ]
+      },
+      {
+        "selector": "#sh1p0-wrap > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 435.5,
+          "y": 1358.72,
+          "width": 184.05,
+          "height": 51.52
+        },
+        "time": 4.807,
+        "rect": {
+          "left": 435.5,
+          "top": 1358.72,
+          "right": 619.55,
+          "bottom": 1410.24,
+          "width": 184.05,
+          "height": 51.52
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "CLIENTE",
+        "message": "<div> \"CLIENTE\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.807,
+        "lastSeen": 4.807,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.807
+        ]
+      },
+      {
+        "selector": "#w16",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 481.82,
+          "y": 1103.79,
+          "width": 344.17,
+          "height": 112.65
+        },
+        "time": 4.807,
+        "rect": {
+          "left": 481.82,
+          "top": 1103.79,
+          "right": 825.99,
+          "bottom": 1216.44,
+          "width": 344.17,
+          "height": 112.65
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "panne.",
+        "message": "<span> \"panne.\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.807,
+        "lastSeen": 4.807,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.807
+        ]
+      },
+      {
+        "selector": "#sh4p0-wrap > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 474.35,
+          "y": 1358.72,
+          "width": 184.05,
+          "height": 51.52
+        },
+        "time": 11.216,
+        "rect": {
+          "left": 474.35,
+          "top": 1358.72,
+          "right": 658.4,
+          "bottom": 1410.24,
+          "width": 184.05,
+          "height": 51.52
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "CLIENTE",
+        "message": "<div> \"CLIENTE\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 11.216,
+        "lastSeen": 11.216,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.216
+        ]
+      },
+      {
+        "selector": "#w37",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 108.89,
+          "y": 1107,
+          "width": 227.8,
+          "height": 111
+        },
+        "time": 11.216,
+        "rect": {
+          "left": 108.89,
+          "top": 1107,
+          "right": 336.69,
+          "bottom": 1218,
+          "width": 227.8,
+          "height": 111
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Elle",
+        "message": "<span> \"Elle\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 11.216,
+        "lastSeen": 11.216,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.216
+        ]
+      },
+      {
+        "selector": "#w39",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 768.53,
+          "y": 1106.95,
+          "width": 202.58,
+          "height": 111.02
+        },
+        "time": 11.216,
+        "rect": {
+          "left": 768.53,
+          "top": 1106.95,
+          "right": 971.11,
+          "bottom": 1217.97,
+          "width": 202.58,
+          "height": 111.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "pas.",
+        "message": "<span> \"pas.\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 11.216,
+        "lastSeen": 11.216,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.216
+        ]
+      },
+      {
+        "selector": "#sh5-lbl",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 117.06,
+          "y": 293,
+          "width": 305.88,
+          "height": 132.39
+        },
+        "time": 14.42,
+        "rect": {
+          "left": 117.06,
+          "top": 293,
+          "right": 422.94,
+          "bottom": 425.39,
+          "width": 305.88,
+          "height": 132.39
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Toi : appel manqué",
+        "message": "<div> \"Toi : appel manqué\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.42,
+        "lastSeen": 14.42,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.42
+        ]
+      },
+      {
+        "selector": "#sh5p0-wrap > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 237.52,
+          "y": 1286,
+          "width": 64.96,
+          "height": 46
+        },
+        "time": 14.42,
+        "rect": {
+          "left": 237.52,
+          "top": 1286,
+          "right": 302.48,
+          "bottom": 1332,
+          "width": 64.96,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "TOI",
+        "message": "<div> \"TOI\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.42,
+        "lastSeen": 14.42,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.42
+        ]
+      },
+      {
+        "selector": "div.tag.lui",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 778.33,
+          "y": 1286,
+          "width": 63.34,
+          "height": 46
+        },
+        "time": 14.42,
+        "rect": {
+          "left": 778.33,
+          "top": 1286,
+          "right": 841.67,
+          "bottom": 1332,
+          "width": 63.34,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "LUI",
+        "message": "<div> \"LUI\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.42,
+        "lastSeen": 14.42,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.42
+        ]
+      },
+      {
+        "selector": "#w51",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 589.19,
+          "y": 1107,
+          "width": 286.92,
+          "height": 111
+        },
+        "time": 14.42,
+        "rect": {
+          "left": 589.19,
+          "top": 1107,
+          "right": 876.11,
+          "bottom": 1218,
+          "width": 286.92,
+          "height": 111
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "signe",
+        "message": "<span> \"signe\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.42,
+        "lastSeen": 14.42,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.42
+        ]
+      },
+      {
+        "selector": "#sh6-bd",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 388.31,
+          "y": 260,
+          "width": 303.38,
+          "height": 53
+        },
+        "time": 17.624,
+        "rect": {
+          "left": 388.31,
+          "top": 260,
+          "right": 691.69,
+          "bottom": 313,
+          "width": 303.38,
+          "height": 53
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "LA SOLUTION",
+        "message": "<div> \"LA SOLUTION\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.624,
+        "lastSeen": 17.624,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.624
+        ]
+      },
+      {
+        "selector": "#w57",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 603.02,
+          "y": 1107,
+          "width": 296.11,
+          "height": 111
+        },
+        "time": 17.624,
+        "rect": {
+          "left": 603.02,
+          "top": 1107,
+          "right": 899.13,
+          "bottom": 1218,
+          "width": 296.11,
+          "height": 111
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "appel",
+        "message": "<span> \"appel\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.624,
+        "lastSeen": 17.624,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.624
+        ]
+      },
+      {
+        "selector": "#w58",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 327.19,
+          "y": 1183.08,
+          "width": 425.6,
+          "height": 116.55
+        },
+        "time": 17.624,
+        "rect": {
+          "left": 327.19,
+          "top": 1183.08,
+          "right": 752.79,
+          "bottom": 1299.63,
+          "width": 425.6,
+          "height": 116.55
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "manqué",
+        "message": "<span> \"manqué\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.624,
+        "lastSeen": 17.624,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.624
+        ]
+      },
+      {
+        "selector": "#w69",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 298.58,
+          "y": 1107,
+          "width": 482.83,
+          "height": 111
+        },
+        "time": 20.829,
+        "rect": {
+          "left": 298.58,
+          "top": 1107,
+          "right": 781.41,
+          "bottom": 1218,
+          "width": 482.83,
+          "height": 111
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "demande.",
+        "message": "<span> \"demande.\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 20.829,
+        "lastSeen": 20.829,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.829
+        ]
+      },
+      {
+        "selector": "#sh8p0-wrap > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 502.98,
+          "y": 1360.12,
+          "width": 74.04,
+          "height": 52.43
+        },
+        "time": 24.033,
+        "rect": {
+          "left": 502.98,
+          "top": 1360.12,
+          "right": 577.02,
+          "bottom": 1412.55,
+          "width": 74.04,
+          "height": 52.43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "TOI",
+        "message": "<div> \"TOI\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 24.033,
+        "lastSeen": 24.033,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.033
+        ]
+      },
+      {
+        "selector": "#w79",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 362.03,
+          "y": 1096.35,
+          "width": 501.85,
+          "height": 116.46
+        },
+        "time": 24.033,
+        "rect": {
+          "left": 362.03,
+          "top": 1096.35,
+          "right": 863.88,
+          "bottom": 1212.81,
+          "width": 501.85,
+          "height": 116.46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "chantier",
+        "message": "<span> \"chantier\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 24.033,
+        "lastSeen": 24.033,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.033
+        ]
+      },
+      {
+        "selector": "#w80",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 389.69,
+          "y": 1193.91,
+          "width": 300.62,
+          "height": 111
+        },
+        "time": 24.033,
+        "rect": {
+          "left": 389.69,
+          "top": 1193.91,
+          "right": 690.31,
+          "bottom": 1304.91,
+          "width": 300.62,
+          "height": 111
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "reste",
+        "message": "<span> \"reste\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 24.033,
+        "lastSeen": 24.033,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.033
+        ]
+      },
+      {
+        "selector": "#sh9-t",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 182.61,
+          "y": 211,
+          "width": 714.78,
+          "height": 148
+        },
+        "time": 27.238,
+        "rect": {
+          "left": 182.61,
+          "top": 211,
+          "right": 897.39,
+          "bottom": 359,
+          "width": 714.78,
+          "height": 148
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "COMMENTE",
+        "message": "<div> \"COMMENTE\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 27.238,
+        "lastSeen": 27.238,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          27.238
+        ]
+      },
+      {
+        "selector": "div.go",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 894,
+          "y": 433,
+          "width": 60,
+          "height": 72
+        },
+        "time": 27.238,
+        "rect": {
+          "left": 894,
+          "top": 433,
+          "right": 954,
+          "bottom": 505,
+          "width": 60,
+          "height": 72
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "➤",
+        "message": "<div> \"➤\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 27.238,
+        "lastSeen": 27.238,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          27.238
+        ]
+      },
+      {
+        "selector": "#sh9-s",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 87.28,
+          "y": 587,
+          "width": 905.42,
+          "height": 114.89
+        },
+        "time": 27.238,
+        "rect": {
+          "left": 87.28,
+          "top": 587,
+          "right": 992.7,
+          "bottom": 701.89,
+          "width": 905.42,
+          "height": 114.89
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "et je te montre comment ça marchesur ton numéro",
+        "message": "<div> \"et je te montre comment ça marchesur ton numéro\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 27.238,
+        "lastSeen": 27.238,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          27.238
+        ]
+      },
+      {
+        "selector": "#sh9-h",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 850.34,
+          "y": 154.97,
+          "width": 180.82,
+          "height": 159.04
+        },
+        "time": 27.238,
+        "rect": {
+          "left": 850.34,
+          "top": 154.97,
+          "right": 1031.16,
+          "bottom": 314.01,
+          "width": 180.82,
+          "height": 159.04
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "❤️",
+        "message": "<div> \"❤️\" is outside the safe area: TikTok (top and right edges), Instagram Reels (top and right edges), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 27.238,
+        "lastSeen": 27.238,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          27.238
+        ]
+      }
+    ],
+    "duration": 28.84,
+    "samples": [
+      1.602,
+      4.807,
+      8.011,
+      11.216,
+      14.42,
+      17.624,
+      20.829,
+      24.033,
+      27.238
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 26,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.22:1; WCAG AA requires 3:1.",
+        "text": "📱",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(163,183,82)",
+        "ratio": 2.22,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(92,92,92)",
+        "large": true,
+        "selector": "#sh0p0-ic",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 648.4225463867188,
+          "y": 667.2324829101562,
+          "width": 164.42041015625,
+          "height": 123.00701904296875
+        },
+        "time": 1.602,
+        "times": [
+          1.602
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.14:1; WCAG AA requires 3:1.",
+        "text": "Appel en cours…",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(156,185,156)",
+        "ratio": 2.14,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(94,94,94)",
+        "large": true,
+        "selector": "div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 395.875,
+          "y": 466,
+          "width": 288.25,
+          "height": 44
+        },
+        "time": 8.011,
+        "times": [
+          8.011
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.12:1; WCAG AA requires 3:1.",
+        "text": "Toi",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(156,186,155)",
+        "ratio": 2.12,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(95,95,95)",
+        "large": true,
+        "selector": "div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 487.0625,
+          "y": 546,
+          "width": 105.859375,
+          "height": 86
+        },
+        "time": 8.011,
+        "times": [
+          8.011
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.28:1; WCAG AA requires 3:1.",
+        "text": "📞",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(34,197,94)",
+        "ratio": 2.28,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(90,90,90)",
+        "large": true,
+        "selector": "div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 420,
+          "y": 734,
+          "width": 240,
+          "height": 240
+        },
+        "time": 8.011,
+        "times": [
+          8.011
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      1.602,
+      8.011,
+      14.42,
+      20.829,
+      27.238
+    ],
+    "checked": 24,
+    "passed": 20
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"SMS auto en moins d'1 min\" (6 words) is on screen 1.57 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "SMS auto en moins d'1 min",
+        "selector": "#sh6e1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 218.11,
+          "y": 555.7,
+          "width": 677.2099999999999,
+          "height": 62
+        },
+        "time": 18.267,
+        "words": 6,
+        "seconds": 1.568,
+        "floorSeconds": 1.725,
+        "measured": [
+          {
+            "time": 17.978,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.103,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.228,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.353,
+            "opacity": 0.88,
+            "heightPx": 62
+          },
+          {
+            "time": 18.478,
+            "opacity": 1,
+            "heightPx": 62
+          },
+          {
+            "time": 18.602,
+            "opacity": 1,
+            "heightPx": 62
+          },
+          {
+            "time": 18.727,
+            "opacity": 1,
+            "heightPx": 62
+          },
+          {
+            "time": 19.352,
+            "opacity": 1,
+            "heightPx": 62
+          },
+          {
+            "time": 19.476,
+            "opacity": 1,
+            "heightPx": 62
+          },
+          {
+            "time": 19.601,
+            "opacity": 1,
+            "heightPx": 62
+          },
+          {
+            "time": 19.726,
+            "opacity": 1,
+            "heightPx": 62
+          },
+          {
+            "time": 19.851,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.976,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.101,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Lien pour sa demande de devis\" (6 words) is on screen 0.76 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Lien pour sa demande de devis",
+        "selector": "#sh6e2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 205.19,
+          "y": 705,
+          "width": 631.3599999999999,
+          "height": 112.59000000000003
+        },
+        "time": 19.071,
+        "words": 6,
+        "seconds": 0.765,
+        "floorSeconds": 1.725,
+        "measured": [
+          {
+            "time": 18.727,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.852,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.977,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.102,
+            "opacity": 0.78,
+            "heightPx": 113
+          },
+          {
+            "time": 19.227,
+            "opacity": 0.98,
+            "heightPx": 113
+          },
+          {
+            "time": 19.352,
+            "opacity": 1,
+            "heightPx": 113
+          },
+          {
+            "time": 19.476,
+            "opacity": 1,
+            "heightPx": 113
+          },
+          {
+            "time": 19.601,
+            "opacity": 1,
+            "heightPx": 113
+          },
+          {
+            "time": 19.726,
+            "opacity": 1,
+            "heightPx": 113
+          },
+          {
+            "time": 19.851,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.976,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.101,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Bonjour ! Je suis sur un chantier. Laissez votre demande ...\" (14 words) is on screen 3.27 s (±0.01 s), under its 3.53 s floor: hold it about 0.5 s + 0.3 s a word (4.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Bonjour ! Je suis sur un chantier. Laissez votre demande ici, je vous rappelle 👉 lien",
+        "selector": "#sh7m1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 242,
+          "y": 503.51,
+          "width": 420.63,
+          "height": 185.08000000000004
+        },
+        "time": 20.467,
+        "words": 14,
+        "seconds": 3.269,
+        "floorSeconds": 3.525,
+        "measured": [
+          {
+            "time": 20.101,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.225,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.35,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.475,
+            "opacity": 0.69,
+            "heightPx": 185
+          },
+          {
+            "time": 20.6,
+            "opacity": 0.98,
+            "heightPx": 185
+          },
+          {
+            "time": 20.725,
+            "opacity": 1,
+            "heightPx": 185
+          },
+          {
+            "time": 20.85,
+            "opacity": 1,
+            "heightPx": 185
+          },
+          {
+            "time": 23.347,
+            "opacity": 1,
+            "heightPx": 185
+          },
+          {
+            "time": 23.472,
+            "opacity": 1,
+            "heightPx": 185
+          },
+          {
+            "time": 23.596,
+            "opacity": 1,
+            "heightPx": 185
+          },
+          {
+            "time": 23.721,
+            "opacity": 1,
+            "heightPx": 185
+          },
+          {
+            "time": 23.846,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.971,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.096,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"et je te montre comment ça marche sur ton numéro\" (10 words) is on screen 1.64 s (±0.01 s), under the 2.63 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "et je te montre comment ça marche sur ton numéro",
+        "selector": "#sh9-s",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 87.28,
+          "y": 587,
+          "width": 905.42,
+          "height": 114.88999999999999
+        },
+        "time": 27.201,
+        "words": 10,
+        "seconds": 1.643,
+        "floorSeconds": 2.625,
+        "measured": [
+          {
+            "time": 26.842,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.967,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.092,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.217,
+            "opacity": 0.51,
+            "heightPx": 115
+          },
+          {
+            "time": 27.342,
+            "opacity": 0.87,
+            "heightPx": 115
+          },
+          {
+            "time": 27.467,
+            "opacity": 1,
+            "heightPx": 115
+          },
+          {
+            "time": 27.592,
+            "opacity": 1,
+            "heightPx": 115
+          },
+          {
+            "time": 28.341,
+            "opacity": 1,
+            "heightPx": 115
+          },
+          {
+            "time": 28.465,
+            "opacity": 1,
+            "heightPx": 115
+          },
+          {
+            "time": 28.59,
+            "opacity": 1,
+            "heightPx": 115
+          },
+          {
+            "time": 28.715,
+            "opacity": 1,
+            "heightPx": 115
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 231
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "6eea9b78-d70d-4be4-a15d-99e8d66dc4a0",
+    "revision": "84e015ff-8fee-4d73-8a50-7f6a0973d81c",
+    "report": "C:\\Users\\alexw\\Documents\\Projets\\Waykiz-Videos\\reels\\2026-11-21-chantier-perdu\\.hyperframes\\artifacts\\checks\\6eea9b78-d70d-4be4-a15d-99e8d66dc4a0.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.71",
+    "latestVersion": "0.9.72",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-20T16:34:18.862Z",
+    "skillsOutdated": 0,
+    "skillsMissing": 0
+  }
+}

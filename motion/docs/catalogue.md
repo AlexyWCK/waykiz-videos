@@ -1,0 +1,155 @@
+# Catalogue : tout ce qu'un plan peut utiliser (reel.json > shots)
+
+Un reel = `reels/<slug>/script.txt` (les répliques) + `reels/<slug>/reel.json` (un plan 3D par scène). Aucun code à écrire.
+
+## script.txt
+```
+== s1                         <- une scène = un plan (une coupe). 1 à 2 répliques par plan.
+MARC: Vingt-deux heures.      <- "NOM: texte" (nom en MAJUSCULES) = qui parle (sa voix, sa bouche bouge)
+Et j'ai encore *douze* devis. <- une ligne = un sous-titre (2 à 8 mots). *mot* = mot clé jaune (un par ligne max)
+```
+- Les chiffres s'écrivent en lettres dans le texte dit (« vingt-deux heures », « J plus sept »).
+- Une phrase finit par un point : la coupe tombe dans le silence qui suit.
+
+## reel.json
+```json
+{ "voix": { "marc": "artisan", "volt": "volt" },          // nom du script -> voix (voices/*.wav)
+  "theme": { "handover": 0.05 },
+  "shots": { "s1": { "set": "...", "cast": [...], "cam": {...}, "card": {...}, "flou": 0.6 } } }
+```
+
+### Voix disponibles (voices/)
+`volt` (la mascotte, vive et espiègle) · `artisan` (homme 45 ans, grave, populaire) · `cliente` (femme 50 ans) · `client` (homme 65 ans) · `concurrent` (homme 35 ans, commercial) · `narrateur`. Nouvelle voix : `scripts/voices_design.py`.
+
+### Décors (`set`)
+| set | lieu | places utiles (x, z) |
+|---|---|---|
+| `bureau_nuit` | bureau le soir, baie vitrée sur la ville, neige, portable, pile de devis | assis derrière le bureau : (0, -1.15) ; Volt au-dessus du bureau : (0.7, -0.5) |
+| `chantier` | pièce en rénovation, tableau électrique ouvert, échelle, câbles | devant le tableau : (1.2, -2.2) rot 180 = de dos ; face caméra : (0.3, -1.6) |
+| `cuisine` | cuisine de cliente, fenêtre, plan de travail, table | (-0.3, -1.2) ; à table : (1.2, 0.3) |
+| `rue` | rue de village, maisons, le camion de l'artisan | à côté du camion : (0.2, -0.6) ; (-1.5, 0) |
+| `atelier` | atelier, outils au mur, établi, bobines de câble | (0, -1.6) |
+| `salon` | salon le soir, canapé, lampe | assis : (0, -2.1) pose `assis` |
+
+### Personnages (`cast[].who`)
+Style des références : grosse tête ronde à facettes, mèches en pointes, grands yeux. `artisan` (l'électricien : casque jaune, gilet orange, barbe) · `concurrent` (casque blanc) · `cliente` · `client` · `patron` · `volt` (la mascotte : bloc bleu EvoRating à petites pattes, yeux rectangulaires, bouche qui s'ouvre au rythme de sa voix (automatique), petite étoile ; se pose, `y` = hauteur, 0.74 = sur la table).
+Champs : `id` (= le nom dans le script, en minuscules), `who`, `x`, `z`, `rot` (degrés, 0 = face caméra),
+`pose`, `mood`, `regarde` (id), `actions: [{ "quand": "mot", "pose": "...", "mood": "..." }]` (change sur un mot dit dans le plan).
+
+- **Poses** : `debout` · `assis` · `tape_clavier` · `telephone` · `pointe` · `bras_croises` · `tete_mains` · `bras_leves` · `explique` · `pouce`
+- **Humeurs** : `neutre` · `content` · `triste` · `surpris` · `fache`
+
+### Jeu d'acteur (dans `cast[]`)
+- `entre`: `gauche` | `droite` | `fond` : arrive en marchant au début du plan.
+- `va`: `{ "x": 1.2, "z": -0.8, "quand": "mot", "duree": 1.2 }` : marche jusque-là à partir d'un mot.
+- `actions[]` : `{ "quand": "mot", "pose", "mood", "regarde": "id", "reaction", "emote" }`
+  - `reaction` : `sursaut` · `hoche` (oui) · `non` · `soupir` · `rit` · `tremble`
+  - `emote` : une icône dans une bulle à côté de la tête, 1,5 s (📞 ⚡ 💬 ✅ ⏪ 😎 ❓ ❗ 💤 💶 ⭐)
+- L'humeur change aussi la posture (triste = dos voûté, tête basse ; surpris = recule ; fâché = penché en avant) et la bouche.
+Règle : **chaque réplique a au moins une action** (réaction, emote, pose ou humeur qui change sur un mot).
+
+### Accessoires (`objets`)
+`{ "type": "telephone", "x", "y", "z", "sonne": ["mot début", "mot fin"] }` (vibre, s'allume, sonne) ·
+`{ "type": "lumiere", "x", "y", "z", "couleur", "quand" }`.
+Sol à y = 0 ; sur la caisse à outils du chantier y ≈ 0.32 ; sur le bureau y ≈ 0.8.
+
+### Textes à l'écran (`textes`)
+`{ "texte": "MARDI · 18H04", "style": "lieu" }` (cartouche lieu/heure, façon film) ·
+`{ "texte": "LE *CONCURRENT*", "style": "etiquette", "quand": "mot" }` ·
+`{ "texte": "CHANTIER PERDU", "style": "tampon", "quand": "mot", "y": 1200 }` (claque + secousse) ·
+`{ "texte": "22H", "style": "impact", "quand": "mot" }` (mot choc au centre). `*mot*` = en bleu.
+
+### Transitions (`transition`, à l'entrée du plan)
+`coupe` (défaut) · `fouet` (filé rapide : changement de lieu) · `zoom` · `flash` (coup dur, révélation) · `noir` · `rembobine` (effet VHS « ◀◀ ON REMBOBINE » : la même scène rejouée).
+Les bruitages se posent tout seuls (transitions, cartes, téléphone, tampons, emotes).
+
+### Caméra (`cam`)
+`on` : un id ou une liste d'ids (cadrés ensemble) · `cadre` : `gros_plan` | `plan_taille` | `deux` | `large` | `plongee` ·
+`angle` : degrés en plus de l'axe du regard (0 = on voit le visage, ±20 = trois quarts) ·
+`move` : `avance` | `recule` | `gauche` | `droite` | `orbite` (tourne autour) | `monte` | `descend` | `fixe` (jamais vraiment fixe : caméra à l'épaule) ·
+`punch` : un mot du plan sur lequel la caméra pousse d'un coup vers le visage (la chute, le mot fort) · `hauteur` : décalage en mètres.
+Règles : jamais deux plans de suite avec le même `move` ; champ / contrechamp ; un `gros_plan` + `punch` sur la chute.
+
+### Musique (`musique`)
+`{"humeur": "nuit" | "calme" | "positif" | "tension", "volume": 0.22}` : musique douce composée par le code (aucun droit), qui baisse quand on parle.
+Une musique libre de droits à toi : la mettre dans `motion/music/` et écrire `{"fichier": "music/titre.mp3", "volume": 0.2}`.
+
+### Prononciation
+`scripts/prononciation.json` (pour tous) et `reel.json > "prononciation"` (pour un reel) : ce que la voix doit DIRE à la place d'un mot écrit
+(`"J+2": "deux jours après"`, `"SMS": "esse-emme-esse"`). Les sous-titres gardent l'écriture.
+
+### Cartes (`card`) : l'écran passe en sombre (`flou` 0 à 1) et une carte en verre apparaît
+| type | champs | usage |
+|---|---|---|
+| `liste` | titre, sous, lignes[{gauche, texte, ok, quand}], compteur{label, de, a, quand} | relances, commandes, appels manqués |
+| `chiffre` | titre, sous, valeur, suffixe, label, anneau (0-1), note, quand | un chiffre qui compte jusqu'à son mot |
+| `sms` | titre, messages[{sens: recu/envoye/systeme, texte, quand}] ; `"plein": true` + `contact`, `sous` = téléphone en plein écran, gros texte (**la preuve, toujours en plein**) | la vraie conversation qui arrive |
+| `appel` | nom, statut, manque (texte), quand | appel entrant, puis manqué sur son mot |
+| `avis` | nom, etoiles_de, etoiles_a, avis_de, avis_a, note, quand | fiche Google qui monte |
+| `badges` | titre, sous, items[{texte, sous, couleur, quand}], note | les briques, le mot à commenter (CTA) |
+| `devis` | titre, client, montant, statut, couleur, quand | le tampon SIGNÉ / RELANCÉ |
+| `annonce` | etiquette, titre, points[{texte, quand}] | une fiche, une liste de points |
+| `fin` | mot, quand, promesse | **le plan CTA, plein écran** : logo dans un halo, « EvoRating » lettre par lettre, le mot qui se tape, un curseur clique Envoyer puis « + Suivre » → « ✓ Abonné ». Mettre `"flou": 1, "cast": []`. |
+
+### Miniature (`miniature`, à la racine de reel.json) : une IMAGE DE CINÉMA, comme la grille des références
+Pas de logo ni d'affiche. Un plan large et composé du décor qui donne envie : les deux personnages, la lampe chaude, la ville la nuit.
+`{ "plan": "s4", "moment": 0.15, "cam": { "on": ["marc","volt"], "cadre": "deux", "angle": -6, "move": "fixe", "visee": 0.15 }, "texte": "Trois appels manqués aujourd'hui…" }`
+- `cam` : un cadrage propre à la miniature (le film n'est pas touché) ; `move: "fixe"`. Les deux personnages entiers ou presque, visages lisibles.
+- `titre` (obligatoire) : le titre accrocheur, 2 lignes max (`<br/>` pour couper), `*mot*` en bleu clair : le problème, concret et chiffré (« 3 appels manqués,<br/>*3 clients perdus* »).
+- `texte` (facultatif) : une réplique du film, en petit sous le titre.
+- La carte du plan est cachée (`"carte": true` pour la garder). Ancien style affiche : `"style": "titre"`.
+→ `sortie/<slug>-miniature.jpg`. Tout l'important dans la zone 1080 x 1350 du centre (grille du profil).
+
+### Couleurs (DA evorating.com)
+Bleu `#0066FF`, bleu clair `#6EA8FF`, encre `#0B0D12`, sombre `#08080C`, police Poppins. Volt est bleu EvoRating avec l'étoile du logo.
+`quand` = un mot dit dans ce plan : l'élément apparaît (ou le compteur atterrit) pile sur ce mot.
+
+## Vérifier puis rendre
+```
+..\.venv-ia\Scripts\python scripts\voice_qwen.py <slug>
+..\.venv\Scripts\python scripts\align.py <slug>
+node render.mjs <slug> --still 0.5,4,9        # regarder les images
+node render.mjs <slug>
+..\.venv\Scripts\python scripts\finish.py out\<slug>.mp4
+```
+
+### Bandeau et compteur (la clarté en 2 s, voir histoires.md)
+Dans un plan, hérités par les plans suivants tant qu'on ne les change pas ; cachés sur la carte `fin`.
+- `"bandeau": { "titre": "Tous les jours", "sous": "la même galère" }` : 2 pastilles en haut (blanche puis bleue). `"bandeau": false` le cache.
+- `"compteur": { "label": "Clients perdus", "valeur": 2, "quand": "ailleurs.", "bon": false }` : carte blanche en haut à droite ; la valeur change sur le mot `quand` (rouge + secousse si `bon: false`, vert si `bon: true`). `"compteur": false` le cache.
+- Les cartes (`card`) commencent sous le compteur (y 520).
+
+### Sous-titres
+Par défaut `pilule` : 2 à 4 mots en majuscules dans une pastille bleue, vers y 1330 ; le `*mot clé*` en blanc. `"theme": {"caption": {"style": "ligne"}}` pour l'ancien style.
+
+### Son
+Bruitages automatiques, palette propre `public/sfx/palette/` (Kenney CC0, Mixkit, sons générés ; `LICENCES.md`) + `sonnerie.wav` et `rate.wav` (générés par `scripts/sons.py`).
+Grammaire : transition (sauf coupe) → souffle court discret ; texte `tampon` → tampon ; `impact` → impact ; `lieu`/`etiquette` → petit clic ; carte → carte posée ; ligne de liste → coche ; SMS → notification ; compteur → `rate` (bon: false) ou coche (bon: true) ; téléphone qui sonne → sonnerie douce ; carte `fin` → frappe. Jamais deux sons à la fois. Pas de glitch, pas de riser.
+
+### Moteur de voix
+Par défaut **Kyutai TTS** (labo français, voix natives, `scripts/voix_kyutai.json` : quelle voix Kyutai pour chaque personnage ; `tts_kyutai.py`). Autre choix : **Chatterbox Multilingual** (Resemble AI, MIT, local, environnement `..\.venv-voix`) : clone le timbre de `voices/<voix>.wav` avec un français plus naturel que Qwen. 3 prises par réplique, Whisper garde la mieux comprise.
+`reel.json > "jeu_voix": {"exag": 0.55, "cfg": 0.4, "temp": 0.8}` (ou par voix : `{"volt": {"exag": 0.7}}`) : `exag` = expressivité, `cfg` bas = débit plus posé. `"moteur": "qwen"` pour revenir à l'ancien moteur.
+
+### Personnages 3D (défaut)
+Modèles Quaternius (CC0, `public/persos/`) : `artisan` = marc-ouvrier, `cliente` = femme-robe, `client` = homme-chapeau, `concurrent` = homme-barbe, `patron` = homme-costume ; autres : `ouvriere`, `cliente2` (femme-blonde), `client2` (homme-tshirt). `"modele": "femme-blonde.glb"` dans un cast pour forcer un modèle.
+Jeu : `pointe` = travaille (anim Interact), `telephone` = téléphone à l'oreille, `pouce`/`bras_leves` = salut, `sursaut` = réaction, marche automatique. **Pas de pose assise** : tout le monde est debout. Visage automatique : bouche calée sur la voix, sourcils et paupières selon `mood` (content, triste, surpris, fache), clignements ; la tête reste droite (l'animation ne la fait plus plonger). Nouveau modèle = mesurer son visage (table `FACE` dans `src/three/Glb.tsx`). Cadres conseillés : `plan_taille` (par défaut), `gros_plan` pour l'émotion.
+
+### Voix (défaut : Gemini)
+Chaque réplique porte sa direction de jeu : `MARC [débordé et agacé, il parle en travaillant]: texte`. Voix et portraits : `scripts/voix_gemini.json`. Clé dans `motion/.env`.
+Quota gratuit : ~10 répliques / jour / modèle ; la chaîne passe au modèle suivant et garde un cache (`out/voix_cache/`). Un film = 9-10 répliques : **un film par jour**, pas plus.
+
+### Bruitages (Openverse)
+`scripts/sfx_openverse.py [rôle]` cherche des sons CC0, les mesure (attaque, aigus agressifs, souffle, saturation) et garde le meilleur dans `public/sfx/ov/` (+ `sources.json`). Ambiance de fond automatique par décor.
+
+### Le décor par défaut : `appart_nuit` (style des références)
+Baie vitrée sur la ville sous la pluie, table ronde (centre 0, -1.1) et sa lampe, fauteuil.
+Places : artisan assis `{"x": -0.78, "z": -1.3, "rot": 35, "pose": "assis"}` ; Volt sur la table `{"x": 0.15, "z": -1.0, "y": 0.74, "rot": -30}`.
+Cadres : gros plan artisan `{"cadre": "gros_plan", "angle": -18}` ; gros plan Volt `{"cadre": "gros_plan", "angle": 10}` ; à deux `{"on": ["marc","volt"], "cadre": "deux"}` ; `large` pour les cartes.
+
+### Cartes du format « Le conseil de Volt »
+- `fenetre` : fenêtre d'application sombre (façon macOS) `{ "type": "fenetre", "titre": "EvoRating · Appels", "lignes": [{ "icone": "📵", "texte": "Appel manqué", "sous": "Sophie · 18:04", "etat": "rate|ok|on|off", "quand": "mot" }] }` avec `"flou": 0.25`.
+- n'importe quelle carte avec `"holo": true` : verre bleu translucide + faisceau cyan depuis la table (`"projecteur": [x, y, z]`, défaut le centre de la table), la scène reste visible.
+- Sous-titres : style `film` par défaut (blanc, 54 px, en haut, sans fond). `"theme": {"caption": {"style": "pilule"}}` pour l'ancien style.
+- Caméra : `"visee": 0.75` vise plus haut, pour que les personnages passent sous une fenêtre ou une carte (plan 5 de trois-appels).
+
+- Voix : accélérée par défaut (`vitesse` 1.12, consigne d'Alexy : jamais lent) ; `reel.json > "vitesse"` pour ajuster.

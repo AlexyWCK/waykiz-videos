@@ -1,0 +1,25 @@
+.venv/
+voices/*.onnx
+reels/*/assets/voice.wav
+reels/*/.hyperframes/
+reels/*/_tmp/
+sortie/*.mp4
+samples/
+studio/
+__pycache__/
+
+# secrets
+.env
+**/.env
+.venv-ia/
+.venv-voix/
+
+# lourd ou local (usine GitHub, 23/11/2026)
+node_modules/
+motion/out/
+sortie/
+voices/
+motion/voices/
+motion/.use-local-browser
+.claude/settings.local.json
+*.pyc

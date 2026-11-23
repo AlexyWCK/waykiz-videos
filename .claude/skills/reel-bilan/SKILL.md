@@ -1,0 +1,14 @@
+---
+name: reel-bilan
+description: Bilan hebdo des Reels Instagram Waykiz — récupère les stats de chaque Reel publié, trouve ce qui marche et met à jour brand/apprentissages.md pour la semaine suivante. À utiliser pour : bilan des vidéos, stats Instagram, qu'est-ce qui a marché.
+---
+
+# Bilan de la semaine
+
+1. **Stats** : avec le connecteur Meta Ads, `ads_get_ig_accounts` (une fois, pour trouver le compte Instagram d'Alexy) puis `ads_get_ig_media` pour les Reels des 14 derniers jours. Récupère par Reel : vues/portée, likes, commentaires, partages, enregistrements. Si le connecteur ne donne pas ces chiffres, demande à Alexy une capture des statistiques.
+2. Fais correspondre chaque Reel à sa ligne de `journal.csv` (par date ou légende) et remplis les colonnes de stats.
+3. **Analyse courte** : classe les Reels par (commentaires + partages + enregistrements) / vues. Regarde quel pilier, quelle brique, quel type d'accroche et quelle durée gagnent. Compte les commentaires avec un mot-clé CTA : c'est le seul chiffre qui compte vraiment (des prospects).
+4. Réécris `brand/apprentissages.md` (**25 lignes maximum**) : ce qui marche, ce qui ne marche pas, 3 consignes pour la semaine suivante. C'est ce fichier que lisent `reel-semaine` et l'agent scénariste.
+5. Envoie à Alexy un résumé de 5 lignes sur Telegram (workflow `WAYKIZ_Notif_Telegram`).
+
+Ne tire pas de conclusion sur moins de 5 Reels : dis « pas assez de données » et garde les consignes actuelles.

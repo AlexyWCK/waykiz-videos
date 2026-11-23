@@ -1,0 +1,371 @@
+{
+ "text": "Trois appels manqués aujourd'hui… Trois clients partis. Ils ont laissé un message ? Jamais. Ils appellent le suivant. Alors on change ça. Regarde. Tu rates un appel ? Le client reçoit un SMS tout de suite. Et il te dit ce qu'il veut… par écrit. Et moi, je rappelle quand ? Quand tu sors du chantier. Et tu sais déjà pourquoi il appelle. Écris APPEL en commentaire. Je te montre comment ça marche.",
+ "duration": 26.988,
+ "segments": [
+  {
+   "text": "Trois",
+   "start": 0.0,
+   "end": 0.62
+  },
+  {
+   "text": "appels",
+   "start": 0.62,
+   "end": 0.96
+  },
+  {
+   "text": "manqués",
+   "start": 0.96,
+   "end": 1.34
+  },
+  {
+   "text": "aujourd'hui…",
+   "start": 1.34,
+   "end": 1.71
+  },
+  {
+   "text": "Trois",
+   "start": 2.08,
+   "end": 3.12
+  },
+  {
+   "text": "clients",
+   "start": 3.12,
+   "end": 3.4
+  },
+  {
+   "text": "partis.",
+   "start": 3.4,
+   "end": 3.88
+  },
+  {
+   "text": "Ils",
+   "start": 4.426,
+   "end": 4.646
+  },
+  {
+   "text": "ont",
+   "start": 4.646,
+   "end": 4.926
+  },
+  {
+   "text": "laissé",
+   "start": 4.926,
+   "end": 5.426
+  },
+  {
+   "text": "un",
+   "start": 5.426,
+   "end": 5.426
+  },
+  {
+   "text": "message",
+   "start": 5.426,
+   "end": 5.686
+  },
+  {
+   "text": "?",
+   "start": 5.686,
+   "end": 5.966
+  },
+  {
+   "text": "Jamais.",
+   "start": 6.241,
+   "end": 6.821
+  },
+  {
+   "text": "Ils",
+   "start": 7.061,
+   "end": 7.181
+  },
+  {
+   "text": "appellent",
+   "start": 7.181,
+   "end": 7.541
+  },
+  {
+   "text": "le",
+   "start": 7.541,
+   "end": 7.621
+  },
+  {
+   "text": "suivant.",
+   "start": 7.621,
+   "end": 7.961
+  },
+  {
+   "text": "Alors",
+   "start": 8.385,
+   "end": 8.685
+  },
+  {
+   "text": "on",
+   "start": 8.685,
+   "end": 9.305
+  },
+  {
+   "text": "change",
+   "start": 9.305,
+   "end": 9.605
+  },
+  {
+   "text": "ça.",
+   "start": 9.605,
+   "end": 9.965
+  },
+  {
+   "text": "Regarde.",
+   "start": 10.145,
+   "end": 10.485
+  },
+  {
+   "text": "Tu",
+   "start": 10.93,
+   "end": 11.07
+  },
+  {
+   "text": "rates",
+   "start": 11.07,
+   "end": 11.33
+  },
+  {
+   "text": "un",
+   "start": 11.33,
+   "end": 11.49
+  },
+  {
+   "text": "appel",
+   "start": 11.49,
+   "end": 11.71
+  },
+  {
+   "text": "?",
+   "start": 11.71,
+   "end": 12.13
+  },
+  {
+   "text": "Le",
+   "start": 12.13,
+   "end": 12.23
+  },
+  {
+   "text": "client",
+   "start": 12.23,
+   "end": 12.53
+  },
+  {
+   "text": "reçoit",
+   "start": 12.53,
+   "end": 13.01
+  },
+  {
+   "text": "un",
+   "start": 13.01,
+   "end": 13.13
+  },
+  {
+   "text": "SMS",
+   "start": 13.13,
+   "end": 13.39
+  },
+  {
+   "text": "tout",
+   "start": 13.39,
+   "end": 13.95
+  },
+  {
+   "text": "de",
+   "start": 13.95,
+   "end": 13.95
+  },
+  {
+   "text": "suite.",
+   "start": 13.95,
+   "end": 14.13
+  },
+  {
+   "text": "Et",
+   "start": 14.599,
+   "end": 14.739
+  },
+  {
+   "text": "il",
+   "start": 14.739,
+   "end": 14.879
+  },
+  {
+   "text": "te",
+   "start": 14.879,
+   "end": 15.039
+  },
+  {
+   "text": "dit",
+   "start": 15.039,
+   "end": 15.319
+  },
+  {
+   "text": "ce",
+   "start": 15.319,
+   "end": 15.459
+  },
+  {
+   "text": "qu'il",
+   "start": 15.459,
+   "end": 15.559
+  },
+  {
+   "text": "veut…",
+   "start": 15.659,
+   "end": 16.059
+  },
+  {
+   "text": "par",
+   "start": 16.059,
+   "end": 16.239
+  },
+  {
+   "text": "écrit.",
+   "start": 16.239,
+   "end": 16.419
+  },
+  {
+   "text": "Et",
+   "start": 16.957,
+   "end": 17.317
+  },
+  {
+   "text": "moi,",
+   "start": 17.317,
+   "end": 18.157
+  },
+  {
+   "text": "je",
+   "start": 18.517,
+   "end": 18.577
+  },
+  {
+   "text": "rappelle",
+   "start": 18.577,
+   "end": 18.777
+  },
+  {
+   "text": "quand",
+   "start": 18.777,
+   "end": 19.057
+  },
+  {
+   "text": "?",
+   "start": 19.057,
+   "end": 19.217
+  },
+  {
+   "text": "Quand",
+   "start": 20.051,
+   "end": 20.551
+  },
+  {
+   "text": "tu",
+   "start": 20.551,
+   "end": 20.731
+  },
+  {
+   "text": "sors",
+   "start": 20.731,
+   "end": 20.971
+  },
+  {
+   "text": "du",
+   "start": 20.971,
+   "end": 21.091
+  },
+  {
+   "text": "chantier.",
+   "start": 21.091,
+   "end": 21.551
+  },
+  {
+   "text": "Et",
+   "start": 21.791,
+   "end": 21.831
+  },
+  {
+   "text": "tu",
+   "start": 21.831,
+   "end": 22.091
+  },
+  {
+   "text": "sais",
+   "start": 22.091,
+   "end": 22.351
+  },
+  {
+   "text": "déjà",
+   "start": 22.351,
+   "end": 22.951
+  },
+  {
+   "text": "pourquoi",
+   "start": 22.951,
+   "end": 23.271
+  },
+  {
+   "text": "il",
+   "start": 23.271,
+   "end": 23.471
+  },
+  {
+   "text": "appelle.",
+   "start": 23.471,
+   "end": 23.591
+  },
+  {
+   "text": "Écris",
+   "start": 24.181,
+   "end": 24.521
+  },
+  {
+   "text": "APPEL",
+   "start": 24.521,
+   "end": 25.021
+  },
+  {
+   "text": "en",
+   "start": 25.021,
+   "end": 25.221
+  },
+  {
+   "text": "commentaire.",
+   "start": 25.221,
+   "end": 25.661
+  },
+  {
+   "text": "Je",
+   "start": 25.861,
+   "end": 25.981
+  },
+  {
+   "text": "te",
+   "start": 25.981,
+   "end": 26.041
+  },
+  {
+   "text": "montre",
+   "start": 26.041,
+   "end": 26.181
+  },
+  {
+   "text": "comment",
+   "start": 26.181,
+   "end": 26.361
+  },
+  {
+   "text": "ça",
+   "start": 26.361,
+   "end": 26.521
+  },
+  {
+   "text": "marche.",
+   "start": 26.521,
+   "end": 26.721
+  }
+ ]
+}

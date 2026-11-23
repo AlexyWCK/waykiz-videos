@@ -1,0 +1,16 @@
+# Démo (10 s, 3 scènes). Une ligne = une ligne de sous-titre à l'écran (2 à 6 mots). « == id » ouvre une scène.
+# *mot* = le mot clé de la ligne (il reçoit un cadre) ; un emoji écrit devant un mot s'affiche avec lui ;
+# @bottom / @top déplacent le sous-titre en bas ou en haut à partir de la ligne suivante.
+# La voix lit tout le texte sans les étoiles, les emoji ni les lignes « == » / « @ ». Un point = un silence = un changement de scène possible.
+== hook
+Est-ce que tu t'es déjà demandé
+comment tes 🎧 *AirPods*
+annulent le *bruit* ?
+Laisse-moi t'expliquer.
+== how
+Ils *écoutent* le bruit,
+puis ils *fabriquent*
+un deuxième son, à *l'envers,*
+qui *l'efface* :
+== number
+*93%* du bruit disparaît.

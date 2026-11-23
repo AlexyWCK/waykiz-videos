@@ -1,0 +1,39 @@
+{
+  "id": "2026-11-21-appel-rate",
+  "titre": "L'appel raté sur l'échelle",
+  "brique": "B1",
+  "scenes": [
+    {
+      "dit": "T'es sur l'échelle, ton téléphone sonne… et tu peux pas décrocher.",
+      "pose": "inquiet",
+      "visuel": { "type": "titre", "texte": "Ton tel sonne…\nt'es sur *l'échelle*." }
+    },
+    {
+      "dit": "Le client, lui, il attend pas. Il appelle le suivant sur Google.",
+      "pose": "serieux",
+      "visuel": { "type": "sms", "messages": [
+        { "sens": "manque", "texte": "Appel manqué · Client" },
+        { "sens": "recu", "texte": "Bon… j'appelle le suivant." }
+      ] }
+    },
+    {
+      "dit": "Avec Waykiz, chaque appel manqué reçoit un SMS en moins d'une minute.",
+      "pose": "explique",
+      "visuel": { "type": "chiffre", "valeur": "< 1 min", "label": "pour qu'il reçoive\n*ton SMS*" }
+    },
+    {
+      "dit": "Il clique, il laisse sa demande de devis, et toi tu rappelles quand t'es redescendu.",
+      "pose": "pointe",
+      "visuel": { "type": "avant_apres",
+        "avant": "Appel perdu, client parti chez un autre",
+        "apres": "Demande de devis *qui t'attend*" }
+    },
+    {
+      "dit": "Tu veux le voir sur ton numéro ? Écris APPEL en commentaire.",
+      "pose": "pouce",
+      "visuel": { "type": "cta", "texte": "Écris *APPEL*\nen commentaire", "bouton": "Je te montre 👇" }
+    }
+  ],
+  "legende": "Chaque appel que tu rates sur un chantier, c'est un client qui appelle le suivant. On envoie un SMS automatique à chaque appel manqué, en moins d'une minute, avec un lien pour laisser sa demande de devis. Écris APPEL en commentaire et je te montre comment ça marche sur ton numéro.",
+  "hashtags": ["electricien", "artisan", "artisanbtp", "plombier", "chauffagiste", "entrepreneur", "automatisation"]
+}

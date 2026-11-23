@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="fr" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #0B1630;
+        --ground-2: #14254D;
+        --ink: #FFFFFF;
+        --muted: #A9B6D3;
+        --accent: #FFC93C;
+        --bad: #FF5A5F;
+        --good: #34D399;
+        --blue: #2F6BFF;
+        --font-display: "Archivo Black", sans-serif;
+        --font-body: "Inter", sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 1080px; height: 1920px; font-family: var(--font-body); color: var(--ink); overflow: hidden; }
+      .clip { position: absolute; inset: 0; }
+
+      /* fond */
+      #bg { background: radial-gradient(1200px 900px at 50% 38%, var(--ground-2), var(--ground) 70%); }
+      #bg-grid { position: absolute; inset: -200px; opacity: .10;
+        background-image: linear-gradient(#5B7BD6 2px, transparent 2px), linear-gradient(90deg, #5B7BD6 2px, transparent 2px);
+        background-size: 120px 120px; }
+      #bg-bolt { position: absolute; right: -140px; top: 1180px; width: 620px; opacity: .06; }
+
+      /* zone des cartes : 200 -> 760 px */
+      .card { position: absolute; left: 72px; right: 72px; top: 210px; height: 540px;
+        display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+      .hl { color: var(--accent); }
+      .t-titre { font-family: var(--font-display); font-size: 92px; line-height: 1.05; letter-spacing: -0.01em; }
+      .t-titre .line { display: block; }
+      .t-val { font-family: var(--font-display); font-size: 230px; line-height: 1; color: var(--accent); }
+      .t-label { font-family: var(--font-display); font-size: 58px; line-height: 1.1; margin-top: 18px; }
+      .t-src { font-size: 28px; color: var(--muted); margin-top: 26px; }
+      .t-list { display: flex; flex-direction: column; gap: 26px; align-items: stretch; width: 100%; }
+      .t-item { display: flex; align-items: center; gap: 26px; text-align: left; font-family: var(--font-display); font-size: 56px; line-height: 1.1;
+        background: rgba(255,255,255,.06); border: 3px solid rgba(255,255,255,.12); border-radius: 28px; padding: 22px 30px; }
+      .t-check { flex: none; width: 70px; height: 70px; border-radius: 50%; background: var(--accent); color: var(--ground);
+        display: flex; align-items: center; justify-content: center; font-size: 44px; }
+      .phone { width: 640px; background: #0F172A; border: 6px solid #334155; border-radius: 48px; padding: 34px 28px; display: flex; flex-direction: column; gap: 20px; }
+      .bubble { font-size: 40px; line-height: 1.2; text-align: left; padding: 22px 28px; border-radius: 28px; background: #1E293B; }
+      .bubble.miss { background: rgba(255,90,95,.16); border: 3px solid var(--bad); font-weight: 700; }
+      .bubble.out { background: var(--blue); align-self: flex-end; border-bottom-right-radius: 8px; }
+      .bubble.in { background: #334155; align-self: flex-start; border-bottom-left-radius: 8px; }
+      .aa { display: flex; flex-direction: column; gap: 34px; width: 100%; }
+      .aa-row { border-radius: 30px; padding: 28px 34px; text-align: left; font-family: var(--font-display); font-size: 54px; line-height: 1.12; }
+      .aa-row .tag { display: inline-block; font-size: 30px; padding: 6px 18px; border-radius: 12px; margin-bottom: 14px; color: var(--ground); }
+      .aa-avant { background: rgba(255,90,95,.12); border: 3px solid var(--bad); }
+      .aa-avant .tag { background: var(--bad); }
+      .aa-apres { background: rgba(52,211,153,.12); border: 3px solid var(--good); }
+      .aa-apres .tag { background: var(--good); }
+      .t-cta { font-family: var(--font-display); font-size: 84px; line-height: 1.08; }
+      .t-btn { margin-top: 40px; font-family: var(--font-display); font-size: 48px; color: var(--ground); background: var(--accent);
+        padding: 24px 48px; border-radius: 999px; }
+
+      /* mascotte : 720 -> 1344 px */
+      #mascot { position: absolute; left: 300px; top: 724px; width: 480px; height: 624px; }
+      #m-svg { width: 100%; height: 100%; overflow: visible; }
+
+      /* sous-titres */
+      .cap.clip { inset: auto; position: absolute; left: 80px; right: 80px; top: 1168px; height: 180px; display: flex; justify-content: center; align-items: flex-start; }
+      .cap-in { display: inline-flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 0 22px; max-width: 920px;
+        background: rgba(11,22,48,.82); border-radius: 26px; padding: 14px 30px;
+        font-family: var(--font-display); font-size: 66px; line-height: 1.15; text-transform: uppercase; }
+      .w { display: inline-block; color: var(--ink); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="%%DUR%%" data-width="1080" data-height="1920">
+      <div id="bg" class="clip" data-start="0" data-duration="%%DUR%%" data-track-index="0" data-track-kind="graphics">
+        <div id="bg-grid"></div>
+        <svg id="bg-bolt" viewBox="0 0 100 160"><path d="M62 0 L8 92 H46 L32 160 L92 60 H54 Z" fill="#FFC93C"/></svg>
+      </div>
+
+%%SCENES%%
+
+      <div id="mascot-host" class="clip" data-start="0" data-duration="%%DUR%%" data-track-index="2" data-track-kind="graphics" data-layout-allow-overlap>
+        <div id="mascot">
+%%MASCOT%%
+        </div>
+      </div>
+
+      <div id="caps" class="clip" data-start="0" data-duration="%%DUR%%" data-track-index="3" data-track-kind="captions" data-layout-allow-overlap>
+%%CAPTIONS%%
+      </div>
+
+      <audio id="voice" src="assets/voice.wav" data-start="0" data-duration="%%VOICEDUR%%" data-track-index="4" data-volume="1"></audio>
+%%SFX%%
+    </div>
+
+    <script>
+      const DATA = %%DATA%%;
+      const tl = gsap.timeline({ paused: true });
+      const D = DATA.duration;
+
+      // --- fond qui dérive lentement
+      tl.fromTo("#bg-grid", { x: 0, y: 0 }, { x: -120, y: -240, duration: D, ease: "none" }, 0);
+      tl.fromTo("#bg-bolt", { rotation: -6 }, { rotation: 6, duration: D, ease: "sine.inOut" }, 0);
+
+      // --- cartes : entrée / sortie de chaque scène
+      DATA.scenes.forEach((s, i) => {
+        const card = `#s${i} .card`;
+        if (i === 0) {
+          tl.fromTo(card, { scale: 0.9 }, { scale: 1, duration: 0.35, ease: "back.out(2)" }, 0);
+        } else {
+          tl.fromTo(card, { opacity: 0, y: 60, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.32, ease: "power3.out" }, s.start);
+        }
+        // éléments qui arrivent les uns après les autres
+        s.items.forEach((it) => {
+          tl.fromTo(it.sel, { opacity: 0, x: -50 }, { opacity: 1, x: 0, duration: 0.28, ease: "power3.out" }, it.t);
+        });
+        if (s.type === "chiffre") {
+          tl.fromTo(`#s${i} .t-val`, { scale: 0.6 }, { scale: 1, duration: 0.45, ease: "back.out(2.2)" }, s.start + 0.05);
+        }
+        if (s.type === "cta") {
+          const n = Math.max(1, Math.floor((s.end - s.start - 0.6) / 0.9));
+          tl.fromTo(`#s${i} .t-btn`, { scale: 1 }, { scale: 1.07, duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: n * 2 - 1 }, s.start + 0.5);
+        }
+        // sortie légère, posée juste avant la fin du clip
+        if (i < DATA.scenes.length - 1) {
+          tl.to(card, { opacity: 0, y: -40, duration: 0.18, ease: "power2.in" }, s.end - 0.2);
+        }
+      });
+
+      // --- mascotte : poses par scène (bras décalés, jamais en même temps)
+      const POSES = {
+        neutre:   { l: 8,   r: -8,   brow: [0, 0],   by: 0,   py: 0,  eyes: 1 },
+        explique: { l: 14,  r: -105, brow: [0, 0],   by: -4,  py: 0,  eyes: 1 },
+        pointe:   { l: 10,  r: -165, brow: [0, 0],   by: -8,  py: -8, eyes: 1 },
+        inquiet:  { l: 150, r: -150, brow: [-14, 14], by: -6, py: 4,  eyes: 1.08 },
+        surpris:  { l: 40,  r: -40,  brow: [0, 0],   by: -18, py: 0,  eyes: 1.15 },
+        content:  { l: 135, r: -135, brow: [0, 0],   by: -8,  py: -4, eyes: 1 },
+        pouce:    { l: 10,  r: -95,  brow: [0, 0],   by: -6,  py: 0,  eyes: 1 },
+        serieux:  { l: 20,  r: -20,  brow: [12, -12], by: 4,  py: 0,  eyes: 0.96 },
+      };
+      gsap.set("#m-arm-l", { svgOrigin: "110 306" });
+      gsap.set("#m-arm-r", { svgOrigin: "290 306" });
+      gsap.set("#m-lids", { svgOrigin: "200 205", scaleY: 0 });
+      gsap.set("#m-head", { svgOrigin: "200 290" });
+      gsap.set("#m-root", { svgOrigin: "200 505" });
+      gsap.set("#m-brow-l", { svgOrigin: "160 173" });
+      gsap.set("#m-brow-r", { svgOrigin: "240 173" });
+      gsap.set("#m-eyes", { svgOrigin: "200 205" });
+
+      DATA.scenes.forEach((s, i) => {
+        const p = POSES[s.pose] || POSES.neutre;
+        const t = i === 0 ? 0 : s.start - 0.12;
+        const d = i === 0 ? 0.01 : 0.42;
+        // anticipation : petit écrasement avant la nouvelle pose
+        if (i > 0) {
+          tl.to("#m-root", { scaleY: 0.95, scaleX: 1.03, duration: 0.1, ease: "power2.in" }, t - 0.1);
+          tl.to("#m-root", { scaleY: 1, scaleX: 1, duration: 0.35, ease: "elastic.out(1, 0.5)" }, t);
+        }
+        tl.to("#m-arm-r", { rotation: p.r, duration: d, ease: "back.out(1.8)" }, t);
+        tl.to("#m-arm-l", { rotation: p.l, duration: d, ease: "back.out(1.6)" }, t + (i === 0 ? 0 : 0.08));
+        tl.to("#m-brow-l", { rotation: p.brow[0], y: p.by, duration: d * 0.8, ease: "power2.out" }, t + 0.03);
+        tl.to("#m-brow-r", { rotation: p.brow[1], y: p.by, duration: d * 0.8, ease: "power2.out" }, t + 0.05);
+        tl.to("#m-pupils", { y: p.py, duration: d, ease: "power2.out" }, t);
+        tl.to("#m-eyes", { scale: p.eyes, duration: d, ease: "back.out(2)" }, t);
+      });
+
+      // clignements, à des moments fixes
+      DATA.blinks.forEach((b) => {
+        tl.to("#m-lids", { scaleY: 1, duration: 0.06, ease: "none" }, b);
+        tl.to("#m-lids", { scaleY: 0, duration: 0.08, ease: "none" }, b + 0.1);
+      });
+
+      // bouche synchronisée sur la voix + tête qui bouge en parlant (fonction du temps seulement)
+      const MOUTHS = ["X", "A", "B", "C", "O", "E"].map((k) => document.getElementById("m-mouth-" + k));
+      const IDX = { X: 0, A: 1, B: 2, C: 3, O: 4, E: 5 };
+      const LEVEL = { X: 0, A: 1, B: 2, C: 3, O: 2, E: 2 };
+      MOUTHS.forEach((el, k) => { el.style.opacity = k === 0 ? 1 : 0; });
+      tl.to({ v: 0 }, {
+        v: 1, duration: D, ease: "none",
+        onUpdate() {
+          const time = tl.time();
+          const f = Math.min(DATA.mouth.length - 1, Math.max(0, Math.floor(time * DATA.fps)));
+          const m = DATA.mouth[f] || "X";
+          MOUTHS.forEach((el, k) => { el.style.opacity = k === IDX[m] ? 1 : 0; });
+          const lv = LEVEL[m];
+          gsap.set("#m-head", { rotation: Math.sin(time * 2.3) * 2.2 + lv * 0.6, y: -lv * 1.5 });
+        },
+      }, 0);
+
+      // respiration (répétitions finies)
+      const br = Math.max(1, Math.floor(D / 1.8));
+      tl.fromTo("#mascot", { y: 0 }, { y: -8, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: br * 2 - 1 }, 0);
+
+      // sous-titres : mot actif en jaune
+      DATA.words.forEach((w) => {
+        tl.fromTo(`#${w.id}`, { color: "#FFFFFF", scale: 1 }, { color: "#FFC93C", scale: 1.08, duration: 0.08, ease: "power2.out" }, w.start);
+        tl.to(`#${w.id}`, { color: "#FFFFFF", scale: 1, duration: 0.1, ease: "power2.out" }, Math.max(w.start + 0.09, w.end));
+      });
+      DATA.groups.forEach((g) => {
+        tl.fromTo(`#${g.id} .cap-in`, { scale: 0.86, opacity: 0.4 }, { scale: 1, opacity: 1, duration: 0.14, ease: "back.out(2.5)" }, g.start);
+      });
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

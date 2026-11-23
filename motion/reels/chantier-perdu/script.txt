@@ -1,0 +1,33 @@
+# Format « On rembobine » (B1 Zéro appel perdu). "NOM: texte" = qui parle.
+== s1
+SOPHIE: Tout a disjoncté.
+Je suis dans le *noir* !
+== s2
+MARC: Pas maintenant…
+J'ai les mains dans le *tableau*.
+== s3
+SOPHIE: Il répond *pas*.
+Bon… le suivant.
+== s4
+DUVAL: Électricité Duval, *bonjour* !
+J'arrive dans l'heure.
+== s5
+MARC: Un appel manqué…
+C'était *qui* ?
+== s6
+VOLT: Attends.
+On *rembobine*.
+== s7
+VOLT: Appel manqué ?
+Elle reçoit un *SMS* en moins d'une minute.
+== s8
+SOPHIE: Ah ! Il me *rappelle*.
+Parfait.
+== s9
+MARC: Et le chantier…
+il reste *chez moi*.
+== s10
+VOLT: Tu rates des appels sur tes chantiers ?
+== cta
+VOLT: Écris *APPEL* en commentaire.
+Je te montre.

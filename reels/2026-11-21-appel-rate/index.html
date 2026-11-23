@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="fr" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #0B1630;
+        --ground-2: #14254D;
+        --ink: #FFFFFF;
+        --muted: #A9B6D3;
+        --accent: #FFC93C;
+        --bad: #FF5A5F;
+        --good: #34D399;
+        --blue: #2F6BFF;
+        --font-display: "Archivo Black", sans-serif;
+        --font-body: "Inter", sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 1080px; height: 1920px; font-family: var(--font-body); color: var(--ink); overflow: hidden; }
+      .clip { position: absolute; inset: 0; }
+
+      /* fond */
+      #bg { background: radial-gradient(1200px 900px at 50% 38%, var(--ground-2), var(--ground) 70%); }
+      #bg-grid { position: absolute; inset: -200px; opacity: .10;
+        background-image: linear-gradient(#5B7BD6 2px, transparent 2px), linear-gradient(90deg, #5B7BD6 2px, transparent 2px);
+        background-size: 120px 120px; }
+      #bg-bolt { position: absolute; right: -140px; top: 1180px; width: 620px; opacity: .06; }
+
+      /* zone des cartes : 200 -> 760 px */
+      .card { position: absolute; left: 72px; right: 72px; top: 210px; height: 540px;
+        display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+      .hl { color: var(--accent); }
+      .t-titre { font-family: var(--font-display); font-size: 92px; line-height: 1.05; letter-spacing: -0.01em; }
+      .t-titre .line { display: block; }
+      .t-val { font-family: var(--font-display); font-size: 230px; line-height: 1; color: var(--accent); }
+      .t-label { font-family: var(--font-display); font-size: 58px; line-height: 1.1; margin-top: 18px; }
+      .t-src { font-size: 28px; color: var(--muted); margin-top: 26px; }
+      .t-list { display: flex; flex-direction: column; gap: 26px; align-items: stretch; width: 100%; }
+      .t-item { display: flex; align-items: center; gap: 26px; text-align: left; font-family: var(--font-display); font-size: 56px; line-height: 1.1;
+        background: rgba(255,255,255,.06); border: 3px solid rgba(255,255,255,.12); border-radius: 28px; padding: 22px 30px; }
+      .t-check { flex: none; width: 70px; height: 70px; border-radius: 50%; background: var(--accent); color: var(--ground);
+        display: flex; align-items: center; justify-content: center; font-size: 44px; }
+      .phone { width: 640px; background: #0F172A; border: 6px solid #334155; border-radius: 48px; padding: 34px 28px; display: flex; flex-direction: column; gap: 20px; }
+      .bubble { font-size: 40px; line-height: 1.2; text-align: left; padding: 22px 28px; border-radius: 28px; background: #1E293B; }
+      .bubble.miss { background: rgba(255,90,95,.16); border: 3px solid var(--bad); font-weight: 700; }
+      .bubble.out { background: var(--blue); align-self: flex-end; border-bottom-right-radius: 8px; }
+      .bubble.in { background: #334155; align-self: flex-start; border-bottom-left-radius: 8px; }
+      .aa { display: flex; flex-direction: column; gap: 34px; width: 100%; }
+      .aa-row { border-radius: 30px; padding: 28px 34px; text-align: left; font-family: var(--font-display); font-size: 54px; line-height: 1.12; }
+      .aa-row .tag { display: inline-block; font-size: 30px; padding: 6px 18px; border-radius: 12px; margin-bottom: 14px; color: var(--ground); }
+      .aa-avant { background: rgba(255,90,95,.12); border: 3px solid var(--bad); }
+      .aa-avant .tag { background: var(--bad); }
+      .aa-apres { background: rgba(52,211,153,.12); border: 3px solid var(--good); }
+      .aa-apres .tag { background: var(--good); }
+      .t-cta { font-family: var(--font-display); font-size: 84px; line-height: 1.08; }
+      .t-btn { margin-top: 40px; font-family: var(--font-display); font-size: 48px; color: var(--ground); background: var(--accent);
+        padding: 24px 48px; border-radius: 999px; }
+
+      /* mascotte : 720 -> 1344 px */
+      #mascot { position: absolute; left: 300px; top: 724px; width: 480px; height: 624px; }
+      #m-svg { width: 100%; height: 100%; overflow: visible; }
+
+      /* sous-titres */
+      .cap.clip { inset: auto; position: absolute; left: 80px; right: 80px; top: 1168px; height: 180px; display: flex; justify-content: center; align-items: flex-start; }
+      .cap-in { display: inline-flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 0 22px; max-width: 920px;
+        background: rgba(11,22,48,.82); border-radius: 26px; padding: 14px 30px;
+        font-family: var(--font-display); font-size: 66px; line-height: 1.15; text-transform: uppercase; }
+      .w { display: inline-block; color: var(--ink); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="19.96" data-width="1080" data-height="1920">
+      <div id="bg" class="clip" data-start="0" data-duration="19.96" data-track-index="0" data-track-kind="graphics">
+        <div id="bg-grid"></div>
+        <svg id="bg-bolt" viewBox="0 0 100 160"><path d="M62 0 L8 92 H46 L32 160 L92 60 H54 Z" fill="#FFC93C"/></svg>
+      </div>
+
+      <div id="s0" class="clip" data-start="0.000" data-duration="3.208" data-track-index="1" data-track-kind="graphics">
+        <div class="card"><div class="t-titre"><span class="line">Ton tel sonne…</span><span class="line">t&#x27;es sur <span class="hl">l&#x27;échelle</span>.</span></div></div>
+      </div>
+      <div id="s1" class="clip" data-start="3.208" data-duration="4.394" data-track-index="1" data-track-kind="graphics">
+        <div class="card"><div class="phone"><div class="bubble miss" id="s1i0">📵 Appel manqué · Client</div><div class="bubble in" id="s1i1">Bon… j&#x27;appelle le suivant.</div></div></div>
+      </div>
+      <div id="s2" class="clip" data-start="7.602" data-duration="3.773" data-track-index="1" data-track-kind="graphics">
+        <div class="card"><div class="t-val">&lt; 1 min</div><div class="t-label">pour qu&#x27;il reçoive
+<span class="hl">ton SMS</span></div></div>
+      </div>
+      <div id="s3" class="clip" data-start="11.375" data-duration="4.090" data-track-index="1" data-track-kind="graphics">
+        <div class="card"><div class="aa"><div class="aa-row aa-avant" id="s3i0"><span class="tag">AVANT</span><br>Appel perdu, client parti chez un autre</div><div class="aa-row aa-apres" id="s3i1"><span class="tag">APRÈS</span><br>Demande de devis <span class="hl">qui t&#x27;attend</span></div></div></div>
+      </div>
+      <div id="s4" class="clip" data-start="15.465" data-duration="4.495" data-track-index="1" data-track-kind="graphics">
+        <div class="card"><div class="t-cta">Écris <span class="hl">APPEL</span>
+en commentaire</div><div class="t-btn">Je te montre 👇</div></div>
+      </div>
+
+      <div id="mascot-host" class="clip" data-start="0" data-duration="19.96" data-track-index="2" data-track-kind="graphics" data-layout-allow-overlap>
+        <div id="mascot">
+<svg id="m-svg" viewBox="0 0 400 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="m-hat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE066"/><stop offset="1" stop-color="#FFB703"/>
+    </linearGradient>
+    <linearGradient id="m-suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2F6BFF"/><stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <g id="m-root">
+    <ellipse cx="200" cy="505" rx="120" ry="12" fill="#000" opacity=".25"/>
+    
+    <rect x="150" y="430" width="40" height="70" rx="14" fill="#1E3A8A"/>
+    <rect x="210" y="430" width="40" height="70" rx="14" fill="#1E3A8A"/>
+    <rect x="140" y="485" width="56" height="20" rx="10" fill="#111827"/>
+    <rect x="204" y="485" width="56" height="20" rx="10" fill="#111827"/>
+    
+    <g id="m-arm-l">
+      <rect x="92" y="300" width="36" height="110" rx="18" fill="#FFB703"/>
+      <circle cx="110" cy="415" r="22" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+    </g>
+    
+    <g id="m-arm-r">
+      <g id="m-tool">
+        <rect x="284" y="410" width="12" height="70" rx="3" fill="#9CA3AF"/>
+        <rect x="278" y="384" width="24" height="40" rx="8" fill="#EF4444" stroke="#1F2937" stroke-width="3"/>
+      </g>
+      <rect x="272" y="300" width="36" height="110" rx="18" fill="#FFB703"/>
+      <circle cx="290" cy="415" r="22" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+    </g>
+    
+    <rect x="120" y="280" width="160" height="170" rx="40" fill="#FFB703" stroke="#1F2937" stroke-width="5"/>
+    <path d="M132 330 H268 V420 Q268 452 236 452 H164 Q132 452 132 420 Z" fill="url(#m-suit)" stroke="#1F2937" stroke-width="5"/>
+    <rect x="150" y="290" width="14" height="50" rx="5" fill="#1D4ED8"/>
+    <rect x="236" y="290" width="14" height="50" rx="5" fill="#1D4ED8"/>
+    <circle cx="157" cy="338" r="6" fill="#FFE066"/><circle cx="243" cy="338" r="6" fill="#FFE066"/>
+    
+    <rect x="172" y="350" width="56" height="48" rx="10" fill="#1E40AF" stroke="#1F2937" stroke-width="4"/>
+    <path d="M204 356 L186 380 H199 L194 394 L214 368 H201 Z" fill="#FFE066"/>
+    
+    <g id="m-head">
+      <circle cx="200" cy="185" r="108" fill="#F4C9A0" stroke="#1F2937" stroke-width="6"/>
+      <circle cx="96" cy="195" r="18" fill="#EDB98A" stroke="#1F2937" stroke-width="5"/>
+      <circle cx="304" cy="195" r="18" fill="#EDB98A" stroke="#1F2937" stroke-width="5"/>
+      
+      <path d="M100 150 Q100 62 200 58 Q300 62 300 150 Z" fill="url(#m-hat)" stroke="#1F2937" stroke-width="6"/>
+      <rect x="80" y="140" width="240" height="24" rx="12" fill="#FFB703" stroke="#1F2937" stroke-width="6"/>
+      <rect x="188" y="62" width="24" height="80" rx="8" fill="#FFE066" opacity=".7"/>
+      <path d="M210 82 L188 112 H203 L196 132 L220 100 H205 Z" fill="#1F2937"/>
+      
+      <ellipse cx="128" cy="232" rx="18" ry="10" fill="#F28B82" opacity=".55"/>
+      <ellipse cx="272" cy="232" rx="18" ry="10" fill="#F28B82" opacity=".55"/>
+      
+      <rect id="m-brow-l" x="138" y="168" width="44" height="10" rx="5" fill="#1F2937"/>
+      <rect id="m-brow-r" x="218" y="168" width="44" height="10" rx="5" fill="#1F2937"/>
+      
+      <g id="m-eyes">
+        <ellipse cx="160" cy="205" rx="22" ry="25" fill="#fff" stroke="#1F2937" stroke-width="5"/>
+        <ellipse cx="240" cy="205" rx="22" ry="25" fill="#fff" stroke="#1F2937" stroke-width="5"/>
+        <g id="m-pupils">
+          <circle cx="164" cy="209" r="11" fill="#1F2937"/><circle cx="244" cy="209" r="11" fill="#1F2937"/>
+          <circle cx="168" cy="204" r="4" fill="#fff"/><circle cx="248" cy="204" r="4" fill="#fff"/>
+        </g>
+        
+        <g id="m-lids">
+          <ellipse cx="160" cy="205" rx="24" ry="27" fill="#F4C9A0" stroke="#1F2937" stroke-width="5"/>
+          <ellipse cx="240" cy="205" rx="24" ry="27" fill="#F4C9A0" stroke="#1F2937" stroke-width="5"/>
+        </g>
+      </g>
+      
+      <g transform="translate(200 254)">
+        <path id="m-mouth-X" d="M-26 0 Q0 16 26 0" fill="none" stroke="#1F2937" stroke-width="6" stroke-linecap="round"/>
+        <path id="m-mouth-A" d="M-22 -3 Q0 20 22 -3 Q0 5 -22 -3 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="5" stroke-linejoin="round"/>
+        <g id="m-mouth-B">
+          <path d="M-28 -6 Q0 32 28 -6 Q0 2 -28 -6 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M-12 12 Q0 4 12 12 Q0 20 -12 12 Z" fill="#F87171"/>
+        </g>
+        <g id="m-mouth-C">
+          <path d="M-30 -10 Q0 48 30 -10 Q0 -2 -30 -10 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M-14 20 Q0 10 14 20 Q0 30 -14 20 Z" fill="#F87171"/>
+          <path d="M-24 -7 Q0 -1 24 -7 L22 0 Q0 5 -22 0 Z" fill="#fff"/>
+        </g>
+        <ellipse id="m-mouth-O" cx="0" cy="6" rx="13" ry="18" fill="#7F1D1D" stroke="#1F2937" stroke-width="5"/>
+        <g id="m-mouth-E">
+          <path d="M-32 -4 Q0 24 32 -4 Q0 -10 -32 -4 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M-27 -3 Q0 -7 27 -3 L25 4 Q0 1 -25 4 Z" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
+        </div>
+      </div>
+
+      <div id="caps" class="clip" data-start="0" data-duration="19.96" data-track-index="3" data-track-kind="captions" data-layout-allow-overlap>
+        <div id="c0" class="cap clip" data-start="0.000" data-duration="0.994" data-track-index="3"><div class="cap-in"><span class="w" id="w0">T&#x27;es</span> <span class="w" id="w1">sur</span> <span class="w" id="w2">l&#x27;échelle,</span></div></div>
+        <div id="c1" class="cap clip" data-start="0.994" data-duration="1.042" data-track-index="3"><div class="cap-in"><span class="w" id="w3">ton</span> <span class="w" id="w4">téléphone</span> <span class="w" id="w5">sonne…</span></div></div>
+        <div id="c2" class="cap clip" data-start="2.036" data-duration="0.324" data-track-index="3"><div class="cap-in"><span class="w" id="w6">et</span> <span class="w" id="w7">tu</span> <span class="w" id="w8">peux</span></div></div>
+        <div id="c3" class="cap clip" data-start="2.360" data-duration="0.958" data-track-index="3"><div class="cap-in"><span class="w" id="w9">pas</span> <span class="w" id="w10">décrocher.</span></div></div>
+        <div id="c4" class="cap clip" data-start="3.318" data-duration="0.694" data-track-index="3"><div class="cap-in"><span class="w" id="w11">Le</span> <span class="w" id="w12">client,</span></div></div>
+        <div id="c5" class="cap clip" data-start="4.012" data-duration="0.475" data-track-index="3"><div class="cap-in"><span class="w" id="w13">lui,</span></div></div>
+        <div id="c6" class="cap clip" data-start="4.487" data-duration="1.385" data-track-index="3"><div class="cap-in"><span class="w" id="w14">il</span> <span class="w" id="w15">attend</span> <span class="w" id="w16">pas.</span></div></div>
+        <div id="c7" class="cap clip" data-start="5.872" data-duration="0.567" data-track-index="3"><div class="cap-in"><span class="w" id="w17">Il</span> <span class="w" id="w18">appelle</span> <span class="w" id="w19">le</span></div></div>
+        <div id="c8" class="cap clip" data-start="6.439" data-duration="1.273" data-track-index="3"><div class="cap-in"><span class="w" id="w20">suivant</span> <span class="w" id="w21">sur</span> <span class="w" id="w22">Google.</span></div></div>
+        <div id="c9" class="cap clip" data-start="7.712" data-duration="1.004" data-track-index="3"><div class="cap-in"><span class="w" id="w23">Avec</span> <span class="w" id="w24">Waykiz,</span></div></div>
+        <div id="c10" class="cap clip" data-start="8.716" data-duration="0.798" data-track-index="3"><div class="cap-in"><span class="w" id="w25">chaque</span> <span class="w" id="w26">appel</span> <span class="w" id="w27">manqué</span></div></div>
+        <div id="c11" class="cap clip" data-start="9.514" data-duration="0.834" data-track-index="3"><div class="cap-in"><span class="w" id="w28">reçoit</span> <span class="w" id="w29">un</span> <span class="w" id="w30">SMS</span></div></div>
+        <div id="c12" class="cap clip" data-start="10.348" data-duration="0.393" data-track-index="3"><div class="cap-in"><span class="w" id="w31">en</span> <span class="w" id="w32">moins</span> <span class="w" id="w33">d&#x27;une</span></div></div>
+        <div id="c13" class="cap clip" data-start="10.741" data-duration="0.744" data-track-index="3"><div class="cap-in"><span class="w" id="w34">minute.</span></div></div>
+        <div id="c14" class="cap clip" data-start="11.485" data-duration="0.704" data-track-index="3"><div class="cap-in"><span class="w" id="w35">Il</span> <span class="w" id="w36">clique,</span></div></div>
+        <div id="c15" class="cap clip" data-start="12.189" data-duration="0.429" data-track-index="3"><div class="cap-in"><span class="w" id="w37">il</span> <span class="w" id="w38">laisse</span> <span class="w" id="w39">sa</span></div></div>
+        <div id="c16" class="cap clip" data-start="12.618" data-duration="1.065" data-track-index="3"><div class="cap-in"><span class="w" id="w40">demande</span> <span class="w" id="w41">de</span> <span class="w" id="w42">devis,</span></div></div>
+        <div id="c17" class="cap clip" data-start="13.683" data-duration="0.381" data-track-index="3"><div class="cap-in"><span class="w" id="w43">et</span> <span class="w" id="w44">toi</span> <span class="w" id="w45">tu</span></div></div>
+        <div id="c18" class="cap clip" data-start="14.064" data-duration="0.498" data-track-index="3"><div class="cap-in"><span class="w" id="w46">rappelles</span> <span class="w" id="w47">quand</span></div></div>
+        <div id="c19" class="cap clip" data-start="14.562" data-duration="1.013" data-track-index="3"><div class="cap-in"><span class="w" id="w48">t&#x27;es</span> <span class="w" id="w49">redescendu.</span></div></div>
+        <div id="c20" class="cap clip" data-start="15.575" data-duration="0.210" data-track-index="3"><div class="cap-in"><span class="w" id="w50">Tu</span> <span class="w" id="w51">veux</span> <span class="w" id="w52">le</span></div></div>
+        <div id="c21" class="cap clip" data-start="15.785" data-duration="0.451" data-track-index="3"><div class="cap-in"><span class="w" id="w53">voir</span> <span class="w" id="w54">sur</span> <span class="w" id="w55">ton</span></div></div>
+        <div id="c22" class="cap clip" data-start="16.236" data-duration="0.200" data-track-index="3"><div class="cap-in"><span class="w" id="w56">numéro</span> <span class="w" id="w57">?</span></div></div>
+        <div id="c23" class="cap clip" data-start="16.375" data-duration="2.103" data-track-index="3"><div class="cap-in"><span class="w" id="w58">Écris</span> <span class="w" id="w59">APPEL</span> <span class="w" id="w60">en</span></div></div>
+        <div id="c24" class="cap clip" data-start="18.478" data-duration="1.152" data-track-index="3"><div class="cap-in"><span class="w" id="w61">commentaire.</span></div></div>
+      </div>
+
+      <audio id="voice" src="assets/voice.wav" data-start="0" data-duration="19.264" data-track-index="4" data-volume="1"></audio>
+      <audio id="sfx0" src="assets/sfx/whoosh-short.mp3" data-start="3.208" data-duration="0.57" data-track-index="5" data-volume="0.35"></audio>
+      <audio id="sfx1" src="assets/sfx/notification.mp3" data-start="3.458" data-duration="1.2" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx2" src="assets/sfx/notification.mp3" data-start="4.776" data-duration="1.2" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx3" src="assets/sfx/whoosh-short.mp3" data-start="7.602" data-duration="0.57" data-track-index="8" data-volume="0.35"></audio>
+      <audio id="sfx4" src="assets/sfx/impact-bass-1.mp3" data-start="7.652" data-duration="2.1" data-track-index="9" data-volume="0.45"></audio>
+      <audio id="sfx5" src="assets/sfx/whoosh-short.mp3" data-start="11.375" data-duration="0.57" data-track-index="10" data-volume="0.35"></audio>
+      <audio id="sfx6" src="assets/sfx/pop.mp3" data-start="11.625" data-duration="0.72" data-track-index="11" data-volume="0.3"></audio>
+      <audio id="sfx7" src="assets/sfx/pop.mp3" data-start="12.852" data-duration="0.72" data-track-index="12" data-volume="0.3"></audio>
+      <audio id="sfx8" src="assets/sfx/whoosh-short.mp3" data-start="15.465" data-duration="0.57" data-track-index="13" data-volume="0.35"></audio>
+    </div>
+
+    <script>
+      const DATA = {"duration": 19.96, "fps": 30, "scenes": [{"start": 0.0, "end": 3.208, "type": "titre", "pose": "inquiet", "items": []}, {"start": 3.208, "end": 7.602, "type": "sms", "pose": "serieux", "items": [{"sel": "#s1i0", "t": 3.458}, {"sel": "#s1i1", "t": 4.776}]}, {"start": 7.602, "end": 11.375, "type": "chiffre", "pose": "explique", "items": []}, {"start": 11.375, "end": 15.465, "type": "avant_apres", "pose": "pointe", "items": [{"sel": "#s3i0", "t": 11.625}, {"sel": "#s3i1", "t": 12.852}]}, {"start": 15.465, "end": 19.96, "type": "cta", "pose": "pouce", "items": []}], "mouth": "XCCCEEEEEEEEEEEECCCCCCXXXXXXXXXXXCCCCCCCCAAACCCEEEECCCCCCCXXXCCCCCCCCCCCCCCCCCCCAACCEEEBBBXXXXXXXXXXXCCCAAAACCCCCCCCXXXXXCCCCCCCXXXXXXXXCCCCCCCCCCCCCCCXXXXXXXXXXXXXXXXXXXXXXXXXXXXCCCCCCCCCCCCCCCEEECCCCCCCEEECCBBCCCCCCCAAAXXXXXXXXXXXCCCCCCCCCCCCCCCCCCEEEEXXXXXXXXXXXXCCAACCXXCCCCCCCCAAACCCCCEEEECCCCCCEEECCCCCCEEECCCCCCCCCCCCCCCCAAXXXAAXXXXXXXXXXXCCCCCCCCCXXAAXXXXXXXXCCCCCCCEEEECCCCCCCCCCBBCCCCCCCCCCCCXXXXXXXXXCCAAACCCCEECCCCCCCCCCCCCCCCAACCCCCCCCEEECCCAAAAXXXXXXXXXXXXCCCCCCCBBCCCCEEEEEEECCCCCCCCCCCCXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXCCCAAACCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCAAAAXXXXXXXXXXXXXXXXXXXXXXXXX", "blinks": [1.4, 4.17, 7.11, 10.22, 13.5, 16.95], "words": [{"id": "w0", "start": 0.0, "end": 0.091}, {"id": "w1", "start": 0.103, "end": 0.253}, {"id": "w2", "start": 0.265, "end": 0.693}, {"id": "w3", "start": 0.994, "end": 1.098}, {"id": "w4", "start": 1.11, "end": 1.538}, {"id": "w5", "start": 1.55, "end": 1.851}, {"id": "w6", "start": 2.036, "end": 2.071}, {"id": "w7", "start": 2.082, "end": 2.209}, {"id": "w8", "start": 2.221, "end": 2.348}, {"id": "w9", "start": 2.36, "end": 2.476}, {"id": "w10", "start": 2.487, "end": 3.054}, {"id": "w11", "start": 3.318, "end": 3.434}, {"id": "w12", "start": 3.445, "end": 3.816}, {"id": "w13", "start": 4.012, "end": 4.221}, {"id": "w14", "start": 4.487, "end": 4.591}, {"id": "w15", "start": 4.603, "end": 4.799}, {"id": "w16", "start": 4.811, "end": 5.066}, {"id": "w17", "start": 5.872, "end": 6.046}, {"id": "w18", "start": 6.057, "end": 6.312}, {"id": "w19", "start": 6.323, "end": 6.428}, {"id": "w20", "start": 6.439, "end": 6.74}, {"id": "w21", "start": 6.752, "end": 6.925}, {"id": "w22", "start": 6.937, "end": 7.458}, {"id": "w23", "start": 7.712, "end": 7.94}, {"id": "w24", "start": 7.952, "end": 8.403}, {"id": "w25", "start": 8.716, "end": 8.959}, {"id": "w26", "start": 8.971, "end": 9.214}, {"id": "w27", "start": 9.225, "end": 9.503}, {"id": "w28", "start": 9.514, "end": 9.85}, {"id": "w29", "start": 9.862, "end": 9.908}, {"id": "w30", "start": 9.92, "end": 10.336}, {"id": "w31", "start": 10.348, "end": 10.406}, {"id": "w32", "start": 10.417, "end": 10.579}, {"id": "w33", "start": 10.591, "end": 10.73}, {"id": "w34", "start": 10.741, "end": 11.227}, {"id": "w35", "start": 11.485, "end": 11.588}, {"id": "w36", "start": 11.599, "end": 11.9}, {"id": "w37", "start": 12.189, "end": 12.294}, {"id": "w38", "start": 12.305, "end": 12.479}, {"id": "w39", "start": 12.49, "end": 12.606}, {"id": "w40", "start": 12.618, "end": 12.896}, {"id": "w41", "start": 12.907, "end": 13.011}, {"id": "w42", "start": 13.023, "end": 13.37}, {"id": "w43", "start": 13.683, "end": 13.729}, {"id": "w44", "start": 13.74, "end": 13.914}, {"id": "w45", "start": 13.926, "end": 14.053}, {"id": "w46", "start": 14.064, "end": 14.389}, {"id": "w47", "start": 14.4, "end": 14.551}, {"id": "w48", "start": 14.562, "end": 14.678}, {"id": "w49", "start": 14.689, "end": 15.314}, {"id": "w50", "start": 15.575, "end": 15.575}, {"id": "w51", "start": 15.575, "end": 15.669}, {"id": "w52", "start": 15.669, "end": 15.785}, {"id": "w53", "start": 15.785, "end": 15.866}, {"id": "w54", "start": 15.866, "end": 16.074}, {"id": "w55", "start": 16.074, "end": 16.236}, {"id": "w56", "start": 16.236, "end": 16.375}, {"id": "w57", "start": 16.375, "end": 16.375}, {"id": "w58", "start": 16.375, "end": 17.622}, {"id": "w59", "start": 17.622, "end": 17.969}, {"id": "w60", "start": 17.969, "end": 18.478}, {"id": "w61", "start": 18.478, "end": 19.23}], "groups": [{"id": "c0", "start": 0.0}, {"id": "c1", "start": 0.994}, {"id": "c2", "start": 2.036}, {"id": "c3", "start": 2.36}, {"id": "c4", "start": 3.318}, {"id": "c5", "start": 4.012}, {"id": "c6", "start": 4.487}, {"id": "c7", "start": 5.872}, {"id": "c8", "start": 6.439}, {"id": "c9", "start": 7.712}, {"id": "c10", "start": 8.716}, {"id": "c11", "start": 9.514}, {"id": "c12", "start": 10.348}, {"id": "c13", "start": 10.741}, {"id": "c14", "start": 11.485}, {"id": "c15", "start": 12.189}, {"id": "c16", "start": 12.618}, {"id": "c17", "start": 13.683}, {"id": "c18", "start": 14.064}, {"id": "c19", "start": 14.562}, {"id": "c20", "start": 15.575}, {"id": "c21", "start": 15.785}, {"id": "c22", "start": 16.236}, {"id": "c23", "start": 16.375}, {"id": "c24", "start": 18.478}]};
+      const tl = gsap.timeline({ paused: true });
+      const D = DATA.duration;
+
+      // --- fond qui dérive lentement
+      tl.fromTo("#bg-grid", { x: 0, y: 0 }, { x: -120, y: -240, duration: D, ease: "none" }, 0);
+      tl.fromTo("#bg-bolt", { rotation: -6 }, { rotation: 6, duration: D, ease: "sine.inOut" }, 0);
+
+      // --- cartes : entrée / sortie de chaque scène
+      DATA.scenes.forEach((s, i) => {
+        const card = `#s${i} .card`;
+        if (i === 0) {
+          tl.fromTo(card, { scale: 0.9 }, { scale: 1, duration: 0.35, ease: "back.out(2)" }, 0);
+        } else {
+          tl.fromTo(card, { opacity: 0, y: 60, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.32, ease: "power3.out" }, s.start);
+        }
+        // éléments qui arrivent les uns après les autres
+        s.items.forEach((it) => {
+          tl.fromTo(it.sel, { opacity: 0, x: -50 }, { opacity: 1, x: 0, duration: 0.28, ease: "power3.out" }, it.t);
+        });
+        if (s.type === "chiffre") {
+          tl.fromTo(`#s${i} .t-val`, { scale: 0.6 }, { scale: 1, duration: 0.45, ease: "back.out(2.2)" }, s.start + 0.05);
+        }
+        if (s.type === "cta") {
+          const n = Math.max(1, Math.floor((s.end - s.start - 0.6) / 0.9));
+          tl.fromTo(`#s${i} .t-btn`, { scale: 1 }, { scale: 1.07, duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: n * 2 - 1 }, s.start + 0.5);
+        }
+        // sortie légère, posée juste avant la fin du clip
+        if (i < DATA.scenes.length - 1) {
+          tl.to(card, { opacity: 0, y: -40, duration: 0.18, ease: "power2.in" }, s.end - 0.2);
+        }
+      });
+
+      // --- mascotte : poses par scène (bras décalés, jamais en même temps)
+      const POSES = {
+        neutre:   { l: 8,   r: -8,   brow: [0, 0],   by: 0,   py: 0,  eyes: 1 },
+        explique: { l: 14,  r: -105, brow: [0, 0],   by: -4,  py: 0,  eyes: 1 },
+        pointe:   { l: 10,  r: -165, brow: [0, 0],   by: -8,  py: -8, eyes: 1 },
+        inquiet:  { l: 150, r: -150, brow: [-14, 14], by: -6, py: 4,  eyes: 1.08 },
+        surpris:  { l: 40,  r: -40,  brow: [0, 0],   by: -18, py: 0,  eyes: 1.15 },
+        content:  { l: 135, r: -135, brow: [0, 0],   by: -8,  py: -4, eyes: 1 },
+        pouce:    { l: 10,  r: -95,  brow: [0, 0],   by: -6,  py: 0,  eyes: 1 },
+        serieux:  { l: 20,  r: -20,  brow: [12, -12], by: 4,  py: 0,  eyes: 0.96 },
+      };
+      gsap.set("#m-arm-l", { svgOrigin: "110 306" });
+      gsap.set("#m-arm-r", { svgOrigin: "290 306" });
+      gsap.set("#m-lids", { svgOrigin: "200 205", scaleY: 0 });
+      gsap.set("#m-head", { svgOrigin: "200 290" });
+      gsap.set("#m-root", { svgOrigin: "200 505" });
+      gsap.set("#m-brow-l", { svgOrigin: "160 173" });
+      gsap.set("#m-brow-r", { svgOrigin: "240 173" });
+      gsap.set("#m-eyes", { svgOrigin: "200 205" });
+
+      DATA.scenes.forEach((s, i) => {
+        const p = POSES[s.pose] || POSES.neutre;
+        const t = i === 0 ? 0 : s.start - 0.12;
+        const d = i === 0 ? 0.01 : 0.42;
+        // anticipation : petit écrasement avant la nouvelle pose
+        if (i > 0) {
+          tl.to("#m-root", { scaleY: 0.95, scaleX: 1.03, duration: 0.1, ease: "power2.in" }, t - 0.1);
+          tl.to("#m-root", { scaleY: 1, scaleX: 1, duration: 0.35, ease: "elastic.out(1, 0.5)" }, t);
+        }
+        tl.to("#m-arm-r", { rotation: p.r, duration: d, ease: "back.out(1.8)" }, t);
+        tl.to("#m-arm-l", { rotation: p.l, duration: d, ease: "back.out(1.6)" }, t + (i === 0 ? 0 : 0.08));
+        tl.to("#m-brow-l", { rotation: p.brow[0], y: p.by, duration: d * 0.8, ease: "power2.out" }, t + 0.03);
+        tl.to("#m-brow-r", { rotation: p.brow[1], y: p.by, duration: d * 0.8, ease: "power2.out" }, t + 0.05);
+        tl.to("#m-pupils", { y: p.py, duration: d, ease: "power2.out" }, t);
+        tl.to("#m-eyes", { scale: p.eyes, duration: d, ease: "back.out(2)" }, t);
+      });
+
+      // clignements, à des moments fixes
+      DATA.blinks.forEach((b) => {
+        tl.to("#m-lids", { scaleY: 1, duration: 0.06, ease: "none" }, b);
+        tl.to("#m-lids", { scaleY: 0, duration: 0.08, ease: "none" }, b + 0.1);
+      });
+
+      // bouche synchronisée sur la voix + tête qui bouge en parlant (fonction du temps seulement)
+      const MOUTHS = ["X", "A", "B", "C", "O", "E"].map((k) => document.getElementById("m-mouth-" + k));
+      const IDX = { X: 0, A: 1, B: 2, C: 3, O: 4, E: 5 };
+      const LEVEL = { X: 0, A: 1, B: 2, C: 3, O: 2, E: 2 };
+      MOUTHS.forEach((el, k) => { el.style.opacity = k === 0 ? 1 : 0; });
+      tl.to({ v: 0 }, {
+        v: 1, duration: D, ease: "none",
+        onUpdate() {
+          const time = tl.time();
+          const f = Math.min(DATA.mouth.length - 1, Math.max(0, Math.floor(time * DATA.fps)));
+          const m = DATA.mouth[f] || "X";
+          MOUTHS.forEach((el, k) => { el.style.opacity = k === IDX[m] ? 1 : 0; });
+          const lv = LEVEL[m];
+          gsap.set("#m-head", { rotation: Math.sin(time * 2.3) * 2.2 + lv * 0.6, y: -lv * 1.5 });
+        },
+      }, 0);
+
+      // respiration (répétitions finies)
+      const br = Math.max(1, Math.floor(D / 1.8));
+      tl.fromTo("#mascot", { y: 0 }, { y: -8, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: br * 2 - 1 }, 0);
+
+      // sous-titres : mot actif en jaune
+      DATA.words.forEach((w) => {
+        tl.fromTo(`#${w.id}`, { color: "#FFFFFF", scale: 1 }, { color: "#FFC93C", scale: 1.08, duration: 0.08, ease: "power2.out" }, w.start);
+        tl.to(`#${w.id}`, { color: "#FFFFFF", scale: 1, duration: 0.1, ease: "power2.out" }, Math.max(w.start + 0.09, w.end));
+      });
+      DATA.groups.forEach((g) => {
+        tl.fromTo(`#${g.id} .cap-in`, { scale: 0.86, opacity: 0.4 }, { scale: 1, opacity: 1, duration: 0.14, ease: "back.out(2.5)" }, g.start);
+      });
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

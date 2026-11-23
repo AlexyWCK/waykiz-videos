@@ -1,0 +1,27 @@
+# Format « Le conseil de Volt », accroche face caméra (« Électricien… » + perte chiffrée, calcul montré). B2 Avis Google, mot-clé AVIS.
+== s1
+VOLT [face caméra, direct, sérieux, sans crier]: Électricien, un concurrent mieux *noté*…
+te coûte trois mille euros par mois.
+== s2
+MARC [vexé, il ricane]: N'importe *quoi*.
+== s3
+VOLT [calme, sûr de lui]: Fais le *calcul*.
+== s4
+VOLT [posé, rapide, il compte]: Quinze demandes par mois.
+Un client sur trois choisit le mieux *noté*.
+Cinq chantiers *perdus* à six cents euros : *trois mille*.
+== s6
+VOLT [complice, doux]: Tu fais du bon boulot.
+Mais tes clients contents ne laissent pas d'*avis*.
+== s6b
+MARC [inquiet, puis curieux]: Et comment je leur *demande* ?
+== s7
+VOLT [clair et simple]: Chantier fini : il reçoit un *message* avec le lien.
+== s8
+VOLT [posé]: Pas cliqué ? On le *relance* trois jours après.
+== s9
+MARC [il souffle, puis sourit]: Trois mille…
+Envoie-le à mon client d'*hier*.
+== cta
+VOLT [chaleureux et direct, sans ton commercial]: Écris *AVIS* en commentaire.
+Je t'envoie le message exact que reçoit ton client.

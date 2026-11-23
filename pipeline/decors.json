@@ -1,0 +1,12 @@
+{
+  "cuisine":   { "lieu": "interior of a cozy french house kitchen, window, wooden cabinets, plants, morning light", "seed": 3 },
+  "salon":     { "lieu": "cozy french living room, sofa, lamp, window with curtains, plants, warm light", "seed": 4 },
+  "chantier":  { "lieu": "house renovation site interior, ladder, open electrical panel on the wall, cables, toolbox, daylight", "seed": 5 },
+  "tableau":   { "lieu": "close-up of a modern residential electrical panel with breakers on a white wall, clean", "seed": 6 },
+  "camion":    { "lieu": "white utility van parked in a french residential street, houses, sunny day", "seed": 4 },
+  "atelier":   { "lieu": "electrician workshop with pegboard of tools on the wall, workbench, shelves with cable reels", "seed": 2 },
+  "bureau_soir": { "lieu": "small home office at night, desk with laptop and invoice papers, desk lamp, dark window", "seed": 8 },
+  "rue":       { "lieu": "sunny french small town street with houses and shops, blue sky", "seed": 9 },
+  "salle_de_bain": { "lieu": "modern bathroom interior, tiles, sink, mirror, towels", "seed": 10 },
+  "toit":      { "lieu": "rooftop of a house with solar panels and an outdoor air conditioning unit, blue sky", "seed": 12 }
+}

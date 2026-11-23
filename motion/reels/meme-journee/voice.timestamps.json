@@ -1,0 +1,436 @@
+{
+ "text": "Cet électricien a perdu deux clients… avant midi. J'ai les mains dans le tableau. Je peux pas répondre. Il répond pas ? Tant pis, j'appelle le suivant. Messagerie… Bon, je vais voir ailleurs. Même journée. Mais cette fois, je suis là. Il rate l'appel ? Sophie reçoit ce SMS tout de suite. Ah, il me répond ! Je lui explique ma panne. Je sors du chantier, je la rappelle… et je sais déjà pour sa panne. Écris APPEL en commentaire. Je te montre comment ça marche.",
+ "duration": 33.794,
+ "segments": [
+  {
+   "text": "Cet",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "text": "électricien",
+   "start": 0.4,
+   "end": 1.22
+  },
+  {
+   "text": "a",
+   "start": 1.22,
+   "end": 1.6
+  },
+  {
+   "text": "perdu",
+   "start": 1.6,
+   "end": 2.02
+  },
+  {
+   "text": "deux",
+   "start": 2.02,
+   "end": 2.68
+  },
+  {
+   "text": "clients…",
+   "start": 2.68,
+   "end": 3.16
+  },
+  {
+   "text": "avant",
+   "start": 3.16,
+   "end": 3.76
+  },
+  {
+   "text": "midi.",
+   "start": 3.76,
+   "end": 4.28
+  },
+  {
+   "text": "J'ai",
+   "start": 4.769,
+   "end": 5.149
+  },
+  {
+   "text": "les",
+   "start": 5.529,
+   "end": 5.629
+  },
+  {
+   "text": "mains",
+   "start": 5.629,
+   "end": 5.769
+  },
+  {
+   "text": "dans",
+   "start": 5.769,
+   "end": 5.929
+  },
+  {
+   "text": "le",
+   "start": 5.929,
+   "end": 6.009
+  },
+  {
+   "text": "tableau.",
+   "start": 6.009,
+   "end": 6.469
+  },
+  {
+   "text": "Je",
+   "start": 6.709,
+   "end": 6.789
+  },
+  {
+   "text": "peux",
+   "start": 6.789,
+   "end": 6.929
+  },
+  {
+   "text": "pas",
+   "start": 6.929,
+   "end": 7.069
+  },
+  {
+   "text": "répondre.",
+   "start": 7.069,
+   "end": 7.429
+  },
+  {
+   "text": "Il",
+   "start": 8.306,
+   "end": 8.446
+  },
+  {
+   "text": "répond",
+   "start": 8.446,
+   "end": 8.766
+  },
+  {
+   "text": "pas",
+   "start": 8.766,
+   "end": 9.066
+  },
+  {
+   "text": "?",
+   "start": 9.066,
+   "end": 9.386
+  },
+  {
+   "text": "Tant",
+   "start": 9.386,
+   "end": 9.706
+  },
+  {
+   "text": "pis,",
+   "start": 9.706,
+   "end": 9.906
+  },
+  {
+   "text": "j'appelle",
+   "start": 9.906,
+   "end": 10.126
+  },
+  {
+   "text": "le",
+   "start": 10.346,
+   "end": 10.526
+  },
+  {
+   "text": "suivant.",
+   "start": 10.526,
+   "end": 10.906
+  },
+  {
+   "text": "Messagerie…",
+   "start": 11.448,
+   "end": 12.038
+  },
+  {
+   "text": "Bon,",
+   "start": 12.628,
+   "end": 13.108
+  },
+  {
+   "text": "je",
+   "start": 13.848,
+   "end": 13.928
+  },
+  {
+   "text": "vais",
+   "start": 13.928,
+   "end": 14.028
+  },
+  {
+   "text": "voir",
+   "start": 14.028,
+   "end": 14.208
+  },
+  {
+   "text": "ailleurs.",
+   "start": 14.208,
+   "end": 14.548
+  },
+  {
+   "text": "Même",
+   "start": 15.589,
+   "end": 16.009
+  },
+  {
+   "text": "journée.",
+   "start": 16.009,
+   "end": 16.449
+  },
+  {
+   "text": "Mais",
+   "start": 16.689,
+   "end": 16.949
+  },
+  {
+   "text": "cette",
+   "start": 16.949,
+   "end": 17.149
+  },
+  {
+   "text": "fois,",
+   "start": 17.149,
+   "end": 17.389
+  },
+  {
+   "text": "je",
+   "start": 17.609,
+   "end": 17.769
+  },
+  {
+   "text": "suis",
+   "start": 17.769,
+   "end": 17.889
+  },
+  {
+   "text": "là.",
+   "start": 17.889,
+   "end": 18.029
+  },
+  {
+   "text": "Il",
+   "start": 18.536,
+   "end": 18.696
+  },
+  {
+   "text": "rate",
+   "start": 18.696,
+   "end": 18.896
+  },
+  {
+   "text": "l'appel",
+   "start": 18.896,
+   "end": 19.126
+  },
+  {
+   "text": "?",
+   "start": 19.356,
+   "end": 19.796
+  },
+  {
+   "text": "Sophie",
+   "start": 19.796,
+   "end": 20.256
+  },
+  {
+   "text": "reçoit",
+   "start": 20.256,
+   "end": 20.836
+  },
+  {
+   "text": "ce",
+   "start": 20.836,
+   "end": 20.956
+  },
+  {
+   "text": "SMS",
+   "start": 20.956,
+   "end": 21.256
+  },
+  {
+   "text": "tout",
+   "start": 21.256,
+   "end": 21.756
+  },
+  {
+   "text": "de",
+   "start": 21.756,
+   "end": 21.816
+  },
+  {
+   "text": "suite.",
+   "start": 21.816,
+   "end": 22.016
+  },
+  {
+   "text": "Ah,",
+   "start": 22.644,
+   "end": 22.904
+  },
+  {
+   "text": "il",
+   "start": 23.084,
+   "end": 23.164
+  },
+  {
+   "text": "me",
+   "start": 23.164,
+   "end": 23.324
+  },
+  {
+   "text": "répond",
+   "start": 23.324,
+   "end": 23.724
+  },
+  {
+   "text": "!",
+   "start": 23.724,
+   "end": 24.204
+  },
+  {
+   "text": "Je",
+   "start": 24.204,
+   "end": 24.444
+  },
+  {
+   "text": "lui",
+   "start": 24.444,
+   "end": 24.604
+  },
+  {
+   "text": "explique",
+   "start": 24.604,
+   "end": 25.084
+  },
+  {
+   "text": "ma",
+   "start": 25.084,
+   "end": 25.244
+  },
+  {
+   "text": "panne.",
+   "start": 25.244,
+   "end": 25.584
+  },
+  {
+   "text": "Je",
+   "start": 26.115,
+   "end": 26.235
+  },
+  {
+   "text": "sors",
+   "start": 26.235,
+   "end": 26.435
+  },
+  {
+   "text": "du",
+   "start": 26.435,
+   "end": 26.575
+  },
+  {
+   "text": "chantier,",
+   "start": 26.575,
+   "end": 27.075
+  },
+  {
+   "text": "je",
+   "start": 27.515,
+   "end": 27.695
+  },
+  {
+   "text": "la",
+   "start": 27.695,
+   "end": 27.815
+  },
+  {
+   "text": "rappelle…",
+   "start": 27.815,
+   "end": 29.015
+  },
+  {
+   "text": "et",
+   "start": 29.015,
+   "end": 29.035
+  },
+  {
+   "text": "je",
+   "start": 29.035,
+   "end": 29.155
+  },
+  {
+   "text": "sais",
+   "start": 29.155,
+   "end": 29.275
+  },
+  {
+   "text": "déjà",
+   "start": 29.275,
+   "end": 29.535
+  },
+  {
+   "text": "pour",
+   "start": 29.535,
+   "end": 29.695
+  },
+  {
+   "text": "sa",
+   "start": 29.695,
+   "end": 29.875
+  },
+  {
+   "text": "panne.",
+   "start": 29.875,
+   "end": 30.135
+  },
+  {
+   "text": "Écris",
+   "start": 30.654,
+   "end": 31.034
+  },
+  {
+   "text": "APPEL",
+   "start": 31.034,
+   "end": 31.594
+  },
+  {
+   "text": "en",
+   "start": 31.594,
+   "end": 31.794
+  },
+  {
+   "text": "commentaire.",
+   "start": 31.794,
+   "end": 32.314
+  },
+  {
+   "text": "Je",
+   "start": 32.514,
+   "end": 32.654
+  },
+  {
+   "text": "te",
+   "start": 32.654,
+   "end": 32.734
+  },
+  {
+   "text": "montre",
+   "start": 32.734,
+   "end": 32.894
+  },
+  {
+   "text": "comment",
+   "start": 32.894,
+   "end": 33.094
+  },
+  {
+   "text": "ça",
+   "start": 33.094,
+   "end": 33.274
+  },
+  {
+   "text": "marche.",
+   "start": 33.274,
+   "end": 33.494
+  }
+ ]
+}

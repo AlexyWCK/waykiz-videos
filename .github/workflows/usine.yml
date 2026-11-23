@@ -1,0 +1,110 @@
+# L'usine à reels, sans PC (voir motion/scripts/usine.py et brand/publication.md > 7).
+# Chaque nuit : Gemini écrit, relit, vérifie les faits ; la machine de GitHub fait la voix, le rendu, le contrôle,
+# dépose la vidéo dans le stock du serveur (n8n l'envoie à 11h30 sur Telegram). Rien n'est publié sans le Oui d'Alexy.
+name: Usine à reels
+
+on:
+  schedule:
+    - cron: "15 1 * * *"   # 2h15 à Paris en hiver
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "Nombre de vidéos à fabriquer"
+        default: "2"
+
+concurrency: usine
+
+permissions:
+  contents: write
+
+jobs:
+  fabriquer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    defaults:
+      run:
+        working-directory: motion
+    env:
+      PYTHONIOENCODING: utf-8
+      REMOTION_GL: swiftshader
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+      GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Outils système (ffmpeg, emojis, polices)
+        working-directory: .
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji fonts-noto-core > /dev/null
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: motion/package-lock.json
+      - run: npm ci --no-audit --no-fund
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: motion/requirements-usine.txt
+      - run: pip install -q -r requirements-usine.txt
+
+      - name: Caches (modèle whisper, navigateur Remotion)
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            motion/node_modules/.remotion
+          key: usine-modeles-v1
+
+      - name: Réglages et clé du serveur
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.REELS_SSH_KEY }}" > ~/.ssh/reels_evorating
+          chmod 600 ~/.ssh/reels_evorating
+          ssh-keyscan -H "${{ secrets.REELS_SSH_HOTE }}" >> ~/.ssh/known_hosts 2>/dev/null
+          cat > .env <<ENV
+          REELS_SCP_CIBLE=${{ secrets.REELS_SCP_CIBLE }}
+          REELS_SSH_CLE=~/.ssh/reels_evorating
+          REELS_URL_BASE=https://evorating.com/reels
+          N8N_REELS_DEMANDE_URL=${{ secrets.N8N_REELS_DEMANDE_URL }}
+          N8N_REELS_ETAT_URL=${{ secrets.N8N_REELS_ETAT_URL }}
+          N8N_REELS_PROGRAMME_URL=${{ secrets.N8N_REELS_PROGRAMME_URL }}
+          N8N_NOTIF_URL=${{ secrets.N8N_NOTIF_URL }}
+          ENV
+
+      - name: Fabriquer
+        run: python scripts/usine.py --max "${{ github.event.inputs.max || '2' }}"
+
+      - name: Prévenir si l'usine a planté
+        if: failure()
+        run: |
+          curl -s -X POST -H "Content-Type: application/json" \
+            -d '{"titre":"Usine à reels : panne","message":"La fabrication de cette nuit a planté. Détail : ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}","canal":"alertes"}' \
+            "${{ secrets.N8N_NOTIF_URL }}" || true
+
+      - name: Garder le programme à jour
+        if: always()
+        working-directory: .
+        run: |
+          git config user.name "usine-reels"
+          git config user.email "usine-reels@users.noreply.github.com"
+          git add brand/programme.csv journal.csv motion/reels motion/public
+          git diff --cached --quiet || (git commit -q -m "usine : reels du $(date +%F)" && git push -q)
+
+      - name: Vidéos (pour vérifier, 7 jours)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sortie
+          path: |
+            sortie/*.mp4
+            sortie/*/couverture.jpg
+          retention-days: 7
+          if-no-files-found: ignore

@@ -1,0 +1,5 @@
+{
+  "modele": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "reference": "voices/design-pote.wav",
+  "tempo": 1.08
+}

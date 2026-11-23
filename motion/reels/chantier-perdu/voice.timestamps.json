@@ -1,0 +1,396 @@
+{
+ "text": "Tout a disjoncté. Je suis dans le noir ! Pas maintenant… J'ai les mains dans le tableau. Il répond pas. Bon… le suivant. Électricité Duval, bonjour ! J'arrive dans l'heure. Un appel manqué… C'était qui ? Attends. On rembobine. Appel manqué ? Elle reçoit un SMS en moins d'une minute. Ah ! Il me rappelle. Parfait. Et le chantier… il reste chez moi. Tu rates des appels sur tes chantiers ? Écris APPEL en commentaire. Je te montre.",
+ "duration": 28.313,
+ "segments": [
+  {
+   "text": "Tout",
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "text": "a",
+   "start": 0.1,
+   "end": 0.28
+  },
+  {
+   "text": "disjoncté.",
+   "start": 0.28,
+   "end": 0.82
+  },
+  {
+   "text": "Je",
+   "start": 1.4,
+   "end": 1.66
+  },
+  {
+   "text": "suis",
+   "start": 1.66,
+   "end": 1.82
+  },
+  {
+   "text": "dans",
+   "start": 1.82,
+   "end": 1.96
+  },
+  {
+   "text": "le",
+   "start": 1.96,
+   "end": 2.08
+  },
+  {
+   "text": "noir",
+   "start": 2.08,
+   "end": 2.28
+  },
+  {
+   "text": "!",
+   "start": 2.28,
+   "end": 2.54
+  },
+  {
+   "text": "Pas",
+   "start": 2.894,
+   "end": 2.994
+  },
+  {
+   "text": "maintenant…",
+   "start": 2.994,
+   "end": 3.654
+  },
+  {
+   "text": "J'ai",
+   "start": 3.654,
+   "end": 3.804
+  },
+  {
+   "text": "les",
+   "start": 3.954,
+   "end": 4.054
+  },
+  {
+   "text": "mains",
+   "start": 4.054,
+   "end": 4.234
+  },
+  {
+   "text": "dans",
+   "start": 4.234,
+   "end": 4.414
+  },
+  {
+   "text": "le",
+   "start": 4.414,
+   "end": 4.514
+  },
+  {
+   "text": "tableau.",
+   "start": 4.514,
+   "end": 4.894
+  },
+  {
+   "text": "Il",
+   "start": 5.323,
+   "end": 5.423
+  },
+  {
+   "text": "répond",
+   "start": 5.423,
+   "end": 5.663
+  },
+  {
+   "text": "pas.",
+   "start": 5.663,
+   "end": 5.903
+  },
+  {
+   "text": "Bon…",
+   "start": 6.223,
+   "end": 6.463
+  },
+  {
+   "text": "le",
+   "start": 6.903,
+   "end": 7.103
+  },
+  {
+   "text": "suivant.",
+   "start": 7.103,
+   "end": 7.483
+  },
+  {
+   "text": "Électricité",
+   "start": 7.84,
+   "end": 8.42
+  },
+  {
+   "text": "Duval,",
+   "start": 8.42,
+   "end": 8.76
+  },
+  {
+   "text": "bonjour",
+   "start": 8.9,
+   "end": 9.22
+  },
+  {
+   "text": "!",
+   "start": 9.22,
+   "end": 9.56
+  },
+  {
+   "text": "J'arrive",
+   "start": 9.56,
+   "end": 9.72
+  },
+  {
+   "text": "dans",
+   "start": 9.88,
+   "end": 10.04
+  },
+  {
+   "text": "l'heure.",
+   "start": 10.04,
+   "end": 10.237
+  },
+  {
+   "text": "Un",
+   "start": 10.755,
+   "end": 10.935
+  },
+  {
+   "text": "appel",
+   "start": 10.935,
+   "end": 11.175
+  },
+  {
+   "text": "manqué…",
+   "start": 11.175,
+   "end": 12.015
+  },
+  {
+   "text": "C'était",
+   "start": 12.015,
+   "end": 12.225
+  },
+  {
+   "text": "qui",
+   "start": 12.435,
+   "end": 12.675
+  },
+  {
+   "text": "?",
+   "start": 12.675,
+   "end": 12.835
+  },
+  {
+   "text": "Attends.",
+   "start": 13.189,
+   "end": 13.509
+  },
+  {
+   "text": "On",
+   "start": 13.909,
+   "end": 14.009
+  },
+  {
+   "text": "rembobine.",
+   "start": 14.009,
+   "end": 14.509
+  },
+  {
+   "text": "Appel",
+   "start": 15.004,
+   "end": 15.244
+  },
+  {
+   "text": "manqué",
+   "start": 15.244,
+   "end": 15.584
+  },
+  {
+   "text": "?",
+   "start": 15.584,
+   "end": 16.024
+  },
+  {
+   "text": "Elle",
+   "start": 16.024,
+   "end": 16.244
+  },
+  {
+   "text": "reçoit",
+   "start": 16.244,
+   "end": 16.624
+  },
+  {
+   "text": "un",
+   "start": 16.624,
+   "end": 16.684
+  },
+  {
+   "text": "SMS",
+   "start": 16.684,
+   "end": 17.044
+  },
+  {
+   "text": "en",
+   "start": 17.044,
+   "end": 17.324
+  },
+  {
+   "text": "moins",
+   "start": 17.324,
+   "end": 17.504
+  },
+  {
+   "text": "d'une",
+   "start": 17.504,
+   "end": 17.594
+  },
+  {
+   "text": "minute.",
+   "start": 17.684,
+   "end": 17.944
+  },
+  {
+   "text": "Ah",
+   "start": 18.475,
+   "end": 18.695
+  },
+  {
+   "text": "!",
+   "start": 18.695,
+   "end": 19.395
+  },
+  {
+   "text": "Il",
+   "start": 19.395,
+   "end": 19.675
+  },
+  {
+   "text": "me",
+   "start": 19.675,
+   "end": 19.775
+  },
+  {
+   "text": "rappelle.",
+   "start": 19.775,
+   "end": 20.155
+  },
+  {
+   "text": "Parfait.",
+   "start": 20.595,
+   "end": 21.055
+  },
+  {
+   "text": "Et",
+   "start": 21.399,
+   "end": 21.499
+  },
+  {
+   "text": "le",
+   "start": 21.499,
+   "end": 21.599
+  },
+  {
+   "text": "chantier…",
+   "start": 21.599,
+   "end": 22.699
+  },
+  {
+   "text": "il",
+   "start": 22.699,
+   "end": 22.859
+  },
+  {
+   "text": "reste",
+   "start": 22.859,
+   "end": 23.119
+  },
+  {
+   "text": "chez",
+   "start": 23.119,
+   "end": 23.419
+  },
+  {
+   "text": "moi.",
+   "start": 23.419,
+   "end": 23.599
+  },
+  {
+   "text": "Tu",
+   "start": 24.06,
+   "end": 24.16
+  },
+  {
+   "text": "rates",
+   "start": 24.16,
+   "end": 24.3
+  },
+  {
+   "text": "des",
+   "start": 24.3,
+   "end": 24.46
+  },
+  {
+   "text": "appels",
+   "start": 24.46,
+   "end": 24.84
+  },
+  {
+   "text": "sur",
+   "start": 24.84,
+   "end": 24.98
+  },
+  {
+   "text": "tes",
+   "start": 24.98,
+   "end": 25.12
+  },
+  {
+   "text": "chantiers",
+   "start": 25.12,
+   "end": 25.46
+  },
+  {
+   "text": "?",
+   "start": 25.46,
+   "end": 25.56
+  },
+  {
+   "text": "Écris",
+   "start": 25.901,
+   "end": 26.221
+  },
+  {
+   "text": "APPEL",
+   "start": 26.221,
+   "end": 26.661
+  },
+  {
+   "text": "en",
+   "start": 26.661,
+   "end": 26.761
+  },
+  {
+   "text": "commentaire.",
+   "start": 26.761,
+   "end": 27.381
+  },
+  {
+   "text": "Je",
+   "start": 27.701,
+   "end": 27.781
+  },
+  {
+   "text": "te",
+   "start": 27.781,
+   "end": 27.861
+  },
+  {
+   "text": "montre.",
+   "start": 27.861,
+   "end": 28.121
+  }
+ ]
+}

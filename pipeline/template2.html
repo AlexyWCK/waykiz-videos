@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="fr" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ink: #FFFFFF; --dark: #0B1630; --accent: #FFC93C; --bad: #FF4D5A; --good: #22C55E; --blue: #2F6BFF;
+        --font-display: "Archivo Black", sans-serif; --font-body: "Inter", sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--dark); }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: var(--font-body); color: var(--ink); }
+      .clip { position: absolute; inset: 0; overflow: hidden; }
+
+      /* --- un plan --- */
+      .cam { position: absolute; inset: 0; }
+      .decor { position: absolute; left: -60px; top: -90px; width: 1200px; height: 2100px; object-fit: cover; }
+      .bg-solid { position: absolute; inset: 0; }
+      .veil { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,22,48,.15) 0%, rgba(11,22,48,0) 40%, rgba(11,22,48,.55) 100%); }
+      .dim { position: absolute; inset: 0; background: rgba(11,22,48,.62); }
+      .perso { position: absolute; width: 380px; height: 785px; }
+      .perso svg { width: 100%; height: 100%; overflow: visible; }
+      .tag { position: absolute; left: 50%; bottom: -8px; transform: translateX(-50%); font-family: var(--font-display); font-size: 34px;
+        padding: 6px 22px; border-radius: 12px; color: #fff; white-space: nowrap; }
+      .tag.toi { background: var(--bad); } .tag.lui { background: var(--blue); } .tag.autre { background: #F97316; }
+      .say { position: absolute; font-family: var(--font-display); font-size: 46px; color: var(--dark); background: #fff;
+        border: 5px solid var(--dark); border-radius: 30px; padding: 14px 30px; white-space: nowrap; }
+      .say::after { content: ""; position: absolute; left: 40px; bottom: -26px; border: 14px solid transparent; border-top-color: var(--dark); }
+      .icon { position: absolute; font-size: 110px; line-height: 1; }
+
+      /* --- téléphone --- */
+      .phone { position: absolute; left: 170px; top: 230px; width: 740px; height: 1060px; background: #0F172A; border: 10px solid #1F2937;
+        border-radius: 70px; padding: 70px 34px 40px; box-shadow: 0 40px 80px rgba(0,0,0,.45); overflow: hidden; }
+      .phone::before { content: ""; position: absolute; left: 50%; top: 22px; width: 150px; height: 30px; margin-left: -75px; border-radius: 20px; background: #000; }
+      .scr { position: absolute; inset: 70px 34px 40px; display: flex; flex-direction: column; gap: 22px; }
+      .scr.light { background: #F8FAFC; inset: 0; padding: 80px 34px 40px; color: #0F172A; }
+      .search { display: flex; align-items: center; gap: 16px; background: #fff; border: 3px solid #E2E8F0; border-radius: 40px; padding: 20px 28px; font-size: 34px; color: #334155; }
+      .res { position: relative; background: #fff; border: 4px solid #E2E8F0; border-radius: 28px; padding: 24px 28px; color: #0F172A; }
+      .res.win { border-color: var(--good); box-shadow: 0 0 0 6px rgba(34,197,94,.18); }
+      .res .nm { font-family: var(--font-display); font-size: 40px; }
+      .res .st { font-size: 42px; letter-spacing: 4px; color: #F59E0B; }
+      .res .st .off { color: #CBD5E1; }
+      .res .mt { font-size: 28px; color: #64748B; margin-top: 6px; }
+      .res .rt { position: absolute; right: 22px; top: -20px; font-family: var(--font-display); font-size: 26px; color: #fff; padding: 4px 16px; border-radius: 10px; }
+      .call { align-items: center; justify-content: center; text-align: center; background: linear-gradient(180deg, #064E3B, #022C22); inset: 0; padding: 120px 40px; }
+      .call .st1 { font-size: 36px; opacity: .8; } .call .nm { font-family: var(--font-display); font-size: 64px; margin-top: 14px; }
+      .call .av { width: 240px; height: 240px; border-radius: 50%; background: var(--good); margin: 80px auto; display: flex; align-items: center; justify-content: center; font-size: 120px; }
+      .call .ring { position: absolute; left: 50%; top: 50%; width: 240px; height: 240px; margin: -120px 0 0 -120px; border-radius: 50%; border: 6px solid rgba(34,197,94,.7); }
+      .bub { font-size: 38px; line-height: 1.22; padding: 22px 28px; border-radius: 30px; max-width: 88%; }
+      .bub.in { background: #E2E8F0; color: #0F172A; align-self: flex-start; border-bottom-left-radius: 8px; }
+      .bub.out { background: var(--blue); color: #fff; align-self: flex-end; border-bottom-right-radius: 8px; }
+      .bub.sys { background: rgba(255,77,90,.12); border: 3px solid var(--bad); color: #0F172A; align-self: stretch; font-weight: 700; }
+      .notif { display: flex; gap: 20px; align-items: center; background: #fff; color: #0F172A; border-radius: 26px; padding: 22px 24px; box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+      .notif .ic { flex: none; width: 70px; height: 70px; border-radius: 18px; background: var(--good); display: flex; align-items: center; justify-content: center; font-size: 40px; }
+      .notif .tx { font-family: var(--font-display); font-size: 34px; line-height: 1.15; }
+      .notif .sb { font-family: var(--font-body); font-size: 26px; color: #64748B; }
+
+      /* --- versus / étapes / chiffre / cta --- */
+      .half { position: absolute; top: 0; bottom: 0; width: 540px; overflow: hidden; }
+      .half.l { left: 0; } .half.r { left: 540px; }
+      .half .lbl { position: absolute; left: 0; right: 0; top: 300px; text-align: center; font-family: var(--font-display); font-size: 54px; line-height: 1.1; padding: 0 30px; }
+      .vsdot { position: absolute; left: 470px; top: 620px; width: 140px; height: 140px; border-radius: 50%; background: #fff; color: var(--dark);
+        border: 8px solid var(--dark); font-family: var(--font-display); font-size: 54px; display: flex; align-items: center; justify-content: center; }
+      .steps { position: absolute; left: 90px; right: 90px; top: 250px; display: flex; flex-direction: column; gap: 30px; }
+      .badge { align-self: center; font-family: var(--font-display); font-size: 40px; color: #fff; background: var(--good); padding: 10px 34px; border-radius: 40px; }
+      .step { display: flex; align-items: center; gap: 28px; background: #fff; color: var(--dark); border-radius: 30px; padding: 26px 30px; font-family: var(--font-display); font-size: 46px; line-height: 1.1; }
+      .step .n { flex: none; width: 84px; height: 84px; border-radius: 50%; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 46px; }
+      .big { position: absolute; left: 60px; right: 60px; top: 330px; text-align: center; }
+      .big .v { font-family: var(--font-display); font-size: 260px; line-height: 1; color: var(--accent); }
+      .big .l { font-family: var(--font-display); font-size: 64px; line-height: 1.1; margin-top: 20px; }
+      .big .s { font-size: 30px; opacity: .75; margin-top: 24px; }
+      .ctaw { position: absolute; left: 70px; right: 70px; top: 230px; display: flex; flex-direction: column; align-items: center; gap: 40px; }
+      .ctaw .heart { position: absolute; right: -20px; top: -60px; font-size: 130px; }
+      .ctat { font-family: var(--font-display); font-size: 110px; line-height: 1; }
+      .inp { width: 100%; display: flex; align-items: center; justify-content: space-between; background: #fff; border-radius: 80px; padding: 26px 26px 26px 50px; }
+      .inp .tx { font-family: var(--font-display); font-size: 76px; color: var(--dark); white-space: nowrap; overflow: hidden; }
+      .inp .go { width: 120px; height: 120px; border-radius: 50%; background: var(--blue); display: flex; align-items: center; justify-content: center; font-size: 60px; color: #fff; }
+      .heart { font-size: 200px; line-height: 1; }
+      .ctas { font-family: var(--font-display); font-size: 46px; text-align: center; line-height: 1.15; }
+
+      /* tampon */
+      .stamp { position: absolute; left: 100px; right: 100px; top: 560px; text-align: center; font-family: var(--font-display); font-size: 92px; line-height: 1;
+        color: var(--bad); border: 12px solid var(--bad); border-radius: 26px; padding: 26px 20px; background: rgba(255,255,255,.88); }
+      .flash { position: absolute; inset: 0; background: #fff; }
+
+      /* sous-titres façon Reels : gros, contour noir, mot clé jaune */
+      .cap.clip { inset: auto; left: 60px; right: 60px; top: 1120px; height: 220px; display: flex; justify-content: center; align-items: flex-start; overflow: visible; }
+      .cap-in { display: flex; flex-wrap: wrap; justify-content: center; align-content: flex-start; max-width: 960px; text-align: center;
+        font-family: var(--font-display); font-size: 82px; line-height: 1.06; text-transform: uppercase; }
+      .w { display: inline-block; margin: 0 16px; color: #fff; -webkit-text-stroke: 12px #0B0F19; paint-order: stroke fill;
+        text-shadow: 0 6px 0 rgba(11,15,25,.35); }
+      .w.hl { color: var(--accent); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="%%DUR%%" data-width="1080" data-height="1920">
+%%SHOTS%%
+      <div id="caps" class="clip" data-start="0" data-duration="%%DUR%%" data-track-index="20" data-track-kind="captions" data-layout-allow-overlap style="z-index:50;overflow:visible">
+%%CAPTIONS%%
+      </div>
+      <audio id="voice" src="assets/voice.wav" data-start="0" data-duration="%%VOICEDUR%%" data-track-index="21" data-volume="1"></audio>
+%%SFX%%
+    </div>
+    <script>
+      const DATA = %%DATA%%;
+      const tl = gsap.timeline({ paused: true });
+      const D = DATA.duration;
+      const POSES = DATA.poses, EXPR = DATA.expressions;
+      const MOUTHS = ["smile", "flat", "frown", "o", "open"];
+
+      function setupPerso(p) {
+        gsap.set(`#${p}-arm-l`, { svgOrigin: "92 250" });
+        gsap.set(`#${p}-arm-r`, { svgOrigin: "208 250" });
+        gsap.set(`#${p}-head`, { svgOrigin: "150 230" });
+        gsap.set(`#${p}-body`, { svgOrigin: "150 600" });
+        gsap.set(`#${p}-lids`, { svgOrigin: "150 150", scaleY: 0 });
+        gsap.set(`#${p}-eyes`, { svgOrigin: "150 150" });
+        gsap.set(`#${p}-brows .brow-l`, { svgOrigin: "125 120" });
+        gsap.set(`#${p}-brows .brow-r`, { svgOrigin: "175 120" });
+      }
+      function pose(p, name, t, d) {
+        const q = POSES[name] || POSES.bras_bas;
+        tl.to(`#${p}-arm-r`, { rotation: q.r, duration: d, ease: "back.out(1.7)" }, t);
+        tl.to(`#${p}-arm-l`, { rotation: q.l, duration: d, ease: "back.out(1.5)" }, t + (d > 0.05 ? 0.07 : 0));
+        tl.to(`#${p}-phone`, { opacity: q.phone, duration: 0.05 }, t + d * 0.5);
+        tl.to(`#${p}-tool`, { opacity: q.tool, duration: 0.05 }, t + d * 0.5);
+      }
+      function expr(p, name, t, d) {
+        const e = EXPR[name] || EXPR.neutre;
+        MOUTHS.forEach((m) => tl.to(`#${p}-mouth-${m}`, { opacity: m === e.mouth ? 1 : 0, duration: 0.04 }, t + d * 0.4));
+        tl.to(`#${p}-brows .brow-l`, { rotation: e.bl, y: e.by, duration: d, ease: "power2.out" }, t);
+        tl.to(`#${p}-brows .brow-r`, { rotation: e.br, y: e.by, duration: d, ease: "power2.out" }, t + 0.03);
+        tl.to(`#${p}-eyes`, { scale: e.eye, duration: d, ease: "back.out(2)" }, t);
+        // prise d'élan : petit écrasement puis rebond
+        if (d > 0.05) {
+          tl.to(`#${p}-body`, { scaleY: 0.96, scaleX: 1.03, duration: 0.08, ease: "power2.in" }, t);
+          tl.to(`#${p}-body`, { scaleY: 1, scaleX: 1, duration: 0.4, ease: "elastic.out(1, 0.5)" }, t + 0.08);
+        }
+      }
+
+      DATA.shots.forEach((s, i) => {
+        const S = `#sh${i}`;
+        const t0 = s.start, t1 = s.end, dur = t1 - t0;
+        // transition d'entrée
+        if (i > 0) {
+          const tr = s.transition;
+          if (tr === "zoom") tl.fromTo(S, { scale: 1.35, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "power3.out" }, t0);
+          else if (tr === "flash") { tl.fromTo(S, { opacity: 0 }, { opacity: 1, duration: 0.12 }, t0); tl.fromTo(`${S}-flash`, { opacity: 0.95 }, { opacity: 0, duration: 0.35, ease: "power2.out" }, t0 + 0.05); }
+          else if (tr === "monte") tl.fromTo(S, { yPercent: 100 }, { yPercent: 0, duration: 0.38, ease: "power3.out" }, t0);
+          else tl.fromTo(S, { xPercent: 100 }, { xPercent: 0, duration: 0.36, ease: "power3.out" }, t0);
+        }
+        // caméra
+        const cam = `${S}-cam`;
+        const mv = { zoom_in: [1.0, 1.14, 0, 0], zoom_out: [1.16, 1.02, 0, 0], pan_g: [1.12, 1.12, 50, -50], pan_d: [1.12, 1.12, -50, 50], fixe: [1.04, 1.06, 0, 0] }[s.camera] || [1, 1.1, 0, 0];
+        tl.fromTo(cam, { scale: mv[0], x: mv[2] }, { scale: mv[1], x: mv[3], duration: dur + 0.4, ease: "sine.inOut" }, t0);
+        s.punch.forEach((pt) => {
+          tl.to(cam, { scale: "+=0.1", duration: 0.12, ease: "power3.out" }, pt);
+        });
+
+        // personnages
+        s.persos.forEach((p) => {
+          setupPerso(p.id);
+          pose(p.id, p.pose, t0, 0.01);
+          expr(p.id, p.expr, t0, 0.01);
+          const el = `#${p.id}-wrap`;
+          const te = i === 0 ? 0 : t0 + 0.15 + p.k * 0.12;
+          if (i === 0) tl.fromTo(el, { scale: 0.92 }, { scale: 1, duration: 0.3, ease: "back.out(2)" }, 0);
+          else if (p.entree === "gauche") tl.fromTo(el, { x: -700 }, { x: 0, duration: 0.45, ease: "power3.out" }, te);
+          else if (p.entree === "droite") tl.fromTo(el, { x: 700 }, { x: 0, duration: 0.45, ease: "power3.out" }, te);
+          else if (p.entree === "bas") tl.fromTo(el, { y: 900 }, { y: 0, duration: 0.45, ease: "back.out(1.4)" }, te);
+          else if (p.entree !== "aucune") tl.fromTo(el, { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2)" }, te);
+          // vie : respiration + tête
+          const n = Math.max(1, Math.floor((dur + 0.4) / 1.4));
+          tl.fromTo(`#${p.id}-head`, { rotation: -2 }, { rotation: 2, duration: 0.7, ease: "sine.inOut", yoyo: true, repeat: n * 2 - 1 }, t0);
+          p.blinks.forEach((b) => { tl.to(`#${p.id}-lids`, { scaleY: 1, duration: 0.05 }, b); tl.to(`#${p.id}-lids`, { scaleY: 0, duration: 0.07 }, b + 0.09); });
+          if (p.parle) {
+            const k = Math.max(1, Math.floor(dur / 0.24));
+            for (let j = 0; j < k; j++) tl.to(`#${p.id}-mouth-open`, { scaleY: j % 2 ? 1 : 0.35, svgOrigin: "150 192", duration: 0.12, ease: "none" }, t0 + 0.2 + j * 0.24);
+          }
+        });
+        s.actions.forEach((a) => {
+          if (a.pose) pose(a.qui, a.pose, a.t, 0.4);
+          if (a.expr) expr(a.qui, a.expr, a.t, 0.3);
+          if (a.saute) { tl.to(`#${a.qui}-wrap`, { y: -60, duration: 0.18, ease: "power2.out" }, a.t); tl.to(`#${a.qui}-wrap`, { y: 0, duration: 0.3, ease: "bounce.out" }, a.t + 0.18); }
+          if (a.tremble) tl.fromTo(`#${a.qui}-wrap`, { x: -10 }, { x: 10, duration: 0.05, ease: "none", yoyo: true, repeat: 7 }, a.t);
+        });
+        // éléments qui apparaissent (bulles, résultats, notifs, étapes, icônes...)
+        s.items.forEach((it) => {
+          const how = it.how || "pop";
+          if (how === "pop") tl.fromTo(it.sel, { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2.2)" }, it.t);
+          else if (how === "gauche") tl.fromTo(it.sel, { x: -120, opacity: 0 }, { x: 0, opacity: 1, duration: 0.32, ease: "power3.out" }, it.t);
+          else if (how === "bas") tl.fromTo(it.sel, { y: 140, opacity: 0 }, { y: 0, opacity: 1, duration: 0.34, ease: "power3.out" }, it.t);
+          else if (how === "tampon") { tl.fromTo(it.sel, { scale: 2.6, opacity: 0, rotation: -14 }, { scale: 1, opacity: 1, rotation: -8, duration: 0.22, ease: "power4.in" }, it.t); tl.fromTo(cam, { x: -14 }, { x: 14, duration: 0.04, yoyo: true, repeat: 5, ease: "none" }, it.t + 0.22); }
+          else if (how === "fondu") tl.fromTo(it.sel, { opacity: 0 }, { opacity: 1, duration: 0.4 }, it.t);
+          if (it.wiggle) tl.fromTo(it.sel, { rotation: -10 }, { rotation: 10, duration: 0.08, yoyo: true, repeat: Math.max(1, it.wiggle * 2 - 1), ease: "none" }, it.t + 0.35);
+        });
+        // étoiles qui se remplissent / compteurs
+        s.stars.forEach((st) => { st.on.forEach((sel, j) => tl.fromTo(sel, { color: "#CBD5E1", scale: 1 }, { color: "#F59E0B", scale: 1.25, duration: 0.12 }, st.t + j * 0.12).to(sel, { scale: 1, duration: 0.12 }, st.t + j * 0.12 + 0.12)); });
+        s.rings.forEach((r) => {
+          const n = Math.max(1, Math.floor(dur / 0.6));
+          tl.fromTo(r, { scale: 1, opacity: 0.9 }, { scale: 1.6, opacity: 0, duration: 0.6, ease: "power1.out", repeat: n - 1 }, t0 + 0.1);
+        });
+        s.types.forEach((ty) => {
+          // frappe du mot-clé lettre par lettre
+          ty.chars.forEach((c, j) => tl.set(ty.sel, { textContent: ty.text.slice(0, j + 1) }, ty.t + j * 0.09));
+        });
+        if (s.heart) tl.fromTo(s.heart, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "elastic.out(1, 0.45)" }, s.heartT);
+        if (s.heart) { const n = Math.max(1, Math.floor((t1 - s.heartT - 0.4) / 0.5)); tl.fromTo(s.heart, { scale: 1 }, { scale: 1.12, duration: 0.25, yoyo: true, repeat: n * 2 - 1, ease: "sine.inOut" }, s.heartT + 0.4); }
+      });
+
+      // sous-titres : groupe qui pop, mot actif qui grossit
+      DATA.groups.forEach((g) => tl.fromTo(`#${g.id} .cap-in`, { scale: 0.7 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, g.start));
+      DATA.words.forEach((w) => {
+        tl.fromTo(`#${w.id}`, { scale: 1, y: 0 }, { scale: 1.05, y: -8, duration: 0.08, ease: "power2.out" }, w.start);
+        tl.to(`#${w.id}`, { scale: 1, y: 0, duration: 0.12, ease: "power2.out" }, Math.max(w.start + 0.09, w.end));
+      });
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

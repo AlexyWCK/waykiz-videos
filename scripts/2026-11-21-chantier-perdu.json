@@ -1,0 +1,61 @@
+{
+  "id": "2026-11-21-chantier-perdu",
+  "titre": "Le chantier que tu as perdu sans le savoir",
+  "brique": "B1",
+  "pilier": "douleur",
+  "plans": [
+    { "type": "scene", "decor": "chantier", "camera": "zoom_in",
+      "dit": "Tu viens de perdre un *chantier*. Et tu le sais même pas.",
+      "persos": [ { "qui": "toi", "pos": "centre", "pose": "explique", "expr": "content", "icone": "📱", "icone_quand": "chantier",
+                    "actions": [ { "quand": "sais", "expr": "surpris", "pose": "hausse" } ] } ],
+      "punch": ["sais"] },
+
+    { "type": "scene", "decor": "cuisine", "transition": "glisse",
+      "dit": "Une cliente a une panne. Elle cherche un *électricien* sur Google.",
+      "persos": [ { "qui": "cliente", "pos": "centre", "pose": "desespoir", "expr": "triste", "etiquette": "CLIENTE", "entree": "bas",
+                    "actions": [ { "quand": "cherche", "pose": "telephone", "expr": "neutre" } ] } ] },
+
+    { "type": "telephone", "decor": "cuisine", "transition": "monte",
+      "dit": "Elle t'appelle, *toi*.",
+      "ecran": { "type": "appel", "statut": "Appel en cours…", "nom": "Toi" } },
+
+    { "type": "scene", "decor": "chantier", "transition": "zoom", "camera": "pan_d",
+      "dit": "Mais t'as les mains dans le *tableau*. Tu peux pas décrocher.",
+      "persos": [ { "qui": "toi", "pos": "centre", "pose": "bras_bas", "expr": "neutre", "icone": "📱", "icone_quand": 0.0,
+                    "actions": [ { "quand": "peux", "expr": "triste", "pose": "hausse" } ] } ] },
+
+    { "type": "scene", "decor": "cuisine", "transition": "glisse",
+      "dit": "Elle attend pas. Elle appelle le *suivant*.",
+      "persos": [ { "qui": "cliente", "pos": "centre", "pose": "telephone", "expr": "fache", "etiquette": "CLIENTE", "bulle": "Bon… suivant !", "bulle_quand": "appelle" } ] },
+
+    { "type": "versus", "transition": "flash",
+      "dit": "Et c'est *lui* qui décroche. Lui qui signe le devis.",
+      "gauche": { "fond": "rouge", "texte": "Toi :\n*appel manqué*", "perso": { "qui": "toi", "pose": "desespoir", "expr": "triste" } },
+      "droite": { "fond": "vert", "texte": "Lui :\n*chantier signé*", "quand": "signe", "perso": { "qui": "lui", "pose": "telephone", "expr": "ravi" } },
+      "tampon": "CHANTIER PERDU", "tampon_quand": "signe" },
+
+    { "type": "etapes", "fond": "creme", "transition": "zoom", "badge": "LA SOLUTION",
+      "dit": "Avec Waykiz, chaque appel manqué déclenche un *SMS* en moins d'une minute.",
+      "etapes": [ { "icone": "📵", "texte": "Appel manqué", "quand": "appel" },
+                  { "icone": "💬", "texte": "SMS auto en *moins d'1 min*", "quand": "SMS" },
+                  { "icone": "📝", "texte": "Lien pour sa *demande de devis*", "quand": "minute" } ] },
+
+    { "type": "telephone", "decor": "cuisine", "transition": "glisse",
+      "dit": "Elle laisse sa demande. Et toi, tu rappelles en descendant de l'*échelle*.",
+      "ecran": { "type": "sms", "messages": [
+        { "sens": "systeme", "texte": "📵 Appel manqué", "quand": "laisse" },
+        { "sens": "recu", "texte": "Bonjour ! Je suis sur un chantier. Laissez votre demande ici, je vous rappelle 👉 lien", "quand": "demande" },
+        { "sens": "envoye", "texte": "Panne au tableau, dispo demain ?", "quand": "toi" } ] } },
+
+    { "type": "scene", "decor": "camion", "transition": "monte", "camera": "zoom_out",
+      "dit": "Le chantier reste chez *toi*.",
+      "persos": [ { "qui": "toi", "pos": "centre", "pose": "pouce", "expr": "ravi", "entree": "bas", "actions": [ { "quand": "toi", "saute": true, "pose": "joie" } ] } ],
+      "punch": ["toi"] },
+
+    { "type": "cta", "fond": "marine", "transition": "zoom", "mot": "APPEL", "titre": "COMMENTE",
+      "sous": "et je te montre comment ça marche\nsur *ton numéro*",
+      "dit": "Écris *APPEL* en commentaire, je te montre comment ça marche." }
+  ],
+  "legende": "Un appel manqué sur un chantier, c'est souvent un client qui appelle le suivant. On envoie un SMS automatique à chaque appel manqué, en moins d'une minute, avec un lien pour laisser sa demande de devis. Écris APPEL en commentaire et je te montre comment ça marche sur ton numéro.",
+  "hashtags": ["electricien", "artisan", "artisanbtp", "chantier", "entrepreneur", "devis"]
+}

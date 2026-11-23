@@ -1,0 +1,184 @@
+{
+ "sms": {
+  "titre": "Quiz Gameshow Correct Ding 01.mp3",
+  "auteur": "craigscottuk",
+  "licence": "CC0",
+  "source": "https://freesound.org/people/craigscottuk/sounds/644945",
+  "mesures": {
+   "attaque_s": 0.0,
+   "aigus_6k": 0.097,
+   "souffle": 0.0,
+   "satur": 0.0,
+   "score": 1.0
+  }
+ },
+ "clic": {
+  "titre": "mouse-click-double-00.flac",
+  "auteur": "pbimal",
+  "licence": "CC0",
+  "source": "https://freesound.org/people/pbimal/sounds/534104",
+  "mesures": {
+   "attaque_s": 0.04,
+   "aigus_6k": 0.526,
+   "souffle": 0.02,
+   "satur": 0.0,
+   "score": -0.208
+  }
+ },
+ "frappe": {
+  "titre": "keyboard typing",
+  "auteur": "seth-m",
+  "licence": "CC0",
+  "source": "https://freesound.org/people/seth-m/sounds/269713",
+  "mesures": {
+   "attaque_s": 0.029,
+   "aigus_6k": 0.214,
+   "souffle": 0.008,
+   "satur": 0.0,
+   "score": 0.942
+  }
+ },
+ "tampon": {
+  "titre": "Thump.mp3",
+  "auteur": "mpuffenbarger",
+  "licence": "CC0",
+  "source": "https://freesound.org/people/mpuffenbarger/sounds/683031",
+  "mesures": {
+   "attaque_s": 0.173,
+   "aigus_6k": 0.0,
+   "souffle": 0.0,
+   "satur": 0.0,
+   "score": 0.655
+  }
+ },
+ "impact": {
+  "titre": "Soft Cinematic Impact",
+  "auteur": "Rizzard",
+  "licence": "CC0",
+  "source": "https://freesound.org/people/Rizzard/sounds/560156",
+  "mesures": {
+   "attaque_s": 0.013,
+   "aigus_6k": 0.0,
+   "souffle": 0.0,
+   "satur": 0.0,
+   "score": 0.974
+  }
+ },
+ "pop": {
+  "titre": "Mouth pop",
+  "auteur": "jcallison",
+  "licence": "CC0",
+  "source": "https://freesound.org/people/jcallison/sounds/258269",
+  "mesures": {
+   "attaque_s": 0.0,
+   "aigus_6k": 0.0,
+   "souffle": 0.0,
+   "satur": 0.0,
+   "score": 1.0
+  }
+ },
+ "ambiance_chantier": {
+  "titre": "Old Noisy Ceiling Fan + RoomTone",
+  "auteur": "seventhsamurai",
+  "licence": "CC0",
+  "source": "https://freesound.org/people/seventhsamurai/sounds/327449",
+  "mesures": {
+   "attaque_s": 1.048,
+   "aigus_6k": 0.057,
+   "souffle": 0.001,
+   "satur": 0.0,
+   "score": 1.0
+  }
+ },
+ "ambiance_maison": {
+  "titre": "Quiet room tone captured from a small sized kitchen",
+  "auteur": "jmbphilmes",
+  "licence": "CC0",
+  "source": "https://freesound.org/people/jmbphilmes/sounds/129443",
+  "mesures": {
+   "attaque_s": 0.572,
+   "aigus_6k": 0.028,
+   "souffle": 0.0,
+   "satur": 0.0,
+   "score": 1.0
+  }
+ },
+ "sonnerie": {
+  "titre": "Ringtone: Foofaraw",
+  "auteur": "mickleness",
+  "licence": "CC0",
+  "source": "https://freesound.org/people/mickleness/sounds/276607",
+  "mesures": {
+   "attaque_s": 0.001,
+   "aigus_6k": 0.0,
+   "souffle": 0.0,
+   "satur": 0.0,
+   "score": 0.998
+  }
+ },
+ "whoosh": {
+  "titre": "Cartoony whooshes",
+  "auteur": "BranRainey",
+  "licence": "CC0",
+  "source": "https://freesound.org/people/BranRainey/sounds/142348",
+  "mesures": {
+   "attaque_s": 0.03,
+   "aigus_6k": 0.009,
+   "souffle": 0.001,
+   "satur": 0.0,
+   "score": 0.94
+  }
+ },
+ "carte": {
+  "titre": "paper slide.wav",
+  "auteur": "semccab",
+  "licence": "CC0",
+  "source": "https://freesound.org/people/semccab/sounds/154403",
+  "mesures": {
+   "attaque_s": 0.0,
+   "aigus_6k": 0.068,
+   "souffle": 0.01,
+   "satur": 0.0,
+   "score": 1.0
+  }
+ },
+ "succes": {
+  "titre": "SFX-Success!.wav",
+  "auteur": "HenryRichard",
+  "licence": "CC0",
+  "source": "https://freesound.org/people/HenryRichard/sounds/448274",
+  "mesures": {
+   "attaque_s": 0.0,
+   "aigus_6k": 0.023,
+   "souffle": 0.0,
+   "satur": 0.0,
+   "score": 1.0
+  }
+ },
+ "rate": {
+  "titre": "8-bit Wrong Sound",
+  "auteur": "JapanYoshiTheGamer",
+  "licence": "CC0",
+  "source": "https://freesound.org/people/JapanYoshiTheGamer/sounds/361260",
+  "mesures": {
+   "attaque_s": 0.0,
+   "aigus_6k": 0.004,
+   "souffle": 0.0,
+   "satur": 0.0,
+   "score": 1.0
+  }
+ },
+ "vibreur": {
+  "titre": "cell phone vibrate glass_loopable.wav",
+  "auteur": "mobaudio",
+  "licence": "CC0",
+  "source": "https://freesound.org/people/mobaudio/sounds/384487",
+  "mesures": {
+   "attaque_s": 0.009,
+   "aigus_6k": 0.098,
+   "souffle": 0.01,
+   "satur": 0.0,
+   "score": 0.982
+  }
+ }
+}

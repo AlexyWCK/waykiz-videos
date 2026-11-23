@@ -1,0 +1,10 @@
+{
+  "defaut": "edge-henri",
+  "voix": {
+    "piper-tom":    { "moteur": "piper", "modele": "voices/fr_FR-tom-medium.onnx", "vitesse": 0.92 },
+    "piper-pierre": { "moteur": "piper", "modele": "voices/fr_FR-upmc-medium.onnx", "speaker": 1, "vitesse": 0.95 },
+    "piper-gilles": { "moteur": "piper", "modele": "voices/fr_FR-gilles-low.onnx", "vitesse": 0.95 },
+    "edge-henri":   { "moteur": "edge", "voix": "fr-FR-HenriNeural", "debit": "+8%" },
+    "edge-remy":    { "moteur": "edge", "voix": "fr-FR-RemyMultilingualNeural", "debit": "+8%" }
+  }
+}

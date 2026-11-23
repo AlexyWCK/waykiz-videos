@@ -1,0 +1,20 @@
+# Style « motion design explicatif » (fond clair, phrase en haut, objets qui popent), voix off de Volt. B2 Avis Google, mot-clé AVIS.
+== s1
+VOLT [direct, accrocheur, comme un créateur]: Ton concurrent mieux *noté* : tu perds trois mille euros par mois.
+== s2
+VOLT [taquin]: Pas d'accord ? Fais le *calcul*.
+== s3
+VOLT [rapide, il compte]: Disons quinze demandes par mois. Une sur *trois* file chez le mieux noté.
+== s4
+VOLT [il appuie]: Cinq *chantiers* à six cents euros. Trois mille par mois. Trente-six mille par an.
+== s5
+VOLT [complice]: Le pire ? Tes clients contents oublient de laisser un *avis*.
+== s6
+VOLT [énergique, la solution]: Chantier fini : ils reçoivent un *message* avec le lien.
+== s7
+VOLT [posé]: Pas cliqué ? Une *relance* part trois jours après.
+== s8
+VOLT [satisfait]: Un *clic*, et il arrive sur ta page d'avis.
+== cta
+VOLT [chaleureux et direct]: Écris *AVIS* en commentaire.
+Je t'envoie le message exact que reçoit ton client.

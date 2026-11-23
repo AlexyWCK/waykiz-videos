@@ -1,0 +1,7 @@
+id,date_prevue,format,brique,accroche,statut,date_publiee,vues,likes,commentaires,partages,enregistrements,commentaires_cta
+devis-22h,,le soir au bureau,B3,Vingt-deux heures. Et j'ai encore douze devis à relancer.,rendu_ok,,,,,,,
+chantier-perdu,,on rembobine,B1,Tout a disjoncté. Je suis dans le noir !,rendu_ok,,,,,,,
+meme-journee,,meme journee,B1,Mon téléphone sonne… et j'ai les mains dans le tableau.,rendu_ok,,,,,,,
+trois-appels,,conseil de Volt,B1,Trois appels manqués aujourd'hui… Trois clients partis.,publie,2026-11-22,,,,,,
+avis-concurrent,2026-11-23,conseil de Volt (accroche face caméra),B2,"Électricien, un concurrent mieux noté… te coûte trois mille euros par mois.",publie,2026-11-23,,,,,,
+avis-explique,2026-11-23,explicatif (motion design),B2,Ton concurrent mieux noté peut te coûter trois mille euros par mois.,a_valider,,,,,,,

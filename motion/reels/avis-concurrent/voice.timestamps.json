@@ -1,0 +1,491 @@
+{
+ "text": "Électricien, un concurrent mieux noté… te coûte trois mille euros par mois. N'importe quoi. Fais le calcul. Quinze demandes par mois. Un client sur trois choisit le mieux noté. Cinq chantiers perdus à six cents euros : trois mille. Tu fais du bon boulot. Mais tes clients contents ne laissent pas d'avis. Et comment je leur demande ? Chantier fini : il reçoit un message avec le lien. Pas cliqué ? On le relance trois jours après. Trois mille… Envoie-le à mon client d'hier. Écris AVIS en commentaire. Je t'envoie le message exact que reçoit ton client.",
+ "duration": 27.069,
+ "segments": [
+  {
+   "text": "Électricien,",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "text": "un",
+   "start": 0.64,
+   "end": 0.7
+  },
+  {
+   "text": "concurrent",
+   "start": 0.7,
+   "end": 0.92
+  },
+  {
+   "text": "mieux",
+   "start": 0.92,
+   "end": 1.16
+  },
+  {
+   "text": "noté…",
+   "start": 1.16,
+   "end": 1.5
+  },
+  {
+   "text": "te",
+   "start": 1.5,
+   "end": 1.72
+  },
+  {
+   "text": "coûte",
+   "start": 1.72,
+   "end": 1.88
+  },
+  {
+   "text": "trois",
+   "start": 1.88,
+   "end": 2.1
+  },
+  {
+   "text": "mille",
+   "start": 2.1,
+   "end": 2.2
+  },
+  {
+   "text": "euros",
+   "start": 2.2,
+   "end": 2.28
+  },
+  {
+   "text": "par",
+   "start": 2.28,
+   "end": 2.42
+  },
+  {
+   "text": "mois.",
+   "start": 2.42,
+   "end": 2.54
+  },
+  {
+   "text": "N'importe",
+   "start": 3.089,
+   "end": 3.599
+  },
+  {
+   "text": "quoi.",
+   "start": 4.109,
+   "end": 4.469
+  },
+  {
+   "text": "Fais",
+   "start": 4.859,
+   "end": 5.099
+  },
+  {
+   "text": "le",
+   "start": 5.099,
+   "end": 5.099
+  },
+  {
+   "text": "calcul.",
+   "start": 5.099,
+   "end": 5.359
+  },
+  {
+   "text": "Quinze",
+   "start": 5.943,
+   "end": 6.163
+  },
+  {
+   "text": "demandes",
+   "start": 6.163,
+   "end": 6.443
+  },
+  {
+   "text": "par",
+   "start": 6.443,
+   "end": 6.543
+  },
+  {
+   "text": "mois.",
+   "start": 6.543,
+   "end": 6.723
+  },
+  {
+   "text": "Un",
+   "start": 6.863,
+   "end": 6.983
+  },
+  {
+   "text": "client",
+   "start": 6.983,
+   "end": 7.183
+  },
+  {
+   "text": "sur",
+   "start": 7.183,
+   "end": 7.383
+  },
+  {
+   "text": "trois",
+   "start": 7.383,
+   "end": 7.703
+  },
+  {
+   "text": "choisit",
+   "start": 7.703,
+   "end": 8.063
+  },
+  {
+   "text": "le",
+   "start": 8.063,
+   "end": 8.083
+  },
+  {
+   "text": "mieux",
+   "start": 8.083,
+   "end": 8.203
+  },
+  {
+   "text": "noté.",
+   "start": 8.203,
+   "end": 8.483
+  },
+  {
+   "text": "Cinq",
+   "start": 8.623,
+   "end": 8.903
+  },
+  {
+   "text": "chantiers",
+   "start": 8.903,
+   "end": 9.103
+  },
+  {
+   "text": "perdus",
+   "start": 9.103,
+   "end": 9.403
+  },
+  {
+   "text": "à",
+   "start": 9.403,
+   "end": 9.663
+  },
+  {
+   "text": "six",
+   "start": 9.663,
+   "end": 9.783
+  },
+  {
+   "text": "cents",
+   "start": 9.783,
+   "end": 9.903
+  },
+  {
+   "text": "euros",
+   "start": 9.903,
+   "end": 10.123
+  },
+  {
+   "text": ":",
+   "start": 10.123,
+   "end": 10.193
+  },
+  {
+   "text": "trois",
+   "start": 10.263,
+   "end": 10.503
+  },
+  {
+   "text": "mille.",
+   "start": 10.503,
+   "end": 10.663
+  },
+  {
+   "text": "Tu",
+   "start": 10.976,
+   "end": 11.136
+  },
+  {
+   "text": "fais",
+   "start": 11.136,
+   "end": 11.336
+  },
+  {
+   "text": "du",
+   "start": 11.336,
+   "end": 11.476
+  },
+  {
+   "text": "bon",
+   "start": 11.476,
+   "end": 11.756
+  },
+  {
+   "text": "boulot.",
+   "start": 11.756,
+   "end": 12.156
+  },
+  {
+   "text": "Mais",
+   "start": 12.416,
+   "end": 12.716
+  },
+  {
+   "text": "tes",
+   "start": 12.716,
+   "end": 12.876
+  },
+  {
+   "text": "clients",
+   "start": 12.876,
+   "end": 13.156
+  },
+  {
+   "text": "contents",
+   "start": 13.156,
+   "end": 13.536
+  },
+  {
+   "text": "ne",
+   "start": 13.536,
+   "end": 13.856
+  },
+  {
+   "text": "laissent",
+   "start": 13.856,
+   "end": 14.096
+  },
+  {
+   "text": "pas",
+   "start": 14.096,
+   "end": 14.236
+  },
+  {
+   "text": "d'avis.",
+   "start": 14.236,
+   "end": 14.474
+  },
+  {
+   "text": "Et",
+   "start": 14.872,
+   "end": 14.972
+  },
+  {
+   "text": "comment",
+   "start": 14.972,
+   "end": 15.152
+  },
+  {
+   "text": "je",
+   "start": 15.152,
+   "end": 15.272
+  },
+  {
+   "text": "leur",
+   "start": 15.272,
+   "end": 15.332
+  },
+  {
+   "text": "demande",
+   "start": 15.332,
+   "end": 15.532
+  },
+  {
+   "text": "?",
+   "start": 15.532,
+   "end": 15.852
+  },
+  {
+   "text": "Chantier",
+   "start": 16.165,
+   "end": 16.725
+  },
+  {
+   "text": "fini",
+   "start": 16.725,
+   "end": 16.945
+  },
+  {
+   "text": ":",
+   "start": 16.945,
+   "end": 17.075
+  },
+  {
+   "text": "il",
+   "start": 17.205,
+   "end": 17.265
+  },
+  {
+   "text": "reçoit",
+   "start": 17.265,
+   "end": 17.565
+  },
+  {
+   "text": "un",
+   "start": 17.565,
+   "end": 17.605
+  },
+  {
+   "text": "message",
+   "start": 17.605,
+   "end": 17.845
+  },
+  {
+   "text": "avec",
+   "start": 17.845,
+   "end": 17.985
+  },
+  {
+   "text": "le",
+   "start": 17.985,
+   "end": 18.125
+  },
+  {
+   "text": "lien.",
+   "start": 18.125,
+   "end": 18.245
+  },
+  {
+   "text": "Pas",
+   "start": 18.832,
+   "end": 18.932
+  },
+  {
+   "text": "cliqué",
+   "start": 18.932,
+   "end": 19.212
+  },
+  {
+   "text": "?",
+   "start": 19.212,
+   "end": 19.412
+  },
+  {
+   "text": "On",
+   "start": 19.412,
+   "end": 19.492
+  },
+  {
+   "text": "le",
+   "start": 19.492,
+   "end": 19.572
+  },
+  {
+   "text": "relance",
+   "start": 19.572,
+   "end": 19.792
+  },
+  {
+   "text": "trois",
+   "start": 19.792,
+   "end": 19.992
+  },
+  {
+   "text": "jours",
+   "start": 19.992,
+   "end": 20.052
+  },
+  {
+   "text": "après.",
+   "start": 20.052,
+   "end": 20.232
+  },
+  {
+   "text": "Trois",
+   "start": 20.762,
+   "end": 21.162
+  },
+  {
+   "text": "mille…",
+   "start": 21.162,
+   "end": 21.982
+  },
+  {
+   "text": "Envoie-le",
+   "start": 21.982,
+   "end": 22.142
+  },
+  {
+   "text": "à",
+   "start": 22.302,
+   "end": 22.362
+  },
+  {
+   "text": "mon",
+   "start": 22.362,
+   "end": 22.442
+  },
+  {
+   "text": "client",
+   "start": 22.442,
+   "end": 22.622
+  },
+  {
+   "text": "d'hier.",
+   "start": 22.622,
+   "end": 22.903
+  },
+  {
+   "text": "Écris",
+   "start": 23.345,
+   "end": 23.725
+  },
+  {
+   "text": "AVIS",
+   "start": 23.725,
+   "end": 24.165
+  },
+  {
+   "text": "en",
+   "start": 24.165,
+   "end": 24.365
+  },
+  {
+   "text": "commentaire.",
+   "start": 24.365,
+   "end": 24.865
+  },
+  {
+   "text": "Je",
+   "start": 25.045,
+   "end": 25.105
+  },
+  {
+   "text": "t'envoie",
+   "start": 25.105,
+   "end": 25.225
+  },
+  {
+   "text": "le",
+   "start": 25.345,
+   "end": 25.385
+  },
+  {
+   "text": "message",
+   "start": 25.385,
+   "end": 25.605
+  },
+  {
+   "text": "exact",
+   "start": 25.605,
+   "end": 26.125
+  },
+  {
+   "text": "que",
+   "start": 26.125,
+   "end": 26.325
+  },
+  {
+   "text": "reçoit",
+   "start": 26.325,
+   "end": 26.585
+  },
+  {
+   "text": "ton",
+   "start": 26.585,
+   "end": 26.665
+  },
+  {
+   "text": "client.",
+   "start": 26.665,
+   "end": 26.805
+  }
+ ]
+}

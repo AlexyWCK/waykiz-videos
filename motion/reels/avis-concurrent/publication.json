@@ -1,0 +1,30 @@
+{
+ "accroche": "Électricien, un concurrent mieux noté peut te coûter 3 000 € par mois. Le calcul 👇",
+ "corps": [
+  "Électricien, tu fais du bon boulot. Mais tes clients contents ne laissent pas d'avis, et le client qui compare choisit le mieux noté.",
+  "Le calcul (hypothèse) : 15 demandes par mois, 1 sur 3 qui part chez le mieux noté, 5 chantiers à 600 € = 3 000 €.",
+  "Avec EvoRating, à la fin de chaque chantier ton client reçoit un SMS avec le lien pour laisser un avis Google, et une relance trois jours après s'il n'a pas cliqué."
+ ],
+ "cta": "👉 Écris AVIS en commentaire et je t'envoie le message exact que reçoit ton client.",
+ "mot_cle": "AVIS",
+ "mots_cles": [
+  "électricien",
+  "artisan",
+  "avis Google",
+  "concurrent",
+  "SMS"
+ ],
+ "hashtags": [
+  "#electricien",
+  "#artisan",
+  "#avisgoogle",
+  "#chantier",
+  "#evorating"
+ ],
+ "alt": "Animation 3D de nuit : Volt, la mascotte d'EvoRating, explique à un électricien qu'avoir moins d'avis Google que son concurrent peut lui coûter 3 000 € par mois, calcul à l'appui, puis montre le SMS de demande d'avis envoyé au client.",
+ "commentaire_epingle": "Écris AVIS ici 👇 je t'envoie le message exact. Et tague le collègue électricien qui doit voir ça.",
+ "viralite": {
+  "note": 90,
+  "pourquoi": "Accroche chiffrée à l'électricien, calcul montré en hypothèse, vrai dialogue avec Marc, message client en plein écran, chute drôle."
+ }
+}

@@ -1,0 +1,419 @@
+"""L'usine à reels sans PC et sans Claude (consigne d'Alexy, 23/11/2026 : « faut pas dépendre du PC ni utiliser trop
+de tokens, que ça tourne tout le temps en arrière-plan »). Tourne chaque nuit sur GitHub Actions (.github/workflows/usine.yml),
+ou à la main : python scripts/usine.py [--max 2] [--sans-depot].
+
+  1. programme : garde 14 jours d'avance dans brand/programme.csv (Gemini propose les jours manquants, grille de
+     brand/strategie-contenu.md)
+  2. pour la prochaine ligne « a_faire » : Gemini écrit script.txt + reel.json + publication.json (consignes du scénariste),
+     Gemini relit (grille du relecteur) et on réécrit jusqu'à 8/10 et 90/100 de viralité (3 tours)
+  3. fabrique.py (voix Gemini, minutage, musique, rendu, son, paquet), puis Gemini regarde 8 images + la couverture
+     (consignes du contrôleur) ; une retouche de reel.json si besoin
+  4. publier.py programmer <slug> <date> : la vidéo part dans le stock du serveur ; n8n l'envoie le jour J à 11h30
+  5. programme.csv + journal.csv à jour ; Telegram (sujet Alertes) si quelque chose bloque.
+Rien n'est publié ici : Alexy appuie sur Oui dans Telegram.
+"""
+import argparse, csv, datetime as dt, json, os, re, subprocess, sys, unicodedata, urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from gemini import Epuise, demander  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent          # motion/
+PROJET = ROOT.parent
+PROG = PROJET / "brand" / "programme.csv"
+JOURNAL = PROJET / "journal.csv"
+PY = sys.executable
+COLS = ["date", "jour", "format", "brique", "mot", "metier", "angle", "accroche", "statut", "slug"]
+JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
+
+
+def lire(p):
+    return (PROJET / p).read_text(encoding="utf-8") if (PROJET / p).exists() else ""
+
+
+def env(k):
+    if os.environ.get(k):
+        return os.environ[k]
+    f = ROOT / ".env"
+    if f.exists():
+        for l in f.read_text(encoding="utf-8").splitlines():
+            if l.startswith(k + "="):
+                return l.split("=", 1)[1].strip()
+    return ""
+
+
+def alerte(titre, message):
+    url = env("N8N_NOTIF_URL")
+    print(f"!! {titre} : {message}")
+    if url:
+        try:
+            req = urllib.request.Request(url, json.dumps({"titre": titre, "message": message, "canal": "alertes"}).encode(),
+                                         {"Content-Type": "application/json"})
+            urllib.request.urlopen(req, timeout=20).read()
+        except Exception as e:
+            print("  (alerte non envoyée :", e, ")")
+
+
+def aujourdhui():
+    try:
+        from zoneinfo import ZoneInfo
+        return dt.datetime.now(ZoneInfo("Europe/Paris")).date()
+    except Exception:
+        return dt.date.today()
+
+
+def prog_lire():
+    with PROG.open(encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def prog_ecrire(rows):
+    with PROG.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=COLS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
+
+
+def sans_accents(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9' ]+", " ", sans_accents(s.lower())).split()
+
+
+# ---------------------------------------------------------------- 1. le programme
+def completer_programme(rows, jour0):
+    futurs = [r for r in rows if r["date"] >= jour0.isoformat()]
+    manque = 14 - len(futurs)
+    if manque <= 0:
+        return rows
+    derniere = max([dt.date.fromisoformat(r["date"]) for r in rows] + [jour0 - dt.timedelta(days=1)])
+    dates = [derniere + dt.timedelta(days=i + 1) for i in range(manque)]
+    consigne = f"""Tu planifies des Reels Instagram + LinkedIn pour EvoRating (agence qui automatise les artisans).
+Stratégie (à suivre strictement) :
+{lire('brand/strategie-contenu.md')}
+
+Douleurs, briques, mots-clés CTA, règles :
+{lire('brand/strategie.md')}
+
+Programme déjà fait ou prévu (ne répète pas un problème avec le même angle à moins de 14 jours) :
+{PROG.read_text(encoding='utf-8')}
+
+Apprentissages : {lire('brand/apprentissages.md')[:3000]}
+Veille : {lire('brand/veille.md')[:3000]}
+
+Propose une ligne pour chacune de ces dates : {', '.join(f'{d.isoformat()} ({JOURS[d.weekday()]})' for d in dates)}.
+Le format suit la grille du jour de la semaine. Accroche : la 1re phrase dite, style meilleurs créateurs, en « tu », 12 mots max,
+chiffrée seulement si le calcul (hypothèse) est montré. Rien d'inventé (pas de statistique sans source, pas de faux client).
+Réponds en JSON : {{"lignes": [{{"date": "AAAA-MM-JJ", "jour": "...", "format": "3D identification|explicatif calcul|explicatif astuce|explicatif mythe|explicatif demo|explicatif analyse", "brique": "B1..B9", "mot": "MOTCLE", "metier": "electricien|plombier|chauffagiste|climaticien", "angle": "...", "accroche": "..."}}]}}"""
+    rep = demander(consigne, json_out=True, temperature=0.9)
+    for l in rep.get("lignes", []):
+        if l.get("date") in [d.isoformat() for d in dates] and not any(r["date"] == l["date"] for r in rows):
+            rows.append({**{c: str(l.get(c, "")) for c in COLS}, "statut": "a_faire", "slug": ""})
+    rows.sort(key=lambda r: r["date"])
+    prog_ecrire(rows)
+    print(f"programme : {len(rows)} lignes")
+    return rows
+
+
+# ---------------------------------------------------------------- 2. écrire et relire
+def exemple(slug):
+    d = ROOT / "reels" / slug
+    reel = json.loads((d / "reel.json").read_text(encoding="utf-8"))
+    reel.pop("mouth", None)
+    return (f"--- script.txt ---\n{(d / 'script.txt').read_text(encoding='utf-8')}\n--- reel.json ---\n"
+            f"{json.dumps(reel, ensure_ascii=False)}\n--- publication.json ---\n{(d / 'publication.json').read_text(encoding='utf-8')}")
+
+
+def consignes_ecriture(ligne):
+    explicatif = not ligne["format"].lower().startswith("3d")
+    banque = json.loads((ROOT / "public" / "banque" / "banque.json").read_text(encoding="utf-8"))
+    voix = [k for k in json.loads((ROOT / "scripts" / "voix_gemini.json").read_text(encoding="utf-8")) if not k.startswith("_")]
+    sc = lire(".claude/agents/scenariste.md").split("---", 2)[-1]
+    return f"""{sc}
+
+ATTENTION, différences avec les consignes ci-dessus : tu n'écris aucun fichier ; tu renvoies UN objet JSON
+{{"mot": "un mot pour le nom du dossier, minuscules sans accent", "script_txt": "<contenu complet de script.txt>", "reel": <reel.json complet, objet>, "publication": <publication.json complet, objet>}}.
+publication doit contenir aussi "linkedin" : texte LinkedIn à la première personne d'Alexy (fondateur d'EvoRating), vouvoiement,
+5 à 10 lignes courtes, une observation, le mécanisme, ce que fait le système, une question à la fin pour les commentaires, 3 hashtags max,
+pas de « écris MOT en commentaire », rien d'inventé (pas d'anecdote, pas de client fictif).
+Voix disponibles (reel.voix : nom du script -> une de ces voix) : {', '.join(voix)}.
+{"FORMAT EXPLICATIF (motion design, voix off de Volt seule, set \"explication\" dans chaque plan, voir histoires.md > Format « Explicatif ») : 8 ou 9 scènes, 25-32 s. Photos : reel.json > \"photos\" = {\"nom_local\": \"banque:<nom>\"} en choisissant UNIQUEMENT dans cette banque : " + ", ".join(banque) + ". Couverture style choc_clair." if explicatif else "FORMAT 3D (court-métrage, structure « Le conseil de Volt »). Pas de clé photos."}
+
+Documents (n'utilise que ce qui y figure) :
+=== motion/docs/histoires.md ===
+{lire('motion/docs/histoires.md')}
+=== motion/docs/catalogue.md ===
+{lire('motion/docs/catalogue.md')}
+=== brand/strategie.md ===
+{lire('brand/strategie.md')}
+=== brand/faits.md (LES SEULS FAITS AUTORISÉS) ===
+{lire('brand/faits.md')}
+=== brand/publication.md (sections 1 à 4) ===
+{lire('brand/publication.md').split('## 5.')[0]}
+=== Exemple complet du même format ===
+{exemple('avis-explique' if explicatif else 'avis-concurrent')}
+
+Le pitch :
+format : {ligne['format']} · brique : {ligne['brique']} · mot-clé CTA : {ligne['mot']} · métier : {ligne['metier']} · angle : {ligne['angle']}
+accroche proposée : {ligne['accroche']}"""
+
+
+def scenes_du_script(txt):
+    scenes, cur = {}, None
+    for l in txt.splitlines():
+        l = l.strip()
+        m = re.match(r"^==\s*(\S+)", l)
+        if m:
+            cur = m.group(1); scenes[cur] = ""
+        elif cur and l and not l.startswith("#") and not l.startswith("@"):
+            scenes[cur] += " " + re.sub(r"^[^:\[]+(\[[^\]]*\])?\s*:", "", l).replace("*", "")
+    return scenes
+
+
+def verifier(rep, explicatif):
+    errs = []
+    txt, reel, pub = rep.get("script_txt", ""), rep.get("reel") or {}, rep.get("publication") or {}
+    sc = scenes_du_script(txt)
+    if len(sc) < 6:
+        errs.append("script.txt : il faut 6 scènes au moins (lignes « == s1 », …, « == cta »)")
+    shots = reel.get("shots") or {}
+    for s in sc:
+        if s not in shots:
+            errs.append(f"reel.json : pas de plan pour la scène {s}")
+    def quands(o, acc):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if k in ("quand", "sort") and isinstance(v, str):
+                    acc.append(v)
+                else:
+                    quands(v, acc)
+        elif isinstance(o, list):
+            for v in o:
+                quands(v, acc)
+        return acc
+    for s, shot in shots.items():
+        mots = set(norm(sc.get(s, "")))
+        for q in quands(shot, []):
+            if q and not set(norm(q)) <= mots:
+                errs.append(f"plan {s} : « quand »/« sort » = « {q} » n'est pas un mot de la réplique de ce plan")
+        if explicatif and shot.get("set") != "explication":
+            errs.append(f"plan {s} : set doit être \"explication\"")
+    if explicatif:
+        banque = json.loads((ROOT / "public" / "banque" / "banque.json").read_text(encoding="utf-8"))
+        for k, v in (reel.get("photos") or {}).items():
+            if not str(v).startswith("banque:") or str(v)[7:] not in banque:
+                errs.append(f"photos.{k} = {v} : choisis « banque:<nom> » dans la banque")
+    if re.search(r"\d", " ".join(sc.values())):
+        errs.append("des chiffres en symboles dans les répliques : écris-les en lettres (la voix lit tout)")
+    for k in ("accroche", "corps", "cta", "mot_cle", "hashtags", "alt", "commentaire_epingle", "linkedin"):
+        if not pub.get(k):
+            errs.append(f"publication.json : « {k} » manque")
+    if not reel.get("voix"):
+        errs.append("reel.json : « voix » manque")
+    return errs
+
+
+def relire(rep, ligne):
+    rel = lire(".claude/agents/relecteur.md").split("---", 2)[-1]
+    reel = dict(rep["reel"]); reel.pop("mouth", None)
+    consigne = f"""{rel}
+
+Tu n'as pas accès aux fichiers : les voici. Réponds en JSON :
+{{"note": <sur 10>, "viralite": <sur 100>, "pourquoi": "1 ligne pour Telegram", "correctifs": ["…", "…"]}}
+
+=== histoires.md ===
+{lire('motion/docs/histoires.md')}
+=== strategie.md ===
+{lire('brand/strategie.md')}
+=== faits.md (une affirmation absente d'ici et pas dite comme hypothèse = faute de crédibilité, viralité plafonnée à 70) ===
+{lire('brand/faits.md')}
+=== pitch === {json.dumps(ligne, ensure_ascii=False)}
+=== script.txt ===
+{rep['script_txt']}
+=== reel.json ===
+{json.dumps(reel, ensure_ascii=False)}
+=== publication.json ===
+{json.dumps(rep['publication'], ensure_ascii=False)}"""
+    return demander(consigne, json_out=True, temperature=0.3)
+
+
+def verifier_faits(rep):
+    consigne = f"""Tu es le contrôleur des faits d'EvoRating. Règle : {lire('brand/faits.md')}
+
+Relis chaque phrase de ces textes. Liste TOUTE affirmation qui n'est ni dans les faits autorisés ni clairement dite comme une
+hypothèse (« disons », « si tu », « imagine ») : statistique, pourcentage, « un artisan sur deux », délai précis non listé,
+résultat promis, client ou anecdote inventés, fonction que le système n'a pas.
+Réponds en JSON : {{"fautes": ["« citation » : pourquoi, et comment la reformuler"]}} (liste vide si tout est correct).
+
+=== script ===
+{rep['script_txt']}
+=== publication (légende, LinkedIn…) ===
+{json.dumps(rep['publication'], ensure_ascii=False)}
+=== textes à l'écran (reel.json) ===
+{json.dumps({k: v for k, v in rep['reel'].items() if k != 'mouth'}, ensure_ascii=False)[:12000]}"""
+    return demander(consigne, json_out=True, temperature=0.1).get("fautes", [])
+
+
+def ecrire(ligne):
+    explicatif = not ligne["format"].lower().startswith("3d")
+    base = consignes_ecriture(ligne)
+    rep, retour, meilleure = None, "", None
+    for tour in range(4):
+        consigne = base if rep is None else (base + "\n\n=== Ta version précédente ===\n" + json.dumps(rep, ensure_ascii=False)
+                                             + "\n\n=== À corriger (obligatoire) ===\n" + retour)
+        rep = demander(consigne, json_out=True, temperature=0.8)
+        errs = verifier(rep, explicatif)
+        if errs:
+            retour = "\n".join("- " + e for e in errs)
+            print(f"  tour {tour + 1} : {len(errs)} erreur(s) de forme")
+            continue
+        r = relire(rep, ligne)
+        note, vir = float(r.get("note", 0)), int(r.get("viralite", 0))
+        print(f"  tour {tour + 1} : {note}/10 · viralité {vir}/100")
+        if not meilleure or vir > meilleure[1]:
+            meilleure = (rep, vir, note, r)
+        if note >= 8 and vir >= 90:
+            fautes = verifier_faits(rep)
+            if fautes:
+                print(f"  faits : {len(fautes)} faute(s)")
+                retour = "Faits inventés ou non autorisés (à reformuler en hypothèse ou à retirer) :\n" + "\n".join("- " + f for f in fautes)
+                continue
+            rep["publication"]["viralite"] = {"note": vir, "pourquoi": r.get("pourquoi", "")}
+            return rep
+        retour = f"Note {note}/10, viralité {vir}/100 (il faut 8 et 90). Correctifs du relecteur :\n" + "\n".join("- " + c for c in r.get("correctifs", []))
+    return None
+
+
+# ---------------------------------------------------------------- 3. fabriquer et contrôler
+def poser(slug, rep):
+    d = ROOT / "reels" / slug
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "script.txt").write_text(rep["script_txt"].strip() + "\n", encoding="utf-8")
+    (d / "reel.json").write_text(json.dumps(rep["reel"], ensure_ascii=False, indent=2), encoding="utf-8")
+    (d / "publication.json").write_text(json.dumps(rep["publication"], ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def fabriquer(slug, garder_voix=False):
+    cmd = [PY, "scripts/fabrique.py", slug] + (["--garder-voix"] if garder_voix else [])
+    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    print(r.stdout[-2500:])
+    if r.returncode != 0:
+        raise RuntimeError((r.stdout + r.stderr)[-1500:])
+    pub = json.loads((PROJET / "sortie" / slug / "publication.json").read_text(encoding="utf-8"))
+    return pub
+
+
+def controler(slug):
+    video = PROJET / "sortie" / f"{slug}.mp4"
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)],
+                               capture_output=True, text=True).stdout.strip() or 30)
+    dossier = ROOT / "out" / f"{slug}-controle"; dossier.mkdir(parents=True, exist_ok=True)
+    imgs = []
+    for i, t in enumerate([dur * x for x in (0.04, 0.15, 0.28, 0.4, 0.52, 0.65, 0.78, 0.92)]):
+        p = dossier / f"{i}.jpg"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v", "1", "-vf", "scale=540:-1", str(p)], check=True)
+        imgs.append(p)
+    imgs.append(PROJET / "sortie" / slug / "couverture.jpg")
+    ctl = lire(".claude/agents/controleur.md").split("---", 2)[-1]
+    consigne = f"""{ctl}
+Voici 8 images d'un Reel vertical (dans l'ordre) puis sa couverture. Tu juges comme un directeur artistique exigeant :
+texte coupé ou qui chevauche un autre texte, élément important hors cadre ou caché, plan vide ou cassé (écran noir, objets
+absents), personnage mal cadré, couverture illisible. Les petits détails esthétiques ne comptent pas.
+Réponds en JSON : {{"ok": true|false, "problemes": ["image N : …"]}}"""
+    return demander(consigne, json_out=True, images=imgs, temperature=0.2)
+
+
+def retoucher(slug, problemes):
+    d = ROOT / "reels" / slug
+    reel = json.loads((d / "reel.json").read_text(encoding="utf-8"))
+    mouth = reel.pop("mouth", None)
+    consigne = f"""Tu corriges le reel.json d'un Reel (sans changer le texte dit). Problèmes vus à l'image :
+{chr(10).join('- ' + p for p in problemes)}
+Règles et éléments disponibles :
+{lire('motion/docs/catalogue.md')}
+{lire('motion/docs/histoires.md').split('## Format « Explicatif »')[-1][:6000]}
+Script (ne change pas) :
+{(d / 'script.txt').read_text(encoding='utf-8')}
+reel.json actuel :
+{json.dumps(reel, ensure_ascii=False)}
+Réponds en JSON : le reel.json corrigé complet."""
+    neuf = demander(consigne, json_out=True, temperature=0.3)
+    if mouth is not None:
+        neuf["mouth"] = mouth
+    (d / "reel.json").write_text(json.dumps(neuf, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+# ---------------------------------------------------------------- 4. une ligne de bout en bout
+def journal_ajouter(slug, ligne, statut):
+    if not JOURNAL.exists():
+        return
+    with JOURNAL.open(encoding="utf-8-sig", newline="") as f:
+        rows = list(csv.DictReader(f)); cols = list(rows[0].keys()) if rows else []
+    rows = [r for r in rows if r.get("id") != slug]
+    rows.append({c: "" for c in cols} | {"id": slug, "date_prevue": ligne["date"], "format": ligne["format"], "brique": ligne["brique"],
+                                         "accroche": ligne["accroche"], "statut": statut})
+    with JOURNAL.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=cols); w.writeheader(); w.writerows(rows)
+
+
+def faire(ligne, deposer=True):
+    print(f"== {ligne['date']} · {ligne['format']} · {ligne['brique']} · {ligne['accroche']}")
+    rep = ecrire(ligne)
+    if not rep:
+        return "a_revoir", "", "le script n'atteint pas 8/10 et 90/100 après 4 tours"
+    mot = re.sub(r"[^a-z0-9]+", "-", sans_accents(str(rep.get("mot") or "reel").lower())).strip("-")[:24] or "reel"
+    slug = f"{ligne['date']}-{mot}"
+    poser(slug, rep)
+    pub = fabriquer(slug)
+    if pub.get("statut") != "pret":
+        return "a_revoir", slug, "paquet à corriger : " + "; ".join(pub.get("controle", {}).get("problemes", []))
+    ctl = controler(slug)
+    if not ctl.get("ok"):
+        print("  contrôle image :", ctl.get("problemes"))
+        retoucher(slug, ctl.get("problemes", []))
+        pub = fabriquer(slug, garder_voix=True)
+        ctl = controler(slug)
+        if not ctl.get("ok") or pub.get("statut") != "pret":
+            return "a_revoir", slug, "images : " + "; ".join(ctl.get("problemes", []))[:600]
+    if deposer:
+        r = subprocess.run([PY, "scripts/publier.py", "programmer", slug, ligne["date"]], cwd=ROOT, capture_output=True, text=True,
+                           encoding="utf-8", errors="replace")
+        print(r.stdout[-800:])
+        if r.returncode != 0:
+            return "erreur_depot", slug, (r.stdout + r.stderr)[-600:]
+    return "programme", slug, ""
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("--max", type=int, default=2); ap.add_argument("--sans-depot", action="store_true")
+    a = ap.parse_args()
+    jour0 = aujourdhui()
+    rows = prog_lire()
+    try:
+        rows = completer_programme(rows, jour0)
+    except Epuise as e:
+        print("programme non complété :", e)
+    a_faire = [r for r in rows if r["statut"] == "a_faire" and r["date"] >= jour0.isoformat()][:a.max]
+    if not a_faire:
+        print("rien à fabriquer"); return
+    for ligne in a_faire:
+        try:
+            statut, slug, cause = faire(ligne, deposer=not a.sans_depot)
+        except Epuise as e:
+            alerte("Usine à reels : quota Gemini", f"Quota gratuit épuisé, la suite reprend demain. ({e})")
+            break
+        except Exception as e:
+            statut, slug, cause = "erreur", ligne.get("slug", ""), str(e)[-600:]
+        ligne["statut"], ligne["slug"] = statut, slug
+        prog_ecrire(rows)
+        journal_ajouter(slug or ligne["date"], ligne, statut)
+        if statut != "programme":
+            alerte(f"Usine à reels : {ligne['date']} non fabriqué", f"{ligne['accroche']}\n→ {statut} : {cause}")
+        else:
+            print(f"OK {slug} déposé pour le {ligne['date']}")
+
+
+if __name__ == "__main__":
+    main()

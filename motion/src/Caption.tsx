@@ -1,0 +1,167 @@
+// The caption: the current line (a block of script.txt), one word appearing per spoken word. Every word already
+// said stays WHITE (never grey: grey disappears on a dark T-shirt or a dark photo), the word being said is bolder
+// with a small pop. One key word per line (*mot* in script.txt) turns to the accent colour with a small bounce a
+// few frames after it is said. An emoji written before a word in script.txt appears with it. A line can sit in the
+// top slot or the bottom slot (@bottom / @top in script.txt).
+import React from "react";
+import { useCurrentFrame } from "remotion";
+import { useReel } from "./context";
+import { ease, prog } from "./motion";
+
+/** mixes two #RRGGBB colours, t = 0 -> a, t = 1 -> b */
+const mix = (a: string, b: string, t: number) => {
+  const p = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+  if (!/^#[0-9a-f]{6}$/i.test(a) || !/^#[0-9a-f]{6}$/i.test(b)) return t < 0.5 ? a : b;
+  const [x, y] = [p(a), p(b)];
+  return `rgb(${x.map((v, i) => Math.round(v + (y[i] - v) * t)).join(",")})`;
+};
+
+/** Sous-titre "pilule" : le bout de phrase en cours (2 à 4 mots), en majuscules, dans une pastille bleue EvoRating.
+ *  Le mot clé (*mot*) est en bleu foncé sur fond blanc. Une coupure à chaque ponctuation. */
+const PillCaption: React.FC = () => {
+  const { reel, theme, fps } = useReel();
+  const frame = useCurrentFrame();
+  const t = frame / fps + theme.caption.lead;
+  const words = reel.words.words;
+  let cur = -1;
+  for (let i = 0; i < words.length; i++) if (words[i].start <= t) cur = i;
+  if (cur < 0) return null;
+  // fin de parole : on éteint la pastille 0,4 s après le dernier mot de la phrase
+  const block = reel.words.blocks[words[cur].block];
+  const last = words[block[block.length - 1]];
+  if (cur === block[block.length - 1] && t > last.end + 0.4) return null;
+  // découpe : d'abord aux ponctuations, puis chaque morceau en parts égales de 5 mots max (jamais 1 mot seul)
+  const parts: number[][] = [[]];
+  for (const i of block) {
+    parts[parts.length - 1].push(i);
+    if (/[.,!?;:…]$/.test(words[i].w)) parts.push([]);
+  }
+  const chunks: number[][] = [];
+  for (const p of parts.filter((x) => x.length)) {
+    if (chunks.length && (p.length === 1 || chunks[chunks.length - 1].length === 1) && chunks[chunks.length - 1].length + p.length <= 5) { chunks[chunks.length - 1].push(...p); continue; }
+    const n = Math.ceil(p.length / 5), size = Math.ceil(p.length / n);
+    for (let k = 0; k < p.length; k += size) chunks.push(p.slice(k, k + size));
+  }
+  const chunk = chunks.find((c) => c.includes(cur)) ?? [cur];
+  const start = Math.round((words[chunk[0]].start - theme.caption.lead) * fps);
+  const k = prog(frame, start, 5, ease.out);
+  const scale = 0.86 + 0.14 * k + 0.04 * Math.sin(Math.PI * k);
+  return (
+    <div style={{ position: "absolute", top: theme.caption.pill ?? 1330, left: 0, right: 0, display: "flex", justifyContent: "center", pointerEvents: "none" }}>
+      <div style={{ maxWidth: 940, display: "flex", flexWrap: "wrap", justifyContent: "center", alignItems: "center", gap: "0.22em",
+        background: "#0066FF", borderRadius: 22, padding: "14px 30px 16px", fontSize: 62, fontWeight: 900, lineHeight: 1.12,
+        textTransform: "uppercase", color: "#fff", letterSpacing: "-0.01em", boxShadow: "0 14px 40px rgba(0,30,90,0.45)",
+        transform: `scale(${scale.toFixed(3)})`, opacity: k > 0 ? 1 : 0 }}>
+        {chunk.map((i) => {
+          const w = words[i];
+          return w.key ? (
+            <span key={i} style={{ background: "#fff", color: "#0B0D12", borderRadius: 12, padding: "0 12px" }}>{w.w}</span>
+          ) : (
+            <span key={i}>{w.emoji ? `${w.emoji} ` : ""}{w.w}</span>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
+/** Sous-titre "film" (comme les références) : la réplique en petit texte blanc, en haut, sans fond, affichée d'un bloc. */
+const FilmCaption: React.FC = () => {
+  const { reel, theme, fps } = useReel();
+  const frame = useCurrentFrame();
+  const t = frame / fps + 0.05;
+  const words = reel.words.words;
+  let cur = -1;
+  for (let i = 0; i < words.length; i++) if (words[i].start <= t) cur = i;
+  if (cur < 0) return null;
+  const block = reel.words.blocks[words[cur].block];
+  const first = words[block[0]], last = words[block[block.length - 1]];
+  if (t > last.end + 0.35) return null;
+  const k = Math.min(1, (t - first.start + 0.05) / 0.12);
+  return (
+    <div style={{ position: "absolute", top: 250, left: 70, right: 70, display: "flex", justifyContent: "center", pointerEvents: "none" }}>
+      <div style={{ fontFamily: "Poppins, system-ui, sans-serif", fontSize: 54, fontWeight: 600, color: "#FFFFFF", textAlign: "center", lineHeight: 1.25,
+        textShadow: "0 2px 10px rgba(0,0,0,0.85), 0 0 2px rgba(0,0,0,0.9)", opacity: k }}>
+        {block.map((i) => words[i].w).join(" ")}
+      </div>
+    </div>
+  );
+};
+
+export const Caption: React.FC = () => {
+  const { theme, reel, fps } = useReel();
+  // pas de sous-titre sur l'écran de fin (il parle de lui-même)
+  const t = useCurrentFrame() / fps;
+  const sc = [...reel.words.scenes].reverse().find((x) => x.from <= t);
+  if (sc && reel.config.shots?.[sc.id]?.card?.type === "fin") return null;
+  if (theme.caption.style === "aucun") return null; // le plan affiche lui-même sa phrase (style explicatif)
+  return theme.caption.style === "ligne" ? <LineCaption /> : theme.caption.style === "pilule" ? <PillCaption /> : <FilmCaption />;
+};
+
+const LineCaption: React.FC = () => {
+  const { reel, theme, fps } = useReel();
+  const frame = useCurrentFrame();
+  const t = frame / fps + theme.caption.lead;
+  const words = reel.words.words;
+  let cur = -1;
+  for (let i = 0; i < words.length; i++) if (words[i].start <= t) cur = i;
+  if (cur < 0) return null;
+  const blockIndex = words[cur].block;
+  const block = reel.words.blocks[blockIndex];
+  const slot = reel.words.slots?.[blockIndex] ?? "top";
+  const startFrame = Math.round((words[cur].start - theme.caption.lead) * fps);
+  const popK = 1 + 0.08 * (1 - prog(frame, startFrame, 6, ease.out));
+  const mk = theme.marker;
+  return (
+    <div style={{ position: "absolute", top: slot === "bottom" ? theme.caption.bottom : theme.caption.top, left: 0, right: 0, display: "flex", justifyContent: "center", pointerEvents: "none" }}>
+      <div
+        style={{
+          width: theme.caption.width,
+          display: "flex",
+          flexWrap: "wrap",
+          justifyContent: "center",
+          alignItems: "baseline",
+          columnGap: "0.2em",
+          rowGap: "0.1em",
+          fontSize: theme.caption.size,
+          lineHeight: 1.22,
+          textAlign: "center",
+          textShadow: "0 3px 16px rgba(0,0,0,0.7)",
+          letterSpacing: "-0.015em",
+        }}
+      >
+        {block.map((i) => {
+          const w = words[i];
+          const said = i <= cur;
+          const active = i === cur;
+          const wordStart = Math.round((w.start - theme.caption.lead) * fps);
+          const lit = w.key && mk.style !== "none" ? prog(frame, wordStart + mk.delay, mk.draw, ease.out) : 0;
+          // "color": the key word bounces once as it turns to the accent colour
+          const bounce = w.key && mk.style === "color" ? 1 + 0.1 * Math.sin(Math.PI * prog(frame, wordStart + mk.delay, mk.draw + 4, ease.linear)) : 1;
+          const scale = (active ? popK : 1) * bounce;
+          const color = mk.style === "color" && lit > 0 ? mix(theme.ink, mk.color, lit) : theme.ink;
+          const bold = active || w.key;
+          return (
+            <span key={i} style={{ position: "relative", display: "inline-block", opacity: said ? 1 : 0, margin: w.key ? "0 0.14em" : 0 }}>
+              {/* the bold version reserves the place, so the line never moves when a word gets bold or thin */}
+              <span style={{ position: "relative", display: "inline-block", visibility: "hidden", fontWeight: theme.caption.activeWeight }}>
+                {w.emoji ? <span style={{ marginRight: "0.22em" }}>{w.emoji}</span> : null}
+                {w.w}
+              </span>
+              <span
+                style={{
+                  position: "absolute", left: 0, right: 0, top: 0, textAlign: "center", whiteSpace: "nowrap", color,
+                  fontWeight: bold ? theme.caption.activeWeight : theme.caption.weight,
+                  transform: scale !== 1 ? `scale(${scale.toFixed(3)})` : undefined,
+                }}
+              >
+                {w.emoji ? <span style={{ marginRight: "0.22em", textShadow: "none" }}>{w.emoji}</span> : null}
+                {w.w}
+              </span>
+            </span>
+          );
+        })}
+      </div>
+    </div>
+  );
+};

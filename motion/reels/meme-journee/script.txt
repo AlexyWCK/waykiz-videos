@@ -1,0 +1,28 @@
+# Format « Même journée » (B1 Zéro appel perdu). [ton] = direction de jeu pour la voix (Gemini).
+== s1
+VOLT [posé, un peu grave, comme une accroche de documentaire]: Cet électricien a perdu *deux clients*…
+avant midi.
+== s2
+MARC [débordé et agacé, il parle en travaillant, à mi-voix]: J'ai les mains dans le tableau.
+Je peux pas *répondre*.
+== s3
+SOPHIE [inquiète, puis résignée]: Il répond pas ?
+Tant pis, j'appelle le *suivant*.
+== s4
+GERARD [las, avec un petit soupir]: Messagerie…
+Bon, je vais voir *ailleurs*.
+== s5
+VOLT [complice et énergique, sourire dans la voix]: Même journée.
+Mais cette fois, je suis *là*.
+== s6
+VOLT [clair et simple, il explique à un ami]: Il rate l'appel ?
+Sophie reçoit ce *SMS* tout de suite.
+== s7
+SOPHIE [surprise, puis soulagée]: Ah, il me *répond* !
+Je lui explique ma panne.
+== s8
+MARC [détendu, content, sûr de lui]: Je sors du chantier, je la rappelle…
+et je sais déjà pour sa *panne*.
+== cta
+VOLT [chaleureux et direct, sans ton commercial]: Écris *APPEL* en commentaire.
+Je te montre comment ça marche.

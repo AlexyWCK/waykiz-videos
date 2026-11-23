@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="fr" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ink: #FFFFFF; --dark: #0B1630; --accent: #FFC93C; --bad: #FF4D5A; --good: #22C55E; --blue: #2F6BFF;
+        --font-display: "Archivo Black", sans-serif; --font-body: "Inter", sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--dark); }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: var(--font-body); color: var(--ink); }
+      .clip { position: absolute; inset: 0; overflow: hidden; }
+
+      /* --- un plan --- */
+      .cam { position: absolute; inset: 0; }
+      .decor { position: absolute; left: -60px; top: -90px; width: 1200px; height: 2100px; object-fit: cover; }
+      .bg-solid { position: absolute; inset: 0; }
+      .veil { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,22,48,.15) 0%, rgba(11,22,48,0) 40%, rgba(11,22,48,.55) 100%); }
+      .dim { position: absolute; inset: 0; background: rgba(11,22,48,.62); }
+      .perso { position: absolute; width: 380px; height: 785px; }
+      .perso svg { width: 100%; height: 100%; overflow: visible; }
+      .tag { position: absolute; left: 50%; bottom: -8px; transform: translateX(-50%); font-family: var(--font-display); font-size: 34px;
+        padding: 6px 22px; border-radius: 12px; color: #fff; white-space: nowrap; }
+      .tag.toi { background: var(--bad); } .tag.lui { background: var(--blue); } .tag.autre { background: #F97316; }
+      .say { position: absolute; font-family: var(--font-display); font-size: 46px; color: var(--dark); background: #fff;
+        border: 5px solid var(--dark); border-radius: 30px; padding: 14px 30px; white-space: nowrap; }
+      .say::after { content: ""; position: absolute; left: 40px; bottom: -26px; border: 14px solid transparent; border-top-color: var(--dark); }
+      .icon { position: absolute; font-size: 110px; line-height: 1; }
+
+      /* --- téléphone --- */
+      .phone { position: absolute; left: 170px; top: 230px; width: 740px; height: 1060px; background: #0F172A; border: 10px solid #1F2937;
+        border-radius: 70px; padding: 70px 34px 40px; box-shadow: 0 40px 80px rgba(0,0,0,.45); overflow: hidden; }
+      .phone::before { content: ""; position: absolute; left: 50%; top: 22px; width: 150px; height: 30px; margin-left: -75px; border-radius: 20px; background: #000; }
+      .scr { position: absolute; inset: 70px 34px 40px; display: flex; flex-direction: column; gap: 22px; }
+      .scr.light { background: #F8FAFC; inset: 0; padding: 80px 34px 40px; color: #0F172A; }
+      .search { display: flex; align-items: center; gap: 16px; background: #fff; border: 3px solid #E2E8F0; border-radius: 40px; padding: 20px 28px; font-size: 34px; color: #334155; }
+      .res { position: relative; background: #fff; border: 4px solid #E2E8F0; border-radius: 28px; padding: 24px 28px; color: #0F172A; }
+      .res.win { border-color: var(--good); box-shadow: 0 0 0 6px rgba(34,197,94,.18); }
+      .res .nm { font-family: var(--font-display); font-size: 40px; }
+      .res .st { font-size: 42px; letter-spacing: 4px; color: #F59E0B; }
+      .res .st .off { color: #CBD5E1; }
+      .res .mt { font-size: 28px; color: #64748B; margin-top: 6px; }
+      .res .rt { position: absolute; right: 22px; top: -20px; font-family: var(--font-display); font-size: 26px; color: #fff; padding: 4px 16px; border-radius: 10px; }
+      .call { align-items: center; justify-content: center; text-align: center; background: linear-gradient(180deg, #064E3B, #022C22); inset: 0; padding: 120px 40px; }
+      .call .st1 { font-size: 36px; opacity: .8; } .call .nm { font-family: var(--font-display); font-size: 64px; margin-top: 14px; }
+      .call .av { width: 240px; height: 240px; border-radius: 50%; background: var(--good); margin: 80px auto; display: flex; align-items: center; justify-content: center; font-size: 120px; }
+      .call .ring { position: absolute; left: 50%; top: 50%; width: 240px; height: 240px; margin: -120px 0 0 -120px; border-radius: 50%; border: 6px solid rgba(34,197,94,.7); }
+      .bub { font-size: 38px; line-height: 1.22; padding: 22px 28px; border-radius: 30px; max-width: 88%; }
+      .bub.in { background: #E2E8F0; color: #0F172A; align-self: flex-start; border-bottom-left-radius: 8px; }
+      .bub.out { background: var(--blue); color: #fff; align-self: flex-end; border-bottom-right-radius: 8px; }
+      .bub.sys { background: rgba(255,77,90,.12); border: 3px solid var(--bad); color: #0F172A; align-self: stretch; font-weight: 700; }
+      .notif { display: flex; gap: 20px; align-items: center; background: #fff; color: #0F172A; border-radius: 26px; padding: 22px 24px; box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+      .notif .ic { flex: none; width: 70px; height: 70px; border-radius: 18px; background: var(--good); display: flex; align-items: center; justify-content: center; font-size: 40px; }
+      .notif .tx { font-family: var(--font-display); font-size: 34px; line-height: 1.15; }
+      .notif .sb { font-family: var(--font-body); font-size: 26px; color: #64748B; }
+
+      /* --- versus / étapes / chiffre / cta --- */
+      .half { position: absolute; top: 0; bottom: 0; width: 540px; overflow: hidden; }
+      .half.l { left: 0; } .half.r { left: 540px; }
+      .half .lbl { position: absolute; left: 0; right: 0; top: 300px; text-align: center; font-family: var(--font-display); font-size: 54px; line-height: 1.1; padding: 0 30px; }
+      .vsdot { position: absolute; left: 470px; top: 620px; width: 140px; height: 140px; border-radius: 50%; background: #fff; color: var(--dark);
+        border: 8px solid var(--dark); font-family: var(--font-display); font-size: 54px; display: flex; align-items: center; justify-content: center; }
+      .steps { position: absolute; left: 90px; right: 90px; top: 250px; display: flex; flex-direction: column; gap: 30px; }
+      .badge { align-self: center; font-family: var(--font-display); font-size: 40px; color: #fff; background: var(--good); padding: 10px 34px; border-radius: 40px; }
+      .step { display: flex; align-items: center; gap: 28px; background: #fff; color: var(--dark); border-radius: 30px; padding: 26px 30px; font-family: var(--font-display); font-size: 46px; line-height: 1.1; }
+      .step .n { flex: none; width: 84px; height: 84px; border-radius: 50%; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 46px; }
+      .big { position: absolute; left: 60px; right: 60px; top: 330px; text-align: center; }
+      .big .v { font-family: var(--font-display); font-size: 260px; line-height: 1; color: var(--accent); }
+      .big .l { font-family: var(--font-display); font-size: 64px; line-height: 1.1; margin-top: 20px; }
+      .big .s { font-size: 30px; opacity: .75; margin-top: 24px; }
+      .ctaw { position: absolute; left: 70px; right: 70px; top: 230px; display: flex; flex-direction: column; align-items: center; gap: 40px; }
+      .ctaw .heart { position: absolute; right: -20px; top: -60px; font-size: 130px; }
+      .ctat { font-family: var(--font-display); font-size: 110px; line-height: 1; }
+      .inp { width: 100%; display: flex; align-items: center; justify-content: space-between; background: #fff; border-radius: 80px; padding: 26px 26px 26px 50px; }
+      .inp .tx { font-family: var(--font-display); font-size: 76px; color: var(--dark); white-space: nowrap; overflow: hidden; }
+      .inp .go { width: 120px; height: 120px; border-radius: 50%; background: var(--blue); display: flex; align-items: center; justify-content: center; font-size: 60px; color: #fff; }
+      .heart { font-size: 200px; line-height: 1; }
+      .ctas { font-family: var(--font-display); font-size: 46px; text-align: center; line-height: 1.15; }
+
+      /* tampon */
+      .stamp { position: absolute; left: 100px; right: 100px; top: 560px; text-align: center; font-family: var(--font-display); font-size: 92px; line-height: 1;
+        color: var(--bad); border: 12px solid var(--bad); border-radius: 26px; padding: 26px 20px; background: rgba(255,255,255,.88); }
+      .flash { position: absolute; inset: 0; background: #fff; }
+
+      /* sous-titres façon Reels : gros, contour noir, mot clé jaune */
+      .cap.clip { inset: auto; left: 60px; right: 60px; top: 1120px; height: 220px; display: flex; justify-content: center; align-items: flex-start; overflow: visible; }
+      .cap-in { display: flex; flex-wrap: wrap; justify-content: center; align-content: flex-start; max-width: 960px; text-align: center;
+        font-family: var(--font-display); font-size: 82px; line-height: 1.06; text-transform: uppercase; }
+      .w { display: inline-block; margin: 0 16px; color: #fff; -webkit-text-stroke: 12px #0B0F19; paint-order: stroke fill;
+        text-shadow: 0 6px 0 rgba(11,15,25,.35); }
+      .w.hl { color: var(--accent); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="28.84" data-width="1080" data-height="1920">
+      <div id="sh0" class="clip" data-start="0.000" data-duration="3.270" data-track-index="1" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow style="z-index:1">
+        <div class="cam" id="sh0-cam"><img class="decor" src="assets/decors/house-renovation-site-interior-ladder-open-electrical-panel--5.png" alt=""><div class="veil"></div><div class="perso" id="sh0p0-wrap" style="left:300px;top:369px;width:480px;height:991px"><svg viewBox="0 0 300 620" xmlns="http://www.w3.org/2000/svg" overflow="visible"><g id="sh0p0-body">
+    <ellipse cx="150" cy="606" rx="96" ry="12" fill="#000" opacity=".22"/>
+    <rect x="112" y="440" width="34" height="150" rx="14" fill="#1E3A8A" stroke="#1F2937" stroke-width="4"/>
+    <rect x="154" y="440" width="34" height="150" rx="14" fill="#1E3A8A" stroke="#1F2937" stroke-width="4"/>
+    <rect x="100" y="578" width="50" height="22" rx="10" fill="#111827"/><rect x="150" y="578" width="50" height="22" rx="10" fill="#111827"/>
+    
+    <g id="sh0p0-arm-l">
+      <rect x="76" y="244" width="32" height="118" rx="16" fill="#FFB703" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="92" cy="368" r="18" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+    </g>
+    <g id="sh0p0-arm-r">
+      <g id="sh0p0-tool"><rect x="203" y="372" width="10" height="56" rx="3" fill="#9CA3AF"/><rect x="198" y="352" width="20" height="32" rx="7" fill="#EF4444" stroke="#1F2937" stroke-width="3"/></g>
+      <rect x="192" y="244" width="32" height="118" rx="16" fill="#FFB703" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="208" cy="368" r="18" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+      <g id="sh0p0-phone" opacity="0"><rect x="196" y="344" width="26" height="44" rx="6" fill="#111827" stroke="#fff" stroke-width="2"/></g>
+    </g>
+    <rect x="98" y="236" width="104" height="220" rx="30" fill="#FFB703" stroke="#1F2937" stroke-width="5"/>
+    <path d="M104 262 H196 V430 Q196 452 174 452 H126 Q104 452 104 430 Z" fill="#2F6BFF" stroke="#1F2937" stroke-width="5"/>
+    <rect x="104" y="330" width="92" height="14" fill="#E5E7EB" opacity=".9"/><rect x="104" y="384" width="92" height="14" fill="#E5E7EB" opacity=".9"/>
+    <rect x="138" y="226" width="24" height="20" fill="#F4C9A0"/>
+    <g id="sh0p0-head">
+      <circle cx="150" cy="160" r="72" fill="#F4C9A0" stroke="#1F2937" stroke-width="5"/>
+      <circle cx="78" cy="166" r="13" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/><circle cx="222" cy="166" r="13" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+      
+      <ellipse cx="112" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <ellipse cx="188" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <g id="sh0p0-brows">
+        <rect class="brow-l" x="110" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+        <rect class="brow-r" x="160" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+      </g>
+      <g id="sh0p0-eyes">
+        <ellipse cx="127" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <ellipse cx="173" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <g class="pupils"><circle cx="129" cy="153" r="8" fill="#1F2937"/><circle cx="175" cy="153" r="8" fill="#1F2937"/>
+          <circle cx="132" cy="149" r="3" fill="#fff"/><circle cx="178" cy="149" r="3" fill="#fff"/></g>
+        <g id="sh0p0-lids"><ellipse cx="127" cy="150" rx="17" ry="19" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+          <ellipse cx="173" cy="150" rx="17" ry="19" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/></g>
+      </g>
+      <g transform="translate(150 192)">
+        <path id="sh0p0-mouth-smile" d="M-20 -4 Q0 16 20 -4" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round"/>
+        <path id="sh0p0-mouth-flat" d="M-14 2 H14" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <path id="sh0p0-mouth-frown" d="M-18 8 Q0 -8 18 8" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <ellipse id="sh0p0-mouth-o" cx="0" cy="4" rx="10" ry="13" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" opacity="0"/>
+        <path id="sh0p0-mouth-open" d="M-22 -4 Q0 30 22 -4 Q0 2 -22 -4 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+      </g>
+      <path d="M80 128 Q80 62 150 58 Q220 62 220 128 Z" fill="#FFC93C" stroke="#1F2937" stroke-width="5"/>
+      <rect x="64" y="120" width="172" height="18" rx="9" fill="#FFC93C" stroke="#1F2937" stroke-width="5"/>
+      <path d="M158 72 L142 96 H153 L148 112 L166 88 H155 Z" fill="#1F2937" opacity=".85"/>
+    </g>
+  </g></svg><div class="tag toi">TOI</div><div class="icon" id="sh0p0-ic" style="left:345px;top:317px">📱</div></div></div>
+      </div>
+      <div id="sh1" class="clip" data-start="2.970" data-duration="3.960" data-track-index="2" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow style="z-index:2">
+        <div class="cam" id="sh1-cam"><img class="decor" src="assets/decors/interior-of-a-cozy-french-house-kitchen-window-wooden-cabine-3.png" alt=""><div class="veil"></div><div class="perso" id="sh1p0-wrap" style="left:300px;top:369px;width:480px;height:991px"><svg viewBox="0 0 300 620" xmlns="http://www.w3.org/2000/svg" overflow="visible"><g id="sh1p0-body">
+    <ellipse cx="150" cy="606" rx="90" ry="12" fill="#000" opacity=".22"/>
+    <rect x="114" y="430" width="32" height="160" rx="14" fill="#3B4A6B" stroke="#1F2937" stroke-width="4"/>
+    <rect x="154" y="430" width="32" height="160" rx="14" fill="#3B4A6B" stroke="#1F2937" stroke-width="4"/>
+    <rect x="104" y="580" width="46" height="20" rx="10" fill="#111827"/><rect x="150" y="580" width="46" height="20" rx="10" fill="#111827"/>
+    
+    <g id="sh1p0-arm-l">
+      <rect x="76" y="244" width="32" height="118" rx="16" fill="#FF6B57" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="92" cy="368" r="18" fill="#F2C6A4" stroke="#1F2937" stroke-width="4"/>
+    </g>
+    <g id="sh1p0-arm-r">
+      
+      <rect x="192" y="244" width="32" height="118" rx="16" fill="#FF6B57" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="208" cy="368" r="18" fill="#F2C6A4" stroke="#1F2937" stroke-width="4"/>
+      <g id="sh1p0-phone" opacity="0"><rect x="196" y="344" width="26" height="44" rx="6" fill="#111827" stroke="#fff" stroke-width="2"/></g>
+    </g>
+    <rect x="100" y="236" width="100" height="210" rx="34" fill="#FF6B57" stroke="#1F2937" stroke-width="5"/>
+    <rect x="138" y="226" width="24" height="20" fill="#F2C6A4"/>
+    <g id="sh1p0-head">
+      <circle cx="150" cy="70" r="34" fill="#3B2418" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="150" cy="160" r="70" fill="#F2C6A4" stroke="#1F2937" stroke-width="5"/>
+      <path d="M78 150 Q74 76 150 78 Q226 76 222 150 Q206 108 150 106 Q96 106 78 150 Z" fill="#3B2418" stroke="#1F2937" stroke-width="4"/>
+      
+      <ellipse cx="112" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <ellipse cx="188" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <g id="sh1p0-brows">
+        <rect class="brow-l" x="110" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+        <rect class="brow-r" x="160" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+      </g>
+      <g id="sh1p0-eyes">
+        <ellipse cx="127" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <ellipse cx="173" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <g class="pupils"><circle cx="129" cy="153" r="8" fill="#1F2937"/><circle cx="175" cy="153" r="8" fill="#1F2937"/>
+          <circle cx="132" cy="149" r="3" fill="#fff"/><circle cx="178" cy="149" r="3" fill="#fff"/></g>
+        <g id="sh1p0-lids"><ellipse cx="127" cy="150" rx="17" ry="19" fill="#F2C6A4" stroke="#1F2937" stroke-width="4"/>
+          <ellipse cx="173" cy="150" rx="17" ry="19" fill="#F2C6A4" stroke="#1F2937" stroke-width="4"/></g>
+      </g>
+      <g transform="translate(150 192)">
+        <path id="sh1p0-mouth-smile" d="M-20 -4 Q0 16 20 -4" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round"/>
+        <path id="sh1p0-mouth-flat" d="M-14 2 H14" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <path id="sh1p0-mouth-frown" d="M-18 8 Q0 -8 18 8" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <ellipse id="sh1p0-mouth-o" cx="0" cy="4" rx="10" ry="13" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" opacity="0"/>
+        <path id="sh1p0-mouth-open" d="M-22 -4 Q0 30 22 -4 Q0 2 -22 -4 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+      </g>
+    </g>
+  </g></svg><div class="tag autre">CLIENTE</div></div></div>
+      </div>
+      <div id="sh2" class="clip" data-start="6.630" data-duration="1.520" data-track-index="1" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow style="z-index:3">
+        <div class="cam" id="sh2-cam"><img class="decor" src="assets/decors/interior-of-a-cozy-french-house-kitchen-window-wooden-cabine-3.png" alt=""><div class="veil"></div><div class="dim"></div></div><div class="phone" id="sh2-ph"><div class="scr call"><div class="st1">Appel en cours…</div><div class="nm">Toi</div><div style="position:relative"><div class="ring" id="sh2-ring"></div><div class="av">📞</div></div></div></div>
+      </div>
+      <div id="sh3" class="clip" data-start="7.850" data-duration="2.700" data-track-index="2" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow style="z-index:4">
+        <div class="cam" id="sh3-cam"><img class="decor" src="assets/decors/house-renovation-site-interior-ladder-open-electrical-panel--5.png" alt=""><div class="veil"></div><div class="perso" id="sh3p0-wrap" style="left:300px;top:369px;width:480px;height:991px"><svg viewBox="0 0 300 620" xmlns="http://www.w3.org/2000/svg" overflow="visible"><g id="sh3p0-body">
+    <ellipse cx="150" cy="606" rx="96" ry="12" fill="#000" opacity=".22"/>
+    <rect x="112" y="440" width="34" height="150" rx="14" fill="#1E3A8A" stroke="#1F2937" stroke-width="4"/>
+    <rect x="154" y="440" width="34" height="150" rx="14" fill="#1E3A8A" stroke="#1F2937" stroke-width="4"/>
+    <rect x="100" y="578" width="50" height="22" rx="10" fill="#111827"/><rect x="150" y="578" width="50" height="22" rx="10" fill="#111827"/>
+    
+    <g id="sh3p0-arm-l">
+      <rect x="76" y="244" width="32" height="118" rx="16" fill="#FFB703" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="92" cy="368" r="18" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+    </g>
+    <g id="sh3p0-arm-r">
+      <g id="sh3p0-tool"><rect x="203" y="372" width="10" height="56" rx="3" fill="#9CA3AF"/><rect x="198" y="352" width="20" height="32" rx="7" fill="#EF4444" stroke="#1F2937" stroke-width="3"/></g>
+      <rect x="192" y="244" width="32" height="118" rx="16" fill="#FFB703" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="208" cy="368" r="18" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+      <g id="sh3p0-phone" opacity="0"><rect x="196" y="344" width="26" height="44" rx="6" fill="#111827" stroke="#fff" stroke-width="2"/></g>
+    </g>
+    <rect x="98" y="236" width="104" height="220" rx="30" fill="#FFB703" stroke="#1F2937" stroke-width="5"/>
+    <path d="M104 262 H196 V430 Q196 452 174 452 H126 Q104 452 104 430 Z" fill="#2F6BFF" stroke="#1F2937" stroke-width="5"/>
+    <rect x="104" y="330" width="92" height="14" fill="#E5E7EB" opacity=".9"/><rect x="104" y="384" width="92" height="14" fill="#E5E7EB" opacity=".9"/>
+    <rect x="138" y="226" width="24" height="20" fill="#F4C9A0"/>
+    <g id="sh3p0-head">
+      <circle cx="150" cy="160" r="72" fill="#F4C9A0" stroke="#1F2937" stroke-width="5"/>
+      <circle cx="78" cy="166" r="13" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/><circle cx="222" cy="166" r="13" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+      
+      <ellipse cx="112" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <ellipse cx="188" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <g id="sh3p0-brows">
+        <rect class="brow-l" x="110" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+        <rect class="brow-r" x="160" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+      </g>
+      <g id="sh3p0-eyes">
+        <ellipse cx="127" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <ellipse cx="173" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <g class="pupils"><circle cx="129" cy="153" r="8" fill="#1F2937"/><circle cx="175" cy="153" r="8" fill="#1F2937"/>
+          <circle cx="132" cy="149" r="3" fill="#fff"/><circle cx="178" cy="149" r="3" fill="#fff"/></g>
+        <g id="sh3p0-lids"><ellipse cx="127" cy="150" rx="17" ry="19" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+          <ellipse cx="173" cy="150" rx="17" ry="19" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/></g>
+      </g>
+      <g transform="translate(150 192)">
+        <path id="sh3p0-mouth-smile" d="M-20 -4 Q0 16 20 -4" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round"/>
+        <path id="sh3p0-mouth-flat" d="M-14 2 H14" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <path id="sh3p0-mouth-frown" d="M-18 8 Q0 -8 18 8" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <ellipse id="sh3p0-mouth-o" cx="0" cy="4" rx="10" ry="13" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" opacity="0"/>
+        <path id="sh3p0-mouth-open" d="M-22 -4 Q0 30 22 -4 Q0 2 -22 -4 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+      </g>
+      <path d="M80 128 Q80 62 150 58 Q220 62 220 128 Z" fill="#FFC93C" stroke="#1F2937" stroke-width="5"/>
+      <rect x="64" y="120" width="172" height="18" rx="9" fill="#FFC93C" stroke="#1F2937" stroke-width="5"/>
+      <path d="M158 72 L142 96 H153 L148 112 L166 88 H155 Z" fill="#1F2937" opacity=".85"/>
+    </g>
+  </g></svg><div class="tag toi">TOI</div><div class="icon" id="sh3p0-ic" style="left:345px;top:317px">📱</div></div></div>
+      </div>
+      <div id="sh4" class="clip" data-start="10.250" data-duration="2.540" data-track-index="1" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow style="z-index:5">
+        <div class="cam" id="sh4-cam"><img class="decor" src="assets/decors/interior-of-a-cozy-french-house-kitchen-window-wooden-cabine-3.png" alt=""><div class="veil"></div><div class="perso" id="sh4p0-wrap" style="left:300px;top:369px;width:480px;height:991px"><svg viewBox="0 0 300 620" xmlns="http://www.w3.org/2000/svg" overflow="visible"><g id="sh4p0-body">
+    <ellipse cx="150" cy="606" rx="90" ry="12" fill="#000" opacity=".22"/>
+    <rect x="114" y="430" width="32" height="160" rx="14" fill="#3B4A6B" stroke="#1F2937" stroke-width="4"/>
+    <rect x="154" y="430" width="32" height="160" rx="14" fill="#3B4A6B" stroke="#1F2937" stroke-width="4"/>
+    <rect x="104" y="580" width="46" height="20" rx="10" fill="#111827"/><rect x="150" y="580" width="46" height="20" rx="10" fill="#111827"/>
+    
+    <g id="sh4p0-arm-l">
+      <rect x="76" y="244" width="32" height="118" rx="16" fill="#FF6B57" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="92" cy="368" r="18" fill="#F2C6A4" stroke="#1F2937" stroke-width="4"/>
+    </g>
+    <g id="sh4p0-arm-r">
+      
+      <rect x="192" y="244" width="32" height="118" rx="16" fill="#FF6B57" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="208" cy="368" r="18" fill="#F2C6A4" stroke="#1F2937" stroke-width="4"/>
+      <g id="sh4p0-phone" opacity="0"><rect x="196" y="344" width="26" height="44" rx="6" fill="#111827" stroke="#fff" stroke-width="2"/></g>
+    </g>
+    <rect x="100" y="236" width="100" height="210" rx="34" fill="#FF6B57" stroke="#1F2937" stroke-width="5"/>
+    <rect x="138" y="226" width="24" height="20" fill="#F2C6A4"/>
+    <g id="sh4p0-head">
+      <circle cx="150" cy="70" r="34" fill="#3B2418" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="150" cy="160" r="70" fill="#F2C6A4" stroke="#1F2937" stroke-width="5"/>
+      <path d="M78 150 Q74 76 150 78 Q226 76 222 150 Q206 108 150 106 Q96 106 78 150 Z" fill="#3B2418" stroke="#1F2937" stroke-width="4"/>
+      
+      <ellipse cx="112" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <ellipse cx="188" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <g id="sh4p0-brows">
+        <rect class="brow-l" x="110" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+        <rect class="brow-r" x="160" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+      </g>
+      <g id="sh4p0-eyes">
+        <ellipse cx="127" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <ellipse cx="173" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <g class="pupils"><circle cx="129" cy="153" r="8" fill="#1F2937"/><circle cx="175" cy="153" r="8" fill="#1F2937"/>
+          <circle cx="132" cy="149" r="3" fill="#fff"/><circle cx="178" cy="149" r="3" fill="#fff"/></g>
+        <g id="sh4p0-lids"><ellipse cx="127" cy="150" rx="17" ry="19" fill="#F2C6A4" stroke="#1F2937" stroke-width="4"/>
+          <ellipse cx="173" cy="150" rx="17" ry="19" fill="#F2C6A4" stroke="#1F2937" stroke-width="4"/></g>
+      </g>
+      <g transform="translate(150 192)">
+        <path id="sh4p0-mouth-smile" d="M-20 -4 Q0 16 20 -4" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round"/>
+        <path id="sh4p0-mouth-flat" d="M-14 2 H14" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <path id="sh4p0-mouth-frown" d="M-18 8 Q0 -8 18 8" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <ellipse id="sh4p0-mouth-o" cx="0" cy="4" rx="10" ry="13" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" opacity="0"/>
+        <path id="sh4p0-mouth-open" d="M-22 -4 Q0 30 22 -4 Q0 2 -22 -4 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+      </g>
+    </g>
+  </g></svg><div class="tag autre">CLIENTE</div><div class="say" id="sh4p0-say" style="left:264px;top:-40px">Bon… suivant !</div></div></div>
+      </div>
+      <div id="sh5" class="clip" data-start="12.490" data-duration="3.460" data-track-index="2" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow style="z-index:6">
+        <div class="cam" id="sh5-cam"><div class="bg-solid" style="background:#2F6BFF"></div></div><div class="half l" style="background:#FFD6D9"><div class="lbl" id="sh5-lbl" style="color:#0B1630">Toi :
+<span class="hl">appel manqué</span></div><div class="perso" id="sh5p0-wrap" style="left:50px;top:422px;width:440px;height:908px"><svg viewBox="0 0 300 620" xmlns="http://www.w3.org/2000/svg" overflow="visible"><g id="sh5p0-body">
+    <ellipse cx="150" cy="606" rx="96" ry="12" fill="#000" opacity=".22"/>
+    <rect x="112" y="440" width="34" height="150" rx="14" fill="#1E3A8A" stroke="#1F2937" stroke-width="4"/>
+    <rect x="154" y="440" width="34" height="150" rx="14" fill="#1E3A8A" stroke="#1F2937" stroke-width="4"/>
+    <rect x="100" y="578" width="50" height="22" rx="10" fill="#111827"/><rect x="150" y="578" width="50" height="22" rx="10" fill="#111827"/>
+    
+    <g id="sh5p0-arm-l">
+      <rect x="76" y="244" width="32" height="118" rx="16" fill="#FFB703" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="92" cy="368" r="18" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+    </g>
+    <g id="sh5p0-arm-r">
+      <g id="sh5p0-tool"><rect x="203" y="372" width="10" height="56" rx="3" fill="#9CA3AF"/><rect x="198" y="352" width="20" height="32" rx="7" fill="#EF4444" stroke="#1F2937" stroke-width="3"/></g>
+      <rect x="192" y="244" width="32" height="118" rx="16" fill="#FFB703" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="208" cy="368" r="18" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+      <g id="sh5p0-phone" opacity="0"><rect x="196" y="344" width="26" height="44" rx="6" fill="#111827" stroke="#fff" stroke-width="2"/></g>
+    </g>
+    <rect x="98" y="236" width="104" height="220" rx="30" fill="#FFB703" stroke="#1F2937" stroke-width="5"/>
+    <path d="M104 262 H196 V430 Q196 452 174 452 H126 Q104 452 104 430 Z" fill="#2F6BFF" stroke="#1F2937" stroke-width="5"/>
+    <rect x="104" y="330" width="92" height="14" fill="#E5E7EB" opacity=".9"/><rect x="104" y="384" width="92" height="14" fill="#E5E7EB" opacity=".9"/>
+    <rect x="138" y="226" width="24" height="20" fill="#F4C9A0"/>
+    <g id="sh5p0-head">
+      <circle cx="150" cy="160" r="72" fill="#F4C9A0" stroke="#1F2937" stroke-width="5"/>
+      <circle cx="78" cy="166" r="13" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/><circle cx="222" cy="166" r="13" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+      
+      <ellipse cx="112" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <ellipse cx="188" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <g id="sh5p0-brows">
+        <rect class="brow-l" x="110" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+        <rect class="brow-r" x="160" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+      </g>
+      <g id="sh5p0-eyes">
+        <ellipse cx="127" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <ellipse cx="173" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <g class="pupils"><circle cx="129" cy="153" r="8" fill="#1F2937"/><circle cx="175" cy="153" r="8" fill="#1F2937"/>
+          <circle cx="132" cy="149" r="3" fill="#fff"/><circle cx="178" cy="149" r="3" fill="#fff"/></g>
+        <g id="sh5p0-lids"><ellipse cx="127" cy="150" rx="17" ry="19" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+          <ellipse cx="173" cy="150" rx="17" ry="19" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/></g>
+      </g>
+      <g transform="translate(150 192)">
+        <path id="sh5p0-mouth-smile" d="M-20 -4 Q0 16 20 -4" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round"/>
+        <path id="sh5p0-mouth-flat" d="M-14 2 H14" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <path id="sh5p0-mouth-frown" d="M-18 8 Q0 -8 18 8" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <ellipse id="sh5p0-mouth-o" cx="0" cy="4" rx="10" ry="13" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" opacity="0"/>
+        <path id="sh5p0-mouth-open" d="M-22 -4 Q0 30 22 -4 Q0 2 -22 -4 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+      </g>
+      <path d="M80 128 Q80 62 150 58 Q220 62 220 128 Z" fill="#FFC93C" stroke="#1F2937" stroke-width="5"/>
+      <rect x="64" y="120" width="172" height="18" rx="9" fill="#FFC93C" stroke="#1F2937" stroke-width="5"/>
+      <path d="M158 72 L142 96 H153 L148 112 L166 88 H155 Z" fill="#1F2937" opacity=".85"/>
+    </g>
+  </g></svg><div class="tag toi">TOI</div></div></div><div class="half r" style="background:#D9F2E3"><div class="lbl" id="sh5-lbr" style="color:#0B1630">Lui :
+<span class="hl">chantier signé</span></div><div class="perso" id="sh5p1-wrap" style="left:50px;top:422px;width:440px;height:908px"><svg viewBox="0 0 300 620" xmlns="http://www.w3.org/2000/svg" overflow="visible"><g id="sh5p1-body">
+    <ellipse cx="150" cy="606" rx="96" ry="12" fill="#000" opacity=".22"/>
+    <rect x="112" y="440" width="34" height="150" rx="14" fill="#334155" stroke="#1F2937" stroke-width="4"/>
+    <rect x="154" y="440" width="34" height="150" rx="14" fill="#334155" stroke="#1F2937" stroke-width="4"/>
+    <rect x="100" y="578" width="50" height="22" rx="10" fill="#111827"/><rect x="150" y="578" width="50" height="22" rx="10" fill="#111827"/>
+    
+    <g id="sh5p1-arm-l">
+      <rect x="76" y="244" width="32" height="118" rx="16" fill="#374151" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="92" cy="368" r="18" fill="#E8B48A" stroke="#1F2937" stroke-width="4"/>
+    </g>
+    <g id="sh5p1-arm-r">
+      <g id="sh5p1-tool"><rect x="203" y="372" width="10" height="56" rx="3" fill="#9CA3AF"/><rect x="198" y="352" width="20" height="32" rx="7" fill="#EF4444" stroke="#1F2937" stroke-width="3"/></g>
+      <rect x="192" y="244" width="32" height="118" rx="16" fill="#374151" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="208" cy="368" r="18" fill="#E8B48A" stroke="#1F2937" stroke-width="4"/>
+      <g id="sh5p1-phone" opacity="0"><rect x="196" y="344" width="26" height="44" rx="6" fill="#111827" stroke="#fff" stroke-width="2"/></g>
+    </g>
+    <rect x="98" y="236" width="104" height="220" rx="30" fill="#374151" stroke="#1F2937" stroke-width="5"/>
+    <path d="M104 262 H196 V430 Q196 452 174 452 H126 Q104 452 104 430 Z" fill="#FF7A1A" stroke="#1F2937" stroke-width="5"/>
+    <rect x="104" y="330" width="92" height="14" fill="#E5E7EB" opacity=".9"/><rect x="104" y="384" width="92" height="14" fill="#E5E7EB" opacity=".9"/>
+    <rect x="138" y="226" width="24" height="20" fill="#E8B48A"/>
+    <g id="sh5p1-head">
+      <circle cx="150" cy="160" r="72" fill="#E8B48A" stroke="#1F2937" stroke-width="5"/>
+      <circle cx="78" cy="166" r="13" fill="#E8B48A" stroke="#1F2937" stroke-width="4"/><circle cx="222" cy="166" r="13" fill="#E8B48A" stroke="#1F2937" stroke-width="4"/>
+      
+      <ellipse cx="112" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <ellipse cx="188" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <g id="sh5p1-brows">
+        <rect class="brow-l" x="110" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+        <rect class="brow-r" x="160" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+      </g>
+      <g id="sh5p1-eyes">
+        <ellipse cx="127" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <ellipse cx="173" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <g class="pupils"><circle cx="129" cy="153" r="8" fill="#1F2937"/><circle cx="175" cy="153" r="8" fill="#1F2937"/>
+          <circle cx="132" cy="149" r="3" fill="#fff"/><circle cx="178" cy="149" r="3" fill="#fff"/></g>
+        <g id="sh5p1-lids"><ellipse cx="127" cy="150" rx="17" ry="19" fill="#E8B48A" stroke="#1F2937" stroke-width="4"/>
+          <ellipse cx="173" cy="150" rx="17" ry="19" fill="#E8B48A" stroke="#1F2937" stroke-width="4"/></g>
+      </g>
+      <g transform="translate(150 192)">
+        <path id="sh5p1-mouth-smile" d="M-20 -4 Q0 16 20 -4" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round"/>
+        <path id="sh5p1-mouth-flat" d="M-14 2 H14" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <path id="sh5p1-mouth-frown" d="M-18 8 Q0 -8 18 8" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <ellipse id="sh5p1-mouth-o" cx="0" cy="4" rx="10" ry="13" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" opacity="0"/>
+        <path id="sh5p1-mouth-open" d="M-22 -4 Q0 30 22 -4 Q0 2 -22 -4 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+      </g>
+      <path d="M80 128 Q80 62 150 58 Q220 62 220 128 Z" fill="#F5F5F5" stroke="#1F2937" stroke-width="5"/>
+      <rect x="64" y="120" width="172" height="18" rx="9" fill="#F5F5F5" stroke="#1F2937" stroke-width="5"/>
+      <path d="M158 72 L142 96 H153 L148 112 L166 88 H155 Z" fill="#1F2937" opacity=".85"/>
+    </g>
+  </g></svg><div class="tag lui">LUI</div></div></div><div class="vsdot" id="sh5-vs">VS</div><div class="stamp" id="sh5-stamp">CHANTIER PERDU</div><div class="flash" id="sh5-flash" style="opacity:0"></div>
+      </div>
+      <div id="sh6" class="clip" data-start="15.650" data-duration="4.180" data-track-index="1" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow style="z-index:7">
+        <div class="cam" id="sh6-cam"><div class="bg-solid" style="background:#FFF6E0"></div></div><div class="steps"><div class="badge" id="sh6-bd">LA SOLUTION</div><div class="step" id="sh6e0"><div class="n">📵</div><div>Appel manqué</div></div><div class="step" id="sh6e1"><div class="n">💬</div><div>SMS auto en <span class="hl">moins d&#x27;1 min</span></div></div><div class="step" id="sh6e2"><div class="n">📝</div><div>Lien pour sa <span class="hl">demande de devis</span></div></div></div><div class="perso" id="sh6p0-wrap" style="left:690px;top:761px;width:300px;height:619px"><svg viewBox="0 0 300 620" xmlns="http://www.w3.org/2000/svg" overflow="visible"><g id="sh6p0-body">
+    <ellipse cx="150" cy="606" rx="96" ry="12" fill="#000" opacity=".22"/>
+    <rect x="112" y="440" width="34" height="150" rx="14" fill="#1E3A8A" stroke="#1F2937" stroke-width="4"/>
+    <rect x="154" y="440" width="34" height="150" rx="14" fill="#1E3A8A" stroke="#1F2937" stroke-width="4"/>
+    <rect x="100" y="578" width="50" height="22" rx="10" fill="#111827"/><rect x="150" y="578" width="50" height="22" rx="10" fill="#111827"/>
+    
+    <g id="sh6p0-arm-l">
+      <rect x="76" y="244" width="32" height="118" rx="16" fill="#FFB703" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="92" cy="368" r="18" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+    </g>
+    <g id="sh6p0-arm-r">
+      <g id="sh6p0-tool"><rect x="203" y="372" width="10" height="56" rx="3" fill="#9CA3AF"/><rect x="198" y="352" width="20" height="32" rx="7" fill="#EF4444" stroke="#1F2937" stroke-width="3"/></g>
+      <rect x="192" y="244" width="32" height="118" rx="16" fill="#FFB703" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="208" cy="368" r="18" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+      <g id="sh6p0-phone" opacity="0"><rect x="196" y="344" width="26" height="44" rx="6" fill="#111827" stroke="#fff" stroke-width="2"/></g>
+    </g>
+    <rect x="98" y="236" width="104" height="220" rx="30" fill="#FFB703" stroke="#1F2937" stroke-width="5"/>
+    <path d="M104 262 H196 V430 Q196 452 174 452 H126 Q104 452 104 430 Z" fill="#2F6BFF" stroke="#1F2937" stroke-width="5"/>
+    <rect x="104" y="330" width="92" height="14" fill="#E5E7EB" opacity=".9"/><rect x="104" y="384" width="92" height="14" fill="#E5E7EB" opacity=".9"/>
+    <rect x="138" y="226" width="24" height="20" fill="#F4C9A0"/>
+    <g id="sh6p0-head">
+      <circle cx="150" cy="160" r="72" fill="#F4C9A0" stroke="#1F2937" stroke-width="5"/>
+      <circle cx="78" cy="166" r="13" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/><circle cx="222" cy="166" r="13" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+      
+      <ellipse cx="112" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <ellipse cx="188" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <g id="sh6p0-brows">
+        <rect class="brow-l" x="110" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+        <rect class="brow-r" x="160" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+      </g>
+      <g id="sh6p0-eyes">
+        <ellipse cx="127" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <ellipse cx="173" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <g class="pupils"><circle cx="129" cy="153" r="8" fill="#1F2937"/><circle cx="175" cy="153" r="8" fill="#1F2937"/>
+          <circle cx="132" cy="149" r="3" fill="#fff"/><circle cx="178" cy="149" r="3" fill="#fff"/></g>
+        <g id="sh6p0-lids"><ellipse cx="127" cy="150" rx="17" ry="19" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+          <ellipse cx="173" cy="150" rx="17" ry="19" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/></g>
+      </g>
+      <g transform="translate(150 192)">
+        <path id="sh6p0-mouth-smile" d="M-20 -4 Q0 16 20 -4" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round"/>
+        <path id="sh6p0-mouth-flat" d="M-14 2 H14" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <path id="sh6p0-mouth-frown" d="M-18 8 Q0 -8 18 8" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <ellipse id="sh6p0-mouth-o" cx="0" cy="4" rx="10" ry="13" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" opacity="0"/>
+        <path id="sh6p0-mouth-open" d="M-22 -4 Q0 30 22 -4 Q0 2 -22 -4 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+      </g>
+      <path d="M80 128 Q80 62 150 58 Q220 62 220 128 Z" fill="#FFC93C" stroke="#1F2937" stroke-width="5"/>
+      <rect x="64" y="120" width="172" height="18" rx="9" fill="#FFC93C" stroke="#1F2937" stroke-width="5"/>
+      <path d="M158 72 L142 96 H153 L148 112 L166 88 H155 Z" fill="#1F2937" opacity=".85"/>
+    </g>
+  </g></svg></div>
+      </div>
+      <div id="sh7" class="clip" data-start="19.530" data-duration="4.200" data-track-index="2" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow style="z-index:8">
+        <div class="cam" id="sh7-cam"><img class="decor" src="assets/decors/interior-of-a-cozy-french-house-kitchen-window-wooden-cabine-3.png" alt=""><div class="veil"></div><div class="dim"></div></div><div class="phone" id="sh7-ph"><div class="scr light"><div class="bub sys" id="sh7m0">📵 Appel manqué</div><div class="bub in" id="sh7m1">Bonjour ! Je suis sur un chantier. Laissez votre demande ici, je vous rappelle 👉 lien</div><div class="bub out" id="sh7m2">Panne au tableau, dispo demain ?</div></div></div>
+      </div>
+      <div id="sh8" class="clip" data-start="23.430" data-duration="1.900" data-track-index="1" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow style="z-index:9">
+        <div class="cam" id="sh8-cam"><img class="decor" src="assets/decors/white-utility-van-parked-in-a-french-residential-street-hous-4.png" alt=""><div class="veil"></div><div class="perso" id="sh8p0-wrap" style="left:300px;top:369px;width:480px;height:991px"><svg viewBox="0 0 300 620" xmlns="http://www.w3.org/2000/svg" overflow="visible"><g id="sh8p0-body">
+    <ellipse cx="150" cy="606" rx="96" ry="12" fill="#000" opacity=".22"/>
+    <rect x="112" y="440" width="34" height="150" rx="14" fill="#1E3A8A" stroke="#1F2937" stroke-width="4"/>
+    <rect x="154" y="440" width="34" height="150" rx="14" fill="#1E3A8A" stroke="#1F2937" stroke-width="4"/>
+    <rect x="100" y="578" width="50" height="22" rx="10" fill="#111827"/><rect x="150" y="578" width="50" height="22" rx="10" fill="#111827"/>
+    
+    <g id="sh8p0-arm-l">
+      <rect x="76" y="244" width="32" height="118" rx="16" fill="#FFB703" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="92" cy="368" r="18" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+    </g>
+    <g id="sh8p0-arm-r">
+      <g id="sh8p0-tool"><rect x="203" y="372" width="10" height="56" rx="3" fill="#9CA3AF"/><rect x="198" y="352" width="20" height="32" rx="7" fill="#EF4444" stroke="#1F2937" stroke-width="3"/></g>
+      <rect x="192" y="244" width="32" height="118" rx="16" fill="#FFB703" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="208" cy="368" r="18" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+      <g id="sh8p0-phone" opacity="0"><rect x="196" y="344" width="26" height="44" rx="6" fill="#111827" stroke="#fff" stroke-width="2"/></g>
+    </g>
+    <rect x="98" y="236" width="104" height="220" rx="30" fill="#FFB703" stroke="#1F2937" stroke-width="5"/>
+    <path d="M104 262 H196 V430 Q196 452 174 452 H126 Q104 452 104 430 Z" fill="#2F6BFF" stroke="#1F2937" stroke-width="5"/>
+    <rect x="104" y="330" width="92" height="14" fill="#E5E7EB" opacity=".9"/><rect x="104" y="384" width="92" height="14" fill="#E5E7EB" opacity=".9"/>
+    <rect x="138" y="226" width="24" height="20" fill="#F4C9A0"/>
+    <g id="sh8p0-head">
+      <circle cx="150" cy="160" r="72" fill="#F4C9A0" stroke="#1F2937" stroke-width="5"/>
+      <circle cx="78" cy="166" r="13" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/><circle cx="222" cy="166" r="13" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+      
+      <ellipse cx="112" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <ellipse cx="188" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <g id="sh8p0-brows">
+        <rect class="brow-l" x="110" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+        <rect class="brow-r" x="160" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+      </g>
+      <g id="sh8p0-eyes">
+        <ellipse cx="127" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <ellipse cx="173" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <g class="pupils"><circle cx="129" cy="153" r="8" fill="#1F2937"/><circle cx="175" cy="153" r="8" fill="#1F2937"/>
+          <circle cx="132" cy="149" r="3" fill="#fff"/><circle cx="178" cy="149" r="3" fill="#fff"/></g>
+        <g id="sh8p0-lids"><ellipse cx="127" cy="150" rx="17" ry="19" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+          <ellipse cx="173" cy="150" rx="17" ry="19" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/></g>
+      </g>
+      <g transform="translate(150 192)">
+        <path id="sh8p0-mouth-smile" d="M-20 -4 Q0 16 20 -4" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round"/>
+        <path id="sh8p0-mouth-flat" d="M-14 2 H14" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <path id="sh8p0-mouth-frown" d="M-18 8 Q0 -8 18 8" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <ellipse id="sh8p0-mouth-o" cx="0" cy="4" rx="10" ry="13" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" opacity="0"/>
+        <path id="sh8p0-mouth-open" d="M-22 -4 Q0 30 22 -4 Q0 2 -22 -4 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+      </g>
+      <path d="M80 128 Q80 62 150 58 Q220 62 220 128 Z" fill="#FFC93C" stroke="#1F2937" stroke-width="5"/>
+      <rect x="64" y="120" width="172" height="18" rx="9" fill="#FFC93C" stroke="#1F2937" stroke-width="5"/>
+      <path d="M158 72 L142 96 H153 L148 112 L166 88 H155 Z" fill="#1F2937" opacity=".85"/>
+    </g>
+  </g></svg><div class="tag toi">TOI</div></div></div>
+      </div>
+      <div id="sh9" class="clip" data-start="25.030" data-duration="3.810" data-track-index="2" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow style="z-index:10">
+        <div class="cam" id="sh9-cam"><div class="bg-solid" style="background:#0B1630"></div></div><div class="ctaw"><div class="ctat" id="sh9-t">COMMENTE</div><div class="inp" id="sh9-in"><div class="tx" id="sh9-tx">|</div><div class="go">➤</div></div><div class="ctas" id="sh9-s">et je te montre comment ça marche<br>sur <span class="hl">ton numéro</span></div><div class="heart" id="sh9-h">❤️</div></div><div class="perso" id="sh9p0-wrap" style="left:330px;top:624px;width:400px;height:826px"><svg viewBox="0 0 300 620" xmlns="http://www.w3.org/2000/svg" overflow="visible"><g id="sh9p0-body">
+    <ellipse cx="150" cy="606" rx="96" ry="12" fill="#000" opacity=".22"/>
+    <rect x="112" y="440" width="34" height="150" rx="14" fill="#1E3A8A" stroke="#1F2937" stroke-width="4"/>
+    <rect x="154" y="440" width="34" height="150" rx="14" fill="#1E3A8A" stroke="#1F2937" stroke-width="4"/>
+    <rect x="100" y="578" width="50" height="22" rx="10" fill="#111827"/><rect x="150" y="578" width="50" height="22" rx="10" fill="#111827"/>
+    
+    <g id="sh9p0-arm-l">
+      <rect x="76" y="244" width="32" height="118" rx="16" fill="#FFB703" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="92" cy="368" r="18" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+    </g>
+    <g id="sh9p0-arm-r">
+      <g id="sh9p0-tool"><rect x="203" y="372" width="10" height="56" rx="3" fill="#9CA3AF"/><rect x="198" y="352" width="20" height="32" rx="7" fill="#EF4444" stroke="#1F2937" stroke-width="3"/></g>
+      <rect x="192" y="244" width="32" height="118" rx="16" fill="#FFB703" stroke="#1F2937" stroke-width="4"/>
+      <circle cx="208" cy="368" r="18" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+      <g id="sh9p0-phone" opacity="0"><rect x="196" y="344" width="26" height="44" rx="6" fill="#111827" stroke="#fff" stroke-width="2"/></g>
+    </g>
+    <rect x="98" y="236" width="104" height="220" rx="30" fill="#FFB703" stroke="#1F2937" stroke-width="5"/>
+    <path d="M104 262 H196 V430 Q196 452 174 452 H126 Q104 452 104 430 Z" fill="#2F6BFF" stroke="#1F2937" stroke-width="5"/>
+    <rect x="104" y="330" width="92" height="14" fill="#E5E7EB" opacity=".9"/><rect x="104" y="384" width="92" height="14" fill="#E5E7EB" opacity=".9"/>
+    <rect x="138" y="226" width="24" height="20" fill="#F4C9A0"/>
+    <g id="sh9p0-head">
+      <circle cx="150" cy="160" r="72" fill="#F4C9A0" stroke="#1F2937" stroke-width="5"/>
+      <circle cx="78" cy="166" r="13" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/><circle cx="222" cy="166" r="13" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+      
+      <ellipse cx="112" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <ellipse cx="188" cy="178" rx="13" ry="7" fill="#F28B82" opacity=".5"/>
+      <g id="sh9p0-brows">
+        <rect class="brow-l" x="110" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+        <rect class="brow-r" x="160" y="116" width="30" height="8" rx="4" fill="#1F2937"/>
+      </g>
+      <g id="sh9p0-eyes">
+        <ellipse cx="127" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <ellipse cx="173" cy="150" rx="15" ry="17" fill="#fff" stroke="#1F2937" stroke-width="4"/>
+        <g class="pupils"><circle cx="129" cy="153" r="8" fill="#1F2937"/><circle cx="175" cy="153" r="8" fill="#1F2937"/>
+          <circle cx="132" cy="149" r="3" fill="#fff"/><circle cx="178" cy="149" r="3" fill="#fff"/></g>
+        <g id="sh9p0-lids"><ellipse cx="127" cy="150" rx="17" ry="19" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/>
+          <ellipse cx="173" cy="150" rx="17" ry="19" fill="#F4C9A0" stroke="#1F2937" stroke-width="4"/></g>
+      </g>
+      <g transform="translate(150 192)">
+        <path id="sh9p0-mouth-smile" d="M-20 -4 Q0 16 20 -4" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round"/>
+        <path id="sh9p0-mouth-flat" d="M-14 2 H14" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <path id="sh9p0-mouth-frown" d="M-18 8 Q0 -8 18 8" fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <ellipse id="sh9p0-mouth-o" cx="0" cy="4" rx="10" ry="13" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" opacity="0"/>
+        <path id="sh9p0-mouth-open" d="M-22 -4 Q0 30 22 -4 Q0 2 -22 -4 Z" fill="#7F1D1D" stroke="#1F2937" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+      </g>
+      <path d="M80 128 Q80 62 150 58 Q220 62 220 128 Z" fill="#FFC93C" stroke="#1F2937" stroke-width="5"/>
+      <rect x="64" y="120" width="172" height="18" rx="9" fill="#FFC93C" stroke="#1F2937" stroke-width="5"/>
+      <path d="M158 72 L142 96 H153 L148 112 L166 88 H155 Z" fill="#1F2937" opacity=".85"/>
+    </g>
+  </g></svg></div>
+      </div>
+      <div id="caps" class="clip" data-start="0" data-duration="28.84" data-track-index="20" data-track-kind="captions" data-layout-allow-overlap style="z-index:50;overflow:visible">
+        <div id="c0" class="cap clip" data-start="0.000" data-duration="0.380" data-track-index="20"><div class="cap-in"><span class="w" id="w0">Tu</span> <span class="w" id="w1">viens</span> <span class="w" id="w2">de</span></div></div>
+        <div id="c1" class="cap clip" data-start="0.380" data-duration="1.420" data-track-index="20"><div class="cap-in"><span class="w" id="w3">perdre</span> <span class="w" id="w4">un</span> <span class="w hl" id="w5">chantier.</span></div></div>
+        <div id="c2" class="cap clip" data-start="1.800" data-duration="0.300" data-track-index="20"><div class="cap-in"><span class="w" id="w6">Et</span> <span class="w" id="w7">tu</span> <span class="w" id="w8">le</span></div></div>
+        <div id="c3" class="cap clip" data-start="2.100" data-duration="1.220" data-track-index="20"><div class="cap-in"><span class="w" id="w9">sais</span> <span class="w" id="w10">même</span> <span class="w" id="w11">pas.</span></div></div>
+        <div id="c4" class="cap clip" data-start="3.320" data-duration="0.660" data-track-index="20"><div class="cap-in"><span class="w" id="w12">Une</span> <span class="w" id="w13">cliente</span> <span class="w" id="w14">a</span></div></div>
+        <div id="c5" class="cap clip" data-start="3.980" data-duration="0.920" data-track-index="20"><div class="cap-in"><span class="w" id="w15">une</span> <span class="w" id="w16">panne.</span></div></div>
+        <div id="c6" class="cap clip" data-start="4.900" data-duration="0.520" data-track-index="20"><div class="cap-in"><span class="w" id="w17">Elle</span> <span class="w" id="w18">cherche</span> <span class="w" id="w19">un</span></div></div>
+        <div id="c7" class="cap clip" data-start="5.420" data-duration="0.780" data-track-index="20"><div class="cap-in"><span class="w hl" id="w20">électricien</span> <span class="w" id="w21">sur</span></div></div>
+        <div id="c8" class="cap clip" data-start="6.200" data-duration="0.780" data-track-index="20"><div class="cap-in"><span class="w" id="w22">Google.</span></div></div>
+        <div id="c9" class="cap clip" data-start="6.980" data-duration="0.600" data-track-index="20"><div class="cap-in"><span class="w" id="w23">Elle</span> <span class="w" id="w24">t&#x27;appelle,</span></div></div>
+        <div id="c10" class="cap clip" data-start="7.580" data-duration="0.620" data-track-index="20"><div class="cap-in"><span class="w hl" id="w25">toi.</span></div></div>
+        <div id="c11" class="cap clip" data-start="8.200" data-duration="0.320" data-track-index="20"><div class="cap-in"><span class="w" id="w26">Mais</span> <span class="w" id="w27">t&#x27;as</span> <span class="w" id="w28">les</span></div></div>
+        <div id="c12" class="cap clip" data-start="8.520" data-duration="0.320" data-track-index="20"><div class="cap-in"><span class="w" id="w29">mains</span> <span class="w" id="w30">dans</span> <span class="w" id="w31">le</span></div></div>
+        <div id="c13" class="cap clip" data-start="8.840" data-duration="0.620" data-track-index="20"><div class="cap-in"><span class="w hl" id="w32">tableau.</span></div></div>
+        <div id="c14" class="cap clip" data-start="9.460" data-duration="0.380" data-track-index="20"><div class="cap-in"><span class="w" id="w33">Tu</span> <span class="w" id="w34">peux</span> <span class="w" id="w35">pas</span></div></div>
+        <div id="c15" class="cap clip" data-start="9.840" data-duration="0.760" data-track-index="20"><div class="cap-in"><span class="w" id="w36">décrocher.</span></div></div>
+        <div id="c16" class="cap clip" data-start="10.600" data-duration="0.940" data-track-index="20"><div class="cap-in"><span class="w" id="w37">Elle</span> <span class="w" id="w38">attend</span> <span class="w" id="w39">pas.</span></div></div>
+        <div id="c17" class="cap clip" data-start="11.540" data-duration="0.500" data-track-index="20"><div class="cap-in"><span class="w" id="w40">Elle</span> <span class="w" id="w41">appelle</span> <span class="w" id="w42">le</span></div></div>
+        <div id="c18" class="cap clip" data-start="12.040" data-duration="0.800" data-track-index="20"><div class="cap-in"><span class="w hl" id="w43">suivant.</span></div></div>
+        <div id="c19" class="cap clip" data-start="12.840" data-duration="0.320" data-track-index="20"><div class="cap-in"><span class="w" id="w44">Et</span> <span class="w" id="w45">c&#x27;est</span> <span class="w hl" id="w46">lui</span></div></div>
+        <div id="c20" class="cap clip" data-start="13.160" data-duration="1.200" data-track-index="20"><div class="cap-in"><span class="w" id="w47">qui</span> <span class="w" id="w48">décroche.</span></div></div>
+        <div id="c21" class="cap clip" data-start="14.360" data-duration="0.660" data-track-index="20"><div class="cap-in"><span class="w" id="w49">Lui</span> <span class="w" id="w50">qui</span> <span class="w" id="w51">signe</span></div></div>
+        <div id="c22" class="cap clip" data-start="15.020" data-duration="0.980" data-track-index="20"><div class="cap-in"><span class="w" id="w52">le</span> <span class="w" id="w53">devis.</span></div></div>
+        <div id="c23" class="cap clip" data-start="16.000" data-duration="0.900" data-track-index="20"><div class="cap-in"><span class="w" id="w54">Avec</span> <span class="w" id="w55">Waykiz,</span></div></div>
+        <div id="c24" class="cap clip" data-start="16.900" data-duration="0.760" data-track-index="20"><div class="cap-in"><span class="w" id="w56">chaque</span> <span class="w" id="w57">appel</span> <span class="w" id="w58">manqué</span></div></div>
+        <div id="c25" class="cap clip" data-start="17.660" data-duration="0.840" data-track-index="20"><div class="cap-in"><span class="w" id="w59">déclenche</span> <span class="w" id="w60">un</span> <span class="w hl" id="w61">SMS</span></div></div>
+        <div id="c26" class="cap clip" data-start="18.500" data-duration="0.500" data-track-index="20"><div class="cap-in"><span class="w" id="w62">en</span> <span class="w" id="w63">moins</span> <span class="w" id="w64">d&#x27;une</span></div></div>
+        <div id="c27" class="cap clip" data-start="19.000" data-duration="0.880" data-track-index="20"><div class="cap-in"><span class="w" id="w65">minute.</span></div></div>
+        <div id="c28" class="cap clip" data-start="19.880" data-duration="0.500" data-track-index="20"><div class="cap-in"><span class="w" id="w66">Elle</span> <span class="w" id="w67">laisse</span> <span class="w" id="w68">sa</span></div></div>
+        <div id="c29" class="cap clip" data-start="20.380" data-duration="0.840" data-track-index="20"><div class="cap-in"><span class="w" id="w69">demande.</span></div></div>
+        <div id="c30" class="cap clip" data-start="21.220" data-duration="0.340" data-track-index="20"><div class="cap-in"><span class="w" id="w70">Et</span> <span class="w" id="w71">toi,</span></div></div>
+        <div id="c31" class="cap clip" data-start="21.560" data-duration="0.460" data-track-index="20"><div class="cap-in"><span class="w" id="w72">tu</span> <span class="w" id="w73">rappelles</span> <span class="w" id="w74">en</span></div></div>
+        <div id="c32" class="cap clip" data-start="22.020" data-duration="1.760" data-track-index="20"><div class="cap-in"><span class="w" id="w75">descendant</span> <span class="w" id="w76">de</span> <span class="w hl" id="w77">l&#x27;échelle.</span></div></div>
+        <div id="c33" class="cap clip" data-start="23.780" data-duration="0.680" data-track-index="20"><div class="cap-in"><span class="w" id="w78">Le</span> <span class="w" id="w79">chantier</span> <span class="w" id="w80">reste</span></div></div>
+        <div id="c34" class="cap clip" data-start="24.460" data-duration="0.920" data-track-index="20"><div class="cap-in"><span class="w" id="w81">chez</span> <span class="w hl" id="w82">toi.</span></div></div>
+      </div>
+      <audio id="voice" src="assets/voice.wav" data-start="0" data-duration="28.235" data-track-index="21" data-volume="1"></audio>
+      <audio id="sfx0" src="assets/sfx/ping.mp3" data-start="0.820" data-duration="1.30" data-track-index="30" data-volume="0.35"></audio>
+      <audio id="sfx1" src="assets/sfx/whoosh-short.mp3" data-start="2.970" data-duration="0.57" data-track-index="31" data-volume="0.4"></audio>
+      <audio id="sfx2" src="assets/sfx/whoosh-short.mp3" data-start="6.630" data-duration="0.57" data-track-index="32" data-volume="0.4"></audio>
+      <audio id="sfx3" src="assets/sfx/ping.mp3" data-start="7.130" data-duration="1.30" data-track-index="33" data-volume="0.3"></audio>
+      <audio id="sfx4" src="assets/sfx/whoosh-short.mp3" data-start="7.850" data-duration="0.57" data-track-index="34" data-volume="0.4"></audio>
+      <audio id="sfx5" src="assets/sfx/ping.mp3" data-start="8.300" data-duration="1.30" data-track-index="35" data-volume="0.35"></audio>
+      <audio id="sfx6" src="assets/sfx/whoosh-short.mp3" data-start="10.250" data-duration="0.57" data-track-index="36" data-volume="0.4"></audio>
+      <audio id="sfx7" src="assets/sfx/pop.mp3" data-start="11.640" data-duration="0.72" data-track-index="37" data-volume="0.35"></audio>
+      <audio id="sfx8" src="assets/sfx/click.mp3" data-start="12.490" data-duration="0.37" data-track-index="38" data-volume="0.4"></audio>
+      <audio id="sfx9" src="assets/sfx/impact-bass-1.mp3" data-start="13.090" data-duration="2.10" data-track-index="39" data-volume="0.4"></audio>
+      <audio id="sfx10" src="assets/sfx/impact-bass-1.mp3" data-start="14.980" data-duration="2.10" data-track-index="40" data-volume="0.5"></audio>
+      <audio id="sfx11" src="assets/sfx/whoosh-short.mp3" data-start="15.650" data-duration="0.57" data-track-index="41" data-volume="0.4"></audio>
+      <audio id="sfx12" src="assets/sfx/pop.mp3" data-start="17.020" data-duration="0.72" data-track-index="42" data-volume="0.3"></audio>
+      <audio id="sfx13" src="assets/sfx/pop.mp3" data-start="18.200" data-duration="0.72" data-track-index="43" data-volume="0.3"></audio>
+      <audio id="sfx14" src="assets/sfx/pop.mp3" data-start="19.000" data-duration="0.72" data-track-index="44" data-volume="0.3"></audio>
+      <audio id="sfx15" src="assets/sfx/whoosh-short.mp3" data-start="19.530" data-duration="0.57" data-track-index="45" data-volume="0.4"></audio>
+      <audio id="sfx16" src="assets/sfx/notification.mp3" data-start="20.000" data-duration="1.20" data-track-index="46" data-volume="0.3"></audio>
+      <audio id="sfx17" src="assets/sfx/notification.mp3" data-start="20.380" data-duration="1.20" data-track-index="47" data-volume="0.3"></audio>
+      <audio id="sfx18" src="assets/sfx/click.mp3" data-start="21.360" data-duration="0.37" data-track-index="48" data-volume="0.3"></audio>
+      <audio id="sfx19" src="assets/sfx/whoosh-short.mp3" data-start="23.430" data-duration="0.57" data-track-index="49" data-volume="0.4"></audio>
+      <audio id="sfx20" src="assets/sfx/whoosh-short.mp3" data-start="25.030" data-duration="0.57" data-track-index="50" data-volume="0.4"></audio>
+      <audio id="sfx21" src="assets/sfx/typing.mp3" data-start="26.080" data-duration="1.50" data-track-index="51" data-volume="0.35"></audio>
+      <audio id="sfx22" src="assets/sfx/chime.mp3" data-start="26.780" data-duration="1.60" data-track-index="52" data-volume="0.35"></audio>
+    </div>
+    <script>
+      const DATA = {"duration": 28.84, "shots": [{"start": 0.0, "end": 3.27, "transition": "glisse", "camera": "zoom_in", "persos": [{"id": "sh0p0", "pose": "explique", "expr": "content", "entree": "aucune", "k": 0, "parle": false, "blinks": [0.6]}], "actions": [{"qui": "sh0p0", "t": 2.1, "pose": "hausse", "expr": "surpris"}], "items": [{"sel": "#sh0p0-ic", "t": 0.82, "how": "pop", "wiggle": 4}], "stars": [], "rings": [], "types": [], "punch": [2.1], "heart": null, "heartT": null}, {"start": 2.97, "end": 6.93, "transition": "glisse", "camera": "pan_d", "persos": [{"id": "sh1p0", "pose": "desespoir", "expr": "triste", "entree": "bas", "k": 0, "parle": false, "blinks": [3.87, 6.57]}], "actions": [{"qui": "sh1p0", "t": 4.98, "pose": "telephone", "expr": "neutre"}], "items": [], "stars": [], "rings": [], "types": [], "punch": [], "heart": null, "heartT": null}, {"start": 6.63, "end": 8.15, "transition": "monte", "camera": "zoom_in", "persos": [], "actions": [], "items": [{"sel": "#sh2-ph", "t": 6.98, "how": "bas"}], "stars": [], "rings": ["#sh2-ring"], "types": [], "punch": [], "heart": null, "heartT": null}, {"start": 7.85, "end": 10.55, "transition": "zoom", "camera": "pan_d", "persos": [{"id": "sh3p0", "pose": "bras_bas", "expr": "neutre", "entree": "pop", "k": 0, "parle": false, "blinks": [8.75]}], "actions": [{"qui": "sh3p0", "t": 9.54, "pose": "hausse", "expr": "triste"}], "items": [{"sel": "#sh3p0-ic", "t": 8.3, "how": "pop", "wiggle": 4}], "stars": [], "rings": [], "types": [], "punch": [], "heart": null, "heartT": null}, {"start": 10.25, "end": 12.79, "transition": "glisse", "camera": "pan_g", "persos": [{"id": "sh4p0", "pose": "telephone", "expr": "fache", "entree": "pop", "k": 0, "parle": true, "blinks": [11.15]}], "actions": [], "items": [{"sel": "#sh4p0-say", "t": 11.64, "how": "pop"}], "stars": [], "rings": [], "types": [], "punch": [], "heart": null, "heartT": null}, {"start": 12.49, "end": 15.95, "transition": "flash", "camera": "zoom_out", "persos": [{"id": "sh5p0", "pose": "desespoir", "expr": "triste", "entree": "gauche", "k": 0, "parle": false, "blinks": [13.39]}, {"id": "sh5p1", "pose": "telephone", "expr": "ravi", "entree": "droite", "k": 1, "parle": false, "blinks": [14.09]}], "actions": [], "items": [{"sel": "#sh5-lbl", "t": 13.226, "how": "pop"}, {"sel": "#sh5-lbr", "t": 14.78, "how": "pop"}, {"sel": "#sh5-vs", "t": 13.09, "how": "pop"}, {"sel": "#sh5-stamp", "t": 14.78, "how": "tampon"}], "stars": [], "rings": [], "types": [], "punch": [], "heart": null, "heartT": null}, {"start": 15.65, "end": 19.83, "transition": "zoom", "camera": "pan_d", "persos": [{"id": "sh6p0", "pose": "explique", "expr": "content", "entree": "bas", "k": 0, "parle": false, "blinks": [16.55, 19.25]}], "actions": [], "items": [{"sel": "#sh6-bd", "t": 16.05, "how": "pop"}, {"sel": "#sh6e0", "t": 17.02, "how": "gauche"}, {"sel": "#sh6e1", "t": 18.2, "how": "gauche"}, {"sel": "#sh6e2", "t": 19.0, "how": "gauche"}], "stars": [], "rings": [], "types": [], "punch": [], "heart": null, "heartT": null}, {"start": 19.53, "end": 23.73, "transition": "glisse", "camera": "zoom_in", "persos": [], "actions": [], "items": [{"sel": "#sh7m0", "t": 20.0, "how": "bas"}, {"sel": "#sh7m1", "t": 20.38, "how": "bas"}, {"sel": "#sh7m2", "t": 21.36, "how": "bas"}, {"sel": "#sh7-ph", "t": 19.88, "how": "bas"}], "stars": [], "rings": [], "types": [], "punch": [], "heart": null, "heartT": null}, {"start": 23.43, "end": 25.33, "transition": "monte", "camera": "zoom_out", "persos": [{"id": "sh8p0", "pose": "pouce", "expr": "ravi", "entree": "bas", "k": 0, "parle": false, "blinks": [24.33]}], "actions": [{"qui": "sh8p0", "t": 24.68, "pose": "joie", "saute": 1}], "items": [], "stars": [], "rings": [], "types": [], "punch": [24.68], "heart": null, "heartT": null}, {"start": 25.03, "end": 28.84, "transition": "zoom", "camera": "pan_g", "persos": [{"id": "sh9p0", "pose": "pouce", "expr": "ravi", "entree": "droite", "k": 0, "parle": false, "blinks": [25.93, 28.63]}], "actions": [], "items": [{"sel": "#sh9-t", "t": 25.43, "how": "pop"}, {"sel": "#sh9-in", "t": 25.63, "how": "bas"}, {"sel": "#sh9-s", "t": 27.08, "how": "fondu"}], "stars": [], "rings": [], "types": [{"sel": "#sh9-tx", "text": "APPEL", "chars": ["A", "P", "P", "E", "L"], "t": 26.08}], "punch": [], "heart": "#sh9-h", "heartT": 26.78}], "groups": [{"id": "c0", "start": 0.0}, {"id": "c1", "start": 0.38}, {"id": "c2", "start": 1.8}, {"id": "c3", "start": 2.1}, {"id": "c4", "start": 3.32}, {"id": "c5", "start": 3.98}, {"id": "c6", "start": 4.9}, {"id": "c7", "start": 5.42}, {"id": "c8", "start": 6.2}, {"id": "c9", "start": 6.98}, {"id": "c10", "start": 7.58}, {"id": "c11", "start": 8.2}, {"id": "c12", "start": 8.52}, {"id": "c13", "start": 8.84}, {"id": "c14", "start": 9.46}, {"id": "c15", "start": 9.84}, {"id": "c16", "start": 10.6}, {"id": "c17", "start": 11.54}, {"id": "c18", "start": 12.04}, {"id": "c19", "start": 12.84}, {"id": "c20", "start": 13.16}, {"id": "c21", "start": 14.36}, {"id": "c22", "start": 15.02}, {"id": "c23", "start": 16.0}, {"id": "c24", "start": 16.9}, {"id": "c25", "start": 17.66}, {"id": "c26", "start": 18.5}, {"id": "c27", "start": 19.0}, {"id": "c28", "start": 19.88}, {"id": "c29", "start": 20.38}, {"id": "c30", "start": 21.22}, {"id": "c31", "start": 21.56}, {"id": "c32", "start": 22.02}, {"id": "c33", "start": 23.78}, {"id": "c34", "start": 24.46}], "poses": {"bras_bas": {"l": 6, "r": -6, "phone": 0, "tool": 1}, "explique": {"l": 10, "r": -100, "phone": 0, "tool": 1}, "pointe": {"l": 8, "r": -160, "phone": 0, "tool": 0}, "telephone": {"l": 6, "r": -150, "phone": 1, "tool": 0}, "joie": {"l": 145, "r": -145, "phone": 0, "tool": 0}, "desespoir": {"l": 155, "r": -155, "phone": 0, "tool": 0}, "pouce": {"l": 8, "r": -88, "phone": 0, "tool": 0}, "hausse": {"l": 60, "r": -60, "phone": 0, "tool": 0}}, "expressions": {"neutre": {"mouth": "flat", "bl": 0, "br": 0, "by": 0, "eye": 1}, "content": {"mouth": "smile", "bl": 0, "br": 0, "by": -4, "eye": 1}, "triste": {"mouth": "frown", "bl": -14, "br": 14, "by": 2, "eye": 0.95}, "surpris": {"mouth": "o", "bl": 0, "br": 0, "by": -12, "eye": 1.15}, "fache": {"mouth": "frown", "bl": 16, "br": -16, "by": 4, "eye": 0.95}, "ravi": {"mouth": "open", "bl": 0, "br": 0, "by": -8, "eye": 1.05}, "parle": {"mouth": "open", "bl": 0, "br": 0, "by": -4, "eye": 1}}, "words": [{"id": "w0", "start": 0.0, "end": 0.1}, {"id": "w1", "start": 0.1, "end": 0.24}, {"id": "w2", "start": 0.24, "end": 0.38}, {"id": "w3", "start": 0.38, "end": 0.62}, {"id": "w4", "start": 0.62, "end": 0.82}, {"id": "w5", "start": 0.82, "end": 1.18}, {"id": "w6", "start": 1.8, "end": 1.9}, {"id": "w7", "start": 1.9, "end": 2.0}, {"id": "w8", "start": 2.0, "end": 2.1}, {"id": "w9", "start": 2.1, "end": 2.22}, {"id": "w10", "start": 2.22, "end": 2.36}, {"id": "w11", "start": 2.36, "end": 2.58}, {"id": "w12", "start": 3.32, "end": 3.48}, {"id": "w13", "start": 3.48, "end": 3.92}, {"id": "w14", "start": 3.92, "end": 3.98}, {"id": "w15", "start": 3.98, "end": 4.1}, {"id": "w16", "start": 4.1, "end": 4.76}, {"id": "w17", "start": 4.9, "end": 4.98}, {"id": "w18", "start": 4.98, "end": 5.22}, {"id": "w19", "start": 5.22, "end": 5.42}, {"id": "w20", "start": 5.42, "end": 5.98}, {"id": "w21", "start": 5.98, "end": 6.2}, {"id": "w22", "start": 6.2, "end": 6.38}, {"id": "w23", "start": 6.98, "end": 7.14}, {"id": "w24", "start": 7.36, "end": 7.58}, {"id": "w25", "start": 7.58, "end": 7.76}, {"id": "w26", "start": 8.2, "end": 8.32}, {"id": "w27", "start": 8.37, "end": 8.42}, {"id": "w28", "start": 8.42, "end": 8.52}, {"id": "w29", "start": 8.52, "end": 8.62}, {"id": "w30", "start": 8.62, "end": 8.76}, {"id": "w31", "start": 8.76, "end": 8.84}, {"id": "w32", "start": 8.84, "end": 9.2}, {"id": "w33", "start": 9.46, "end": 9.54}, {"id": "w34", "start": 9.54, "end": 9.68}, {"id": "w35", "start": 9.68, "end": 9.84}, {"id": "w36", "start": 9.84, "end": 10.26}, {"id": "w37", "start": 10.6, "end": 10.72}, {"id": "w38", "start": 10.72, "end": 10.9}, {"id": "w39", "start": 10.9, "end": 11.1}, {"id": "w40", "start": 11.54, "end": 11.64}, {"id": "w41", "start": 11.64, "end": 11.86}, {"id": "w42", "start": 11.86, "end": 12.04}, {"id": "w43", "start": 12.04, "end": 12.4}, {"id": "w44", "start": 12.84, "end": 12.92}, {"id": "w45", "start": 12.99, "end": 13.06}, {"id": "w46", "start": 13.06, "end": 13.16}, {"id": "w47", "start": 13.16, "end": 13.32}, {"id": "w48", "start": 13.32, "end": 13.78}, {"id": "w49", "start": 14.36, "end": 14.62}, {"id": "w50", "start": 14.62, "end": 14.78}, {"id": "w51", "start": 14.78, "end": 15.02}, {"id": "w52", "start": 15.02, "end": 15.14}, {"id": "w53", "start": 15.14, "end": 15.42}, {"id": "w54", "start": 16.0, "end": 16.16}, {"id": "w55", "start": 16.16, "end": 16.66}, {"id": "w56", "start": 16.9, "end": 17.02}, {"id": "w57", "start": 17.02, "end": 17.26}, {"id": "w58", "start": 17.26, "end": 17.66}, {"id": "w59", "start": 17.66, "end": 18.08}, {"id": "w60", "start": 18.08, "end": 18.2}, {"id": "w61", "start": 18.2, "end": 18.5}, {"id": "w62", "start": 18.5, "end": 18.74}, {"id": "w63", "start": 18.74, "end": 18.86}, {"id": "w64", "start": 18.93, "end": 19.0}, {"id": "w65", "start": 19.0, "end": 19.28}, {"id": "w66", "start": 19.88, "end": 20.0}, {"id": "w67", "start": 20.0, "end": 20.24}, {"id": "w68", "start": 20.24, "end": 20.38}, {"id": "w69", "start": 20.38, "end": 20.64}, {"id": "w70", "start": 21.22, "end": 21.36}, {"id": "w71", "start": 21.36, "end": 21.5}, {"id": "w72", "start": 21.56, "end": 21.64}, {"id": "w73", "start": 21.64, "end": 21.9}, {"id": "w74", "start": 21.9, "end": 22.02}, {"id": "w75", "start": 22.02, "end": 22.36}, {"id": "w76", "start": 22.36, "end": 22.42}, {"id": "w77", "start": 23.1, "end": 23.78}, {"id": "w78", "start": 23.78, "end": 23.94}, {"id": "w79", "start": 23.94, "end": 24.26}, {"id": "w80", "start": 24.26, "end": 24.46}, {"id": "w81", "start": 24.46, "end": 24.68}, {"id": "w82", "start": 24.68, "end": 24.88}]};
+      const tl = gsap.timeline({ paused: true });
+      const D = DATA.duration;
+      const POSES = DATA.poses, EXPR = DATA.expressions;
+      const MOUTHS = ["smile", "flat", "frown", "o", "open"];
+
+      function setupPerso(p) {
+        gsap.set(`#${p}-arm-l`, { svgOrigin: "92 250" });
+        gsap.set(`#${p}-arm-r`, { svgOrigin: "208 250" });
+        gsap.set(`#${p}-head`, { svgOrigin: "150 230" });
+        gsap.set(`#${p}-body`, { svgOrigin: "150 600" });
+        gsap.set(`#${p}-lids`, { svgOrigin: "150 150", scaleY: 0 });
+        gsap.set(`#${p}-eyes`, { svgOrigin: "150 150" });
+        gsap.set(`#${p}-brows .brow-l`, { svgOrigin: "125 120" });
+        gsap.set(`#${p}-brows .brow-r`, { svgOrigin: "175 120" });
+      }
+      function pose(p, name, t, d) {
+        const q = POSES[name] || POSES.bras_bas;
+        tl.to(`#${p}-arm-r`, { rotation: q.r, duration: d, ease: "back.out(1.7)" }, t);
+        tl.to(`#${p}-arm-l`, { rotation: q.l, duration: d, ease: "back.out(1.5)" }, t + (d > 0.05 ? 0.07 : 0));
+        tl.to(`#${p}-phone`, { opacity: q.phone, duration: 0.05 }, t + d * 0.5);
+        tl.to(`#${p}-tool`, { opacity: q.tool, duration: 0.05 }, t + d * 0.5);
+      }
+      function expr(p, name, t, d) {
+        const e = EXPR[name] || EXPR.neutre;
+        MOUTHS.forEach((m) => tl.to(`#${p}-mouth-${m}`, { opacity: m === e.mouth ? 1 : 0, duration: 0.04 }, t + d * 0.4));
+        tl.to(`#${p}-brows .brow-l`, { rotation: e.bl, y: e.by, duration: d, ease: "power2.out" }, t);
+        tl.to(`#${p}-brows .brow-r`, { rotation: e.br, y: e.by, duration: d, ease: "power2.out" }, t + 0.03);
+        tl.to(`#${p}-eyes`, { scale: e.eye, duration: d, ease: "back.out(2)" }, t);
+        // prise d'élan : petit écrasement puis rebond
+        if (d > 0.05) {
+          tl.to(`#${p}-body`, { scaleY: 0.96, scaleX: 1.03, duration: 0.08, ease: "power2.in" }, t);
+          tl.to(`#${p}-body`, { scaleY: 1, scaleX: 1, duration: 0.4, ease: "elastic.out(1, 0.5)" }, t + 0.08);
+        }
+      }
+
+      DATA.shots.forEach((s, i) => {
+        const S = `#sh${i}`;
+        const t0 = s.start, t1 = s.end, dur = t1 - t0;
+        // transition d'entrée
+        if (i > 0) {
+          const tr = s.transition;
+          if (tr === "zoom") tl.fromTo(S, { scale: 1.35, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "power3.out" }, t0);
+          else if (tr === "flash") { tl.fromTo(S, { opacity: 0 }, { opacity: 1, duration: 0.12 }, t0); tl.fromTo(`${S}-flash`, { opacity: 0.95 }, { opacity: 0, duration: 0.35, ease: "power2.out" }, t0 + 0.05); }
+          else if (tr === "monte") tl.fromTo(S, { yPercent: 100 }, { yPercent: 0, duration: 0.38, ease: "power3.out" }, t0);
+          else tl.fromTo(S, { xPercent: 100 }, { xPercent: 0, duration: 0.36, ease: "power3.out" }, t0);
+        }
+        // caméra
+        const cam = `${S}-cam`;
+        const mv = { zoom_in: [1.0, 1.14, 0, 0], zoom_out: [1.16, 1.02, 0, 0], pan_g: [1.12, 1.12, 50, -50], pan_d: [1.12, 1.12, -50, 50], fixe: [1.04, 1.06, 0, 0] }[s.camera] || [1, 1.1, 0, 0];
+        tl.fromTo(cam, { scale: mv[0], x: mv[2] }, { scale: mv[1], x: mv[3], duration: dur + 0.4, ease: "sine.inOut" }, t0);
+        s.punch.forEach((pt) => {
+          tl.to(cam, { scale: "+=0.1", duration: 0.12, ease: "power3.out" }, pt);
+        });
+
+        // personnages
+        s.persos.forEach((p) => {
+          setupPerso(p.id);
+          pose(p.id, p.pose, t0, 0.01);
+          expr(p.id, p.expr, t0, 0.01);
+          const el = `#${p.id}-wrap`;
+          const te = i === 0 ? 0 : t0 + 0.15 + p.k * 0.12;
+          if (i === 0) tl.fromTo(el, { scale: 0.92 }, { scale: 1, duration: 0.3, ease: "back.out(2)" }, 0);
+          else if (p.entree === "gauche") tl.fromTo(el, { x: -700 }, { x: 0, duration: 0.45, ease: "power3.out" }, te);
+          else if (p.entree === "droite") tl.fromTo(el, { x: 700 }, { x: 0, duration: 0.45, ease: "power3.out" }, te);
+          else if (p.entree === "bas") tl.fromTo(el, { y: 900 }, { y: 0, duration: 0.45, ease: "back.out(1.4)" }, te);
+          else if (p.entree !== "aucune") tl.fromTo(el, { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2)" }, te);
+          // vie : respiration + tête
+          const n = Math.max(1, Math.floor((dur + 0.4) / 1.4));
+          tl.fromTo(`#${p.id}-head`, { rotation: -2 }, { rotation: 2, duration: 0.7, ease: "sine.inOut", yoyo: true, repeat: n * 2 - 1 }, t0);
+          p.blinks.forEach((b) => { tl.to(`#${p.id}-lids`, { scaleY: 1, duration: 0.05 }, b); tl.to(`#${p.id}-lids`, { scaleY: 0, duration: 0.07 }, b + 0.09); });
+          if (p.parle) {
+            const k = Math.max(1, Math.floor(dur / 0.24));
+            for (let j = 0; j < k; j++) tl.to(`#${p.id}-mouth-open`, { scaleY: j % 2 ? 1 : 0.35, svgOrigin: "150 192", duration: 0.12, ease: "none" }, t0 + 0.2 + j * 0.24);
+          }
+        });
+        s.actions.forEach((a) => {
+          if (a.pose) pose(a.qui, a.pose, a.t, 0.4);
+          if (a.expr) expr(a.qui, a.expr, a.t, 0.3);
+          if (a.saute) { tl.to(`#${a.qui}-wrap`, { y: -60, duration: 0.18, ease: "power2.out" }, a.t); tl.to(`#${a.qui}-wrap`, { y: 0, duration: 0.3, ease: "bounce.out" }, a.t + 0.18); }
+          if (a.tremble) tl.fromTo(`#${a.qui}-wrap`, { x: -10 }, { x: 10, duration: 0.05, ease: "none", yoyo: true, repeat: 7 }, a.t);
+        });
+        // éléments qui apparaissent (bulles, résultats, notifs, étapes, icônes...)
+        s.items.forEach((it) => {
+          const how = it.how || "pop";
+          if (how === "pop") tl.fromTo(it.sel, { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2.2)" }, it.t);
+          else if (how === "gauche") tl.fromTo(it.sel, { x: -120, opacity: 0 }, { x: 0, opacity: 1, duration: 0.32, ease: "power3.out" }, it.t);
+          else if (how === "bas") tl.fromTo(it.sel, { y: 140, opacity: 0 }, { y: 0, opacity: 1, duration: 0.34, ease: "power3.out" }, it.t);
+          else if (how === "tampon") { tl.fromTo(it.sel, { scale: 2.6, opacity: 0, rotation: -14 }, { scale: 1, opacity: 1, rotation: -8, duration: 0.22, ease: "power4.in" }, it.t); tl.fromTo(cam, { x: -14 }, { x: 14, duration: 0.04, yoyo: true, repeat: 5, ease: "none" }, it.t + 0.22); }
+          else if (how === "fondu") tl.fromTo(it.sel, { opacity: 0 }, { opacity: 1, duration: 0.4 }, it.t);
+          if (it.wiggle) tl.fromTo(it.sel, { rotation: -10 }, { rotation: 10, duration: 0.08, yoyo: true, repeat: Math.max(1, it.wiggle * 2 - 1), ease: "none" }, it.t + 0.35);
+        });
+        // étoiles qui se remplissent / compteurs
+        s.stars.forEach((st) => { st.on.forEach((sel, j) => tl.fromTo(sel, { color: "#CBD5E1", scale: 1 }, { color: "#F59E0B", scale: 1.25, duration: 0.12 }, st.t + j * 0.12).to(sel, { scale: 1, duration: 0.12 }, st.t + j * 0.12 + 0.12)); });
+        s.rings.forEach((r) => {
+          const n = Math.max(1, Math.floor(dur / 0.6));
+          tl.fromTo(r, { scale: 1, opacity: 0.9 }, { scale: 1.6, opacity: 0, duration: 0.6, ease: "power1.out", repeat: n - 1 }, t0 + 0.1);
+        });
+        s.types.forEach((ty) => {
+          // frappe du mot-clé lettre par lettre
+          ty.chars.forEach((c, j) => tl.set(ty.sel, { textContent: ty.text.slice(0, j + 1) }, ty.t + j * 0.09));
+        });
+        if (s.heart) tl.fromTo(s.heart, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "elastic.out(1, 0.45)" }, s.heartT);
+        if (s.heart) { const n = Math.max(1, Math.floor((t1 - s.heartT - 0.4) / 0.5)); tl.fromTo(s.heart, { scale: 1 }, { scale: 1.12, duration: 0.25, yoyo: true, repeat: n * 2 - 1, ease: "sine.inOut" }, s.heartT + 0.4); }
+      });
+
+      // sous-titres : groupe qui pop, mot actif qui grossit
+      DATA.groups.forEach((g) => tl.fromTo(`#${g.id} .cap-in`, { scale: 0.7 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, g.start));
+      DATA.words.forEach((w) => {
+        tl.fromTo(`#${w.id}`, { scale: 1, y: 0 }, { scale: 1.05, y: -8, duration: 0.08, ease: "power2.out" }, w.start);
+        tl.to(`#${w.id}`, { scale: 1, y: 0, duration: 0.12, ease: "power2.out" }, Math.max(w.start + 0.09, w.end));
+      });
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

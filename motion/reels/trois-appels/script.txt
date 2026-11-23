@@ -1,0 +1,26 @@
+# Format « Le conseil de Volt » (style des références : un décor de nuit, le patron et la mascotte, hologrammes). B1 Zéro appel perdu.
+== s1
+MARC [épuisé, il soupire en regardant son téléphone]: Trois appels manqués aujourd'hui…
+Trois clients partis.
+== s2
+VOLT [curieux, doux]: Ils ont laissé un *message* ?
+== s3
+MARC [agacé, il secoue la tête]: Jamais.
+Ils appellent le *suivant*.
+== s4
+VOLT [malicieux, sûr de lui]: Alors on change ça.
+*Regarde*.
+== s5
+VOLT [clair et simple, il explique à un ami]: Tu rates un appel ?
+Le client reçoit un *SMS* tout de suite.
+== s6
+VOLT [posé]: Et il te dit ce qu'il veut…
+par *écrit*.
+== s7
+MARC [intéressé mais un peu méfiant]: Et moi, je rappelle *quand* ?
+== s8
+VOLT [complice, sourire dans la voix]: Quand tu sors du chantier.
+Et tu sais déjà *pourquoi* il appelle.
+== cta
+VOLT [chaleureux et direct, sans ton commercial]: Écris *APPEL* en commentaire.
+Je te montre comment ça marche.

@@ -1,0 +1,10 @@
+{
+ "_explication": "Voix Kyutai (françaises natives) pour chaque voix de personnage. Chemins dans le dépôt kyutai/tts-voices.",
+ "artisan": "voice-donations/Erick_enhanced.wav",
+ "cliente": "unmute-prod-website/developpeuse-3.wav",
+ "client": "voice-donations/SSA150803_enhanced.wav",
+ "volt": "unmute-prod-website/fabieng-enhanced-v2.wav",
+ "concurrent": "voice-donations/Karti_enhanced.wav",
+ "narrateur": "voice-donations/L_Roy_enhanced.wav",
+ "patron": "voice-donations/2181_enhanced.wav"
+}
