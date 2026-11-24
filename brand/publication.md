@@ -70,9 +70,14 @@ Le dossier `reels/` public d'evorating.com (`https://evorating.com/reels/<slug>/
 - Envoyer tout de suite la vidéo due (test ou rattrapage) : GET `N8N_REELS_DU_JOUR_URL` (dans `motion/.env`).
 
 ## 7. L'usine sans PC (depuis le 23/11/2026, remplace la tâche du PC)
-- **Où** : dépôt privé github.com/AlexyWCK/waykiz-videos, workflow « Usine à reels » (`.github/workflows/usine.yml`), chaque nuit à 2h15 (2 vidéos, environ 1 h). Lancer à la main : onglet Actions > Usine à reels > Run workflow.
+- **Où** : dépôt privé github.com/AlexyWCK/waykiz-videos, workflow « Usine à reels » (`.github/workflows/usine.yml`), **toutes les 3 heures** ; un passage s'arrête en quelques secondes si le stock a déjà 4 jours d'avance, sinon il fabrique jusqu'à 3 vidéos (budget 3h30). Lancer à la main : onglet Actions > Usine à reels > Run workflow.
 - **Quoi** (`motion/scripts/usine.py`) : complète `brand/programme.csv` à 14 jours (Gemini, grille de `strategie-contenu.md`) ; pour chaque ligne, Gemini écrit avec les consignes du scénariste, relit avec la grille du relecteur (≥ 8/10, ≥ 90/100) et vérifie les faits contre `brand/faits.md` ; voix Gemini ; rendu Remotion sur processeur (`REMOTION_GL=swiftshader`) ; Gemini regarde 8 images + la couverture (une retouche possible) ; `publier.py programmer`. Programme et journal recommités dans le dépôt.
 - **Photos** : banque fixe `motion/public/banque/` (40 photos SDXL, décrites dans `banque.json`) ; reel.json > photos = `"banque:<nom>"`. Pour l'agrandir : ajouter une ligne dans banque.json puis `photos.py --banque` sur le PC.
 - **Secrets** : clés Gemini, clé SSH du serveur et adresses n8n dans les secrets du dépôt (jamais dans le code).
-- **Pannes** : message dans 🚨 Alertes (quota Gemini, script refusé, image ratée, dépôt impossible). La ligne passe en `a_revoir` / `erreur` ; le serveur envoie quand même la vidéo suivante du stock.
+- **Ce qui garantit une vidéo par jour** (depuis le 24/11, après le jour sans vidéo) :
+  1. stock visé 4 jours d'avance (`CIBLE` dans usine.py), pas seulement le lendemain ;
+  2. une vidéo refusée au contrôle image est retouchée jusqu'à 3 fois ; une ligne ratée est retentée à 3 passages (colonne `essais`), puis la ligne suivante du programme prend sa place ;
+  3. le serveur envoie la plus ancienne vidéo due, sinon la suivante du stock (jamais de jour vide tant qu'il reste une vidéo) ;
+  4. n8n `WAYKIZ_Reels_Veille_Stock` (20h) alerte si le stock est vide pour le lendemain.
+- **Pannes** : message dans 🚨 Alertes (quota Gemini, ligne abandonnée après 3 essais, dépôt impossible).
 - Modèles Gemini « flash » seulement (les « pro » n'ont pas de quota gratuit), liste dans `motion/scripts/gemini.py`.
