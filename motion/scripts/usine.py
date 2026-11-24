@@ -8,7 +8,7 @@ ou à la main : python scripts/usine.py [--max 2] [--sans-depot].
      Gemini relit (grille du relecteur) et on réécrit jusqu'à 8/10 et 90/100 de viralité (3 tours)
   3. fabrique.py (voix Gemini, minutage, musique, rendu, son, paquet), puis Gemini regarde 8 images + la couverture
      (consignes du contrôleur) ; une retouche de reel.json si besoin
-  4. publier.py programmer <slug> <date> : la vidéo part dans le stock du serveur ; n8n l'envoie le jour J à 11h30
+  4. publier.py programmer <slug> <date> : la vidéo part dans le stock du serveur ; n8n l'envoie le jour J à 9h00
   5. programme.csv + journal.csv à jour ; Telegram (sujet Alertes) si quelque chose bloque.
 Rien n'est publié ici : Alexy appuie sur Oui dans Telegram.
 """

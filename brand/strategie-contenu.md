@@ -50,5 +50,5 @@ Même fichier vidéo et même couverture, avec un texte réécrit pour LinkedIn 
 
 ## La journée type (une fois la programmation activée)
 1. Le matin, le PC d'Alexy fabrique la vidéo du jour : ligne suivante de `programme.csv` → scénariste → relecteur (≥ 8/10, ≥ 90) → voix Gemini → rendu → contrôle des images.
-2. Vers 11 h 30 sur Telegram : 🎬 **Reels** (vidéo, couverture, légende, note de viralité, Oui / Non) et 💼 **LinkedIn** (même vidéo, texte LinkedIn, bouton Publier).
+2. Vers 9 h 00 sur Telegram : 🎬 **Reels** (vidéo, couverture, légende, note de viralité, Oui / Non) et 💼 **LinkedIn** (même vidéo, texte LinkedIn, bouton Publier).
 3. Alexy appuie sur Oui à l'heure où il veut publier (midi ou 19 h, à comparer dans `reel-bilan`). Non = rien ne part, il peut demander une retouche.

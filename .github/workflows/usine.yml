@@ -1,6 +1,6 @@
 # L'usine à reels, sans PC (voir motion/scripts/usine.py et brand/publication.md > 7).
 # Chaque nuit : Gemini écrit, relit, vérifie les faits ; la machine de GitHub fait la voix, le rendu, le contrôle,
-# dépose la vidéo dans le stock du serveur (n8n l'envoie à 11h30 sur Telegram). Rien n'est publié sans le Oui d'Alexy.
+# dépose la vidéo dans le stock du serveur (n8n l'envoie à 9h00 sur Telegram). Rien n'est publié sans le Oui d'Alexy.
 name: Usine à reels
 
 on:

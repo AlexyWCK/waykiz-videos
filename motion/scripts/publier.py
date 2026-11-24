@@ -11,7 +11,7 @@ qui déclenche la publication, faite par evorating.com (workflow n8n WAYKIZ_Reel
       5. journal.csv : statut "a_valider"
   python scripts/publier.py programmer <slug> <AAAA-MM-JJ> [--sans-envoi-fichiers]
       comme envoyer, mais la vidéo est rangée dans le stock du serveur (n8n WAYKIZ_Reels_Programmation) :
-      le serveur l'envoie lui-même ce jour-là à 11h30 sur Telegram (🎬 Reels avec Oui/Non, 💼 LinkedIn avec
+      le serveur l'envoie lui-même ce jour-là à 9h00 sur Telegram (🎬 Reels avec Oui/Non, 💼 LinkedIn avec
       « Publier sur LinkedIn »), même PC éteint. Texte LinkedIn : publication.json > "linkedin".
   python scripts/publier.py synchro
       lit l'état des reels dans n8n et met journal.csv à jour (publie + date, refuse, erreur...)
@@ -156,7 +156,7 @@ def programmer(slug, date, sans_fichiers=False):
     corps = {"slug": slug, "date_envoi": date, "demande": demande, "linkedin": linkedin}
     print(appel(url, json.dumps(corps, ensure_ascii=False).encode("utf-8")))
     journal_maj(slug, statut="programme", date_prevue=date)
-    print(f"{slug} : rangé dans le stock du serveur, part sur Telegram le {date} à 11h30"
+    print(f"{slug} : rangé dans le stock du serveur, part sur Telegram le {date} à 9h00"
           + ("" if linkedin else " (pas de texte LinkedIn : seulement Instagram)") + ".")
 
 

@@ -4,8 +4,8 @@ Toutes les notifications arrivent dans **un seul groupe Telegram** (nom actuel �
 
 | Sujet | Ce qui arrive dedans | Qui l'envoie (n8n) |
 |---|---|---|
-| 🎬 Reels Instagram | Chaque jour 11h30 : vidéo du jour avec ✅ Oui / ❌ Non, puis « publié » avec le lien, ou l'erreur ; alertes stock faible / vide | WAYKIZ_Reels_Programmation → WAYKIZ_Reels_Publication_Instagram |
-| 💼 LinkedIn | Chaque jour 11h30 : la même vidéo avec son texte LinkedIn et ✅ Publier sur LinkedIn / ❌ Non ; to-do de 8h (cartes avec boutons) | WAYKIZ_Reels_Programmation, LI_03 |
+| 🎬 Reels Instagram | Chaque jour 9h00 : vidéo du jour avec ✅ Oui / ❌ Non, puis « publié » avec le lien, ou l'erreur ; alertes stock faible / vide | WAYKIZ_Reels_Programmation → WAYKIZ_Reels_Publication_Instagram |
+| 💼 LinkedIn | Chaque jour 9h00 : la même vidéo avec son texte LinkedIn et ✅ Publier sur LinkedIn / ❌ Non ; to-do de 8h (cartes avec boutons) | WAYKIZ_Reels_Programmation, LI_03 |
 | 💶 Clients & paiements | Nouveau client payé, prélèvement échoué, factures, virement, dossier client incomplet, garantie 7 jours | WAYKIZ v2 (Prévenir evorating, Automatisations, Encaisser, Onboarding) |
 | 🎯 Prospection & ventes | Demandes reçues sur le site, rendez-vous, récap des commerciaux, pub Meta | evorating.com (une fois ses réglages changés, voir plus bas) |
 | 📊 Bilans | Point du lundi matin, rapports | Claude (skills Waykiz) via WAYKIZ_Notif_Telegram |

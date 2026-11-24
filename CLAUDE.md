@@ -6,7 +6,7 @@
 | Quand | Skill | Tokens |
 |---|---|---|
 | Toutes les 3 h (GitHub, sans PC ni Claude ; stock visé 4 jours) | **usine** `.github/workflows/usine.yml` → `motion/scripts/usine.py` : programme 14 jours, Gemini écrit + relit (≥ 8/10, ≥ 90) + vérifie les faits (`brand/faits.md`), voix Gemini, rendu sur processeur, contrôle des images par Gemini, dépôt dans le stock du serveur. Dépôt privé github.com/AlexyWCK/waykiz-videos | 0 |
-| Chaque jour 11h30 (serveur, PC éteint OK) | n8n `WAYKIZ_Reels_Programmation` : vidéo du jour dans 🎬 Reels (Oui/Non) et 💼 LinkedIn (bouton Publier) | 0 |
+| Chaque jour 9h00 (serveur, PC éteint OK) | n8n `WAYKIZ_Reels_Programmation` : vidéo du jour dans 🎬 Reels (Oui/Non) et 💼 LinkedIn (bouton Publier) | 0 |
 | Lundi | `reel-semaine` : 7 pitchs → Alexy valide → agent `scenariste` (Sonnet) écrit 7 reels → agent `relecteur` note → `fabrique.py` (local) | moyen, une fois |
 | À la demande | `court-metrage` : un seul reel de bout en bout | faible |
 | Dimanche | `reel-bilan` : stats Instagram → `brand/apprentissages.md` | faible |
