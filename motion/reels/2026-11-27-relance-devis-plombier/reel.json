@@ -1,0 +1,386 @@
+{
+  "structure": "Deux artisans",
+  "modele_accroche": "la phrase de client",
+  "voix": {
+    "marc": "artisan",
+    "luc": "patron",
+    "volt": "volt"
+  },
+  "theme": {
+    "handover": 0.05
+  },
+  "musique": {
+    "humeur": "calme",
+    "volume": 0.15
+  },
+  "miniature": {
+    "style": "choc",
+    "plan": "s1",
+    "moment": 0.2,
+    "cam": {
+      "on": "marc",
+      "cadre": "gros_plan",
+      "angle": 0,
+      "move": "fixe"
+    },
+    "pastille": "PLOMBIER",
+    "haut": "CETTE PHRASE",
+    "chiffre": "24 000 €",
+    "unite": "PERDUS ?",
+    "sous": "si tu ne relances pas tes devis",
+    "note": "le calcul est dans la vidéo",
+    "titre": "« Je réfléchis et je vous redis »<br/>*Tu ne l'as jamais revu*",
+    "decalage": -250
+  },
+  "shots": {
+    "s1": {
+      "set": "rue",
+      "transition": "coupe",
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": 0.2,
+          "z": -0.6,
+          "rot": 0,
+          "pose": "debout",
+          "mood": "triste",
+          "actions": [
+            {
+              "quand": "matin",
+              "reaction": "non"
+            }
+          ]
+        },
+        {
+          "id": "luc",
+          "who": "patron",
+          "x": -0.8,
+          "z": -0.6,
+          "rot": 30,
+          "pose": "bras_croises",
+          "mood": "neutre"
+        }
+      ],
+      "cam": {
+        "on": "marc",
+        "cadre": "gros_plan",
+        "angle": 0,
+        "move": "avance",
+        "punch": "matin"
+      },
+      "textes": [
+        {
+          "texte": "MARDI · 17H30",
+          "style": "lieu"
+        }
+      ]
+    },
+    "s2": {
+      "set": "rue",
+      "transition": "coupe",
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": 0.2,
+          "z": -0.6,
+          "rot": -20,
+          "pose": "debout",
+          "mood": "triste"
+        },
+        {
+          "id": "luc",
+          "who": "patron",
+          "x": -0.8,
+          "z": -0.6,
+          "rot": 30,
+          "pose": "bras_croises",
+          "mood": "neutre",
+          "regarde": "marc"
+        }
+      ],
+      "cam": {
+        "on": "luc",
+        "cadre": "gros_plan",
+        "angle": 15,
+        "move": "fixe"
+      }
+    },
+    "s3": {
+      "set": "rue",
+      "transition": "coupe",
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": 0.2,
+          "z": -0.6,
+          "rot": -20,
+          "pose": "debout",
+          "mood": "triste",
+          "regarde": "luc",
+          "actions": [
+            {
+              "quand": "an",
+              "reaction": "soupir"
+            }
+          ]
+        },
+        {
+          "id": "luc",
+          "who": "patron",
+          "x": -0.8,
+          "z": -0.6,
+          "rot": 30,
+          "pose": "bras_croises",
+          "mood": "neutre"
+        }
+      ],
+      "cam": {
+        "on": "marc",
+        "cadre": "gros_plan",
+        "angle": -20,
+        "move": "recule"
+      },
+      "textes": [
+        {
+          "texte": "−24 000 € / an<br/><span style='font-size:38px;font-weight:600'>(hypothèse)</span>",
+          "style": "tampon",
+          "quand": "an",
+          "y": 1200
+        }
+      ]
+    },
+    "s4": {
+      "set": "rue",
+      "transition": "coupe",
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": 0.2,
+          "z": -0.6,
+          "rot": -20,
+          "pose": "debout",
+          "mood": "neutre",
+          "regarde": "luc"
+        },
+        {
+          "id": "luc",
+          "who": "patron",
+          "x": -0.8,
+          "z": -0.6,
+          "rot": 30,
+          "pose": "telephone",
+          "mood": "content",
+          "regarde": "marc"
+        }
+      ],
+      "cam": {
+        "on": "luc",
+        "cadre": "gros_plan",
+        "angle": 10,
+        "move": "avance"
+      }
+    },
+    "s5": {
+      "set": "rue",
+      "transition": "zoom",
+      "flou": 0.3,
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": 0.2,
+          "z": -0.6,
+          "rot": -40,
+          "pose": "debout",
+          "mood": "surpris",
+          "regarde": "luc"
+        },
+        {
+          "id": "luc",
+          "who": "patron",
+          "x": -0.8,
+          "z": -0.6,
+          "rot": 40,
+          "pose": "pointe",
+          "mood": "content",
+          "regarde": "marc"
+        }
+      ],
+      "cam": {
+        "on": [
+          "marc",
+          "luc"
+        ],
+        "cadre": "deux",
+        "move": "gauche"
+      },
+      "card": {
+        "type": "liste",
+        "titre": "Relances automatiques",
+        "sous": "EvoRating · Suivi devis",
+        "lignes": [
+          {
+            "gauche": "📩",
+            "texte": "Relance 1 : J+2",
+            "quand": "message"
+          },
+          {
+            "gauche": "🔁",
+            "texte": "Relance 2 : J+7",
+            "quand": "relance"
+          }
+        ]
+      }
+    },
+    "s6": {
+      "set": "rue",
+      "transition": "coupe",
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": 0.2,
+          "z": -0.6,
+          "rot": -20,
+          "pose": "debout",
+          "mood": "surpris",
+          "regarde": "luc",
+          "actions": [
+            {
+              "quand": "pas",
+              "reaction": "sursaut"
+            }
+          ]
+        },
+        {
+          "id": "luc",
+          "who": "patron",
+          "x": -0.8,
+          "z": -0.6,
+          "rot": 30,
+          "pose": "debout",
+          "mood": "neutre"
+        }
+      ],
+      "cam": {
+        "on": "marc",
+        "cadre": "gros_plan",
+        "angle": -15,
+        "move": "fixe"
+      }
+    },
+    "s7": {
+      "set": "rue",
+      "transition": "coupe",
+      "flou": 0.25,
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": 0.2,
+          "z": -0.6,
+          "rot": -40,
+          "pose": "debout",
+          "mood": "neutre"
+        },
+        {
+          "id": "luc",
+          "who": "patron",
+          "x": -0.8,
+          "z": -0.6,
+          "rot": 40,
+          "pose": "explique",
+          "mood": "content",
+          "regarde": "marc"
+        }
+      ],
+      "cam": {
+        "on": [
+          "marc",
+          "luc"
+        ],
+        "cadre": "deux",
+        "move": "droite"
+      },
+      "card": {
+        "type": "fenetre",
+        "titre": "EvoRating · Relances",
+        "lignes": [
+          {
+            "icone": "📅",
+            "texte": "Relance 3 : J+15",
+            "sous": "Dernière chance automatique",
+            "etat": "on",
+            "quand": "quinze"
+          },
+          {
+            "icone": "🔔",
+            "texte": "Alerte réponse",
+            "sous": "Notification pour vous",
+            "etat": "ok",
+            "quand": "prévenu"
+          }
+        ],
+        "holo": true
+      }
+    },
+    "s8": {
+      "set": "rue",
+      "transition": "coupe",
+      "cast": [
+        {
+          "id": "marc",
+          "who": "artisan",
+          "x": 0.2,
+          "z": -0.6,
+          "rot": -20,
+          "pose": "pouce",
+          "mood": "content",
+          "regarde": "luc",
+          "actions": [
+            {
+              "quand": "système",
+              "reaction": "hoche"
+            }
+          ]
+        },
+        {
+          "id": "luc",
+          "who": "patron",
+          "x": -0.8,
+          "z": -0.6,
+          "rot": 30,
+          "pose": "debout",
+          "mood": "content"
+        }
+      ],
+      "cam": {
+        "on": "marc",
+        "cadre": "gros_plan",
+        "angle": -25,
+        "move": "avance",
+        "punch": "système"
+      }
+    },
+    "cta": {
+      "set": "rue",
+      "transition": "flash",
+      "flou": 1,
+      "cast": [],
+      "cam": {
+        "on": "marc",
+        "cadre": "large"
+      },
+      "card": {
+        "type": "fin",
+        "mot": "DEVIS",
+        "quand": "DEVIS",
+        "promesse": "Je t'envoie le modèle de relance exact"
+      }
+    }
+  }
+}

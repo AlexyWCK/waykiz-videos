@@ -1,0 +1,23 @@
+# Format « Deux artisans », accroche phrase de client. B3 Relance devis, mot-clé DEVIS.
+== s1
+MARC [face caméra, direct, un peu las]: « Je réfléchis et je vous redis. »
+On me l'a encore faite ce *matin*.
+== s2
+LUC [adossé au camion, curieux]: Et tu vas le *rappeler* ?
+== s3
+MARC [résigné, rangeant un outil]: Jamais. Si j'en rate deux par mois à mille euros, ça fait *vingt-quatre mille* par an.
+== s4
+LUC [souriant, sort son téléphone]: Moi, mes devis se relancent tout *seuls*.
+== s5
+LUC [direct, il montre l'écran]: Deux jours après, un *message* part.
+À sept jours, deuxième *relance*.
+== s6
+MARC [surpris, il s'approche]: Et s'il ne répond *toujours* pas ?
+== s7
+LUC [clair, confiant]: Ultime relance à *quinze* jours.
+Et quand il répond, je suis *prévenu*.
+== s8
+MARC [convaincu, il sourit]: C'est quoi ton *système* ?
+== cta
+VOLT [enthousiaste, face caméra]: Écris *DEVIS* en commentaire.
+Je t'envoie le modèle de relance exact.
