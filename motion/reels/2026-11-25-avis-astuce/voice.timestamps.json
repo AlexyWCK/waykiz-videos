@@ -1,446 +1,446 @@
 {
  "text": "Copie ce message, envoie-le à tes cinq derniers clients ce soir. Si deux clients répondent, c'est déjà deux avis de gagnés. Première étape : ouvre ton profil Google. Clique sur demander des avis pour générer ton lien. Rédige ceci : Salut, merci pour ta confiance sur le chantier. Si tu as trente secondes, ton avis m'aide énormément. Colle ton lien juste en dessous. Tu veux que ce soit fait en automatique à chaque chantier fini ? Écris AVIS en commentaire. Je t'envoie le tuto complet étape par étape.",
- "duration": 28.517,
+ "duration": 27.634,
  "segments": [
   {
    "text": "Copie",
    "start": 0.0,
-   "end": 0.46
+   "end": 0.44
   },
   {
    "text": "ce",
-   "start": 0.46,
-   "end": 0.52
+   "start": 0.44,
+   "end": 0.48
   },
   {
    "text": "message,",
-   "start": 0.52,
-   "end": 0.82
+   "start": 0.48,
+   "end": 0.78
   },
   {
    "text": "envoie-le",
-   "start": 0.82,
-   "end": 1.16
+   "start": 0.78,
+   "end": 1.19
   },
   {
    "text": "à",
-   "start": 1.5,
-   "end": 1.58
+   "start": 1.6,
+   "end": 1.74
   },
   {
    "text": "tes",
-   "start": 1.58,
-   "end": 1.68
+   "start": 1.74,
+   "end": 1.82
   },
   {
    "text": "cinq",
-   "start": 1.68,
-   "end": 1.92
+   "start": 1.82,
+   "end": 2.06
   },
   {
    "text": "derniers",
-   "start": 1.92,
-   "end": 2.2
+   "start": 2.06,
+   "end": 2.34
   },
   {
    "text": "clients",
-   "start": 2.2,
-   "end": 2.38
+   "start": 2.34,
+   "end": 2.52
   },
   {
    "text": "ce",
-   "start": 2.38,
-   "end": 2.54
+   "start": 2.52,
+   "end": 2.7
   },
   {
    "text": "soir.",
-   "start": 2.54,
-   "end": 2.68
+   "start": 2.7,
+   "end": 2.88
   },
   {
    "text": "Si",
-   "start": 3.313,
-   "end": 3.853
+   "start": 3.339,
+   "end": 3.699
   },
   {
    "text": "deux",
-   "start": 3.853,
-   "end": 4.073
+   "start": 3.699,
+   "end": 3.979
   },
   {
    "text": "clients",
-   "start": 4.073,
-   "end": 4.333
+   "start": 3.979,
+   "end": 4.279
   },
   {
    "text": "répondent,",
-   "start": 4.333,
-   "end": 4.873
+   "start": 4.279,
+   "end": 4.819
   },
   {
    "text": "c'est",
-   "start": 4.873,
-   "end": 5.033
+   "start": 4.819,
+   "end": 4.999
   },
   {
    "text": "déjà",
-   "start": 5.193,
-   "end": 5.393
+   "start": 5.179,
+   "end": 5.399
   },
   {
    "text": "deux",
-   "start": 5.393,
-   "end": 5.653
+   "start": 5.399,
+   "end": 5.719
   },
   {
    "text": "avis",
-   "start": 5.653,
-   "end": 5.933
+   "start": 5.719,
+   "end": 5.979
   },
   {
    "text": "de",
-   "start": 5.933,
-   "end": 6.033
+   "start": 5.979,
+   "end": 6.059
   },
   {
    "text": "gagnés.",
-   "start": 6.033,
-   "end": 6.333
+   "start": 6.059,
+   "end": 6.399
   },
   {
    "text": "Première",
-   "start": 6.932,
-   "end": 7.432
+   "start": 6.855,
+   "end": 7.255
   },
   {
    "text": "étape",
-   "start": 7.432,
-   "end": 7.952
+   "start": 7.255,
+   "end": 7.695
   },
   {
    "text": ":",
-   "start": 7.952,
-   "end": 8.052
+   "start": 7.695,
+   "end": 7.805
   },
   {
    "text": "ouvre",
-   "start": 8.152,
-   "end": 8.352
+   "start": 7.915,
+   "end": 8.175
   },
   {
    "text": "ton",
-   "start": 8.352,
-   "end": 8.452
+   "start": 8.175,
+   "end": 8.295
   },
   {
    "text": "profil",
-   "start": 8.452,
-   "end": 8.712
+   "start": 8.295,
+   "end": 8.735
   },
   {
    "text": "Google.",
-   "start": 8.712,
-   "end": 8.892
+   "start": 8.735,
+   "end": 8.975
   },
   {
    "text": "Clique",
-   "start": 9.647,
-   "end": 10.047
+   "start": 9.55,
+   "end": 9.95
   },
   {
    "text": "sur",
-   "start": 10.047,
-   "end": 10.267
+   "start": 9.95,
+   "end": 10.11
   },
   {
    "text": "demander",
-   "start": 10.267,
-   "end": 10.667
+   "start": 10.11,
+   "end": 10.39
   },
   {
    "text": "des",
-   "start": 10.667,
-   "end": 10.907
+   "start": 10.39,
+   "end": 10.63
   },
   {
    "text": "avis",
-   "start": 10.907,
-   "end": 11.127
+   "start": 10.63,
+   "end": 10.79
   },
   {
    "text": "pour",
-   "start": 11.127,
-   "end": 11.347
+   "start": 10.79,
+   "end": 10.97
   },
   {
    "text": "générer",
-   "start": 11.347,
-   "end": 11.647
+   "start": 10.97,
+   "end": 11.33
   },
   {
    "text": "ton",
-   "start": 11.647,
-   "end": 11.787
+   "start": 11.33,
+   "end": 11.49
   },
   {
    "text": "lien.",
-   "start": 11.787,
-   "end": 11.907
+   "start": 11.49,
+   "end": 11.59
   },
   {
    "text": "Rédige",
-   "start": 12.612,
-   "end": 12.662
+   "start": 12.08,
+   "end": 12.56
   },
   {
    "text": "ceci",
-   "start": 12.662,
-   "end": 12.712
+   "start": 12.56,
+   "end": 12.88
   },
   {
    "text": ":",
-   "start": 12.712,
-   "end": 12.762
+   "start": 12.88,
+   "end": 13.0
   },
   {
    "text": "Salut,",
-   "start": 12.612,
-   "end": 12.952
+   "start": 13.12,
+   "end": 13.4
   },
   {
    "text": "merci",
-   "start": 13.392,
-   "end": 13.612
+   "start": 13.72,
+   "end": 13.94
   },
   {
    "text": "pour",
-   "start": 13.612,
-   "end": 13.792
+   "start": 13.94,
+   "end": 14.16
   },
   {
    "text": "ta",
-   "start": 13.792,
-   "end": 13.932
+   "start": 14.16,
+   "end": 14.24
   },
   {
    "text": "confiance",
-   "start": 13.932,
-   "end": 14.232
+   "start": 14.24,
+   "end": 14.48
   },
   {
    "text": "sur",
-   "start": 14.232,
-   "end": 14.432
+   "start": 14.48,
+   "end": 14.7
   },
   {
    "text": "le",
-   "start": 14.432,
-   "end": 14.512
+   "start": 14.7,
+   "end": 14.74
   },
   {
    "text": "chantier.",
-   "start": 14.512,
-   "end": 14.792
+   "start": 14.74,
+   "end": 15.0
   },
   {
    "text": "Si",
-   "start": 15.266,
-   "end": 15.726
+   "start": 15.386,
+   "end": 15.806
   },
   {
    "text": "tu",
-   "start": 15.726,
-   "end": 15.826
+   "start": 15.806,
+   "end": 15.906
   },
   {
    "text": "as",
-   "start": 15.826,
-   "end": 15.926
+   "start": 15.906,
+   "end": 16.006
   },
   {
    "text": "trente",
-   "start": 15.926,
-   "end": 16.106
+   "start": 16.006,
+   "end": 16.246
   },
   {
    "text": "secondes,",
-   "start": 16.106,
-   "end": 16.566
+   "start": 16.246,
+   "end": 16.706
   },
   {
    "text": "ton",
-   "start": 16.706,
-   "end": 16.806
+   "start": 16.806,
+   "end": 16.886
   },
   {
    "text": "avis",
-   "start": 16.806,
-   "end": 17.066
+   "start": 16.886,
+   "end": 17.106
   },
   {
    "text": "m'aide",
-   "start": 17.066,
-   "end": 17.236
+   "start": 17.106,
+   "end": 17.246
   },
   {
    "text": "énormément.",
-   "start": 17.406,
-   "end": 17.966
+   "start": 17.386,
+   "end": 17.706
   },
   {
    "text": "Colle",
-   "start": 18.863,
-   "end": 19.203
+   "start": 18.487,
+   "end": 18.867
   },
   {
    "text": "ton",
-   "start": 19.203,
-   "end": 19.303
+   "start": 18.867,
+   "end": 18.947
   },
   {
    "text": "lien",
-   "start": 19.303,
-   "end": 19.523
+   "start": 18.947,
+   "end": 19.127
   },
   {
    "text": "juste",
-   "start": 19.523,
-   "end": 19.963
+   "start": 19.127,
+   "end": 19.527
   },
   {
    "text": "en",
-   "start": 19.963,
-   "end": 20.163
+   "start": 19.527,
+   "end": 19.727
   },
   {
    "text": "dessous.",
-   "start": 20.163,
-   "end": 20.443
+   "start": 19.727,
+   "end": 19.947
   },
   {
    "text": "Tu",
-   "start": 20.897,
-   "end": 21.197
+   "start": 20.383,
+   "end": 20.523
   },
   {
    "text": "veux",
-   "start": 21.197,
-   "end": 21.337
+   "start": 20.523,
+   "end": 20.643
   },
   {
    "text": "que",
-   "start": 21.337,
-   "end": 21.417
+   "start": 20.643,
+   "end": 20.743
   },
   {
    "text": "ce",
-   "start": 21.417,
-   "end": 21.517
+   "start": 20.743,
+   "end": 20.863
   },
   {
    "text": "soit",
-   "start": 21.517,
-   "end": 21.697
+   "start": 20.863,
+   "end": 21.063
   },
   {
    "text": "fait",
-   "start": 21.697,
-   "end": 21.877
+   "start": 21.063,
+   "end": 21.243
   },
   {
    "text": "en",
-   "start": 21.877,
-   "end": 21.957
+   "start": 21.243,
+   "end": 21.363
   },
   {
    "text": "automatique",
-   "start": 21.957,
-   "end": 22.637
+   "start": 21.363,
+   "end": 21.883
   },
   {
    "text": "à",
-   "start": 22.637,
-   "end": 22.877
+   "start": 21.883,
+   "end": 22.043
   },
   {
    "text": "chaque",
-   "start": 22.877,
-   "end": 23.137
+   "start": 22.043,
+   "end": 22.243
   },
   {
    "text": "chantier",
-   "start": 23.137,
-   "end": 23.457
+   "start": 22.243,
+   "end": 22.583
   },
   {
    "text": "fini",
-   "start": 23.457,
-   "end": 23.657
+   "start": 22.583,
+   "end": 22.783
   },
   {
    "text": "?",
-   "start": 23.657,
-   "end": 23.777
+   "start": 22.783,
+   "end": 22.963
   },
   {
    "text": "Écris",
-   "start": 24.123,
-   "end": 24.563
+   "start": 23.292,
+   "end": 23.772
   },
   {
    "text": "AVIS",
-   "start": 24.563,
-   "end": 25.023
+   "start": 23.772,
+   "end": 24.392
   },
   {
    "text": "en",
-   "start": 25.023,
-   "end": 25.303
+   "start": 24.392,
+   "end": 24.712
   },
   {
    "text": "commentaire.",
-   "start": 25.303,
-   "end": 25.863
+   "start": 24.712,
+   "end": 25.272
   },
   {
    "text": "Je",
-   "start": 25.983,
-   "end": 26.223
+   "start": 25.472,
+   "end": 25.632
   },
   {
    "text": "t'envoie",
-   "start": 26.223,
-   "end": 26.363
+   "start": 25.632,
+   "end": 25.812
   },
   {
    "text": "le",
-   "start": 26.503,
-   "end": 26.583
+   "start": 25.992,
+   "end": 26.052
   },
   {
    "text": "tuto",
-   "start": 26.583,
-   "end": 26.863
+   "start": 26.052,
+   "end": 26.332
   },
   {
    "text": "complet",
-   "start": 26.863,
-   "end": 27.243
+   "start": 26.332,
+   "end": 26.612
   },
   {
    "text": "étape",
-   "start": 27.243,
-   "end": 27.883
+   "start": 26.612,
+   "end": 27.112
   },
   {
    "text": "par",
-   "start": 27.883,
-   "end": 27.983
+   "start": 27.112,
+   "end": 27.212
   },
   {
    "text": "étape.",
-   "start": 27.983,
-   "end": 28.303
+   "start": 27.212,
+   "end": 27.532
   }
  ]
 }

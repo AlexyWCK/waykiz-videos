@@ -22,7 +22,10 @@ const spring = (f: number, at: number, dur = 12) => {
   const k = clamp((f - at) / dur);
   return 1 - Math.exp(-6 * k) * Math.cos(9 * k) * (1 - k * 0.2);
 };
-const ACCENT: Record<string, string> = { rouge: "#FF3B5C", bleu: "#2F6BFF", vert: "#16B364", orange: "#FF8A1F", noir: "#111318" };
+// couleurs du site evorating.com (Alexy, 24/11 : « prends les couleurs de notre site ») : blanc, gris zinc, encre presque noire,
+// bleu EvoRating pour ce qui compte ; rouge seulement pour une perte, vert pour ce qui réussit.
+const INK = "#09090B";
+const ACCENT: Record<string, string> = { rouge: "#EF4444", bleu: "#0066FF", vert: "#16A34A", orange: "#F59E0B", noir: INK };
 
 type El = {
   type: "telephone" | "compteur" | "carte" | "icone" | "bulle" | "emojis" | "logo" | "texte" | "liste" | "photo";
@@ -50,7 +53,7 @@ export const Fond: React.FC<{ f: number; deco?: string; teinte?: string; haut?: 
       )}
       <div style={{ position: "absolute", left: bx[0] - 420 + drift(0), top: 260 - 420 + drift(1), width: 840, height: 840, borderRadius: "50%", background: `radial-gradient(closest-side, ${milieu}, transparent)`, filter: "blur(30px)", opacity: 0.9 }} />
       <div style={{ position: "absolute", left: bx[1] - 460 - drift(2), top: 1500 - 460 + drift(3), width: 920, height: 920, borderRadius: "50%", background: `radial-gradient(closest-side, ${teinte}, transparent)`, filter: "blur(30px)", opacity: 0.9 }} />
-      <div style={{ position: "absolute", inset: 0, opacity: 0.18, backgroundImage: "radial-gradient(rgba(20,22,28,0.55) 1.6px, transparent 1.8px)", backgroundSize: "36px 36px", backgroundPosition: `${(f * 0.4) % 36}px 0px` }} />
+      <div style={{ position: "absolute", inset: 0, opacity: 0.18, backgroundImage: "radial-gradient(rgba(9,9,11,0.55) 1.6px, transparent 1.8px)", backgroundSize: "36px 36px", backgroundPosition: `${(f * 0.4) % 36}px 0px` }} />
     </div>
   );
 };
@@ -60,30 +63,37 @@ export const Fond: React.FC<{ f: number; deco?: string; teinte?: string; haut?: 
 // toute la phrase du plan arrive d'un bloc au début du plan, en gris clair, puis chaque mot passe en noir quand il est dit
 // (comme un karaoké) ; le mot clé prend sa couleur ou sa pastille avec un petit rebond. Plus de mots qui surgissent un par un.
 const Phrase: React.FC<{ accent: string }> = ({ accent }) => {
+  // UNE seule ligne à la fois (Alexy, 24/11) : le morceau de 2 à 4 mots en cours (words.json > blocks, coupés par align.py),
+  // qui arrive avec un petit rebond ; les mots passent du gris au noir quand ils sont dits, le mot clé prend l'accent.
   const { reel, fps } = useReel();
-  const { index, f } = useScene();
+  const { index } = useScene();
   const frame = useCurrentFrame();
   const t = frame / fps + 0.04;
-  const line = reel.words.words.filter((w) => w.scene === index);
-  if (!line.length) return null;
+  const ws = reel.words.words;
+  const dansPlan = ws.map((w, i) => i).filter((i) => ws[i].scene === index);
+  if (!dansPlan.length) return null;
+  let cur = dansPlan[0];
+  for (const i of dansPlan) if (ws[i].start <= t) cur = i;
+  const bloc = (reel.words.blocks[ws[cur].block] ?? [cur]).filter((i) => ws[i].scene === index);
+  const debut = ws[bloc[0]].start;
+  const k = easeOut(clamp((t - debut + 0.12) / 0.18));
+  const texte = bloc.map((i) => ws[i].w.replace(/\*/g, "")).join(" ");
+  const taille = Math.min(76, Math.floor(940 / Math.max(1, texte.length * 0.56)));
   const pill = accent === "pastille";
-  const col = ACCENT[accent] ?? ACCENT.rouge;
-  const kin = easeOut(f / 8);
+  const col = ACCENT[accent] ?? ACCENT.bleu;
   return (
-    <div style={{ position: "absolute", left: 60, right: 60, top: 290, textAlign: "center", fontFamily: F, fontSize: 64, fontWeight: 800, lineHeight: 1.2, letterSpacing: -1,
-      opacity: kin, transform: `translateY(${(1 - kin) * 30}px)` }}>
-      {line.map((w, i) => {
-        const said = clamp((t - w.start) / 0.1);
-        const key = !!w.key && said > 0;
-        // la place du mot ne change JAMAIS (retour d'Alexy, 23/11 : « les sous-titres se décalent tout le temps ») :
-        // la pastille du mot clé a toujours son espace réservé (même padding avant et après), seule la couleur change.
-        const isKey = !!w.key;
-        const st: React.CSSProperties = isKey && pill
-          ? { background: key ? "#14161C" : "transparent", color: key ? "#fff" : "rgba(20,22,28,0.28)", borderRadius: 16, padding: "0 14px" }
+    <div style={{ position: "absolute", left: 40, right: 40, top: 300, display: "flex", justifyContent: "center", fontFamily: F, fontSize: taille, fontWeight: 800,
+      letterSpacing: -1, whiteSpace: "nowrap", opacity: k, transform: `translateY(${(1 - k) * 26}px) scale(${0.92 + 0.08 * k})` }}>
+      {bloc.map((i) => {
+        const w = ws[i];
+        const said = t >= w.start;
+        const key = !!w.key && said;
+        const st: React.CSSProperties = w.key && pill
+          ? { background: key ? INK : "transparent", color: key ? "#fff" : "rgba(9,9,11,0.28)", borderRadius: 16, padding: "0 14px" }
           : key ? { color: col } : {};
         const bounce = key ? 1 + 0.08 * Math.sin(Math.PI * clamp((t - w.start) / 0.3)) : 1;
         return (
-          <span key={i} style={{ display: "inline-block", marginRight: 14, color: said > 0 ? "#14161C" : "rgba(20,22,28,0.28)", transformOrigin: "50% 60%", transform: `scale(${bounce})`, ...st }}>
+          <span key={i} style={{ display: "inline-block", marginRight: 16, color: said ? INK : "rgba(9,9,11,0.28)", transformOrigin: "50% 60%", transform: `scale(${bounce})`, ...st }}>
             {w.w.replace(/\*/g, "")}
           </span>
         );
@@ -218,7 +228,7 @@ const Element: React.FC<{ el: El; f: number; cue: (w?: string) => number; fps: n
     body = (
       <div style={{ background: "#fff", padding: 14, borderRadius: 34, boxShadow: "0 30px 70px rgba(60,40,120,0.30)", width: el.l ?? 560 }}>
         <img src={staticFile(`${slug}/photos/${el.nom}.jpg`)} style={{ width: "100%", height: el.h ?? 460, objectFit: "cover", borderRadius: 24, display: "block" }} />
-        {el.legende && <div style={{ fontSize: 34, fontWeight: 800, color: "#14161C", padding: "14px 8px 4px" }}>{el.legende}</div>}
+        {el.legende && <div style={{ fontSize: 34, fontWeight: 800, color: INK, padding: "14px 8px 4px" }}>{el.legende}</div>}
         {el.etiquette && <div style={{ position: "absolute", top: -22, right: 24, background: ACCENT[el.couleur ?? "noir"] ?? "#111", color: "#fff", borderRadius: 999, padding: "8px 22px", fontSize: 30, fontWeight: 800 }}>{el.etiquette}</div>}
       </div>
     );
@@ -229,7 +239,7 @@ const Element: React.FC<{ el: El; f: number; cue: (w?: string) => number; fps: n
         {(el.lignes ?? []).map((l: any, i: number) => {
           const a = cue(l.quand);
           const kk = a >= 0 ? spring(f, a, 10) : 0;
-          const col = l.couleur ? ACCENT[l.couleur] ?? l.couleur : "#14161C";
+          const col = l.couleur ? ACCENT[l.couleur] ?? l.couleur : INK;
           return (
             <div key={i} style={{ display: "flex", alignItems: "center", gap: 18, fontSize: l.gros ? 64 : 46, fontWeight: l.gros ? 900 : 700, color: col, padding: "10px 0",
               borderTop: i ? "2px solid #F1F2F5" : "none", opacity: kk > 0 ? 1 : 0.12, transform: `translateX(${(1 - Math.min(1, kk)) * -40}px)` }}>
@@ -274,12 +284,12 @@ const Element: React.FC<{ el: El; f: number; cue: (w?: string) => number; fps: n
 // chaque plan a sa palette et sa position de décor, la « caméra » pousse ou glisse pendant tout le plan,
 // et l'entrée alterne glissé latéral, zoom et montée, avec un flou de vitesse.
 const PALETTES = [
-  { haut: "#FFF6EA", milieu: "#FFE6EE", bas: "#DDE9FF" },
-  { haut: "#EAF4FF", milieu: "#DDEBFF", bas: "#F3E8FF" },
-  { haut: "#FFF3E0", milieu: "#FFE0C7", bas: "#FFE3EF" },
-  { haut: "#ECFFF4", milieu: "#DDF7EA", bas: "#E3EEFF" },
-  { haut: "#F6EDFF", milieu: "#EBDDFF", bas: "#FFE6F0" },
-];
+  { haut: "#FFFFFF", milieu: "#F4F4F5", bas: "#E8F0FF" },
+  { haut: "#FAFAFA", milieu: "#EEF4FF", bas: "#FFFFFF" },
+  { haut: "#F7F6F2", milieu: "#FFFFFF", bas: "#EAF2FF" },
+  { haut: "#FFFFFF", milieu: "#F0F6FF", bas: "#F4F4F5" },
+  { haut: "#F4F4F5", milieu: "#FFFFFF", bas: "#E6EEFF" },
+]
 export const ExplainerShot: React.FC<{ spec: Spec }> = ({ spec }) => {
   const { f, cue, index, length } = useScene();
   const { fps } = useVideoConfig();
@@ -303,7 +313,7 @@ export const ExplainerShot: React.FC<{ spec: Spec }> = ({ spec }) => {
       <div style={{ position: "absolute", inset: 0, transform: enter, filter: blur }}>
         {(spec.elements ?? []).map((el, i) => <Element key={i} el={el} f={f} cue={safe} fps={fps} />)}
       </div>
-      {spec.card?.type === "fin" ? <div style={{ position: "absolute", inset: 0, background: "rgba(8,8,12,0.94)" }}><FinPlein spec={spec.card} /></div> : <Phrase accent={spec.accent ?? "rouge"} />}
+      {spec.card?.type === "fin" ? <div style={{ position: "absolute", inset: 0, background: "rgba(8,8,12,0.94)" }}><FinPlein spec={spec.card} /></div> : <Phrase accent={spec.accent ?? "bleu"} />}
     </div>
   );
 };

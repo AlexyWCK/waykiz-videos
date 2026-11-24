@@ -93,3 +93,14 @@ Pour la pédagogie, les astuces et les analyses (en alternance avec les films 3D
 - Fin : plan `"set": "explication"` avec `"card": {"type": "fin", ...}`.
 - Exemple : `reels/avis-explique/`. Code : `src/explainer/Explainer.tsx`.
 Couverture du format explicatif : style `choc_clair` (fond clair du décor, une vraie photo inclinée, le chiffre en énorme rouge), jamais le style sombre `choc`.
+
+## Retours d'Alexy du 24/11/2026 (règles permanentes, vérifiées par l'usine)
+- **Zéro son aux changements de plan** : plus de whoosh de transition (supprimés dans `src/Sfx.tsx`). Le vrai grésillement venait
+  de la voix : Gemini renvoie un WAV complet (en-tête + métadonnées) qui était écrit comme du son ; `tts_gemini.py` ne garde plus
+  que le bloc « data », et `voice_qwen.py` coupe l'avant-voix sur l'énergie (plus de clic avant chaque réplique).
+- **Sous-titres sur UNE seule ligne** : 2 à 4 mots (22 caractères max), coupés par `align.py`, qui s'enchaînent avec un rebond.
+  N'écris pas de mise en forme qui suppose plusieurs lignes à l'écran.
+- **Couleurs du site evorating.com** dans le format explicatif : fonds blancs / gris très clair / bleu très pâle, encre #09090B,
+  bleu EvoRating #0066FF pour les mots clés ; rouge #EF4444 seulement pour une perte, vert pour ce qui réussit. Accent par défaut : `bleu`.
+- **Jamais un plan vide** : dans le format explicatif, au moins 2 éléments par plan, dont un visible dès le début du plan
+  (sans `quand`, ou sur un de ses 2 premiers mots). Une photo de la banque est le moyen le plus simple de remplir un plan.

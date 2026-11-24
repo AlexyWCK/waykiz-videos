@@ -10,7 +10,7 @@ type Ev = { at: number; role: Role; prio: number };
 
 // gain en dB (palette du pack, +6 dB pour passer au-dessus de la musique, la voix reste devant)
 const GAIN: Record<Role, number> = {
-  carte: -8, clic: -9, coche: -9, compteur: -10, entree: -11, frappe: -10, glisse: -9, impact: -4, mot: -10, notif: -6,
+  carte: -8, clic: -12, coche: -12, compteur: -12, entree: -15, frappe: -13, glisse: -9, impact: -4, mot: -10, notif: -6,
   tampon: -2, trace: -9, transition: -10, sonnerie: -6, rate: -6, succes: -7,
 };
 // sons Openverse (CC0, mesurés et choisis par scripts/sfx_openverse.py) ; repli sur l'ancienne palette s'il en manque un
@@ -21,6 +21,8 @@ const OV: Partial<Record<Role, string>> = {
   transition: "whoosh", tampon: "tampon", impact: "impact", entree: "pop", carte: "whoosh", coche: "pop", notif: "sms",
   rate: "rate", succes: "succes", sonnerie: "sonnerie", frappe: "pop", clic: "pop", mot: "pop", glisse: "whoosh", compteur: "pop", trace: "whoosh",
 };
+// rôles qui ne sonnent plus jamais (tous ceux qui jouaient un whoosh)
+const SANS_SON = new Set<Role>(["transition", "carte", "glisse", "trace"]);
 const FILE = (role: Role, k: number) =>
   OV[role] ? `sfx/ov/${OV[role]}.wav` : role === "sonnerie" ? "sfx/sonnerie.wav" : role === "rate" ? "sfx/rate.wav" : `sfx/palette/${role}-${(k % 3) + 1}.wav`;
 
@@ -33,7 +35,8 @@ export function sfxEvents(reel: Reel, fps: number): Ev[] {
     if (!shot) return;
     const from = Math.round(sc.from * fps);
     const tr = shot.transition ?? "coupe";
-    if (si > 0 && tr !== "coupe" && tr !== "noir") ev.push({ at: from, role: "transition", prio: 1 });
+    // plus AUCUN son aux changements de plan (Alexy, 24/11 : « un grésillement entre chaque changement d'image ») :
+    // mesuré sur 2026-11-25-avis-astuce, les pics d'aigus tombaient 0,04 s après chaque début de plan = le whoosh de transition.
     for (const tx of shot.textes ?? []) {
       const at = tx.quand ? cueAbs(tx.quand, si) : from + 2;
       if (at < 0) continue;
@@ -53,7 +56,6 @@ export function sfxEvents(reel: Reel, fps: number): Ev[] {
     for (const m of shot.cast ?? []) for (const a of m.actions ?? []) if (a.emote) { const at = cueAbs(a.quand, si); if (at >= 0) ev.push({ at, role: "clic", prio: 0 }); }
     // style explicatif : un pop doux par élément qui arrive, un whoosh à chaque plan, un succès sur les compteurs verts
     if (shot.set === "explication") {
-      if (si > 0) ev.push({ at: from, role: "transition", prio: 1 });
       for (const el of shot.elements ?? []) {
         const at = el.quand ? cueAbs(el.quand, si) : from + 2;
         if (at < 0) continue;
@@ -63,7 +65,6 @@ export function sfxEvents(reel: Reel, fps: number): Ev[] {
     }
     const c = shot.card;
     if (c) {
-      if (c.type !== "fin") ev.push({ at: from + 3, role: "carte", prio: 1 });
       const items: { quand?: string; ok?: boolean }[] = c.lignes ?? c.messages ?? c.items ?? c.points ?? [];
       for (const it of items) {
         const at = cueAbs(it.quand, si);
@@ -84,8 +85,11 @@ export function sfxEvents(reel: Reel, fps: number): Ev[] {
   // un seul son à la fois : au plus un événement par fenêtre de 6 images, on garde le plus important
   ev.sort((a, b) => a.at - b.at || b.prio - a.prio);
   const out: Ev[] = [];
+  const debuts = scenes.map((sc) => Math.round(sc.from * fps));
   for (const e of ev) {
     if (e.at < 0) continue;
+    if (SANS_SON.has(e.role)) continue;
+    if (e.role !== "impact" && debuts.some((d) => d > 0 && e.at >= d - 2 && e.at < d + 8)) continue;
     const last = out[out.length - 1];
     if (last && e.at - last.at < 6) { if (e.prio > last.prio) out[out.length - 1] = e; continue; }
     out.push(e);

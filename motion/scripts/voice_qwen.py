@@ -46,21 +46,37 @@ def tighten(a, sr, maxgap=0.38, keep=0.26):
         gap = a[e0:s1]
         if len(gap) > maxgap * sr:
             k = int(keep * sr / 2)
-            gap = np.concatenate([gap[:k], gap[-k:]])
+            x = int(0.008 * sr)  # raccord en fondu : jamais de marche brutale dans le son (= clic)
+            g1, g2 = gap[:k].copy(), gap[-k:].copy()
+            g1[-x:] *= np.linspace(1, 0, x); g2[:x] *= np.linspace(0, 1, x)
+            gap = np.concatenate([g1, g2])
         out += [gap, a[s1:e1]]
     out.append(a[iv[-1][1]:])
     return np.concatenate(out)
 
 
 def trim(a, sr):
-    thr = 0.03 * (np.abs(a).max() + 1e-9)
-    nz = np.where(np.abs(a) > thr)[0]
-    if not len(nz):
+    # Début et fin de PAROLE mesurés sur l'énergie (fenêtres de 10 ms tenues 50 ms), pas sur un échantillon :
+    # Gemini colle un clic (impulsion de 0,3 ms) avant chaque réplique ; l'ancien seuil le prenait pour la voix
+    # et le gardait = le « grésillement à chaque changement d'image » (Alexy, 24/11).
+    a = np.asarray(a, np.float32)
+    h = int(0.01 * sr)
+    n = len(a) // h
+    if n < 6:
         return a
+    rms = np.sqrt((a[: n * h].reshape(n, h) ** 2).mean(1))
+    on = rms > 0.08 * rms.max()
+    tenu = np.convolve(on.astype(int), np.ones(5, int), "same") >= 4   # 50 ms de voix au moins
+    idx = np.where(tenu)[0]
+    if not len(idx):
+        return a
+    nz = np.array([max(0, idx[0] - 2) * h, min(len(a) - 1, (idx[-1] + 3) * h)])
     # marge large au début et à la fin : un début de mot doux (« Ton », « Pas ») ne doit jamais être mangé (retour d'Alexy, 23/11 : « des fois ça coupe »)
-    b = a[max(0, nz[0] - int(0.09 * sr)): nz[-1] + int(0.28 * sr)].copy()
-    fi, fo = int(0.015 * sr), int(0.05 * sr)
-    b[:fi] *= np.linspace(0, 1, fi); b[-fo:] *= np.linspace(1, 0, fo)
+    d0 = max(0, nz[0] - int(0.09 * sr))
+    b = a[d0: nz[-1] + int(0.28 * sr)].copy()
+    fi = max(int(0.015 * sr), nz[0] - d0)  # tout l'avant-voix en fondu : un reste de clic y devient inaudible
+    fo = int(0.05 * sr)
+    b[:fi] *= np.linspace(0, 1, fi) ** 2; b[-fo:] *= np.linspace(1, 0, fo)
     return b
 
 
@@ -207,6 +223,15 @@ def main():
     out, segments, t = [], [], 0.0
     env = {}
     hop = sr / FPS
+    def fondus(p):
+        # Alexy, 24/11 : « un grésillement entre chaque changement d'image » = un saut brutal du signal au début de chaque
+        # réplique (mesuré : 0,5 d'un échantillon à l'autre). Fondu court au début et à la fin de chaque réplique.
+        p = np.asarray(p, np.float32).copy()
+        fi, fo = int(0.012 * sr), int(0.04 * sr)
+        if len(p) > fi + fo:
+            p[:fi] *= np.linspace(0, 1, fi); p[-fo:] *= np.linspace(1, 0, fo)
+        return p
+    pieces = [fondus(p) for p in pieces]
     for k, (u, p) in enumerate(zip(utts, pieces)):
         if k:
             gap = GAP_SCENE if u["scene"] != utts[k - 1]["scene"] else GAP_SAME

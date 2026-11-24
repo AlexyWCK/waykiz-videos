@@ -61,6 +61,27 @@ def main():
     keep = [i for i, b in enumerate(blocks) if b]
     blocks = [blocks[i] for i in keep]
     slots = [slots[i] for i in keep]
+    # sous-titres sur UNE seule ligne (Alexy, 24/11 : « les sous-titres sur plusieurs lignes, il faut pas, plus dynamique ») :
+    # chaque réplique est coupée en morceaux de 2 à 4 mots (22 caractères max), coupure de préférence après une ponctuation.
+    MAXC, MAXW = 22, 4
+    courts, cslots = [], []
+    for b, sl in zip(blocks, slots):
+        cur = []
+        for i in b:
+            w = tokens[i]["w"]
+            long = sum(len(tokens[j]["w"]) + 1 for j in cur) + len(w)
+            if cur and (long > MAXC or len(cur) >= MAXW):
+                courts.append(cur); cslots.append(sl); cur = []
+            cur.append(i)
+            if len(cur) >= 2 and re.search(r"[.?!:;,…]$", w):
+                courts.append(cur); cslots.append(sl); cur = []
+        if cur:
+            # pas de mot seul à la fin : il rejoint le morceau d'avant s'il y a la place
+            if len(cur) == 1 and courts and courts[-1][0] in b and sum(len(tokens[j]["w"]) + 1 for j in courts[-1] + cur) <= MAXC + 6:
+                courts[-1] = courts[-1] + cur
+            else:
+                courts.append(cur); cslots.append(sl)
+    blocks, slots = courts, cslots
     for bi, b in enumerate(blocks):
         for i in b:
             tokens[i]["block"] = bi

@@ -91,7 +91,7 @@ const MiniatureChoc: React.FC<{ slug: string; cfg: any }> = ({ slug, cfg }) => {
 // Couverture « choc » du format explicatif (fond clair, même décor que la vidéo, une vraie photo, le chiffre en énorme).
 // reel.json > "miniature": { "style": "choc_clair", "photo": "electricien", "pastille", "haut", "chiffre", "unite", "sous", "note" }
 const MiniatureChocClair: React.FC<{ slug: string; cfg: any }> = ({ slug, cfg }) => {
-  const red = "#FF3B5C";
+  const red = "#EF4444";
   return (
     <AbsoluteFill>
       <Fond f={0} photo={cfg.photo ? staticFile(`${slug}/photos/${cfg.photo}.jpg`) : undefined} />
@@ -100,12 +100,12 @@ const MiniatureChocClair: React.FC<{ slug: string; cfg: any }> = ({ slug, cfg })
           <img src={staticFile(`${slug}/photos/${cfg.photo}.jpg`)} style={{ width: "100%", height: 470, objectFit: "cover", borderRadius: 26, display: "block" }} />
         </div>
       )}
-      <div style={{ position: "absolute", left: 50, right: 50, top: 900, textAlign: "center", fontFamily: BRAND.font, color: "#14161C" }}>
+      <div style={{ position: "absolute", left: 50, right: 50, top: 900, textAlign: "center", fontFamily: BRAND.font, color: "#09090B" }}>
         {cfg.pastille && <div style={{ display: "inline-block", background: BRAND.blue, color: "#fff", borderRadius: 16, padding: "10px 28px", fontSize: 40, fontWeight: 800, letterSpacing: 2, marginBottom: 16, boxShadow: "0 10px 30px rgba(0,102,255,0.35)" }}>{cfg.pastille}</div>}
         <div style={{ fontSize: fit(cfg.haut, 110), fontWeight: 900, lineHeight: 1, letterSpacing: -3, ...BAL }}>{cfg.haut}</div>
         <div style={{ fontSize: fit(cfg.chiffre, 240, 0.66), fontWeight: 900, lineHeight: 0.95, letterSpacing: -9, whiteSpace: "nowrap", color: red, marginTop: 4, textShadow: "0 14px 40px rgba(255,59,92,0.35)" }}>{cfg.chiffre}</div>
         <div style={{ fontSize: fit(cfg.unite, 92, 0.7), fontWeight: 900, lineHeight: 1, letterSpacing: 3, ...BAL }}>{cfg.unite}</div>
-        {cfg.sous && <div style={{ display: "inline-block", maxWidth: 960, marginTop: 26, background: "#14161C", color: "#fff", borderRadius: 999, padding: "14px 30px", fontSize: String(cfg.sous).length > 34 ? 34 : 42, ...BAL, fontWeight: 700 }}>{cfg.sous}</div>}
+        {cfg.sous && <div style={{ display: "inline-block", maxWidth: 960, marginTop: 26, background: "#09090B", color: "#fff", borderRadius: 999, padding: "14px 30px", fontSize: String(cfg.sous).length > 34 ? 34 : 42, ...BAL, fontWeight: 700 }}>{cfg.sous}</div>}
         {cfg.note && <div style={{ fontSize: 32, fontWeight: 600, color: "#4B5060", marginTop: 14 }}>{cfg.note}</div>}
       </div>
     </AbsoluteFill>

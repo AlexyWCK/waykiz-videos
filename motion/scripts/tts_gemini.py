@@ -55,15 +55,41 @@ def plausible(pcm, text):
     dur = len(pcm) / 2 / 24000
     return dur < 2.5 + 0.55 * len(text.split())
 
+def pcm_propre(got):
+    """Gemini (modèles 3.x) renvoie parfois un fichier WAV complet au lieu de son brut : en-tête au début et métadonnées
+    (« trainedAlgorithmicMedia ») à la fin. Écrits comme du son, ils faisaient un clic au début et à la fin de chaque
+    réplique = le « grésillement à chaque changement d'image » (Alexy, 24/11/2026). On ne garde que le bloc « data »."""
+    if got[:4] != b"RIFF":
+        return got
+    i = 12
+    while i + 8 <= len(got):
+        cid, taille = got[i:i + 4], int.from_bytes(got[i + 4:i + 8], "little")
+        if cid == b"data":
+            return got[i + 8:i + 8 + taille]
+        i += 8 + taille + (taille & 1)
+    return got[44:]
+
+
+def reparer_cache(path):
+    """une prise déjà en cache qui contient un WAV dans le WAV : on la nettoie (pas de nouvel appel à Gemini)"""
+    b = open(path, "rb").read()
+    if b[44:48] == b"RIFF":
+        pcm = pcm_propre(b[44:])
+        with wave.open(path, "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
+        return True
+    return False
+
+
 for k, j in enumerate(jobs):
     if os.path.exists(j["out"]):  # déjà faite (cache) : on ne dépense pas de quota
-        print(f"  {k + 1}/{len(jobs)} (cache)", flush=True); continue
+        print(f"  {k + 1}/{len(jobs)} (cache{', nettoyée' if reparer_cache(j['out']) else ''})", flush=True); continue
     pcm = None
     for model in [m for m in models if m not in epuises]:
         for body in bodies(j):
             try:
                 r = call(f"{API}/models/{model}:generateContent", body)
-                got = base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                got = pcm_propre(base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]))
                 if plausible(got, j["text"]):
                     pcm = got; break
                 print(f"  ({model} : audio trop long, consigne lue à voix haute : autre façon)", flush=True)
@@ -88,7 +114,7 @@ for k, j in enumerate(jobs):
             for body in bodies(j):
                 try:
                     r = call(f"{API}/models/{model}:generateContent", body)
-                    got = base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                    got = pcm_propre(base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]))
                     if plausible(got, j["text"]):
                         pcm = got; break
                 except urllib.error.HTTPError as e:

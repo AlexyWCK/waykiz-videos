@@ -208,6 +208,15 @@ def verifier(rep, explicatif):
                 errs.append(f"plan {s} : « quand »/« sort » = « {q} » n'est pas un mot de la réplique de ce plan")
         if explicatif and shot.get("set") != "explication":
             errs.append(f"plan {s} : set doit être \"explication\"")
+        # qualité (Alexy, 24/11 : « améliore la qualité ») : jamais un plan vide. Dans le format explicatif, chaque plan
+        # (sauf la fin) a au moins 2 éléments, dont un visible dès le début du plan (sans « quand », ou sur ses 2 premiers mots).
+        if explicatif and not (shot.get("card") or {}).get("type") == "fin":
+            els = shot.get("elements") or []
+            debut = norm(sc.get(s, ""))[:2]
+            if len(els) < 2:
+                errs.append(f"plan {s} : au moins 2 éléments à l'écran (photo, téléphone, carte, compteur, liste…), jamais un plan vide")
+            elif not any(not e.get("quand") or set(norm(e["quand"])) <= set(debut) for e in els):
+                errs.append(f"plan {s} : un élément doit être visible dès le début du plan (sans « quand », ou sur un de ses 2 premiers mots)")
     if explicatif:
         banque = json.loads((ROOT / "public" / "banque" / "banque.json").read_text(encoding="utf-8"))
         for k, v in (reel.get("photos") or {}).items():
