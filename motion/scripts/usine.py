@@ -12,7 +12,7 @@ ou à la main : python scripts/usine.py [--max 2] [--sans-depot].
   5. programme.csv + journal.csv à jour ; Telegram (sujet Alertes) si quelque chose bloque.
 Rien n'est publié ici : Alexy appuie sur Oui dans Telegram.
 """
-import argparse, csv, datetime as dt, json, os, re, subprocess, sys, unicodedata, urllib.request
+import argparse, csv, datetime as dt, json, os, re, subprocess, sys, time, unicodedata, urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -23,8 +23,12 @@ PROJET = ROOT.parent
 PROG = PROJET / "brand" / "programme.csv"
 JOURNAL = PROJET / "journal.csv"
 PY = sys.executable
-COLS = ["date", "jour", "format", "brique", "mot", "metier", "angle", "accroche", "statut", "slug"]
+COLS = ["date", "jour", "format", "brique", "mot", "metier", "angle", "accroche", "statut", "slug", "essais"]
+CIBLE = 4          # vidéos d’avance dans le stock du serveur (aujourd’hui compris)
+ESSAIS_MAX = 3     # passages par ligne avant de l’abandonner
+BUDGET_S = 3.5 * 3600  # on ne commence plus de vidéo après 3h30 de passage (GitHub coupe à 5 h)
 PROG_ROWS = []
+DEBUT = time.time()
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 
 
@@ -97,6 +101,9 @@ Stratégie (à suivre strictement) :
 
 Douleurs, briques, mots-clés CTA, règles :
 {lire('brand/strategie.md')}
+
+Faits autorisés (l'accroche et l'angle n'affirment rien d'autre ; délais exacts des briques) :
+{lire('brand/faits.md')}
 
 Programme déjà fait ou prévu (ne répète pas un problème avec le même angle à moins de 14 jours) :
 {PROG.read_text(encoding='utf-8')}
@@ -261,7 +268,8 @@ def ecrire(ligne):
     explicatif = not ligne["format"].lower().startswith("3d")
     base = consignes_ecriture(ligne)
     rep, retour, meilleure = None, "", None
-    for tour in range(4):
+    fautes_restantes = None
+    for tour in range(6):
         consigne = base if rep is None else (base + "\n\n=== Ta version précédente ===\n" + json.dumps(rep, ensure_ascii=False)
                                              + "\n\n=== À corriger (obligatoire) ===\n" + retour)
         rep = demander(consigne, json_out=True, temperature=0.8)
@@ -279,11 +287,22 @@ def ecrire(ligne):
             fautes = verifier_faits(rep)
             if fautes:
                 print(f"  faits : {len(fautes)} faute(s)")
+                fautes_restantes = (rep, vir, r, fautes)
                 retour = "Faits inventés ou non autorisés (à reformuler en hypothèse ou à retirer) :\n" + "\n".join("- " + f for f in fautes)
                 continue
             rep["publication"]["viralite"] = {"note": vir, "pourquoi": r.get("pourquoi", "")}
             return rep
         retour = f"Note {note}/10, viralité {vir}/100 (il faut 8 et 90). Correctifs du relecteur :\n" + "\n".join("- " + c for c in r.get("correctifs", []))
+    # dernier recours : un bon script qui n'a plus que des fautes de faits -> on corrige seulement ces phrases
+    if fautes_restantes:
+        rep, vir, r, fautes = fautes_restantes
+        rep = demander("Corrige UNIQUEMENT ces phrases dans l'objet JSON ci-dessous (script_txt, reel, publication), sans rien changer d'autre, "
+                       "en suivant la reformulation proposée. Réponds par l'objet JSON complet corrigé.\n\nFautes :\n"
+                       + "\n".join("- " + f for f in fautes) + "\n\nObjet :\n" + json.dumps(rep, ensure_ascii=False), json_out=True, temperature=0.1)
+        if not verifier(rep, explicatif) and not verifier_faits(rep):
+            print("  faits corrigés en dernier recours")
+            rep["publication"]["viralite"] = {"note": vir, "pourquoi": r.get("pourquoi", "")}
+            return rep
     return None
 
 
@@ -323,6 +342,8 @@ def controler(slug):
 Voici 8 images d'un Reel vertical (dans l'ordre) puis sa couverture. Tu juges comme un directeur artistique exigeant :
 texte coupé ou qui chevauche un autre texte, élément important hors cadre ou caché, plan vide ou cassé (écran noir, objets
 absents), personnage mal cadré, couverture illisible. Les petits détails esthétiques ne comptent pas.
+Normal, PAS un défaut : une image floue ou à moitié fondue (prise pendant une transition), un élément en train d'apparaître,
+une phrase en gris clair dont les mots passent en noir quand ils sont dits (karaoké), une carte qui n'a pas encore toutes ses lignes.
 Réponds en JSON : {{"ok": true|false, "problemes": ["image N : …"]}}"""
     return demander(consigne, json_out=True, images=imgs, temperature=0.2)
 
@@ -379,13 +400,17 @@ def faire(ligne, deposer=True):
     if pub.get("statut") != "pret":
         return "a_revoir", slug, "paquet à corriger : " + "; ".join(pub.get("controle", {}).get("problemes", []))
     ctl = controler(slug)
-    if not ctl.get("ok"):
-        print("  contrôle image :", ctl.get("problemes"))
-        retoucher(slug, ctl.get("problemes", []))
+    for retouche in range(3):
+        if ctl.get("ok") and pub.get("statut") == "pret":
+            break
+        if time.time() - DEBUT > 4 * 3600:  # GitHub coupe à 5 h : on garde le temps de déposer ce qui est prêt
+            break
+        print(f"  contrôle image (retouche {retouche + 1}/3) :", ctl.get("problemes"))
+        retoucher(slug, ctl.get("problemes", []) or pub.get("controle", {}).get("problemes", []))
         pub = fabriquer(slug, garder_voix=True)
         ctl = controler(slug)
-        if not ctl.get("ok") or pub.get("statut") != "pret":
-            return "a_revoir", slug, "images : " + "; ".join(ctl.get("problemes", []))[:600]
+    if not ctl.get("ok") or pub.get("statut") != "pret":
+        return "a_revoir", slug, "images : " + "; ".join(ctl.get("problemes", []))[:600]
     if deposer:
         r = subprocess.run([PY, "scripts/publier.py", "programmer", slug, ligne["date"]], cwd=ROOT, capture_output=True, text=True,
                            encoding="utf-8", errors="replace")
@@ -395,34 +420,79 @@ def faire(ligne, deposer=True):
     return "programme", slug, ""
 
 
+def stock(rows, jour0):
+    """vidéos déjà dans le stock du serveur pour aujourd'hui et après"""
+    return sum(1 for r in rows if r["statut"] == "programme" and r["date"] >= jour0.isoformat())
+
+
+def candidats(rows, jour0):
+    """lignes à fabriquer : à faire, ou ratées avec moins de ESSAIS_MAX essais (jusqu'à 7 jours en arrière, pour rattraper)"""
+    mini = (jour0 - dt.timedelta(days=7)).isoformat()
+    return [r for r in rows if r["statut"] in ("a_faire", "a_revoir", "erreur", "erreur_depot")
+            and int(r.get("essais") or 0) < ESSAIS_MAX and r["date"] >= mini]
+
+
+def sauver(message):
+    """sur GitHub : on pousse le programme après chaque vidéo (si le passage est coupé, rien n'est perdu)"""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    subprocess.run(["git", "add", "brand/programme.csv", "journal.csv", "motion/reels", "motion/public"], cwd=PROJET)
+    if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=PROJET).returncode != 0:
+        subprocess.run(["git", "commit", "-q", "-m", message], cwd=PROJET)
+        for _ in range(3):
+            subprocess.run(["git", "pull", "-q", "--rebase", "-X", "ours"], cwd=PROJET)
+            if subprocess.run(["git", "push", "-q"], cwd=PROJET).returncode == 0:
+                break
+
+
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--max", type=int, default=2); ap.add_argument("--sans-depot", action="store_true")
+    ap = argparse.ArgumentParser(); ap.add_argument("--max", type=int, default=3); ap.add_argument("--sans-depot", action="store_true")
+    ap.add_argument("--besoin", action="store_true", help="affiche seulement le nombre de vidéos à fabriquer (pour GitHub)")
     a = ap.parse_args()
     jour0 = aujourdhui()
     global PROG_ROWS
     rows = PROG_ROWS = prog_lire()
+    besoin = max(0, CIBLE - stock(rows, jour0))
+    if a.besoin:
+        print(besoin)
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                f.write(f"n={besoin}\n")
+        return
+    debut = time.time()
     try:
         rows = PROG_ROWS = completer_programme(rows, jour0)
     except Epuise as e:
         print("programme non complété :", e)
-    a_faire = [r for r in rows if r["statut"] == "a_faire" and r["date"] >= jour0.isoformat()][:a.max]
-    if not a_faire:
-        print("rien à fabriquer"); return
-    for ligne in a_faire:
+    faits = 0
+    while stock(rows, jour0) < CIBLE and faits < a.max and time.time() - debut < BUDGET_S:
+        liste = candidats(rows, jour0)
+        if not liste:
+            print("plus rien à fabriquer dans le programme"); break
+        ligne = liste[0]
+        ligne["essais"] = str(int(ligne.get("essais") or 0) + 1)
+        prog_ecrire(rows)
         try:
             statut, slug, cause = faire(ligne, deposer=not a.sans_depot)
         except Epuise as e:
-            alerte("Usine à reels : quota Gemini", f"Quota gratuit épuisé, la suite reprend demain. ({e})")
+            alerte("Usine à reels : quota Gemini", f"Quota gratuit épuisé, le prochain passage (dans 3 h) reprend. ({e})")
+            ligne["essais"] = str(int(ligne["essais"]) - 1); prog_ecrire(rows)
             break
         except Exception as e:
-            statut, slug, cause = "erreur", ligne.get("slug", ""), str(e)[-600:]
-        ligne["statut"], ligne["slug"] = statut, slug
+            statut, slug, cause = "erreur", ligne.get("slug", ""), str(e)[:600]
+        faits += 1
+        ligne["statut"], ligne["slug"] = statut, slug or ligne.get("slug", "")
         prog_ecrire(rows)
         journal_ajouter(slug or ligne["date"], ligne, statut)
-        if statut != "programme":
-            alerte(f"Usine à reels : {ligne['date']} non fabriqué", f"{ligne['accroche']}\n→ {statut} : {cause}")
+        if statut == "programme":
+            print(f"OK {slug} déposé ({ligne['date']}) · stock {stock(rows, jour0)}/{CIBLE}")
+        elif int(ligne["essais"]) >= ESSAIS_MAX:
+            alerte(f"Usine à reels : {ligne['date']} abandonné après {ESSAIS_MAX} essais",
+                   f"{ligne['accroche']}\n→ {cause}\nLa ligne suivante du programme prend sa place : le stock reste plein.")
         else:
-            print(f"OK {slug} déposé pour le {ligne['date']}")
+            print(f"  {ligne['date']} raté ({statut}), essai {ligne['essais']}/{ESSAIS_MAX} : {cause[:300]}")
+        sauver(f"usine : {ligne['date']} {statut}")
+    print(f"stock : {stock(rows, jour0)}/{CIBLE}")
 
 
 if __name__ == "__main__":

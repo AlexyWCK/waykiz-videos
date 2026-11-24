@@ -81,7 +81,7 @@ try {
     const outputLocation = path.join(dir, "out", `${slug}.mp4`);
     await renderMedia({
       serveUrl, composition, inputProps, outputLocation, puppeteerInstance: browser,
-      codec: "h264", crf: 18, pixelFormat: "yuv420p", concurrency: process.env.REMOTION_CONCURRENCY ? Number(process.env.REMOTION_CONCURRENCY) : null,
+      codec: "h264", crf: 18, pixelFormat: "yuv420p", concurrency: process.env.REMOTION_CONCURRENCY ? (process.env.REMOTION_CONCURRENCY.endsWith("%") ? process.env.REMOTION_CONCURRENCY : Number(process.env.REMOTION_CONCURRENCY)) : null,
       onProgress: ({ progress }) => process.stdout.write(`\r${Math.round(progress * 100)}%`),
     });
     console.log(`\n${outputLocation}`);

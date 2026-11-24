@@ -66,7 +66,9 @@ export const Card: React.FC<{ spec: CardSpec }> = ({ spec }) => {
     case "fenetre": {
       // fenêtre d'application sombre (façon macOS) : on montre le vrai outil, ligne par ligne
       const n = spec.lignes.length;
-      const k = Math.min(1, f / Math.max(1, s(0.3)));
+      // la fenêtre arrive avec sa première ligne, jamais vide à l'écran (contrôle du 24/11 : « fenêtre vide »)
+      const debut = Math.max(0, Math.min(...spec.lignes.map((l, i) => at(l.quand, step(i, n)))) - s(0.25));
+      const k = Math.min(1, Math.max(0, f - debut) / Math.max(1, s(0.3)));
       return (
         <div style={{ position: "absolute", left: 90, right: 90, top: 430, borderRadius: 26, background: "rgba(30,27,28,0.96)", border: "1.5px solid rgba(255,255,255,0.14)",
           boxShadow: "0 40px 90px rgba(0,0,0,0.6)", overflow: "hidden", fontFamily: "Poppins, system-ui, sans-serif", color: "#F4F4F5",

@@ -33,6 +33,8 @@ export const Video: React.FC<VideoProps> = ({ slug, noCaption }) => {
   return (
     <ReelContext.Provider value={{ slug, reel, theme, fps }}>
       <AbsoluteFill style={{ background: theme.ground, fontFamily: theme.font, color: theme.ink, width: W, height: H }}>
+        {/* pas de mot seul sur la dernière ligne (contrôle du 24/11 : « saut de ligne orphelin ») */}
+        <style>{`div, span, p { text-wrap: balance; }`}</style>
         <Ground theme={theme} />
         {scenes.map((sc, i) => {
           const fadeIn = clamp01((t - sc.from) / theme.handover);
