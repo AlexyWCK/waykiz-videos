@@ -3,7 +3,7 @@ date,jour,format,brique,mot,metier,angle,accroche,statut,slug,essais
 2026-11-24,mardi,3D identification,B1,APPEL,electricien,la scène vécue,Si t'es électricien et que ton téléphone sonne quand t'es sur l'échelle… regarde ça.,programme,2026-11-24-appel,1
 2026-11-25,mercredi,explicatif astuce,B2,AVIS,electricien,l'astuce,"Copie ce message, envoie-le à tes cinq derniers clients ce soir. (le lien « demander des avis » de la fiche Google + un message prêt à copier)",envoye,2026-11-25-avis-astuce,
 2026-11-26,jeudi,explicatif mythe,B3,DEVIS,electricien,l'idée reçue,"Ton devis sans réponse, c'est pas un non. (le client a juste oublié : relances automatiques à deux, sept et quinze jours)",programme,2026-11-26-devis-oublie,1
-2026-11-27,vendredi,3D identification,B3,DEVIS,plombier,la scène vécue,Plombier : t'envoies le devis lundi… il signe chez un autre jeudi.,a_faire,,
+2026-11-27,vendredi,3D identification,B3,DEVIS,plombier,la scène vécue,Plombier : t'envoies le devis lundi… il signe chez un autre jeudi.,a_revoir,,1
 2026-11-28,samedi,explicatif demo,B1,APPEL,electricien,la preuve,"Voilà ce que reçoit ton client quand tu rates son appel. (le SMS en moins d'une minute, montré à l'écran)",a_faire,,
 2026-11-29,dimanche,explicatif analyse,B2,AVIS,electricien,le pourquoi,"Pourquoi ton concurrent passe avant toi sur Google Maps. (les 3 critères publiés par Google : pertinence, distance, notoriété ; source à l'écran)",a_faire,,
 2026-11-30,lundi,explicatif calcul,B6,RDV,chauffagiste,la perte,Chauffagiste : un rendez-vous oublié par semaine. Ça te coûte combien sur un an ? (hypothèses posées à l'écran),a_faire,,
