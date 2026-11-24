@@ -1,0 +1,431 @@
+{
+ "text": "Ton devis sans réponse, c'est pas un non. Tu penses qu'il a pris un autre électricien ? Le plus souvent, le client a juste oublié. Sans relance, les semaines passent et le chantier te file sous le nez. Avec EvoRating, tes devis non signés sont relancés en automatique. Un message automatique part à deux jours, sept jours et quinze jours. Et dès que le client répond, tu reçois une alerte. Écris DEVIS en commentaire. Je t'explique comment automatiser tes relances sans y passer tes soirées.",
+ "duration": 28.805,
+ "segments": [
+  {
+   "text": "Ton",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "text": "devis",
+   "start": 0.28,
+   "end": 0.64
+  },
+  {
+   "text": "sans",
+   "start": 0.64,
+   "end": 0.74
+  },
+  {
+   "text": "réponse,",
+   "start": 0.74,
+   "end": 1.08
+  },
+  {
+   "text": "c'est",
+   "start": 1.08,
+   "end": 1.27
+  },
+  {
+   "text": "pas",
+   "start": 1.46,
+   "end": 1.56
+  },
+  {
+   "text": "un",
+   "start": 1.56,
+   "end": 1.7
+  },
+  {
+   "text": "non.",
+   "start": 1.7,
+   "end": 1.82
+  },
+  {
+   "text": "Tu",
+   "start": 2.295,
+   "end": 2.915
+  },
+  {
+   "text": "penses",
+   "start": 2.915,
+   "end": 3.195
+  },
+  {
+   "text": "qu'il",
+   "start": 3.195,
+   "end": 3.255
+  },
+  {
+   "text": "a",
+   "start": 3.315,
+   "end": 3.415
+  },
+  {
+   "text": "pris",
+   "start": 3.415,
+   "end": 3.575
+  },
+  {
+   "text": "un",
+   "start": 3.575,
+   "end": 3.715
+  },
+  {
+   "text": "autre",
+   "start": 3.715,
+   "end": 3.935
+  },
+  {
+   "text": "électricien",
+   "start": 3.935,
+   "end": 4.495
+  },
+  {
+   "text": "?",
+   "start": 4.495,
+   "end": 4.655
+  },
+  {
+   "text": "Le",
+   "start": 4.931,
+   "end": 5.191
+  },
+  {
+   "text": "plus",
+   "start": 5.191,
+   "end": 5.391
+  },
+  {
+   "text": "souvent,",
+   "start": 5.391,
+   "end": 5.751
+  },
+  {
+   "text": "le",
+   "start": 6.051,
+   "end": 6.151
+  },
+  {
+   "text": "client",
+   "start": 6.151,
+   "end": 6.451
+  },
+  {
+   "text": "a",
+   "start": 6.451,
+   "end": 6.691
+  },
+  {
+   "text": "juste",
+   "start": 6.691,
+   "end": 6.811
+  },
+  {
+   "text": "oublié.",
+   "start": 6.811,
+   "end": 7.251
+  },
+  {
+   "text": "Sans",
+   "start": 7.649,
+   "end": 7.929
+  },
+  {
+   "text": "relance,",
+   "start": 7.929,
+   "end": 8.409
+  },
+  {
+   "text": "les",
+   "start": 8.689,
+   "end": 8.809
+  },
+  {
+   "text": "semaines",
+   "start": 8.809,
+   "end": 9.029
+  },
+  {
+   "text": "passent",
+   "start": 9.029,
+   "end": 9.789
+  },
+  {
+   "text": "et",
+   "start": 9.789,
+   "end": 9.829
+  },
+  {
+   "text": "le",
+   "start": 9.829,
+   "end": 9.929
+  },
+  {
+   "text": "chantier",
+   "start": 9.929,
+   "end": 10.309
+  },
+  {
+   "text": "te",
+   "start": 10.309,
+   "end": 10.429
+  },
+  {
+   "text": "file",
+   "start": 10.429,
+   "end": 10.669
+  },
+  {
+   "text": "sous",
+   "start": 10.669,
+   "end": 10.889
+  },
+  {
+   "text": "le",
+   "start": 10.889,
+   "end": 10.969
+  },
+  {
+   "text": "nez.",
+   "start": 10.969,
+   "end": 11.189
+  },
+  {
+   "text": "Avec",
+   "start": 11.595,
+   "end": 11.855
+  },
+  {
+   "text": "EvoRating,",
+   "start": 11.855,
+   "end": 12.455
+  },
+  {
+   "text": "tes",
+   "start": 12.675,
+   "end": 12.775
+  },
+  {
+   "text": "devis",
+   "start": 12.775,
+   "end": 13.095
+  },
+  {
+   "text": "non",
+   "start": 13.095,
+   "end": 13.215
+  },
+  {
+   "text": "signés",
+   "start": 13.215,
+   "end": 13.575
+  },
+  {
+   "text": "sont",
+   "start": 13.575,
+   "end": 13.695
+  },
+  {
+   "text": "relancés",
+   "start": 13.695,
+   "end": 14.175
+  },
+  {
+   "text": "en",
+   "start": 14.175,
+   "end": 14.295
+  },
+  {
+   "text": "automatique.",
+   "start": 14.295,
+   "end": 14.855
+  },
+  {
+   "text": "Un",
+   "start": 16.336,
+   "end": 16.556
+  },
+  {
+   "text": "message",
+   "start": 16.556,
+   "end": 16.836
+  },
+  {
+   "text": "automatique",
+   "start": 16.836,
+   "end": 17.396
+  },
+  {
+   "text": "part",
+   "start": 17.396,
+   "end": 17.696
+  },
+  {
+   "text": "à",
+   "start": 17.696,
+   "end": 17.936
+  },
+  {
+   "text": "deux",
+   "start": 17.936,
+   "end": 18.156
+  },
+  {
+   "text": "jours,",
+   "start": 18.156,
+   "end": 18.356
+  },
+  {
+   "text": "sept",
+   "start": 18.616,
+   "end": 18.816
+  },
+  {
+   "text": "jours",
+   "start": 18.816,
+   "end": 19.076
+  },
+  {
+   "text": "et",
+   "start": 19.076,
+   "end": 19.356
+  },
+  {
+   "text": "quinze",
+   "start": 19.356,
+   "end": 19.656
+  },
+  {
+   "text": "jours.",
+   "start": 19.656,
+   "end": 19.796
+  },
+  {
+   "text": "Et",
+   "start": 20.178,
+   "end": 20.418
+  },
+  {
+   "text": "dès",
+   "start": 20.418,
+   "end": 20.658
+  },
+  {
+   "text": "que",
+   "start": 20.658,
+   "end": 20.758
+  },
+  {
+   "text": "le",
+   "start": 20.758,
+   "end": 20.818
+  },
+  {
+   "text": "client",
+   "start": 20.818,
+   "end": 21.038
+  },
+  {
+   "text": "répond,",
+   "start": 21.038,
+   "end": 21.338
+  },
+  {
+   "text": "tu",
+   "start": 21.738,
+   "end": 21.818
+  },
+  {
+   "text": "reçois",
+   "start": 21.818,
+   "end": 21.998
+  },
+  {
+   "text": "une",
+   "start": 21.998,
+   "end": 22.098
+  },
+  {
+   "text": "alerte.",
+   "start": 22.098,
+   "end": 22.298
+  },
+  {
+   "text": "Écris",
+   "start": 23.937,
+   "end": 24.337
+  },
+  {
+   "text": "DEVIS",
+   "start": 24.337,
+   "end": 24.737
+  },
+  {
+   "text": "en",
+   "start": 24.737,
+   "end": 24.937
+  },
+  {
+   "text": "commentaire.",
+   "start": 24.937,
+   "end": 25.497
+  },
+  {
+   "text": "Je",
+   "start": 25.657,
+   "end": 25.797
+  },
+  {
+   "text": "t'explique",
+   "start": 25.797,
+   "end": 25.997
+  },
+  {
+   "text": "comment",
+   "start": 26.197,
+   "end": 26.377
+  },
+  {
+   "text": "automatiser",
+   "start": 26.377,
+   "end": 27.017
+  },
+  {
+   "text": "tes",
+   "start": 27.017,
+   "end": 27.157
+  },
+  {
+   "text": "relances",
+   "start": 27.157,
+   "end": 27.537
+  },
+  {
+   "text": "sans",
+   "start": 27.537,
+   "end": 27.837
+  },
+  {
+   "text": "y",
+   "start": 27.837,
+   "end": 27.977
+  },
+  {
+   "text": "passer",
+   "start": 27.977,
+   "end": 28.117
+  },
+  {
+   "text": "tes",
+   "start": 28.117,
+   "end": 28.317
+  },
+  {
+   "text": "soirées.",
+   "start": 28.317,
+   "end": 28.597
+  }
+ ]
+}

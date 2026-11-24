@@ -1,0 +1,17 @@
+== s1
+VOLT [direct, accrocheur]: Ton devis sans réponse, c'est pas un *non*.
+== s2
+VOLT [taquin]: Tu penses qu'il a pris un autre *électricien* ?
+== s3
+VOLT [posé, explicatif]: Le plus souvent, le client a juste *oublié*.
+== s4
+VOLT [sérieux]: Sans relance, les semaines passent et le chantier te file sous le *nez*.
+== s5
+VOLT [énergique, solution]: Avec EvoRating, tes devis non signés sont relancés en *automatique*.
+== s6
+VOLT [précis]: Un message automatique part à deux jours, sept jours et *quinze* jours.
+== s7
+VOLT [satisfait]: Et dès que le client répond, tu reçois une *alerte*.
+== cta
+VOLT [chaleureux]: Écris *DEVIS* en commentaire.
+Je t'explique comment automatiser tes relances sans y passer tes soirées.
