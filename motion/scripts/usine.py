@@ -113,7 +113,11 @@ Veille : {lire('brand/veille.md')[:3000]}
 
 Propose une ligne pour chacune de ces dates : {', '.join(f'{d.isoformat()} ({JOURS[d.weekday()]})' for d in dates)}.
 Le format suit la grille du jour de la semaine. Accroche : la 1re phrase dite, style meilleurs créateurs, en « tu », 12 mots max,
-chiffrée seulement si le calcul (hypothèse) est montré. Rien d'inventé (pas de statistique sans source, pas de faux client).
+chiffrée seulement si le calcul (hypothèse) est montré, aucun chiffre absent de faits.md (pas de « 48 h », « 20 clients », « 50 avis »).
+VARIER (retour d'Alexy) : chaque accroche prend un modèle différent des 6 précédentes (situation vécue, question qui pique,
+contre-intuitif, erreur, ordre, POV, phrase de client, confidence) ; jamais deux accroches de suite qui commencent par le métier suivi de « : »
+ni deux qui commencent par « Pourquoi » ou « Voilà ». Modèles d'accroche et structures : voir ci-dessous.
+{lire('motion/docs/histoires.md').split('## Retours d' + chr(39) + 'Alexy du 24/11/2026 au soir')[-1]} Rien d'inventé (pas de statistique sans source, pas de faux client).
 Réponds en JSON : {{"lignes": [{{"date": "AAAA-MM-JJ", "jour": "...", "format": "3D identification|explicatif calcul|explicatif astuce|explicatif mythe|explicatif demo|explicatif analyse", "brique": "B1..B9", "mot": "MOTCLE", "metier": "electricien|plombier|chauffagiste|climaticien", "angle": "...", "accroche": "..."}}]}}"""
     rep = demander(consigne, json_out=True, temperature=0.9)
     for l in rep.get("lignes", []):
@@ -126,6 +130,25 @@ Réponds en JSON : {{"lignes": [{{"date": "AAAA-MM-JJ", "jour": "...", "format":
 
 
 # ---------------------------------------------------------------- 2. écrire et relire
+def historique(n=6):
+    """les n dernières vidéos faites : structure, modèle d'accroche, 1re réplique (Alexy, 24/11 : « le hook c'est toujours pareil »)"""
+    faits = sorted([r for r in PROG_ROWS if r.get("slug") and r["statut"] in ("programme", "envoye", "envoyé", "publie", "a_revoir")],
+                   key=lambda r: r["date"], reverse=True)
+    out = []
+    for r in faits:
+        d = ROOT / "reels" / r["slug"]
+        if not (d / "script.txt").exists():
+            continue
+        reel = json.loads((d / "reel.json").read_text(encoding="utf-8")) if (d / "reel.json").exists() else {}
+        sc = scenes_du_script((d / "script.txt").read_text(encoding="utf-8"))
+        premiere = next(iter(sc.values()), "")
+        out.append(f"- {r['date']} · {r['format']} · structure : {reel.get('structure', 'Le conseil de Volt' if r['format'].lower().startswith('3d') else 'phrases successives de Volt')}"
+                   f" · accroche ({reel.get('modele_accroche', '?')}) : « {premiere[:120]} »")
+        if len(out) >= n:
+            break
+    return "\n".join(out) or "(aucune)"
+
+
 def exemple(slug):
     d = ROOT / "reels" / slug
     reel = json.loads((d / "reel.json").read_text(encoding="utf-8"))
@@ -162,6 +185,14 @@ Documents (n'utilise que ce qui y figure) :
 {lire('brand/publication.md').split('## 5.')[0]}
 === Exemple complet du même format ===
 {exemple('avis-explique' if explicatif else 'avis-concurrent')}
+
+=== Les 6 dernières vidéos (interdit de reprendre leur structure ou leur modèle d'accroche) ===
+{historique()}
+
+OBLIGATOIRE (retour d'Alexy du 24/11 au soir, histoires.md > « innover, être clair, varier ») : dans reel, ajoute
+"structure" (le nom d'une structure de cette section, différente des 6 dernières) et "modele_accroche" (le nom du modèle, différent des 6 dernières).
+Tu peux réécrire l'accroche proposée si elle reprend un modèle déjà utilisé. Les répliques s'enchaînent comme une vraie
+conversation (chacune répond à la précédente), une idée par réplique, mots simples, jamais « Disons que ».
 
 Le pitch :
 format : {ligne['format']} · brique : {ligne['brique']} · mot-clé CTA : {ligne['mot']} · métier : {ligne['metier']} · angle : {ligne['angle']}
@@ -229,6 +260,11 @@ def verifier(rep, explicatif):
             errs.append(f"publication.json : « {k} » manque")
     if not reel.get("voix"):
         errs.append("reel.json : « voix » manque")
+    for k in ("structure", "modele_accroche"):
+        if not reel.get(k):
+            errs.append(f"reel.json : « {k} » manque (histoires.md > « innover, être clair, varier »)")
+    if re.search(r"\bdisons\b", " ".join(sc.values()), re.I):
+        errs.append("« Disons que » est interdit : dis l'hypothèse naturellement (« Imagine : … », « Si t'en rates un par semaine… »)")
     return errs
 
 
@@ -246,6 +282,8 @@ Tu n'as pas accès aux fichiers : les voici. Réponds en JSON :
 {lire('brand/strategie.md')}
 === faits.md (une affirmation absente d'ici et pas dite comme hypothèse = faute de crédibilité, viralité plafonnée à 70) ===
 {lire('brand/faits.md')}
+=== les 6 dernières vidéos (verdict « déjà vu » si même structure ou même modèle d'accroche) ===
+{historique()}
 === pitch === {json.dumps(ligne, ensure_ascii=False)}
 === script.txt ===
 {rep['script_txt']}

@@ -18,6 +18,12 @@ Lis une fois : `motion/docs/histoires.md`, `brand/strategie.md`, puis pour chaqu
 | Appel | 15 | Un seul appel, le mot-clé de la brique (strategie.md), ce qu'on reçoit en échange est dit. Relis aussi `publication.json` : accroche qui donne envie de lire la suite, mots-clés de recherche, CTA identique à l'écran de fin, titre de couverture concret. |
 | Ton et règles | 15 | **Le sens d'abord** : chaque réplique veut dire quelque chose de précis, en français parlé correct (aucune expression inventée ou traduite, aucune phrase qu'il faudrait expliquer) ; une réplique sans sens = note plafonnée à 6. Phrases qu'un artisan dit vraiment, aucune abréviation dans les répliques, rien d'inventé, on promet ce que le système fait (jamais un résultat), tout chiffre de marché sourcé. |
 
+## Trois verdicts éliminatoires (retour d'Alexy du 24/11 au soir)
+- **Déjà vu** : même structure ou même modèle d'accroche qu'une des 6 dernières vidéos (liste fournie), ou accroche qui commence encore par « Métier : » → viralité plafonnée à 80.
+- **Pas clair** : une réplique qu'il faut relire pour comprendre, qui sonne écrite, qui ne découle pas de la précédente, ou une béquille (« Disons que… ») → note plafonnée à 7.
+- **Pas fluide** : lu à voix haute d'une traite, le script fait une suite de slogans au lieu d'une conversation → note plafonnée à 7.
+Cite la réplique et donne la version parlée.
+
 ## Note de viralité sur 100 (en plus de la note sur 10)
 Tu juges comme un artisan de 40 ans qui scrolle vite, sans le son la moitié du temps. Sois dur : 90 = une vidéo qu'un bon créateur publierait telle quelle.
 | Axe | Pts | Ce que tu vérifies |

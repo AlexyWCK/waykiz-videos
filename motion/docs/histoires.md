@@ -1,10 +1,10 @@
 # Écrire un court-métrage qui retient et qui vend (30 à 40 s)
 
-Le modèle à copier : les vidéos de @theomenardi (le style qu'Alexy veut). Un film = **une conversation de nuit entre un artisan
-et Volt**, dans UN seul décor. L'artisan a un problème concret, Volt lui montre comment le système le règle, l'artisan finit
+Le modèle à copier : les vidéos de @theomenardi (le style qu'Alexy veut). Le film de base = **une conversation de nuit entre un artisan
+et Volt**, dans UN seul décor ; mais chaque vidéo change de structure et d'accroche (voir la dernière section, « innover, être clair, varier »). L'artisan a un problème concret, Volt lui montre comment le système le règle, l'artisan finit
 convaincu (chute courte). Test qui prime sur tout : **coupé à 2 secondes, un artisan comprend le problème et se dit « c'est moi »**.
 
-## La recette visuelle (toujours la même)
+## La recette visuelle de la structure « Le conseil de Volt »
 - **Un seul décor : `appart_nuit`** (baie vitrée, ville, pluie, table ronde et lampe chaude). Patron assis au fauteuil, Volt posé sur la table.
 - **Champ / contrechamp** : gros plan de l'artisan (de trois quarts, `angle` -18) ↔ gros plan de Volt ↔ plan à deux (`deux`) ; un plan `large` pour les hologrammes.
 - **L'explication passe par l'écran** : une **fenêtre d'application** sombre (`fenetre`) ou une carte en **hologramme** (`"holo": true`, un faisceau cyan sort de la table), puis la **preuve en plein écran** (`sms` avec `"plein": true`).
@@ -104,3 +104,31 @@ Couverture du format explicatif : style `choc_clair` (fond clair du décor, une 
   bleu EvoRating #0066FF pour les mots clés ; rouge #EF4444 seulement pour une perte, vert pour ce qui réussit. Accent par défaut : `bleu`.
 - **Jamais un plan vide** : dans le format explicatif, au moins 2 éléments par plan, dont un visible dès le début du plan
   (sans `quand`, ou sur un de ses 2 premiers mots). Une photo de la banque est le moyen le plus simple de remplir un plan.
+
+## Retours d'Alexy du 24/11/2026 au soir : innover, être clair, varier (règles permanentes, vérifiées par l'usine)
+« Faut que t'innoves niveau script, des fois c'est pas très clair ce qu'il dit, pas très fluide, le hook c'est toujours pareil. »
+
+**1. Jamais deux fois la même vidéo.** Chaque vidéo choisit une **structure** et un **modèle d'accroche** DIFFÉRENTS de ceux des
+6 dernières vidéos (l'usine donne la liste). « Le conseil de Volt » n'est qu'une structure parmi d'autres, plus le défaut.
+Structures 3D (décors du catalogue : `appart_nuit`, `bureau_nuit`, `chantier`, `cuisine`, `rue`, `atelier`, `salon`) :
+- **Côté client** : on vit la scène du point de vue de la cliente (`cuisine`), elle appelle, ça sonne dans le vide, elle appelle le suivant. L'artisan n'apparaît qu'à la fin.
+- **Deux artisans** : deux collègues au camion (`rue`) ou à l'atelier ; l'un galère, l'autre a le système et le montre sur son téléphone. Volt n'intervient qu'au CTA.
+- **Le compte à rebours** : une même journée en 3 moments (8 h, 13 h, 22 h) avec l'étiquette `lieu` comme horloge ; le problème grossit, le système le règle d'un coup.
+- **La fausse bonne idée** : l'artisan explique sa méthode (« je rappelle tout le monde le soir »), Volt la démonte en une question, puis montre mieux.
+- **Pris sur le fait** : en plein chantier (`chantier`), le problème arrive en direct (téléphone qui vibre, client qui attend), Volt surgit.
+- **Le conseil de Volt** : la conversation de nuit (`appart_nuit`). Pas plus d'une fois sur trois vidéos 3D.
+Structures explicatives : **la liste** (« trois erreurs qui… », un élément par plan) · **avant / après** côte à côte · **le calcul en direct** (le compteur monte) ·
+**la question du commentaire** (« On m'a demandé : … ») · **le pas-à-pas** (astuce, étapes numérotées) · **le vrai / faux** (une idée reçue, verdict tamponné) · **POV client** (« Tu es le client. Tu appelles… »).
+
+**2. L'accroche change à chaque fois.** Modèles (jamais le même que les 6 dernières, jamais deux fois de suite une accroche qui commence par le métier suivi de « : ») :
+situation vécue au présent (« Il est 22 h, t'as encore trois devis à relancer. ») · question qui pique (« Combien de clients t'as rappelés trop tard ce mois-ci ? ») ·
+contre-intuitif (« Ton pire concurrent, c'est ta messagerie. ») · l'erreur (« Arrête de relancer tes devis à la main. ») · l'ordre (« Copie ce message. ») ·
+le POV (« POV : t'es sur l'échelle et ton téléphone vibre. ») · la phrase de client (« "Je vous rappelle." Tu sais ce que ça veut dire. ») · la confidence (« Personne te dit ça quand tu montes ta boîte. »).
+Interdit en accroche : un chiffre qui n'est pas dans `brand/faits.md` ni posé comme hypothèse (pas de « payé sous 48 h », « 20 clients », « 50 avis »).
+
+**3. Clair et fluide, comme une vraie conversation.**
+- Une seule idée par réplique, dite avec des mots simples ; le spectateur comprend sans l'image.
+- Les répliques **s'enchaînent** : chacune répond à la précédente ou en découle (« Sauf que… », « Du coup… », « Résultat : … », « Et c'est là que… »). Pas de suite de phrases-slogans posées les unes après les autres.
+- Pas de béquille artificielle : « Disons que… » est interdit ; une hypothèse se dit naturellement (« Imagine : … », « Si t'en rates un par semaine… »).
+- Interdit : les phrases qu'il faut relire pour comprendre, les mots d'un sous-titre coupés de leur sens, le jargon (« automatisation », « workflow », « process ») sans le montrer, « EvoRating » au milieu d'une phrase longue.
+- Test : lis le script à voix haute d'une traite. Si une réplique sonne écrite, ou si tu ne sais plus qui parle à qui, réécris-la.
