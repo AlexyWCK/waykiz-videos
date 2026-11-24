@@ -3,6 +3,8 @@ import type { Reel, WordsData, ReelConfig } from "../src/context";
 
 import r_2026_11_24_appel_words from "./2026-11-24-appel/words.json";
 import r_2026_11_24_appel_config from "./2026-11-24-appel/reel.json";
+import r_2026_11_25_avis_astuce_words from "./2026-11-25-avis-astuce/words.json";
+import r_2026_11_25_avis_astuce_config from "./2026-11-25-avis-astuce/reel.json";
 import r_avis_concurrent_words from "./avis-concurrent/words.json";
 import r_avis_concurrent_config from "./avis-concurrent/reel.json";
 import r_avis_explique_words from "./avis-explique/words.json";
@@ -21,6 +23,7 @@ import r_trois_appels_config from "./trois-appels/reel.json";
 
 export const reels: Record<string, Reel> = {
   "2026-11-24-appel": { scenes: {}, words: r_2026_11_24_appel_words as WordsData, config: r_2026_11_24_appel_config as ReelConfig },
+  "2026-11-25-avis-astuce": { scenes: {}, words: r_2026_11_25_avis_astuce_words as WordsData, config: r_2026_11_25_avis_astuce_config as ReelConfig },
   "avis-concurrent": { scenes: {}, words: r_avis_concurrent_words as WordsData, config: r_avis_concurrent_config as ReelConfig },
   "avis-explique": { scenes: {}, words: r_avis_explique_words as WordsData, config: r_avis_explique_config as ReelConfig },
   "chantier-perdu": { scenes: {}, words: r_chantier_perdu_words as WordsData, config: r_chantier_perdu_config as ReelConfig },

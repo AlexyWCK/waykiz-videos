@@ -1,0 +1,19 @@
+== s1
+VOLT [direct, dynamique]: Copie ce *message*, envoie-le à tes cinq derniers clients ce soir.
+== s2
+VOLT [enthousiaste]: Si deux clients répondent, c'est déjà deux *avis* de gagnés.
+== s3
+VOLT [pédagogue]: Première étape : ouvre ton profil *Google*.
+== s4
+VOLT [précis]: Clique sur demander des *avis* pour générer ton lien.
+== s5
+VOLT [clair]: Rédige ceci : Salut, merci pour ta *confiance* sur le chantier.
+== s6
+VOLT [chaleureux]: Si tu as trente secondes, ton *avis* m'aide énormément.
+== s7
+VOLT [simple]: Colle ton *lien* juste en dessous.
+== s8
+VOLT [malin]: Tu veux que ce soit fait en *automatique* à chaque chantier fini ?
+== cta
+VOLT [direct]: Écris *AVIS* en commentaire.
+Je t'envoie le tuto complet étape par étape.
