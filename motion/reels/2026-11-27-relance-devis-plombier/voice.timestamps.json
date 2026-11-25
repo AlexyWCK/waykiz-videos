@@ -1,0 +1,456 @@
+{
+ "text": "« Je réfléchis et je vous redis. » On me l'a encore faite ce matin. Et tu vas le rappeler ? Jamais. Si j'en rate deux par mois à mille euros, ça fait vingt-quatre mille par an. Moi, mes devis se relancent tout seuls. Deux jours après, un message part. À sept jours, deuxième relance. Et s'il ne répond toujours pas ? Ultime relance à quinze jours. Et quand il répond, je suis prévenu. C'est quoi ton système ? Écris DEVIS en commentaire. Je t'envoie le modèle de relance exact.",
+ "duration": 30.739,
+ "segments": [
+  {
+   "text": "«",
+   "start": 0.0,
+   "end": 0.06
+  },
+  {
+   "text": "Je",
+   "start": 0.06,
+   "end": 0.48
+  },
+  {
+   "text": "réfléchis",
+   "start": 0.48,
+   "end": 3.66
+  },
+  {
+   "text": "et",
+   "start": 3.66,
+   "end": 3.74
+  },
+  {
+   "text": "je",
+   "start": 3.74,
+   "end": 3.78
+  },
+  {
+   "text": "vous",
+   "start": 3.78,
+   "end": 3.88
+  },
+  {
+   "text": "redis.",
+   "start": 3.88,
+   "end": 4.12
+  },
+  {
+   "text": "»",
+   "start": 4.38,
+   "end": 4.46
+  },
+  {
+   "text": "On",
+   "start": 4.46,
+   "end": 4.48
+  },
+  {
+   "text": "me",
+   "start": 4.48,
+   "end": 4.56
+  },
+  {
+   "text": "l'a",
+   "start": 4.56,
+   "end": 4.61
+  },
+  {
+   "text": "encore",
+   "start": 4.62,
+   "end": 4.78
+  },
+  {
+   "text": "faite",
+   "start": 4.78,
+   "end": 4.98
+  },
+  {
+   "text": "ce",
+   "start": 4.98,
+   "end": 5.06
+  },
+  {
+   "text": "matin.",
+   "start": 5.06,
+   "end": 5.24
+  },
+  {
+   "text": "Et",
+   "start": 5.638,
+   "end": 6.161
+  },
+  {
+   "text": "tu",
+   "start": 6.161,
+   "end": 6.423
+  },
+  {
+   "text": "vas",
+   "start": 6.423,
+   "end": 6.554
+  },
+  {
+   "text": "le",
+   "start": 6.554,
+   "end": 6.619
+  },
+  {
+   "text": "rappeler",
+   "start": 6.619,
+   "end": 6.669
+  },
+  {
+   "text": "?",
+   "start": 6.669,
+   "end": 6.719
+  },
+  {
+   "text": "Jamais.",
+   "start": 6.885,
+   "end": 6.935
+  },
+  {
+   "text": "Si",
+   "start": 6.885,
+   "end": 7.485
+  },
+  {
+   "text": "j'en",
+   "start": 7.485,
+   "end": 7.735
+  },
+  {
+   "text": "rate",
+   "start": 7.985,
+   "end": 8.125
+  },
+  {
+   "text": "deux",
+   "start": 8.125,
+   "end": 8.325
+  },
+  {
+   "text": "par",
+   "start": 8.325,
+   "end": 8.485
+  },
+  {
+   "text": "mois",
+   "start": 8.485,
+   "end": 8.725
+  },
+  {
+   "text": "à",
+   "start": 8.725,
+   "end": 9.265
+  },
+  {
+   "text": "mille",
+   "start": 9.265,
+   "end": 9.485
+  },
+  {
+   "text": "euros,",
+   "start": 9.485,
+   "end": 9.625
+  },
+  {
+   "text": "ça",
+   "start": 9.805,
+   "end": 10.045
+  },
+  {
+   "text": "fait",
+   "start": 10.045,
+   "end": 10.165
+  },
+  {
+   "text": "vingt-quatre",
+   "start": 10.165,
+   "end": 10.385
+  },
+  {
+   "text": "mille",
+   "start": 10.605,
+   "end": 10.845
+  },
+  {
+   "text": "par",
+   "start": 10.845,
+   "end": 11.005
+  },
+  {
+   "text": "an.",
+   "start": 11.005,
+   "end": 11.105
+  },
+  {
+   "text": "Moi,",
+   "start": 11.544,
+   "end": 11.864
+  },
+  {
+   "text": "mes",
+   "start": 12.164,
+   "end": 12.324
+  },
+  {
+   "text": "devis",
+   "start": 12.324,
+   "end": 12.844
+  },
+  {
+   "text": "se",
+   "start": 12.844,
+   "end": 13.024
+  },
+  {
+   "text": "relancent",
+   "start": 13.024,
+   "end": 13.444
+  },
+  {
+   "text": "tout",
+   "start": 13.444,
+   "end": 13.664
+  },
+  {
+   "text": "seuls.",
+   "start": 13.664,
+   "end": 13.964
+  },
+  {
+   "text": "Deux",
+   "start": 14.324,
+   "end": 14.684
+  },
+  {
+   "text": "jours",
+   "start": 14.684,
+   "end": 14.804
+  },
+  {
+   "text": "après,",
+   "start": 14.804,
+   "end": 15.024
+  },
+  {
+   "text": "un",
+   "start": 15.304,
+   "end": 15.444
+  },
+  {
+   "text": "message",
+   "start": 15.444,
+   "end": 15.684
+  },
+  {
+   "text": "part.",
+   "start": 15.684,
+   "end": 15.964
+  },
+  {
+   "text": "À",
+   "start": 16.304,
+   "end": 16.404
+  },
+  {
+   "text": "sept",
+   "start": 16.404,
+   "end": 16.624
+  },
+  {
+   "text": "jours,",
+   "start": 16.624,
+   "end": 16.924
+  },
+  {
+   "text": "deuxième",
+   "start": 17.184,
+   "end": 17.544
+  },
+  {
+   "text": "relance.",
+   "start": 17.544,
+   "end": 17.944
+  },
+  {
+   "text": "Et",
+   "start": 18.414,
+   "end": 18.614
+  },
+  {
+   "text": "s'il",
+   "start": 18.614,
+   "end": 18.774
+  },
+  {
+   "text": "ne",
+   "start": 18.934,
+   "end": 19.114
+  },
+  {
+   "text": "répond",
+   "start": 19.114,
+   "end": 19.334
+  },
+  {
+   "text": "toujours",
+   "start": 19.334,
+   "end": 19.534
+  },
+  {
+   "text": "pas",
+   "start": 19.534,
+   "end": 19.754
+  },
+  {
+   "text": "?",
+   "start": 19.754,
+   "end": 19.994
+  },
+  {
+   "text": "Ultime",
+   "start": 20.278,
+   "end": 20.988
+  },
+  {
+   "text": "relance",
+   "start": 20.988,
+   "end": 21.343
+  },
+  {
+   "text": "à",
+   "start": 21.343,
+   "end": 21.52
+  },
+  {
+   "text": "quinze",
+   "start": 21.52,
+   "end": 21.609
+  },
+  {
+   "text": "jours.",
+   "start": 21.609,
+   "end": 21.659
+  },
+  {
+   "text": "Et",
+   "start": 21.698,
+   "end": 22.298
+  },
+  {
+   "text": "quand",
+   "start": 22.298,
+   "end": 22.738
+  },
+  {
+   "text": "il",
+   "start": 22.738,
+   "end": 22.898
+  },
+  {
+   "text": "répond,",
+   "start": 22.898,
+   "end": 23.198
+  },
+  {
+   "text": "je",
+   "start": 23.558,
+   "end": 23.678
+  },
+  {
+   "text": "suis",
+   "start": 23.678,
+   "end": 23.818
+  },
+  {
+   "text": "prévenu.",
+   "start": 23.818,
+   "end": 24.198
+  },
+  {
+   "text": "C'est",
+   "start": 24.58,
+   "end": 24.71
+  },
+  {
+   "text": "quoi",
+   "start": 24.84,
+   "end": 24.9
+  },
+  {
+   "text": "ton",
+   "start": 24.9,
+   "end": 25.04
+  },
+  {
+   "text": "système",
+   "start": 25.04,
+   "end": 25.26
+  },
+  {
+   "text": "?",
+   "start": 25.26,
+   "end": 25.58
+  },
+  {
+   "text": "Écris",
+   "start": 25.843,
+   "end": 26.693
+  },
+  {
+   "text": "DEVIS",
+   "start": 26.693,
+   "end": 27.118
+  },
+  {
+   "text": "en",
+   "start": 27.118,
+   "end": 27.33
+  },
+  {
+   "text": "commentaire.",
+   "start": 27.33,
+   "end": 27.436
+  },
+  {
+   "text": "Je",
+   "start": 27.543,
+   "end": 28.103
+  },
+  {
+   "text": "t'envoie",
+   "start": 28.103,
+   "end": 28.843
+  },
+  {
+   "text": "le",
+   "start": 29.583,
+   "end": 29.623
+  },
+  {
+   "text": "modèle",
+   "start": 29.623,
+   "end": 29.763
+  },
+  {
+   "text": "de",
+   "start": 29.763,
+   "end": 29.923
+  },
+  {
+   "text": "relance",
+   "start": 29.923,
+   "end": 30.203
+  },
+  {
+   "text": "exact.",
+   "start": 30.203,
+   "end": 30.483
+  }
+ ]
+}

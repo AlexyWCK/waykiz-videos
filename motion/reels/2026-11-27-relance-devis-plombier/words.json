@@ -1,0 +1,927 @@
+{
+ "duration": 30.739,
+ "words": [
+  {
+   "w": "«",
+   "scene": 0,
+   "block": 0,
+   "spk": "marc",
+   "start": 0.0,
+   "end": 0.06
+  },
+  {
+   "w": "Je",
+   "scene": 0,
+   "block": 0,
+   "spk": "marc",
+   "start": 0.06,
+   "end": 0.48
+  },
+  {
+   "w": "réfléchis",
+   "scene": 0,
+   "block": 0,
+   "spk": "marc",
+   "start": 0.48,
+   "end": 3.66
+  },
+  {
+   "w": "et",
+   "scene": 0,
+   "block": 0,
+   "spk": "marc",
+   "start": 3.66,
+   "end": 3.74
+  },
+  {
+   "w": "je",
+   "scene": 0,
+   "block": 1,
+   "spk": "marc",
+   "start": 3.74,
+   "end": 3.78
+  },
+  {
+   "w": "vous",
+   "scene": 0,
+   "block": 1,
+   "spk": "marc",
+   "start": 3.78,
+   "end": 3.88
+  },
+  {
+   "w": "redis. »",
+   "scene": 0,
+   "block": 1,
+   "spk": "marc",
+   "start": 3.88,
+   "end": 4.12
+  },
+  {
+   "w": "On",
+   "scene": 0,
+   "block": 2,
+   "spk": "marc",
+   "start": 4.46,
+   "end": 4.5
+  },
+  {
+   "w": "me",
+   "scene": 0,
+   "block": 2,
+   "spk": "marc",
+   "start": 4.5,
+   "end": 4.56
+  },
+  {
+   "w": "l'a",
+   "scene": 0,
+   "block": 2,
+   "spk": "marc",
+   "start": 4.56,
+   "end": 4.61
+  },
+  {
+   "w": "encore",
+   "scene": 0,
+   "block": 2,
+   "spk": "marc",
+   "start": 4.62,
+   "end": 4.78
+  },
+  {
+   "w": "faite",
+   "scene": 0,
+   "block": 3,
+   "spk": "marc",
+   "start": 4.78,
+   "end": 4.98
+  },
+  {
+   "w": "ce",
+   "scene": 0,
+   "block": 3,
+   "spk": "marc",
+   "start": 4.98,
+   "end": 5.06
+  },
+  {
+   "w": "matin.",
+   "scene": 0,
+   "block": 3,
+   "spk": "marc",
+   "key": true,
+   "start": 5.06,
+   "end": 5.24
+  },
+  {
+   "w": "Et",
+   "scene": 1,
+   "block": 4,
+   "spk": "luc",
+   "start": 5.638,
+   "end": 6.161
+  },
+  {
+   "w": "tu",
+   "scene": 1,
+   "block": 4,
+   "spk": "luc",
+   "start": 6.161,
+   "end": 6.423
+  },
+  {
+   "w": "vas",
+   "scene": 1,
+   "block": 4,
+   "spk": "luc",
+   "start": 6.423,
+   "end": 6.554
+  },
+  {
+   "w": "le",
+   "scene": 1,
+   "block": 4,
+   "spk": "luc",
+   "start": 6.554,
+   "end": 6.619
+  },
+  {
+   "w": "rappeler ?",
+   "scene": 1,
+   "block": 4,
+   "spk": "luc",
+   "key": true,
+   "start": 6.619,
+   "end": 6.669
+  },
+  {
+   "w": "Jamais.",
+   "scene": 2,
+   "block": 5,
+   "spk": "marc",
+   "start": 6.885,
+   "end": 6.935
+  },
+  {
+   "w": "Si",
+   "scene": 2,
+   "block": 5,
+   "spk": "marc",
+   "start": 6.935,
+   "end": 7.485
+  },
+  {
+   "w": "j'en",
+   "scene": 2,
+   "block": 5,
+   "spk": "marc",
+   "start": 7.485,
+   "end": 7.735
+  },
+  {
+   "w": "rate",
+   "scene": 2,
+   "block": 5,
+   "spk": "marc",
+   "start": 7.985,
+   "end": 8.125
+  },
+  {
+   "w": "deux",
+   "scene": 2,
+   "block": 6,
+   "spk": "marc",
+   "start": 8.125,
+   "end": 8.325
+  },
+  {
+   "w": "par",
+   "scene": 2,
+   "block": 6,
+   "spk": "marc",
+   "start": 8.325,
+   "end": 8.485
+  },
+  {
+   "w": "mois",
+   "scene": 2,
+   "block": 6,
+   "spk": "marc",
+   "start": 8.485,
+   "end": 8.725
+  },
+  {
+   "w": "à",
+   "scene": 2,
+   "block": 6,
+   "spk": "marc",
+   "start": 8.725,
+   "end": 9.265
+  },
+  {
+   "w": "mille",
+   "scene": 2,
+   "block": 7,
+   "spk": "marc",
+   "start": 9.265,
+   "end": 9.485
+  },
+  {
+   "w": "euros,",
+   "scene": 2,
+   "block": 7,
+   "spk": "marc",
+   "start": 9.485,
+   "end": 9.625
+  },
+  {
+   "w": "ça",
+   "scene": 2,
+   "block": 8,
+   "spk": "marc",
+   "start": 9.805,
+   "end": 10.045
+  },
+  {
+   "w": "fait",
+   "scene": 2,
+   "block": 8,
+   "spk": "marc",
+   "start": 10.045,
+   "end": 10.165
+  },
+  {
+   "w": "vingt-quatre",
+   "scene": 2,
+   "block": 8,
+   "spk": "marc",
+   "start": 10.165,
+   "end": 10.385
+  },
+  {
+   "w": "mille",
+   "scene": 2,
+   "block": 9,
+   "spk": "marc",
+   "start": 10.605,
+   "end": 10.845
+  },
+  {
+   "w": "par",
+   "scene": 2,
+   "block": 9,
+   "spk": "marc",
+   "start": 10.845,
+   "end": 11.005
+  },
+  {
+   "w": "an.",
+   "scene": 2,
+   "block": 9,
+   "spk": "marc",
+   "start": 11.005,
+   "end": 11.105
+  },
+  {
+   "w": "Moi,",
+   "scene": 3,
+   "block": 10,
+   "spk": "luc",
+   "start": 11.544,
+   "end": 11.864
+  },
+  {
+   "w": "mes",
+   "scene": 3,
+   "block": 10,
+   "spk": "luc",
+   "start": 12.164,
+   "end": 12.324
+  },
+  {
+   "w": "devis",
+   "scene": 3,
+   "block": 10,
+   "spk": "luc",
+   "start": 12.324,
+   "end": 12.844
+  },
+  {
+   "w": "se",
+   "scene": 3,
+   "block": 10,
+   "spk": "luc",
+   "start": 12.844,
+   "end": 13.024
+  },
+  {
+   "w": "relancent",
+   "scene": 3,
+   "block": 11,
+   "spk": "luc",
+   "start": 13.024,
+   "end": 13.444
+  },
+  {
+   "w": "tout",
+   "scene": 3,
+   "block": 11,
+   "spk": "luc",
+   "start": 13.444,
+   "end": 13.664
+  },
+  {
+   "w": "seuls.",
+   "scene": 3,
+   "block": 11,
+   "spk": "luc",
+   "key": true,
+   "start": 13.664,
+   "end": 13.964
+  },
+  {
+   "w": "Deux",
+   "scene": 4,
+   "block": 12,
+   "spk": "luc",
+   "start": 14.324,
+   "end": 14.684
+  },
+  {
+   "w": "jours",
+   "scene": 4,
+   "block": 12,
+   "spk": "luc",
+   "start": 14.684,
+   "end": 14.804
+  },
+  {
+   "w": "après,",
+   "scene": 4,
+   "block": 12,
+   "spk": "luc",
+   "start": 14.804,
+   "end": 15.024
+  },
+  {
+   "w": "un",
+   "scene": 4,
+   "block": 13,
+   "spk": "luc",
+   "start": 15.304,
+   "end": 15.444
+  },
+  {
+   "w": "message",
+   "scene": 4,
+   "block": 13,
+   "spk": "luc",
+   "key": true,
+   "start": 15.444,
+   "end": 15.684
+  },
+  {
+   "w": "part.",
+   "scene": 4,
+   "block": 13,
+   "spk": "luc",
+   "start": 15.684,
+   "end": 15.964
+  },
+  {
+   "w": "À",
+   "scene": 4,
+   "block": 14,
+   "spk": "luc",
+   "start": 16.304,
+   "end": 16.404
+  },
+  {
+   "w": "sept",
+   "scene": 4,
+   "block": 14,
+   "spk": "luc",
+   "start": 16.404,
+   "end": 16.624
+  },
+  {
+   "w": "jours,",
+   "scene": 4,
+   "block": 14,
+   "spk": "luc",
+   "start": 16.624,
+   "end": 16.924
+  },
+  {
+   "w": "deuxième",
+   "scene": 4,
+   "block": 15,
+   "spk": "luc",
+   "start": 17.184,
+   "end": 17.544
+  },
+  {
+   "w": "relance.",
+   "scene": 4,
+   "block": 15,
+   "spk": "luc",
+   "key": true,
+   "start": 17.544,
+   "end": 17.944
+  },
+  {
+   "w": "Et",
+   "scene": 5,
+   "block": 16,
+   "spk": "marc",
+   "start": 18.414,
+   "end": 18.614
+  },
+  {
+   "w": "s'il",
+   "scene": 5,
+   "block": 16,
+   "spk": "marc",
+   "start": 18.614,
+   "end": 18.774
+  },
+  {
+   "w": "ne",
+   "scene": 5,
+   "block": 16,
+   "spk": "marc",
+   "start": 18.934,
+   "end": 19.114
+  },
+  {
+   "w": "répond",
+   "scene": 5,
+   "block": 16,
+   "spk": "marc",
+   "start": 19.114,
+   "end": 19.334
+  },
+  {
+   "w": "toujours",
+   "scene": 5,
+   "block": 17,
+   "spk": "marc",
+   "key": true,
+   "start": 19.334,
+   "end": 19.534
+  },
+  {
+   "w": "pas ?",
+   "scene": 5,
+   "block": 17,
+   "spk": "marc",
+   "start": 19.534,
+   "end": 19.754
+  },
+  {
+   "w": "Ultime",
+   "scene": 6,
+   "block": 18,
+   "spk": "luc",
+   "start": 20.278,
+   "end": 20.988
+  },
+  {
+   "w": "relance",
+   "scene": 6,
+   "block": 18,
+   "spk": "luc",
+   "start": 20.988,
+   "end": 21.343
+  },
+  {
+   "w": "à",
+   "scene": 6,
+   "block": 18,
+   "spk": "luc",
+   "start": 21.343,
+   "end": 21.52
+  },
+  {
+   "w": "quinze",
+   "scene": 6,
+   "block": 19,
+   "spk": "luc",
+   "key": true,
+   "start": 21.52,
+   "end": 21.609
+  },
+  {
+   "w": "jours.",
+   "scene": 6,
+   "block": 19,
+   "spk": "luc",
+   "start": 21.609,
+   "end": 21.659
+  },
+  {
+   "w": "Et",
+   "scene": 6,
+   "block": 20,
+   "spk": "luc",
+   "start": 21.698,
+   "end": 22.298
+  },
+  {
+   "w": "quand",
+   "scene": 6,
+   "block": 20,
+   "spk": "luc",
+   "start": 22.298,
+   "end": 22.738
+  },
+  {
+   "w": "il",
+   "scene": 6,
+   "block": 20,
+   "spk": "luc",
+   "start": 22.738,
+   "end": 22.898
+  },
+  {
+   "w": "répond,",
+   "scene": 6,
+   "block": 20,
+   "spk": "luc",
+   "start": 22.898,
+   "end": 23.198
+  },
+  {
+   "w": "je",
+   "scene": 6,
+   "block": 21,
+   "spk": "luc",
+   "start": 23.558,
+   "end": 23.678
+  },
+  {
+   "w": "suis",
+   "scene": 6,
+   "block": 21,
+   "spk": "luc",
+   "start": 23.678,
+   "end": 23.818
+  },
+  {
+   "w": "prévenu.",
+   "scene": 6,
+   "block": 21,
+   "spk": "luc",
+   "key": true,
+   "start": 23.818,
+   "end": 24.198
+  },
+  {
+   "w": "C'est",
+   "scene": 7,
+   "block": 22,
+   "spk": "marc",
+   "start": 24.58,
+   "end": 24.71
+  },
+  {
+   "w": "quoi",
+   "scene": 7,
+   "block": 22,
+   "spk": "marc",
+   "start": 24.84,
+   "end": 24.9
+  },
+  {
+   "w": "ton",
+   "scene": 7,
+   "block": 22,
+   "spk": "marc",
+   "start": 24.9,
+   "end": 25.04
+  },
+  {
+   "w": "système ?",
+   "scene": 7,
+   "block": 22,
+   "spk": "marc",
+   "key": true,
+   "start": 25.04,
+   "end": 25.26
+  },
+  {
+   "w": "Écris",
+   "scene": 8,
+   "block": 23,
+   "spk": "volt",
+   "start": 25.843,
+   "end": 26.693
+  },
+  {
+   "w": "DEVIS",
+   "scene": 8,
+   "block": 23,
+   "spk": "volt",
+   "key": true,
+   "start": 26.693,
+   "end": 27.118
+  },
+  {
+   "w": "en",
+   "scene": 8,
+   "block": 23,
+   "spk": "volt",
+   "start": 27.118,
+   "end": 27.33
+  },
+  {
+   "w": "commentaire.",
+   "scene": 8,
+   "block": 23,
+   "spk": "volt",
+   "start": 27.33,
+   "end": 27.436
+  },
+  {
+   "w": "Je",
+   "scene": 8,
+   "block": 24,
+   "spk": "volt",
+   "start": 27.543,
+   "end": 28.103
+  },
+  {
+   "w": "t'envoie",
+   "scene": 8,
+   "block": 24,
+   "spk": "volt",
+   "start": 28.103,
+   "end": 28.843
+  },
+  {
+   "w": "le",
+   "scene": 8,
+   "block": 24,
+   "spk": "volt",
+   "start": 29.583,
+   "end": 29.623
+  },
+  {
+   "w": "modèle",
+   "scene": 8,
+   "block": 24,
+   "spk": "volt",
+   "start": 29.623,
+   "end": 29.763
+  },
+  {
+   "w": "de",
+   "scene": 8,
+   "block": 25,
+   "spk": "volt",
+   "start": 29.763,
+   "end": 29.923
+  },
+  {
+   "w": "relance",
+   "scene": 8,
+   "block": 25,
+   "spk": "volt",
+   "start": 29.923,
+   "end": 30.203
+  },
+  {
+   "w": "exact.",
+   "scene": 8,
+   "block": 25,
+   "spk": "volt",
+   "start": 30.203,
+   "end": 30.483
+  }
+ ],
+ "blocks": [
+  [
+   0,
+   1,
+   2,
+   3
+  ],
+  [
+   4,
+   5,
+   6
+  ],
+  [
+   7,
+   8,
+   9,
+   10
+  ],
+  [
+   11,
+   12,
+   13
+  ],
+  [
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  [
+   19,
+   20,
+   21,
+   22
+  ],
+  [
+   23,
+   24,
+   25,
+   26
+  ],
+  [
+   27,
+   28
+  ],
+  [
+   29,
+   30,
+   31
+  ],
+  [
+   32,
+   33,
+   34
+  ],
+  [
+   35,
+   36,
+   37,
+   38
+  ],
+  [
+   39,
+   40,
+   41
+  ],
+  [
+   42,
+   43,
+   44
+  ],
+  [
+   45,
+   46,
+   47
+  ],
+  [
+   48,
+   49,
+   50
+  ],
+  [
+   51,
+   52
+  ],
+  [
+   53,
+   54,
+   55,
+   56
+  ],
+  [
+   57,
+   58
+  ],
+  [
+   59,
+   60,
+   61
+  ],
+  [
+   62,
+   63
+  ],
+  [
+   64,
+   65,
+   66,
+   67
+  ],
+  [
+   68,
+   69,
+   70
+  ],
+  [
+   71,
+   72,
+   73,
+   74
+  ],
+  [
+   75,
+   76,
+   77,
+   78
+  ],
+  [
+   79,
+   80,
+   81,
+   82
+  ],
+  [
+   83,
+   84,
+   85
+  ]
+ ],
+ "slots": [
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "firstWord": 0,
+   "from": 0.0,
+   "to": 5.399
+  },
+  {
+   "id": "s2",
+   "firstWord": 14,
+   "from": 5.399,
+   "to": 6.755
+  },
+  {
+   "id": "s3",
+   "firstWord": 19,
+   "from": 6.755,
+   "to": 11.281
+  },
+  {
+   "id": "s4",
+   "firstWord": 35,
+   "from": 11.281,
+   "to": 14.108
+  },
+  {
+   "id": "s5",
+   "firstWord": 42,
+   "from": 14.108,
+   "to": 18.132
+  },
+  {
+   "id": "s6",
+   "firstWord": 53,
+   "from": 18.132,
+   "to": 19.964
+  },
+  {
+   "id": "s7",
+   "firstWord": 59,
+   "from": 19.964,
+   "to": 24.351
+  },
+  {
+   "id": "s8",
+   "firstWord": 71,
+   "from": 24.351,
+   "to": 25.493
+  },
+  {
+   "id": "cta",
+   "firstWord": 75,
+   "from": 25.493,
+   "to": 31.239
+  }
+ ]
+}
