@@ -1,0 +1,19 @@
+== s1
+VOLT [direct, dynamique]: Imagine : tu cherches un *électricien* en urgence.
+== s2
+VOLT [narratif]: Tu appelles. Ça *sonne* dans le vide.
+== s3
+VOLT [taquin]: T'as deux choix : insister, ou appeler le *suivant*.
+== s4
+VOLT [explicatif]: Résultat : tu risques de basculer chez le *concurrent*.
+== s5
+VOLT [énergique]: Mais regarde si l'électricien utilise *EvoRating*.
+== s6
+VOLT [satisfait]: À peine raccroché, tu reçois un *message* automatique.
+== s7
+VOLT [précis]: Il te prévient qu'il a vu ton appel et propose un lien de *rappel*.
+== s8
+VOLT [convaincu]: Tu n'appelles personne d'autre, le *contact* est préservé.
+== cta
+VOLT [chaleureux et direct]: Écris *APPEL* en commentaire.
+Je t'envoie la démo sur ton téléphone.

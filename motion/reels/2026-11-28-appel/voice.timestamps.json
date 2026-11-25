@@ -1,0 +1,406 @@
+{
+ "text": "Imagine : tu cherches un électricien en urgence. Tu appelles. Ça sonne dans le vide. T'as deux choix : insister, ou appeler le suivant. Résultat : tu risques de basculer chez le concurrent. Mais regarde si l'électricien utilise EvoRating. À peine raccroché, tu reçois un message automatique. Il te prévient qu'il a vu ton appel et propose un lien de rappel. Tu n'appelles personne d'autre, le contact est préservé. Écris APPEL en commentaire. Je t'envoie la démo sur ton téléphone.",
+ "duration": 27.488,
+ "segments": [
+  {
+   "text": "Imagine",
+   "start": 0.0,
+   "end": 0.38
+  },
+  {
+   "text": ":",
+   "start": 0.38,
+   "end": 0.56
+  },
+  {
+   "text": "tu",
+   "start": 0.74,
+   "end": 0.84
+  },
+  {
+   "text": "cherches",
+   "start": 0.84,
+   "end": 1.1
+  },
+  {
+   "text": "un",
+   "start": 1.1,
+   "end": 1.18
+  },
+  {
+   "text": "électricien",
+   "start": 1.18,
+   "end": 1.66
+  },
+  {
+   "text": "en",
+   "start": 1.66,
+   "end": 1.8
+  },
+  {
+   "text": "urgence.",
+   "start": 1.8,
+   "end": 2.16
+  },
+  {
+   "text": "Tu",
+   "start": 2.625,
+   "end": 2.925
+  },
+  {
+   "text": "appelles.",
+   "start": 2.925,
+   "end": 3.265
+  },
+  {
+   "text": "Ça",
+   "start": 3.505,
+   "end": 3.665
+  },
+  {
+   "text": "sonne",
+   "start": 3.665,
+   "end": 3.945
+  },
+  {
+   "text": "dans",
+   "start": 3.945,
+   "end": 4.025
+  },
+  {
+   "text": "le",
+   "start": 4.025,
+   "end": 4.085
+  },
+  {
+   "text": "vide.",
+   "start": 4.085,
+   "end": 4.245
+  },
+  {
+   "text": "T'as",
+   "start": 4.699,
+   "end": 5.529
+  },
+  {
+   "text": "deux",
+   "start": 6.359,
+   "end": 6.539
+  },
+  {
+   "text": "choix",
+   "start": 6.539,
+   "end": 6.759
+  },
+  {
+   "text": ":",
+   "start": 6.759,
+   "end": 6.909
+  },
+  {
+   "text": "insister,",
+   "start": 7.059,
+   "end": 7.439
+  },
+  {
+   "text": "ou",
+   "start": 7.819,
+   "end": 7.839
+  },
+  {
+   "text": "appeler",
+   "start": 7.839,
+   "end": 8.019
+  },
+  {
+   "text": "le",
+   "start": 8.019,
+   "end": 8.099
+  },
+  {
+   "text": "suivant.",
+   "start": 8.099,
+   "end": 8.339
+  },
+  {
+   "text": "Résultat",
+   "start": 8.688,
+   "end": 9.388
+  },
+  {
+   "text": ":",
+   "start": 9.388,
+   "end": 9.478
+  },
+  {
+   "text": "tu",
+   "start": 9.568,
+   "end": 9.628
+  },
+  {
+   "text": "risques",
+   "start": 9.628,
+   "end": 9.928
+  },
+  {
+   "text": "de",
+   "start": 9.928,
+   "end": 10.008
+  },
+  {
+   "text": "basculer",
+   "start": 10.008,
+   "end": 10.428
+  },
+  {
+   "text": "chez",
+   "start": 10.428,
+   "end": 10.548
+  },
+  {
+   "text": "le",
+   "start": 10.548,
+   "end": 10.588
+  },
+  {
+   "text": "concurrent.",
+   "start": 10.588,
+   "end": 10.848
+  },
+  {
+   "text": "Mais",
+   "start": 11.426,
+   "end": 12.653
+  },
+  {
+   "text": "regarde",
+   "start": 12.653,
+   "end": 13.266
+  },
+  {
+   "text": "si",
+   "start": 13.266,
+   "end": 13.573
+  },
+  {
+   "text": "l'électricien",
+   "start": 13.573,
+   "end": 13.726
+  },
+  {
+   "text": "utilise",
+   "start": 13.726,
+   "end": 13.803
+  },
+  {
+   "text": "EvoRating.",
+   "start": 13.803,
+   "end": 13.853
+  },
+  {
+   "text": "À",
+   "start": 14.08,
+   "end": 14.3
+  },
+  {
+   "text": "peine",
+   "start": 14.3,
+   "end": 14.58
+  },
+  {
+   "text": "raccroché,",
+   "start": 14.58,
+   "end": 15.26
+  },
+  {
+   "text": "tu",
+   "start": 15.28,
+   "end": 15.66
+  },
+  {
+   "text": "reçois",
+   "start": 15.66,
+   "end": 16.08
+  },
+  {
+   "text": "un",
+   "start": 16.08,
+   "end": 16.16
+  },
+  {
+   "text": "message",
+   "start": 16.16,
+   "end": 16.48
+  },
+  {
+   "text": "automatique.",
+   "start": 16.48,
+   "end": 17.1
+  },
+  {
+   "text": "Il",
+   "start": 17.643,
+   "end": 17.963
+  },
+  {
+   "text": "te",
+   "start": 17.963,
+   "end": 18.083
+  },
+  {
+   "text": "prévient",
+   "start": 18.083,
+   "end": 18.443
+  },
+  {
+   "text": "qu'il",
+   "start": 18.443,
+   "end": 18.533
+  },
+  {
+   "text": "a",
+   "start": 18.623,
+   "end": 18.683
+  },
+  {
+   "text": "vu",
+   "start": 18.683,
+   "end": 18.783
+  },
+  {
+   "text": "ton",
+   "start": 18.783,
+   "end": 18.883
+  },
+  {
+   "text": "appel",
+   "start": 18.883,
+   "end": 19.143
+  },
+  {
+   "text": "et",
+   "start": 19.143,
+   "end": 19.423
+  },
+  {
+   "text": "propose",
+   "start": 19.423,
+   "end": 19.703
+  },
+  {
+   "text": "un",
+   "start": 19.703,
+   "end": 19.923
+  },
+  {
+   "text": "lien",
+   "start": 19.923,
+   "end": 20.043
+  },
+  {
+   "text": "de",
+   "start": 20.043,
+   "end": 20.143
+  },
+  {
+   "text": "rappel.",
+   "start": 20.143,
+   "end": 20.443
+  },
+  {
+   "text": "Tu",
+   "start": 20.892,
+   "end": 21.232
+  },
+  {
+   "text": "n'appelles",
+   "start": 21.232,
+   "end": 21.362
+  },
+  {
+   "text": "personne",
+   "start": 21.492,
+   "end": 21.752
+  },
+  {
+   "text": "d'autre,",
+   "start": 21.752,
+   "end": 22.012
+  },
+  {
+   "text": "le",
+   "start": 22.272,
+   "end": 22.472
+  },
+  {
+   "text": "contact",
+   "start": 22.472,
+   "end": 22.772
+  },
+  {
+   "text": "est",
+   "start": 22.772,
+   "end": 23.072
+  },
+  {
+   "text": "préservé.",
+   "start": 23.072,
+   "end": 23.532
+  },
+  {
+   "text": "Écris",
+   "start": 23.838,
+   "end": 24.258
+  },
+  {
+   "text": "APPEL",
+   "start": 24.258,
+   "end": 24.898
+  },
+  {
+   "text": "en",
+   "start": 24.898,
+   "end": 25.098
+  },
+  {
+   "text": "commentaire.",
+   "start": 25.098,
+   "end": 25.598
+  },
+  {
+   "text": "Je",
+   "start": 25.818,
+   "end": 25.918
+  },
+  {
+   "text": "t'envoie",
+   "start": 25.918,
+   "end": 26.058
+  },
+  {
+   "text": "la",
+   "start": 26.198,
+   "end": 26.278
+  },
+  {
+   "text": "démo",
+   "start": 26.278,
+   "end": 26.558
+  },
+  {
+   "text": "sur",
+   "start": 26.558,
+   "end": 26.778
+  },
+  {
+   "text": "ton",
+   "start": 26.778,
+   "end": 26.898
+  },
+  {
+   "text": "téléphone.",
+   "start": 26.898,
+   "end": 27.193
+  }
+ ]
+}
