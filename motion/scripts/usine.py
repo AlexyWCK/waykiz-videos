@@ -112,13 +112,13 @@ Apprentissages : {lire('brand/apprentissages.md')[:3000]}
 Veille : {lire('brand/veille.md')[:3000]}
 
 Propose une ligne pour chacune de ces dates : {', '.join(f'{d.isoformat()} ({JOURS[d.weekday()]})' for d in dates)}.
-Le format suit la grille du jour de la semaine. Accroche : la 1re phrase dite, style meilleurs créateurs, en « tu », 12 mots max,
+Le format suit la grille du jour de la semaine. TOUS les formats sont des films 3D (Alexy, 26/11 : le motion design 2D est retiré) ; l'angle précise la structure 3D (décors du catalogue) et un décor différent des 2 lignes précédentes. Accroche : la 1re phrase dite, style meilleurs créateurs, en « tu », 12 mots max,
 chiffrée seulement si le calcul (hypothèse) est montré, aucun chiffre absent de faits.md (pas de « 48 h », « 20 clients », « 50 avis »).
 VARIER (retour d'Alexy) : chaque accroche prend un modèle différent des 6 précédentes (situation vécue, question qui pique,
 contre-intuitif, erreur, ordre, POV, phrase de client, confidence) ; jamais deux accroches de suite qui commencent par le métier suivi de « : »
 ni deux qui commencent par « Pourquoi » ou « Voilà ». Modèles d'accroche et structures : voir ci-dessous.
 {lire('motion/docs/histoires.md').split('## Retours d' + chr(39) + 'Alexy du 24/11/2026 au soir')[-1]} Rien d'inventé (pas de statistique sans source, pas de faux client).
-Réponds en JSON : {{"lignes": [{{"date": "AAAA-MM-JJ", "jour": "...", "format": "3D identification|explicatif calcul|explicatif astuce|explicatif mythe|explicatif demo|explicatif analyse", "brique": "B1..B9", "mot": "MOTCLE", "metier": "electricien|plombier|chauffagiste|climaticien", "angle": "...", "accroche": "..."}}]}}"""
+Réponds en JSON : {{"lignes": [{{"date": "AAAA-MM-JJ", "jour": "...", "format": "3D identification|3D calcul|3D astuce|3D mythe|3D demo|3D analyse", "brique": "B1..B9", "mot": "MOTCLE", "metier": "electricien|plombier|chauffagiste|climaticien", "angle": "...", "accroche": "..."}}]}}"""
     rep = demander(consigne, json_out=True, temperature=0.9)
     for l in rep.get("lignes", []):
         if l.get("date") in [d.isoformat() for d in dates] and not any(r["date"] == l["date"] for r in rows):
@@ -143,6 +143,8 @@ def historique(n=6):
         sc = scenes_du_script((d / "script.txt").read_text(encoding="utf-8"))
         premiere = next(iter(sc.values()), "")
         out.append(f"- {r['date']} · {r['format']} · structure : {reel.get('structure', 'Le conseil de Volt' if r['format'].lower().startswith('3d') else 'phrases successives de Volt')}"
+                   f" · décors : {', '.join(sorted({(v or {}).get('set', '?') for v in (reel.get('shots') or {}).values()}))}"
+                   f" · musique : {(reel.get('musique') or {}).get('humeur') or (reel.get('musique') or {}).get('fichier', '?')}"
                    f" · accroche ({reel.get('modele_accroche', '?')}) : « {premiere[:120]} »")
         if len(out) >= n:
             break
@@ -158,7 +160,7 @@ def exemple(slug):
 
 
 def consignes_ecriture(ligne):
-    explicatif = not ligne["format"].lower().startswith("3d")
+    explicatif = False  # Alexy, 26/11 : « que des vidéos 3D », le motion design 2D est retiré (même l'éducatif se fait en 3D)
     banque = json.loads((ROOT / "public" / "banque" / "banque.json").read_text(encoding="utf-8"))
     voix = [k for k in json.loads((ROOT / "scripts" / "voix_gemini.json").read_text(encoding="utf-8")) if not k.startswith("_")]
     sc = lire(".claude/agents/scenariste.md").split("---", 2)[-1]
@@ -170,7 +172,7 @@ publication doit contenir aussi "linkedin" : texte LinkedIn à la première pers
 5 à 10 lignes courtes, une observation, le mécanisme, ce que fait le système, une question à la fin pour les commentaires, 3 hashtags max,
 pas de « écris MOT en commentaire », rien d'inventé (pas d'anecdote, pas de client fictif).
 Voix disponibles (reel.voix : nom du script -> une de ces voix) : {', '.join(voix)}.
-{"FORMAT EXPLICATIF (motion design, voix off de Volt seule, set \"explication\" dans chaque plan, voir histoires.md > Format « Explicatif ») : 8 ou 9 scènes, 25-32 s. Photos : reel.json > \"photos\" = {\"nom_local\": \"banque:<nom>\"} en choisissant UNIQUEMENT dans cette banque : " + ", ".join(banque) + ". Couverture style choc_clair." if explicatif else "FORMAT 3D (court-métrage, structure « Le conseil de Volt »). Pas de clé photos."}
+{"FORMAT EXPLICATIF (motion design, voix off de Volt seule, set \"explication\" dans chaque plan, voir histoires.md > Format « Explicatif ») : 8 ou 9 scènes, 25-32 s. Photos : reel.json > \"photos\" = {\"nom_local\": \"banque:<nom>\"} en choisissant UNIQUEMENT dans cette banque : " + ", ".join(banque) + ". Couverture style choc_clair." if explicatif else "FORMAT 3D (court-métrage dialogué, jamais le set explication ni du motion design 2D : retour d'Alexy du 26/11). Même un sujet éducatif (calcul, astuce, mythe, démo, analyse) se joue en 3D : les personnages et Volt dans un décor du catalogue, les chiffres et étapes sur des cartes, hologrammes et téléphones à l'écran. VARIER : un décor principal (set) et une humeur de musique différents des 2 dernières vidéos (liste ci-dessous), couleurs d'ambiance et lumière qui changent. Tout le monde doit comprendre du premier coup. Pas de clé photos."}
 
 Documents (n'utilise que ce qui y figure) :
 === motion/docs/histoires.md ===
@@ -237,6 +239,8 @@ def verifier(rep, explicatif):
         for q in quands(shot, []):
             if q and not set(norm(q)) <= mots:
                 errs.append(f"plan {s} : « quand »/« sort » = « {q} » n'est pas un mot de la réplique de ce plan")
+        if not explicatif and shot.get("set") == "explication":
+            errs.append(f"plan {s} : pas de set \"explication\" (2D retiré le 26/11) : choisis un décor 3D du catalogue")
         if explicatif and shot.get("set") != "explication":
             errs.append(f"plan {s} : set doit être \"explication\"")
         # qualité (Alexy, 24/11 : « améliore la qualité ») : jamais un plan vide. Dans le format explicatif, chaque plan
@@ -312,7 +316,7 @@ Réponds en JSON : {{"fautes": ["« citation » : pourquoi, et comment la reform
 
 
 def ecrire(ligne):
-    explicatif = not ligne["format"].lower().startswith("3d")
+    explicatif = False  # Alexy, 26/11 : « que des vidéos 3D », le motion design 2D est retiré (même l'éducatif se fait en 3D)
     base = consignes_ecriture(ligne)
     rep, retour, meilleure = None, "", None
     fautes_restantes = None
