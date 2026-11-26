@@ -1,0 +1,436 @@
+{
+ "text": "Combien te coûte un client qui oublie son rendez-vous ? Cent euros ? Plus ? Faisons le calcul. Imagine : un seul lapin par semaine. Temps perdu plus essence : c'est cent euros de frais. Résultat : quatre cents euros de perte chaque mois. On règle ça. Un rappel automatique part la veille. Et un second rappel part deux heures avant. Ton client peut décaler en un clic. Évite les trajets inutiles. Écris RDV en commentaire. Je t'envoie le lien pour tester ça sur ton agenda.",
+ "duration": 27.897,
+ "segments": [
+  {
+   "text": "Combien",
+   "start": 0.0,
+   "end": 0.42
+  },
+  {
+   "text": "te",
+   "start": 0.42,
+   "end": 0.52
+  },
+  {
+   "text": "coûte",
+   "start": 0.52,
+   "end": 0.74
+  },
+  {
+   "text": "un",
+   "start": 0.74,
+   "end": 0.82
+  },
+  {
+   "text": "client",
+   "start": 0.82,
+   "end": 1.1
+  },
+  {
+   "text": "qui",
+   "start": 1.1,
+   "end": 1.4
+  },
+  {
+   "text": "oublie",
+   "start": 1.4,
+   "end": 1.64
+  },
+  {
+   "text": "son",
+   "start": 1.64,
+   "end": 1.7
+  },
+  {
+   "text": "rendez-vous",
+   "start": 1.7,
+   "end": 1.86
+  },
+  {
+   "text": "?",
+   "start": 2.02,
+   "end": 2.22
+  },
+  {
+   "text": "Cent",
+   "start": 3.562,
+   "end": 3.922
+  },
+  {
+   "text": "euros",
+   "start": 3.922,
+   "end": 4.182
+  },
+  {
+   "text": "?",
+   "start": 4.182,
+   "end": 4.482
+  },
+  {
+   "text": "Plus",
+   "start": 4.482,
+   "end": 4.822
+  },
+  {
+   "text": "?",
+   "start": 4.822,
+   "end": 5.142
+  },
+  {
+   "text": "Faisons",
+   "start": 5.142,
+   "end": 5.502
+  },
+  {
+   "text": "le",
+   "start": 5.502,
+   "end": 5.562
+  },
+  {
+   "text": "calcul.",
+   "start": 5.562,
+   "end": 5.682
+  },
+  {
+   "text": "Imagine",
+   "start": 6.298,
+   "end": 6.678
+  },
+  {
+   "text": ":",
+   "start": 6.678,
+   "end": 6.728
+  },
+  {
+   "text": "un",
+   "start": 6.678,
+   "end": 7.138
+  },
+  {
+   "text": "seul",
+   "start": 7.138,
+   "end": 7.438
+  },
+  {
+   "text": "lapin",
+   "start": 7.438,
+   "end": 7.738
+  },
+  {
+   "text": "par",
+   "start": 7.738,
+   "end": 7.878
+  },
+  {
+   "text": "semaine.",
+   "start": 7.878,
+   "end": 8.098
+  },
+  {
+   "text": "Temps",
+   "start": 8.533,
+   "end": 8.813
+  },
+  {
+   "text": "perdu",
+   "start": 8.813,
+   "end": 9.113
+  },
+  {
+   "text": "plus",
+   "start": 9.113,
+   "end": 9.413
+  },
+  {
+   "text": "essence",
+   "start": 9.413,
+   "end": 9.793
+  },
+  {
+   "text": ":",
+   "start": 9.793,
+   "end": 10.143
+  },
+  {
+   "text": "c'est",
+   "start": 10.143,
+   "end": 10.318
+  },
+  {
+   "text": "cent",
+   "start": 10.493,
+   "end": 10.773
+  },
+  {
+   "text": "euros",
+   "start": 10.773,
+   "end": 10.993
+  },
+  {
+   "text": "de",
+   "start": 10.993,
+   "end": 11.093
+  },
+  {
+   "text": "frais.",
+   "start": 11.093,
+   "end": 11.353
+  },
+  {
+   "text": "Résultat",
+   "start": 11.588,
+   "end": 12.168
+  },
+  {
+   "text": ":",
+   "start": 12.168,
+   "end": 12.408
+  },
+  {
+   "text": "quatre",
+   "start": 12.408,
+   "end": 12.528
+  },
+  {
+   "text": "cents",
+   "start": 12.528,
+   "end": 12.588
+  },
+  {
+   "text": "euros",
+   "start": 12.648,
+   "end": 12.968
+  },
+  {
+   "text": "de",
+   "start": 12.968,
+   "end": 13.068
+  },
+  {
+   "text": "perte",
+   "start": 13.068,
+   "end": 13.388
+  },
+  {
+   "text": "chaque",
+   "start": 13.388,
+   "end": 13.568
+  },
+  {
+   "text": "mois.",
+   "start": 13.568,
+   "end": 13.768
+  },
+  {
+   "text": "On",
+   "start": 14.251,
+   "end": 14.391
+  },
+  {
+   "text": "règle",
+   "start": 14.391,
+   "end": 14.731
+  },
+  {
+   "text": "ça.",
+   "start": 14.731,
+   "end": 14.971
+  },
+  {
+   "text": "Un",
+   "start": 15.351,
+   "end": 15.471
+  },
+  {
+   "text": "rappel",
+   "start": 15.471,
+   "end": 15.751
+  },
+  {
+   "text": "automatique",
+   "start": 15.751,
+   "end": 16.151
+  },
+  {
+   "text": "part",
+   "start": 16.151,
+   "end": 16.371
+  },
+  {
+   "text": "la",
+   "start": 16.371,
+   "end": 16.511
+  },
+  {
+   "text": "veille.",
+   "start": 16.511,
+   "end": 16.731
+  },
+  {
+   "text": "Et",
+   "start": 17.146,
+   "end": 17.686
+  },
+  {
+   "text": "un",
+   "start": 17.686,
+   "end": 17.826
+  },
+  {
+   "text": "second",
+   "start": 17.826,
+   "end": 18.066
+  },
+  {
+   "text": "rappel",
+   "start": 18.066,
+   "end": 18.486
+  },
+  {
+   "text": "part",
+   "start": 18.486,
+   "end": 18.626
+  },
+  {
+   "text": "deux",
+   "start": 18.626,
+   "end": 18.846
+  },
+  {
+   "text": "heures",
+   "start": 18.846,
+   "end": 19.006
+  },
+  {
+   "text": "avant.",
+   "start": 19.006,
+   "end": 19.126
+  },
+  {
+   "text": "Ton",
+   "start": 19.525,
+   "end": 19.665
+  },
+  {
+   "text": "client",
+   "start": 19.665,
+   "end": 20.045
+  },
+  {
+   "text": "peut",
+   "start": 20.045,
+   "end": 20.305
+  },
+  {
+   "text": "décaler",
+   "start": 20.305,
+   "end": 20.705
+  },
+  {
+   "text": "en",
+   "start": 20.705,
+   "end": 20.865
+  },
+  {
+   "text": "un",
+   "start": 20.865,
+   "end": 21.125
+  },
+  {
+   "text": "clic.",
+   "start": 21.125,
+   "end": 21.345
+  },
+  {
+   "text": "Évite",
+   "start": 21.845,
+   "end": 22.365
+  },
+  {
+   "text": "les",
+   "start": 22.365,
+   "end": 22.485
+  },
+  {
+   "text": "trajets",
+   "start": 22.485,
+   "end": 22.765
+  },
+  {
+   "text": "inutiles.",
+   "start": 22.765,
+   "end": 23.225
+  },
+  {
+   "text": "Écris",
+   "start": 23.741,
+   "end": 23.961
+  },
+  {
+   "text": "RDV",
+   "start": 24.181,
+   "end": 24.581
+  },
+  {
+   "text": "en",
+   "start": 24.581,
+   "end": 24.821
+  },
+  {
+   "text": "commentaire.",
+   "start": 24.821,
+   "end": 25.381
+  },
+  {
+   "text": "Je",
+   "start": 25.581,
+   "end": 25.741
+  },
+  {
+   "text": "t'envoie",
+   "start": 25.741,
+   "end": 25.891
+  },
+  {
+   "text": "le",
+   "start": 26.041,
+   "end": 26.101
+  },
+  {
+   "text": "lien",
+   "start": 26.101,
+   "end": 26.281
+  },
+  {
+   "text": "pour",
+   "start": 26.281,
+   "end": 26.481
+  },
+  {
+   "text": "tester",
+   "start": 26.481,
+   "end": 26.821
+  },
+  {
+   "text": "ça",
+   "start": 26.821,
+   "end": 27.081
+  },
+  {
+   "text": "sur",
+   "start": 27.081,
+   "end": 27.241
+  },
+  {
+   "text": "ton",
+   "start": 27.241,
+   "end": 27.341
+  },
+  {
+   "text": "agenda.",
+   "start": 27.341,
+   "end": 27.521
+  }
+ ]
+}
