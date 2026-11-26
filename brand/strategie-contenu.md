@@ -13,18 +13,18 @@ Une vidéo n'a qu'un seul travail. Sur une semaine on couvre les quatre :
 | **Conversion** (montrer ce que le système fait) | commentaires MOT-CLÉ, demandes de démo | démo |
 
 Ratio : **3 vidéos 3D, 4 explicatives** (motion design clair). Pas plus de 2 jours de suite dans le même format.
-Le 3D est le format d'Alexy qui marche (identification, persos, Volt) ; l'explicatif est rapide à fabriquer et parfait pour les chiffres et les astuces.
+**Que du 3D (consigne d'Alexy, 26/11/2026)** : le motion design 2D (« explicatif ») est retiré, jugé « catastrophique ». Tous les jours un film 3D ; même les sujets éducatifs (calcul, astuce, mythe, démo, analyse) se jouent en 3D, avec personnages, Volt, cartes et hologrammes. On varie les décors, la musique, la lumière et les sujets : tout le monde doit comprendre du premier coup.
 
 ## La grille de la semaine
 | Jour | Format | Travail | Exemple d'accroche |
 |---|---|---|---|
-| Lundi | **Calcul choc** (explicatif) | portée | « Un RDV oublié par semaine. Ça te coûte combien sur un an ? » |
+| Lundi | **Calcul choc** (3D : le chiffre se construit sur des cartes) | portée | « Un RDV oublié par semaine. Ça te coûte combien sur un an ? » |
 | Mardi | **3D identification** (court-métrage) | identification | « Si t'es électricien et que ton téléphone sonne quand t'es sur l'échelle… » |
-| Mercredi | **Astuce gratuite** (explicatif) | valeur | « Copie ce message, envoie-le à tes cinq derniers clients ce soir. » |
-| Jeudi | **Mythe** (explicatif ou 3D face caméra) | portée | « Ton devis sans réponse, c'est pas un non. » |
+| Mercredi | **Astuce gratuite** (3D : Volt montre les étapes) | valeur | « Copie ce message, envoie-le à tes cinq derniers clients ce soir. » |
+| Jeudi | **Mythe** (3D) | portée | « Ton devis sans réponse, c'est pas un non. » |
 | Vendredi | **3D identification** (court-métrage) | identification | « Plombier : t'envoies le devis lundi, il signe chez un autre jeudi. » |
-| Samedi | **Démo** « ce que reçoit ton client » (explicatif) | conversion | « Voilà ce que reçoit ton client quand tu rates son appel. » |
-| Dimanche | **Analyse / décryptage** (explicatif, ou 3D si le format du jour a cartonné) | valeur, autorité | « Pourquoi ton concurrent passe avant toi sur Google Maps. » |
+| Samedi | **Démo** « ce que reçoit ton client » (3D, téléphone à l'écran) | conversion | « Voilà ce que reçoit ton client quand tu rates son appel. » |
+| Dimanche | **Analyse / décryptage** (3D) | valeur, autorité | « Pourquoi ton concurrent passe avant toi sur Google Maps. » |
 
 Le dimanche, `reel-bilan` regarde les stats : si un format a nettement mieux marché, il prend la place du format le plus faible la semaine suivante (jamais plus de 3 fois le même format par semaine).
 

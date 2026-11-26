@@ -84,6 +84,8 @@ Sans chiffre : l'ancien style (image de cinéma + `titre` court de 2 lignes), ja
 Sur avis-concurrent, « toutes les 7 secondes dès qu'on passe au motion design il y a un grésillement » : c'étaient les bruitages à base de bruit (papier quand une carte arrive, clic sec, frappe au clavier). Ils sont retirés (`src/Sfx.tsx > OV`) : seulement des sons tonals et doux (whoosh, pop, notes). Tout nouveau son passe `python scripts/sfx_controle.py` (« NON » = interdit d'usage).
 
 ## Format « Explicatif » (motion design clair, référence d'Alexy du 23/11/2026)
+> **RETIRÉ le 26/11/2026** (Alexy : « catastrophique », « que des vidéos 3D »). Ne plus utiliser le set `explication`. Les sujets éducatifs se font en 3D : mêmes structures (la liste, avant / après, le calcul en direct, la question du commentaire, le pas-à-pas, le vrai / faux, POV client) jouées par les personnages et Volt dans un décor du catalogue, chiffres et étapes sur des cartes. Varier décor, musique et lumière d'une vidéo à l'autre. Section gardée pour mémoire.
+
 Pour la pédagogie, les astuces et les analyses (en alternance avec les films 3D d'identification). Pas de personnage : **Volt en voix off**, une phrase par plan.
 - Décor : `"set": "explication"` sur chaque plan, `theme.caption.style: "aucun"` (la phrase s'écrit en haut, mot par mot, mot clé `*mot*` en couleur ou en pastille noire : `accent` = `rouge` | `bleu` | `vert` | `pastille`).
 - Fond clair : un dégradé propre, différent à chaque plan, rien de dessiné (retour d'Alexy, 23/11 : le soleil, les maisons et les poteaux « c'est bizarre, toujours le même, pas d'utilité »). Pour donner du contexte, `fond_photo` : la photo du sujet du plan (`photos`), très floue derrière un voile clair. Pas sur tous les plans, et jamais sur un plan déjà chargé.
@@ -117,7 +119,7 @@ Structures 3D (décors du catalogue : `appart_nuit`, `bureau_nuit`, `chantier`, 
 - **La fausse bonne idée** : l'artisan explique sa méthode (« je rappelle tout le monde le soir »), Volt la démonte en une question, puis montre mieux.
 - **Pris sur le fait** : en plein chantier (`chantier`), le problème arrive en direct (téléphone qui vibre, client qui attend), Volt surgit.
 - **Le conseil de Volt** : la conversation de nuit (`appart_nuit`). Pas plus d'une fois sur trois vidéos 3D.
-Structures explicatives : **la liste** (« trois erreurs qui… », un élément par plan) · **avant / après** côte à côte · **le calcul en direct** (le compteur monte) ·
+Structures éducatives (en 3D depuis le 26/11 : cartes et hologrammes dans un décor) : **la liste** (« trois erreurs qui… », un élément par plan) · **avant / après** côte à côte · **le calcul en direct** (le compteur monte) ·
 **la question du commentaire** (« On m'a demandé : … ») · **le pas-à-pas** (astuce, étapes numérotées) · **le vrai / faux** (une idée reçue, verdict tamponné) · **POV client** (« Tu es le client. Tu appelles… »).
 
 **2. L'accroche change à chaque fois.** Modèles (jamais le même que les 6 dernières, jamais deux fois de suite une accroche qui commence par le métier suivi de « : ») :
