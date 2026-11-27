@@ -13,6 +13,8 @@ import r_2026_11_28_appel_words from "./2026-11-28-appel/words.json";
 import r_2026_11_28_appel_config from "./2026-11-28-appel/reel.json";
 import r_2026_11_29_avis_words from "./2026-11-29-avis/words.json";
 import r_2026_11_29_avis_config from "./2026-11-29-avis/reel.json";
+import r_2026_11_30_rdv_words from "./2026-11-30-rdv/words.json";
+import r_2026_11_30_rdv_config from "./2026-11-30-rdv/reel.json";
 import r_2026_11_30_rdv_perte_words from "./2026-11-30-rdv-perte/words.json";
 import r_2026_11_30_rdv_perte_config from "./2026-11-30-rdv-perte/reel.json";
 import r_2d_appel_3_raisons_words from "./2d-appel-3-raisons/words.json";
@@ -42,6 +44,7 @@ export const reels: Record<string, Reel> = {
   "2026-11-27-relance-devis-plombier": { scenes: {}, words: r_2026_11_27_relance_devis_plombier_words as WordsData, config: r_2026_11_27_relance_devis_plombier_config as ReelConfig },
   "2026-11-28-appel": { scenes: {}, words: r_2026_11_28_appel_words as WordsData, config: r_2026_11_28_appel_config as ReelConfig },
   "2026-11-29-avis": { scenes: {}, words: r_2026_11_29_avis_words as WordsData, config: r_2026_11_29_avis_config as ReelConfig },
+  "2026-11-30-rdv": { scenes: {}, words: r_2026_11_30_rdv_words as WordsData, config: r_2026_11_30_rdv_config as ReelConfig },
   "2026-11-30-rdv-perte": { scenes: {}, words: r_2026_11_30_rdv_perte_words as WordsData, config: r_2026_11_30_rdv_perte_config as ReelConfig },
   "2d-appel-3-raisons": { scenes: {}, words: r_2d_appel_3_raisons_words as WordsData, config: r_2d_appel_3_raisons_config as ReelConfig },
   "avis-concurrent": { scenes: {}, words: r_avis_concurrent_words as WordsData, config: r_avis_concurrent_config as ReelConfig },

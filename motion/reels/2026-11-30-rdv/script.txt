@@ -1,0 +1,26 @@
+== s1
+VOLT [face caméra, direct]: Chauffagiste, combien te coûte un rendez-vous *oublié* ?
+== s2
+MARC [agacé]: Rien. C'est juste une heure *perdue*.
+== s3
+VOLT [sourire en coin]: Fais le *calcul*.
+== s4
+VOLT [rapide]: Imagine deux lapins par mois.
+Cent euros le trajet : deux cents euros *perdus*.
+== s5
+VOLT [posé]: Sans compter le devis de chaudière *manqué*.
+Sur l'année, ça fait deux mille quatre cents *euros*.
+== s6
+MARC [surpris]: Vu comme ça…
+On évite ça *comment* ?
+== s7
+VOLT [clair]: Un rappel automatique la *veille*.
+Et un SMS *deux* heures avant.
+== s8
+VOLT [précis]: Le client confirme ou décale d'un *clic*.
+== s9
+MARC [sourit]: Vendu.
+Je prends tes *rappels*.
+== cta
+VOLT [chaleureux]: Écris *RDV* en commentaire.
+Je t'explique tout.
