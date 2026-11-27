@@ -63,6 +63,15 @@ export function sfxEvents(reel: Reel, fps: number): Ev[] {
         for (const m of el.messages ?? []) { const a2 = cueAbs(m.quand, si); if (a2 >= 0) ev.push({ at: a2, role: "notif", prio: 2 }); }
       }
     }
+    // style 2D « saynète » : tampon, lignes de notification, compteur qui monte, téléphone qui sonne
+    if (String(shot.set ?? "").startsWith("sk_")) {
+      const sk: any = shot;
+      if (sk.tampon) { const at = cueAbs(sk.tampon.quand, si); if (at >= 0) ev.push({ at, role: "tampon", prio: 3 }); }
+      for (const l of sk.notif?.lignes ?? []) { const at = l.quand ? cueAbs(l.quand, si) : -1; if (at >= 0) ev.push({ at, role: l.ok ? "succes" : "notif", prio: 2 }); }
+      if (sk.compteur && sk.compteur.quand) { const at = cueAbs(sk.compteur.quand, si); if (at >= 0) ev.push({ at, role: "succes", prio: 3 }); }
+      if (sk.telephone?.sonne) for (let k = from + 4; k < Math.round(sc.to * fps) && k < from + fps * 3; k += Math.round(fps * 1.4)) ev.push({ at: k, role: "sonnerie", prio: 1 });
+      if (sk.cta) { const at = cueAbs(sk.cta.quand, si); if (at >= 0) ev.push({ at: at + 6, role: "impact", prio: 2 }); }
+    }
     const c = shot.card;
     if (c) {
       const items: { quand?: string; ok?: boolean }[] = c.lignes ?? c.messages ?? c.items ?? c.points ?? [];

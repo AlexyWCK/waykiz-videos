@@ -46,6 +46,10 @@ def bodies(j):
         # d'intonation ») : le modèle joue une vraie conversation, mêmes voix et même énergie du début à la fin.
         spk = [{"speaker": n, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}} for n, v in j["voices"].items()]
         script = "\n".join(f"{l['spk']}: {l['text']}" for l in j["dialogue"])
+        if len(spk) == 1:  # un seul personnage dans ce morceau : voix simple
+            yield {"contents": [{"parts": [{"text": f"{j['direction']}\n\n{script}"}]}],
+                   "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": spk[0]["voiceConfig"]}}}
+            return
         yield {"contents": [{"parts": [{"text": f"{j['direction']}\n\n{script}"}]}],
                "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": spk}}}}
         return

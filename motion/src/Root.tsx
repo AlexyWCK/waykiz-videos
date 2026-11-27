@@ -1,6 +1,7 @@
 import React from "react";
 import { Composition } from "remotion";
 import { loadFont } from "@remotion/google-fonts/Poppins";
+import { loadFont as loadOswald } from "@remotion/google-fonts/Oswald";
 import { reels } from "../reels";
 import { Video, type VideoProps } from "./Video";
 import { Miniature } from "./Miniature";
@@ -8,6 +9,7 @@ import { Casting } from "./Casting";
 import { H, W, theme } from "./theme";
 
 loadFont("normal", { weights: ["500", "600", "700", "800", "900"], subsets: ["latin", "latin-ext"] });
+loadOswald("normal", { weights: ["600", "700"], subsets: ["latin", "latin-ext"] }); // sous-titres du style 2D
 
 export const Root: React.FC = () => (
   <>

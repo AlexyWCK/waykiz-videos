@@ -106,6 +106,7 @@ export const Caption: React.FC = () => {
   const sc = [...reel.words.scenes].reverse().find((x) => x.from <= t);
   if (sc && reel.config.shots?.[sc.id]?.card?.type === "fin") return null;
   if (theme.caption.style === "aucun") return null; // le plan affiche lui-même sa phrase (style explicatif)
+  if (theme.caption.style === "boite") return <BoiteCaption />;
   return theme.caption.style === "ligne" ? <LineCaption /> : theme.caption.style === "pilule" ? <PillCaption /> : <FilmCaption />;
 };
 
@@ -172,6 +173,39 @@ const LineCaption: React.FC = () => {
             </span>
           );
         })}
+      </div>
+    </div>
+  );
+};
+
+/** Sous-titre du style 2D « saynète » (vidéos modèles d'Alexy, 27/11) : MAJUSCULES serrées (Oswald) dans une case,
+ *  bleue quand Volt parle, noire pour les autres, le nom de celui qui parle en petit au-dessus ; toujours une seule ligne. */
+const BoiteCaption: React.FC = () => {
+  const { reel, theme, fps } = useReel();
+  const frame = useCurrentFrame();
+  const t = frame / fps + 0.05;
+  const words = reel.words.words;
+  let cur = -1;
+  for (let i = 0; i < words.length; i++) if (words[i].start <= t) cur = i;
+  if (cur < 0) return null;
+  const block = reel.words.blocks[words[cur].block];
+  const last = words[block[block.length - 1]];
+  if (t > last.end + 0.35) return null;
+  const first = words[block[0]];
+  const k = Math.min(1, (t - first.start + 0.05) / 0.1);
+  const spk = (words[cur].spk ?? "").toLowerCase();
+  const noms: Record<string, string> = (reel.config as any).noms ?? {};
+  const nom = noms[spk] ?? spk.toUpperCase();
+  const txt = block.map((i) => words[i].w).join(" ").toUpperCase();
+  const size = Math.min(theme.caption.size, Math.floor(940 / Math.max(1, txt.length * 0.42)));
+  const bleu = spk === "volt";
+  return (
+    <div style={{ position: "absolute", top: theme.caption.top, left: 40, right: 40, display: "flex", flexDirection: "column", alignItems: "center", pointerEvents: "none" }}>
+      {nom && <div style={{ fontFamily: "Oswald, sans-serif", fontWeight: 600, fontSize: 24, letterSpacing: 2, color: "#fff", background: "rgba(20,20,20,0.85)", padding: "1px 12px", borderRadius: 6, marginBottom: 4 }}>{nom}</div>}
+      <div style={{ fontFamily: "Oswald, sans-serif", fontWeight: 700, fontSize: size, lineHeight: 1.15, whiteSpace: "nowrap", color: "#FFFFFF",
+        background: bleu ? "#2F6BFF" : "#141414", padding: "4px 22px", borderRadius: 8, transform: `scale(${0.9 + 0.1 * k})`, opacity: k,
+        boxShadow: "0 8px 22px rgba(0,0,0,0.25)" }}>
+        {block.map((i, n) => <span key={i} style={{ color: words[i].key ? (bleu ? "#FFE066" : "#6EA8FF") : "#FFFFFF" }}>{n ? " " : ""}{words[i].w.toUpperCase()}</span>)}
       </div>
     </div>
   );

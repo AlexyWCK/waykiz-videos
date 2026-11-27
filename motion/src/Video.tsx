@@ -8,6 +8,7 @@ import { Ground } from "./Ground";
 import { Shot } from "./three/Shot";
 import { FlatShot, isFlat } from "./flat/FlatShot";
 import { ExplainerShot, isExplainer } from "./explainer/Explainer";
+import { SketchShot, isSketch } from "./sketch/SketchShot";
 import { Sfx } from "./Sfx";
 import { Habillage } from "./ui/Habillage";
 import { usePreloadGlbs } from "./three/Glb";
@@ -48,7 +49,7 @@ export const Video: React.FC<VideoProps> = ({ slug, noCaption }) => {
             if (!on) return null;
             return (
               <SceneContext.Provider value={{ index: i }} key={sc.id}>
-                <div style={{ position: "absolute", inset: 0 }}>{isExplainer(shot) ? <ExplainerShot spec={shot} /> : isFlat(shot) ? <FlatShot spec={shot} /> : <Shot spec={shot} />}</div>
+                <div style={{ position: "absolute", inset: 0 }}>{isSketch(shot) ? <SketchShot spec={shot} /> : isExplainer(shot) ? <ExplainerShot spec={shot} /> : isFlat(shot) ? <FlatShot spec={shot} /> : <Shot spec={shot} />}</div>
               </SceneContext.Provider>
             );
           }

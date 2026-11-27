@@ -1,0 +1,30 @@
+# Style 2D « saynète » (vidéos modèles d'Alexy du 27/11), script d'Alexy script:appel-3-raisons. Trois voix : cliente, Marc, Volt.
+== s1
+CLIENTE: Allô ? J'ai plus de *courant*, c'est urgent !
+== s2
+MARC: J'ai les deux mains dans le *tableau* !
+== s3
+CLIENTE: Tant pis, j'appelle le suivant sur *Google*.
+== s4
+VOLT: Ce client t'a jamais *rappelé*.
+Voilà les trois *raisons*.
+== s5
+VOLT: Un : il était *pressé*.
+Une panne, ça n'attend pas.
+== s6
+VOLT: Deux : rien ne lui disait que tu allais *rappeler*.
+== s7
+VOLT: Trois : le suivant sur Google, lui, a *décroché*.
+== s8
+VOLT: On *rembobine*.
+Dès que tu rates un appel, un *SMS* part.
+== s9
+CLIENTE: Il me rappelle avant dix-huit heures ? *J'attends* !
+== s10
+MARC: Elle a *attendu* ?
+== s11
+VOLT: Toi, tu *répares*.
+Moi, je *préviens*.
+== cta
+VOLT: T'es électricien ? Commente *APPEL*,
+je t'envoie le SMS *type*.

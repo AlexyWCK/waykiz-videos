@@ -1,0 +1,516 @@
+{
+ "text": "Allô ? J'ai plus de courant, c'est urgent ! J'ai les deux mains dans le tableau ! Tant pis, j'appelle le suivant sur Google. Ce client t'a jamais rappelé. Voilà les trois raisons. Un : il était pressé. Une panne, ça n'attend pas. Deux : rien ne lui disait que tu allais rappeler. Trois : le suivant sur Google, lui, a décroché. On rembobine. Dès que tu rates un appel, un SMS part. Il me rappelle avant dix-huit heures ? J'attends ! Elle a attendu ? Toi, tu répares. Moi, je préviens. T'es électricien ? Commente APPEL, je t'envoie le SMS type.",
+ "duration": 28.368,
+ "segments": [
+  {
+   "text": "Allô",
+   "start": 0.043,
+   "end": 0.36
+  },
+  {
+   "text": "?",
+   "start": 0.469,
+   "end": 0.68
+  },
+  {
+   "text": "J'ai",
+   "start": 0.768,
+   "end": 0.828
+  },
+  {
+   "text": "plus",
+   "start": 0.92,
+   "end": 1.04
+  },
+  {
+   "text": "de",
+   "start": 1.12,
+   "end": 1.18
+  },
+  {
+   "text": "courant,",
+   "start": 1.12,
+   "end": 1.42
+  },
+  {
+   "text": "c'est",
+   "start": 1.6,
+   "end": 1.66
+  },
+  {
+   "text": "urgent",
+   "start": 1.78,
+   "end": 2.0
+  },
+  {
+   "text": "!",
+   "start": 2.0,
+   "end": 2.38
+  },
+  {
+   "text": "J'ai",
+   "start": 2.76,
+   "end": 2.82
+  },
+  {
+   "text": "les",
+   "start": 2.88,
+   "end": 2.94
+  },
+  {
+   "text": "deux",
+   "start": 2.94,
+   "end": 3.18
+  },
+  {
+   "text": "mains",
+   "start": 3.18,
+   "end": 3.32
+  },
+  {
+   "text": "dans",
+   "start": 3.32,
+   "end": 3.44
+  },
+  {
+   "text": "le",
+   "start": 3.56,
+   "end": 3.62
+  },
+  {
+   "text": "tableau",
+   "start": 3.56,
+   "end": 3.82
+  },
+  {
+   "text": "!",
+   "start": 3.82,
+   "end": 3.94
+  },
+  {
+   "text": "Tant",
+   "start": 4.045,
+   "end": 4.22
+  },
+  {
+   "text": "pis,",
+   "start": 4.22,
+   "end": 4.42
+  },
+  {
+   "text": "j'appelle",
+   "start": 4.664,
+   "end": 4.724
+  },
+  {
+   "text": "le",
+   "start": 4.92,
+   "end": 5.08
+  },
+  {
+   "text": "suivant",
+   "start": 5.08,
+   "end": 5.4
+  },
+  {
+   "text": "sur",
+   "start": 5.4,
+   "end": 5.54
+  },
+  {
+   "text": "Google.",
+   "start": 5.54,
+   "end": 5.68
+  },
+  {
+   "text": "Ce",
+   "start": 6.172,
+   "end": 6.312
+  },
+  {
+   "text": "client",
+   "start": 6.312,
+   "end": 6.592
+  },
+  {
+   "text": "t'a",
+   "start": 6.727,
+   "end": 6.787
+  },
+  {
+   "text": "jamais",
+   "start": 6.852,
+   "end": 7.152
+  },
+  {
+   "text": "rappelé.",
+   "start": 7.152,
+   "end": 7.672
+  },
+  {
+   "text": "Voilà",
+   "start": 7.836,
+   "end": 8.132
+  },
+  {
+   "text": "les",
+   "start": 8.132,
+   "end": 8.372
+  },
+  {
+   "text": "trois",
+   "start": 8.372,
+   "end": 8.612
+  },
+  {
+   "text": "raisons.",
+   "start": 8.612,
+   "end": 8.832
+  },
+  {
+   "text": "Un",
+   "start": 9.023,
+   "end": 9.183
+  },
+  {
+   "text": ":",
+   "start": 9.407,
+   "end": 9.467
+  },
+  {
+   "text": "il",
+   "start": 9.423,
+   "end": 9.543
+  },
+  {
+   "text": "était",
+   "start": 9.642,
+   "end": 9.702
+  },
+  {
+   "text": "pressé.",
+   "start": 9.759,
+   "end": 10.123
+  },
+  {
+   "text": "Une",
+   "start": 10.283,
+   "end": 10.403
+  },
+  {
+   "text": "panne,",
+   "start": 10.474,
+   "end": 10.823
+  },
+  {
+   "text": "ça",
+   "start": 10.883,
+   "end": 11.003
+  },
+  {
+   "text": "n'attend",
+   "start": 11.135,
+   "end": 11.195
+  },
+  {
+   "text": "pas.",
+   "start": 11.163,
+   "end": 11.343
+  },
+  {
+   "text": "Deux",
+   "start": 11.67,
+   "end": 11.87
+  },
+  {
+   "text": ":",
+   "start": 12.182,
+   "end": 12.242
+  },
+  {
+   "text": "rien",
+   "start": 12.47,
+   "end": 12.71
+  },
+  {
+   "text": "ne",
+   "start": 12.71,
+   "end": 12.87
+  },
+  {
+   "text": "lui",
+   "start": 12.87,
+   "end": 13.03
+  },
+  {
+   "text": "disait",
+   "start": 13.03,
+   "end": 13.49
+  },
+  {
+   "text": "que",
+   "start": 13.526,
+   "end": 13.61
+  },
+  {
+   "text": "tu",
+   "start": 13.61,
+   "end": 13.75
+  },
+  {
+   "text": "allais",
+   "start": 13.75,
+   "end": 13.89
+  },
+  {
+   "text": "rappeler.",
+   "start": 13.89,
+   "end": 14.21
+  },
+  {
+   "text": "Trois",
+   "start": 14.432,
+   "end": 14.808
+  },
+  {
+   "text": ":",
+   "start": 14.902,
+   "end": 14.962
+  },
+  {
+   "text": "le",
+   "start": 14.988,
+   "end": 15.048
+  },
+  {
+   "text": "suivant",
+   "start": 15.048,
+   "end": 15.468
+  },
+  {
+   "text": "sur",
+   "start": 15.468,
+   "end": 15.548
+  },
+  {
+   "text": "Google,",
+   "start": 15.548,
+   "end": 15.768
+  },
+  {
+   "text": "lui,",
+   "start": 16.088,
+   "end": 16.288
+  },
+  {
+   "text": "a",
+   "start": 16.608,
+   "end": 16.668
+  },
+  {
+   "text": "décroché.",
+   "start": 16.668,
+   "end": 17.068
+  },
+  {
+   "text": "On",
+   "start": 17.269,
+   "end": 17.409
+  },
+  {
+   "text": "rembobine.",
+   "start": 17.409,
+   "end": 17.989
+  },
+  {
+   "text": "Dès",
+   "start": 18.25,
+   "end": 18.589
+  },
+  {
+   "text": "que",
+   "start": 18.634,
+   "end": 18.694
+  },
+  {
+   "text": "tu",
+   "start": 18.634,
+   "end": 18.709
+  },
+  {
+   "text": "rates",
+   "start": 18.709,
+   "end": 18.889
+  },
+  {
+   "text": "un",
+   "start": 18.889,
+   "end": 19.009
+  },
+  {
+   "text": "appel,",
+   "start": 19.125,
+   "end": 19.249
+  },
+  {
+   "text": "un",
+   "start": 19.839,
+   "end": 19.899
+  },
+  {
+   "text": "SMS",
+   "start": 19.839,
+   "end": 20.169
+  },
+  {
+   "text": "part.",
+   "start": 20.169,
+   "end": 20.689
+  },
+  {
+   "text": "Il",
+   "start": 21.028,
+   "end": 21.102
+  },
+  {
+   "text": "me",
+   "start": 21.102,
+   "end": 21.162
+  },
+  {
+   "text": "rappelle",
+   "start": 21.162,
+   "end": 21.362
+  },
+  {
+   "text": "avant",
+   "start": 21.362,
+   "end": 21.582
+  },
+  {
+   "text": "dix-huit",
+   "start": 21.572,
+   "end": 21.711
+  },
+  {
+   "text": "heures",
+   "start": 21.882,
+   "end": 22.082
+  },
+  {
+   "text": "?",
+   "start": 22.286,
+   "end": 22.346
+  },
+  {
+   "text": "J'attends",
+   "start": 22.478,
+   "end": 22.538
+  },
+  {
+   "text": "!",
+   "start": 22.602,
+   "end": 22.702
+  },
+  {
+   "text": "Elle",
+   "start": 22.786,
+   "end": 22.882
+  },
+  {
+   "text": "a",
+   "start": 23.021,
+   "end": 23.081
+  },
+  {
+   "text": "attendu",
+   "start": 23.021,
+   "end": 23.242
+  },
+  {
+   "text": "?",
+   "start": 23.242,
+   "end": 23.382
+  },
+  {
+   "text": "Toi,",
+   "start": 23.485,
+   "end": 23.801
+  },
+  {
+   "text": "tu",
+   "start": 23.861,
+   "end": 24.001
+  },
+  {
+   "text": "répares.",
+   "start": 24.001,
+   "end": 24.541
+  },
+  {
+   "text": "Moi,",
+   "start": 24.641,
+   "end": 24.861
+  },
+  {
+   "text": "je",
+   "start": 25.081,
+   "end": 25.181
+  },
+  {
+   "text": "préviens.",
+   "start": 25.181,
+   "end": 25.521
+  },
+  {
+   "text": "T'es",
+   "start": 25.68,
+   "end": 25.74
+  },
+  {
+   "text": "électricien",
+   "start": 25.74,
+   "end": 26.14
+  },
+  {
+   "text": "?",
+   "start": 26.363,
+   "end": 26.423
+  },
+  {
+   "text": "Commente",
+   "start": 26.363,
+   "end": 26.66
+  },
+  {
+   "text": "APPEL,",
+   "start": 26.79,
+   "end": 27.18
+  },
+  {
+   "text": "je",
+   "start": 27.46,
+   "end": 27.54
+  },
+  {
+   "text": "t'envoie",
+   "start": 27.532,
+   "end": 27.653
+  },
+  {
+   "text": "le",
+   "start": 27.76,
+   "end": 27.82
+  },
+  {
+   "text": "SMS",
+   "start": 27.8,
+   "end": 27.98
+  },
+  {
+   "text": "type.",
+   "start": 27.98,
+   "end": 28.26
+  }
+ ]
+}

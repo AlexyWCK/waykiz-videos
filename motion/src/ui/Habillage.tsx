@@ -76,6 +76,7 @@ export const Habillage: React.FC = () => {
   }
   const shot = reel.config.shots?.[scenes[si].id];
   if (shot?.card?.type === "fin") return null;
+  if (String(shot?.set ?? "").startsWith("sk_")) return null; // le style 2D a son propre habillage (sketch/SketchShot.tsx)
   if (pr) return <ProgressionView p={pr} f={frame - prFrom} len={Math.max(1, prTo - prFrom)} />;
   const plein = !!(shot?.card as any)?.plein; // la preuve en plein écran : on garde le bandeau, on cache le compteur
 

@@ -152,25 +152,43 @@ def main():
         for u in utts:
             v = vmap.get(u["spk"], u["spk"])
             voices[nom(u["spk"])] = gv.get(v) or sys.exit(f"pas de voix Gemini pour '{v}'")
-        if len(voices) > 2:
-            sys.exit("mode dialogue : deux personnages au plus (limite de Gemini)")
         persos = "; ".join(f"{nom(s)} : {gv.get('_perso', {}).get(vmap.get(s, s), '')}" for s in dict.fromkeys(u["spk"] for u in utts))
         direction = cfg.get("direction_dialogue") or ("Joue cette conversation en français de France, comme un court-métrage naturel. "
             "Débit normal et fluide, ni lent ni pressé, enchaînements serrés comme une vraie discussion, ton posé et constant, "
             "aucune exagération, pas de voix de pub. Ne dis rien d'autre que les répliques.")
         direction += f" Personnages : {persos}."
         lines = [{"spk": nom(u["spk"]), "text": spoken(u["text"])} for u in utts]
-        h = hashlib.md5(json.dumps([voices, direction, lines], ensure_ascii=False).encode()).hexdigest()[:10]
-        job = {"dialogue": lines, "voices": voices, "direction": direction, "text": " ".join(l["text"] for l in lines), "out": str(tmp / f"dialogue_{h}.wav")}
-        (tmp / "jobs.json").write_text(json.dumps([job], ensure_ascii=False), encoding="utf-8")
+        # Gemini joue deux voix par prise : avec trois personnages (style 2D, cliente + artisan + Volt), le dialogue est
+        # coupé en morceaux de deux voix au plus, chacun joué d'une prise, puis recollés avec un court silence.
+        morceaux, cur = [], []
+        for l in lines:
+            if cur and len({x["spk"] for x in cur} | {l["spk"]}) > 2:
+                morceaux.append(cur); cur = []
+            cur.append(l)
+        morceaux.append(cur)
+        jobs_d = []
+        for m in morceaux:
+            vs = {k: v for k, v in voices.items() if k in {x["spk"] for x in m}}
+            h = hashlib.md5(json.dumps([vs if len(morceaux) > 1 else voices, direction, m], ensure_ascii=False).encode()).hexdigest()[:10]
+            jobs_d.append({"dialogue": m, "voices": vs, "direction": direction, "text": " ".join(x["text"] for x in m), "out": str(tmp / f"dialogue_{h}.wav")})
+        (tmp / "jobs.json").write_text(json.dumps(jobs_d, ensure_ascii=False), encoding="utf-8")
         py = ROOT.parent / ".venv-ia" / "Scripts" / "python.exe"
         if not py.exists():
             py = Path(sys.executable)
         rc = subprocess.run([str(py), str(Path(__file__).parent / "tts_gemini.py"), str(tmp / "jobs.json")]).returncode
         if rc != 0:
             sys.exit(f"tts_gemini (dialogue) a échoué (code {rc})")
-        full, _ = librosa.load(job["out"], sr=sr); full = full.astype(np.float32)
-        full = full[max(0, int(np.argmax(np.abs(full) > 0.01)) - int(0.05 * sr)):]
+        parts = []
+        for jd in jobs_d:
+            w, _ = librosa.load(jd["out"], sr=sr); w = w.astype(np.float32)
+            nz = np.nonzero(np.abs(w) > 0.01)[0]
+            if len(nz):
+                w = w[max(0, nz[0] - int(0.05 * sr)): nz[-1] + int(0.08 * sr)]
+            if parts:
+                parts.append(np.zeros(int(0.22 * sr), np.float32))
+            parts.append(w)
+        full = np.concatenate(parts)
+        job = {"text": " ".join(l["text"] for l in lines)}
         # les blancs du modèle (0,4 à 0,7 s) sont plus longs que dans les vidéos modèles (0,1 à 0,4 s) : on les ramène à ~0,2 s
         full = tighten(full, sr, maxgap=float(cfg.get("blanc_max", 0.28)), keep=float(cfg.get("blanc", 0.2)))
         heard = [w for s in hear(full, prompt=job["text"], words=True) for w in s.words]

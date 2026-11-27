@@ -161,3 +161,33 @@ Cadres : gros plan artisan `{"cadre": "gros_plan", "angle": -18}` ; gros plan Vo
 - Artisan `artisan_sobre` (tête à facettes, petits yeux sombres, pull marine, testeur de tension, éclair brodé).
 - Sous-titres `"theme": {"caption": {"top": 200, "size": 50, "weight": 700}}` : une ligne, pastille sombre, mot clé en bleu.
 - L'usine (`scripts/usine.py > modele_video`) impose tout ça à chaque script.
+
+## Le style 2D « saynète » (vidéos modèles d'Alexy du 27/11, exemple `2d-appel-3-raisons`)
+Un style **à part** : un film est soit tout en 3D (modèle `si-jetais-electricien`), soit tout en 2D, jamais les deux. Les scripts, les hooks, le CTA et les règles d'écriture sont les mêmes ; seul le rendu change, pour expliquer autrement.
+- **Le principe** : une petite comédie dessinée à plat, avec 3 personnages.
+  - La cliente vit le problème (`cliente`, manteau rouge, chez elle).
+  - L'électricien est sur le chantier (`artisan` : pull marine, écusson à éclair, testeur).
+  - Volt répond au comptoir (`volt`, casque micro). Le compteur « clients gardés » monte.
+- **Décors** (`set`) :
+  - `sk_maison` (salon ; `"nuit": true` = panne de courant) ;
+  - `sk_chantier` (carrelage clair, tableau électrique ouvert, escabeau) ;
+  - `sk_comptoir` (comptoir de Volt, enseigne `"enseigne": "ÉLECTRICITÉ MARC"`).
+- **Personnages** (`cast[].who`) : `artisan`, `cliente`, `client`, `volt`.
+  - Poses : `debout`, `telephone`, `occupe` (au tableau), `explique`, `tete` (perplexe), `pouce`.
+  - Humeurs : `neutre`, `content`, `triste`, `surpris`, `fache`.
+  - `sueur: true` ; `actions` sur un mot : `pose`, `mood`, `reaction` (`sursaut`, `hoche`, `non`).
+- **Caméra** : `cadre` `large` | `plan_taille` | `gros_plan`, `move` `avance` | `recule` | `fixe`, `punch` sur un mot.
+- **Transitions** : `coupe`, `glisse` (glissé flou, entre deux lieux), `rembobine` (« ◀◀ ON REMBOBINE » : on rejoue la scène avec la solution).
+- **Habillage** :
+  - `titre` : l'accroche en haut, une case blanche par ligne et `*ligne*` en rouge ;
+  - `compteur` : `{"label": "CLIENTS GARDÉS", "valeur": 1, "quand": "mot"}`, hérité par les plans suivants, `false` pour le cacher ;
+  - `notif` : la carte blanche du haut (titre + lignes qui tombent sur leur mot ; même titre au plan suivant = elle reste) ;
+  - `tampon` : `{"texte": "CLIENT PERDU", "quand": "mot"}` ;
+  - `telephone` : `{"sonne": true}` ;
+  - `cta` : `{"question": "T'ES ÉLECTRICIEN ?", "mot": "APPEL", "sous": "…", "quand": "mot"}`.
+- **Voix** :
+  - `"dialogue": true` : les prises se coupent seules en morceaux de 2 voix au plus (limite de Gemini) ;
+  - `direction_dialogue` « petite comédie, rythme vif, réactions franches » ;
+  - `noms` donne le nom affiché au-dessus du sous-titre (`{"cliente": "MME DURAND", "marc": "MARC · ÉLECTRICIEN", "volt": "VOLT · ASSISTANT"}`).
+- **Sous-titres** : `"theme": {"caption": {"style": "boite", "top": 1250, "size": 68}}`, en MAJUSCULES serrées (Oswald). La case est bleue pour Volt et noire pour les autres, avec le nom de celui qui parle au-dessus, sur une seule ligne.
+- **Code** : `src/sketch/` (`SketchShot.tsx`, `persos.tsx`, `decors.tsx`) ; décor `sk_*` = ce moteur.
