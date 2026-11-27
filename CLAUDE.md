@@ -1,6 +1,6 @@
 # Waykiz-Videos : la machine à courts-métrages Instagram
 
-1 Reel par jour, 30-45 s : un **court-métrage 3D dialogué** (personnages 3D Quaternius, Volt la mascotte, bandeau + compteur, cartes, sous-titres pilule, CTA) pour attirer des artisans vers les offres Waykiz / EvoRating. Tout est gratuit : l'usine tourne chaque nuit sur GitHub Actions (Gemini écrit, GitHub fabrique, n8n envoie), sans PC ni tokens Claude. Rien n'est publié sans la validation d'Alexy.
+1 Reel par jour, 28-38 s : un **dialogue 3D Marc / Volt** au modèle validé par Alexy le 27/11 (`motion/reels/si-jetais-electricien` : voix Gemini d'une seule prise, décor de nuit, artisan sobre, hologrammes, sous-titres sur une ligne, CTA) pour attirer des artisans vers les offres Waykiz / EvoRating. Tout est gratuit : l'usine tourne chaque nuit sur GitHub Actions (Gemini écrit, GitHub fabrique, n8n envoie), sans PC ni tokens Claude. Rien n'est publié sans la validation d'Alexy.
 
 ## Le cycle
 | Quand | Skill | Tokens |
@@ -14,6 +14,7 @@
 
 ## Où est quoi
 - `motion/` : le moteur (Remotion + Three.js). `motion/docs/catalogue.md` = tout ce qu'un plan peut utiliser ; `motion/docs/histoires.md` = comment écrire.
+- `brand/scripts-alexy.md` : les scripts donnés par Alexy, tournés tels quels (programme : `angle` = `script:<id>`).
 - `motion/reels/<slug>/` : `script.txt` (répliques `NOM: texte`), `reel.json` (un plan 3D par scène, voix), `publication.json` (légende, CTA, hashtags, alt).
 - `motion/src/three/` : personnages et mascotte (`kit.tsx`), décors (`sets.tsx`), plan piloté par JSON (`Shot.tsx`) ; `motion/src/ui/Cards.tsx` : cartes.
 - `motion/voices/` : une voix de référence par personnage (Qwen3-TTS VoiceDesign, `scripts/voices_design.py`).

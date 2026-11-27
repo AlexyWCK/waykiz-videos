@@ -75,7 +75,9 @@ def main():
     if re.search(r"\b(garanti|100 ?%|\+\d+ clients)\b", texte_bas): problemes.append("promesse de résultat dans la légende (règle Waykiz)")
 
     vir = pub.get("viralite") or {}
-    if not vir.get("note"): problemes.append("pas de note de viralité (relecteur, publication.json > viralite)")
+    if pub.get("valide_par_alexy"):  # Alexy a vu la vidéo et l'a validée lui-même : sa validation vaut la note
+        notes.append(f"validée par Alexy le {pub['valide_par_alexy']}")
+    elif not vir.get("note"): problemes.append("pas de note de viralité (relecteur, publication.json > viralite)")
     elif vir["note"] < 90: problemes.append(f"note de viralité {vir['note']}/100 : sous 90, à retravailler")
     li = pub.get("linkedin", "")
     if not li: notes.append("pas de texte LinkedIn (publication.json > linkedin) : la vidéo n'ira que sur Instagram")

@@ -2,7 +2,7 @@
  "accroche": "Électricien à ton compte ? Voici mon plan en 4 semaines, avant de dépenser 1 € en pub 👇",
  "corps": [
   "Pour que ton téléphone sonne sans dépendre du bouche-à-oreille.",
-  "Semaine 1 : ta fiche Google au propre. Même nom, même adresse, même numéro partout, et de vraies photos de tes chantiers.",
+  "Semaine 1 : je remets ma fiche Google au propre. Même nom, même adresse, même numéro partout, et de vraies photos de chantier.",
   "Semaine 2 : tu demandes un avis Google à tous tes anciens clients.",
   "Semaine 3 : tu les recontactes pour un entretien, une vérification ou une borne de recharge.",
   "Semaine 4 : tu relances tous les devis pas signés des 6 derniers mois.",
@@ -32,5 +32,6 @@
  "viralite": {
   "note": 80,
   "pourquoi": "Plan en 4 semaines clair, une preuve par semaine, Marc objecte puis conclut ; note du relecteur avant ses 3 derniers correctifs (appliqués)."
- }
+ },
+ "valide_par_alexy": "2026-11-27"
 }

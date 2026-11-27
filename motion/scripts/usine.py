@@ -159,6 +159,28 @@ def exemple(slug):
             f"{json.dumps(reel, ensure_ascii=False)}\n--- publication.json ---\n{(d / 'publication.json').read_text(encoding='utf-8')}")
 
 
+def script_alexy(ligne):
+    """une ligne du programme qui renvoie à un script d'Alexy (angle = « script:<id> », brand/scripts-alexy.md) : on l'adapte, on ne le réécrit pas"""
+    ang = (ligne.get("angle") or "").strip()
+    if not ang.startswith("script:"):
+        return ""
+    txt = lire("brand/scripts-alexy.md")
+    regles = txt.split("## script:")[0]
+    bloc = next((b for b in txt.split("## script:")[1:] if b.split(chr(10), 1)[0].strip().startswith(ang[7:])), "")
+    if not bloc:
+        return ""
+    return f"""
+
+=== LE SCRIPT D'ALEXY À TOURNER (prioritaire sur le pitch ci-dessus) ===
+{regles}
+--- le script ---
+{bloc.split(chr(10), 1)[1].strip()}
+--- fin ---
+Adapte CE script au modèle (conversation Marc / Volt, une prise) : garde son hook et ses phrases clés presque mot pour mot,
+garde son ordre et son CTA (mot-clé {ligne['mot']}), écris les chiffres en lettres. N'invente rien qui n'y soit pas.
+Ses phrases sont validées par Alexy : elles sont autorisées même si elles ne sont pas dans faits.md."""
+
+
 def consignes_ecriture(ligne):
     explicatif = False  # Alexy, 26/11 : « que des vidéos 3D », le motion design 2D est retiré (même l'éducatif se fait en 3D)
     banque = json.loads((ROOT / "public" / "banque" / "banque.json").read_text(encoding="utf-8"))
@@ -198,7 +220,7 @@ conversation (chacune répond à la précédente), une idée par réplique, mots
 
 Le pitch :
 format : {ligne['format']} · brique : {ligne['brique']} · mot-clé CTA : {ligne['mot']} · métier : {ligne['metier']} · angle : {ligne['angle']}
-accroche proposée : {ligne['accroche']}"""
+accroche proposée : {ligne['accroche']}""" + script_alexy(ligne)
 
 
 def scenes_du_script(txt):
@@ -305,6 +327,8 @@ Tu n'as pas accès aux fichiers : les voici. Réponds en JSON :
 def verifier_faits(rep):
     consigne = f"""Tu es le contrôleur des faits d'EvoRating. Règle : {lire('brand/faits.md')}
 
+Sont aussi autorisées (validées par Alexy) toutes les phrases et idées de ses scripts : {lire('brand/scripts-alexy.md').split('## script:', 1)[-1][:9000]}
+
 Relis chaque phrase de ces textes. Liste TOUTE affirmation qui n'est ni dans les faits autorisés ni clairement dite comme une
 hypothèse (« disons », « si tu », « imagine ») : statistique, pourcentage, « un artisan sur deux », délai précis non listé,
 résultat promis, client ou anecdote inventés, fonction que le système n'a pas.
@@ -338,7 +362,7 @@ def ecrire(ligne):
         print(f"  tour {tour + 1} : {note}/10 · viralité {vir}/100")
         if not meilleure or vir > meilleure[1]:
             meilleure = (rep, vir, note, r)
-        if note >= 8 and vir >= 90:
+        if note >= 8 and vir >= (80 if script_alexy(ligne) else 90):  # script d'Alexy : contenu déjà validé par lui
             fautes = verifier_faits(rep)
             if fautes:
                 print(f"  faits : {len(fautes)} faute(s)")

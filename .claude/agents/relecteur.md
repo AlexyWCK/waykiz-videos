@@ -47,3 +47,8 @@ Correctifs :
 | Avant | Après |
 ```
 8/10 ou plus **et viralité 90/100 ou plus** : prêt à fabriquer. Moins : les correctifs doivent être appliqués avant la voix. Un changement d'angle ou de brique n'est pas un correctif : signale-le comme « arbitrage pour Alexy ».
+
+## Modèle du 27/11 (prime sur la grille ci-dessus)
+Les vidéos sont maintenant une conversation Marc / Volt jouée d'une seule prise (exemple `motion/reels/si-jetais-electricien`) :
+- ne pénalise pas l'absence de directions `[ton]` ni de textes choc à l'écran ;
+- un script qui vient d'Alexy (`brand/scripts-alexy.md`) garde son hook et ses phrases : juge l'adaptation en dialogue (clarté, enchaînement, cartes), pas ses choix de fond, qui sont des arbitrages déjà faits.
