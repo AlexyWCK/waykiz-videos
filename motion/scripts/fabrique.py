@@ -33,6 +33,7 @@ for slug in a.slugs:
     for line in out.splitlines():
         if line.startswith("!"):
             print("   ", line)
+    print("   ", step([PY, "scripts/recale_soustitres.py", slug], "sous-titres recalés sur la voix").strip())
     if '"photos"' in (ROOT / "reels" / slug / "reel.json").read_text(encoding="utf-8"):
         step([PY, "scripts/photos.py", slug], "photos (format explicatif)")
     step([PY, "scripts/musique.py", slug], "musique")

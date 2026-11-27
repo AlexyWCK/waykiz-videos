@@ -1,0 +1,611 @@
+{
+ "text": "Volt, je lance de la pub ce mois-ci. Pas encore. Pourquoi ? Si j'étais électricien à mon compte, voilà mes trente prochains jours. Semaine un : je remets ma fiche Google au propre. Même nom, même adresse, même numéro partout. Et de vraies photos de chantier. C'est tout ? Semaine deux : je demande un avis à tous mes anciens clients. Semaine trois : je les rappelle. Un entretien, une vérification, une borne. Et semaine quatre ? Je relance tous mes devis pas signés des six derniers mois. Et la pub, alors ? Après. De la pub vers une fiche vide, c'est de l'argent jeté. Bon. Je commence par la fiche. Commente APPEL, je te dis par quoi commencer chez toi.",
+ "duration": 32.051,
+ "segments": [
+  {
+   "text": "Volt,",
+   "start": 0.043,
+   "end": 0.28
+  },
+  {
+   "text": "je",
+   "start": 0.693,
+   "end": 0.82
+  },
+  {
+   "text": "lance",
+   "start": 0.82,
+   "end": 0.94
+  },
+  {
+   "text": "de",
+   "start": 0.94,
+   "end": 1.06
+  },
+  {
+   "text": "la",
+   "start": 1.216,
+   "end": 1.276
+  },
+  {
+   "text": "pub",
+   "start": 1.216,
+   "end": 1.3
+  },
+  {
+   "text": "ce",
+   "start": 1.3,
+   "end": 1.46
+  },
+  {
+   "text": "mois-ci.",
+   "start": 1.48,
+   "end": 1.73
+  },
+  {
+   "text": "Pas",
+   "start": 1.963,
+   "end": 2.06
+  },
+  {
+   "text": "encore.",
+   "start": 2.06,
+   "end": 2.3
+  },
+  {
+   "text": "Pourquoi",
+   "start": 2.716,
+   "end": 2.9
+  },
+  {
+   "text": "?",
+   "start": 2.9,
+   "end": 3.1
+  },
+  {
+   "text": "Si",
+   "start": 3.203,
+   "end": 3.36
+  },
+  {
+   "text": "j'étais",
+   "start": 3.36,
+   "end": 3.5
+  },
+  {
+   "text": "électricien",
+   "start": 3.66,
+   "end": 4.36
+  },
+  {
+   "text": "à",
+   "start": 4.36,
+   "end": 4.44
+  },
+  {
+   "text": "mon",
+   "start": 4.44,
+   "end": 4.56
+  },
+  {
+   "text": "compte,",
+   "start": 4.643,
+   "end": 4.94
+  },
+  {
+   "text": "voilà",
+   "start": 5.3,
+   "end": 5.46
+  },
+  {
+   "text": "mes",
+   "start": 5.46,
+   "end": 5.72
+  },
+  {
+   "text": "trente",
+   "start": 5.816,
+   "end": 6.02
+  },
+  {
+   "text": "prochains",
+   "start": 6.115,
+   "end": 6.42
+  },
+  {
+   "text": "jours.",
+   "start": 6.42,
+   "end": 6.58
+  },
+  {
+   "text": "Semaine",
+   "start": 6.92,
+   "end": 7.24
+  },
+  {
+   "text": "un",
+   "start": 7.347,
+   "end": 7.46
+  },
+  {
+   "text": ":",
+   "start": 7.688,
+   "end": 7.748
+  },
+  {
+   "text": "je",
+   "start": 7.74,
+   "end": 7.84
+  },
+  {
+   "text": "remets",
+   "start": 7.84,
+   "end": 8.12
+  },
+  {
+   "text": "ma",
+   "start": 8.12,
+   "end": 8.18
+  },
+  {
+   "text": "fiche",
+   "start": 8.18,
+   "end": 8.38
+  },
+  {
+   "text": "Google",
+   "start": 8.38,
+   "end": 8.54
+  },
+  {
+   "text": "au",
+   "start": 8.54,
+   "end": 8.72
+  },
+  {
+   "text": "propre.",
+   "start": 8.744,
+   "end": 8.92
+  },
+  {
+   "text": "Même",
+   "start": 9.16,
+   "end": 9.36
+  },
+  {
+   "text": "nom,",
+   "start": 9.36,
+   "end": 9.6
+  },
+  {
+   "text": "même",
+   "start": 9.9,
+   "end": 9.98
+  },
+  {
+   "text": "adresse,",
+   "start": 9.98,
+   "end": 10.38
+  },
+  {
+   "text": "même",
+   "start": 10.8,
+   "end": 10.94
+  },
+  {
+   "text": "numéro",
+   "start": 10.94,
+   "end": 11.28
+  },
+  {
+   "text": "partout.",
+   "start": 11.464,
+   "end": 11.66
+  },
+  {
+   "text": "Et",
+   "start": 12.211,
+   "end": 12.3
+  },
+  {
+   "text": "de",
+   "start": 12.3,
+   "end": 12.42
+  },
+  {
+   "text": "vraies",
+   "start": 12.42,
+   "end": 12.76
+  },
+  {
+   "text": "photos",
+   "start": 12.76,
+   "end": 12.94
+  },
+  {
+   "text": "de",
+   "start": 12.94,
+   "end": 13.06
+  },
+  {
+   "text": "chantier.",
+   "start": 13.06,
+   "end": 13.38
+  },
+  {
+   "text": "C'est",
+   "start": 13.676,
+   "end": 13.736
+  },
+  {
+   "text": "tout",
+   "start": 13.731,
+   "end": 13.858
+  },
+  {
+   "text": "?",
+   "start": 14.06,
+   "end": 14.12
+  },
+  {
+   "text": "Semaine",
+   "start": 14.189,
+   "end": 14.335
+  },
+  {
+   "text": "deux",
+   "start": 14.335,
+   "end": 14.553
+  },
+  {
+   "text": ":",
+   "start": 14.785,
+   "end": 14.845
+  },
+  {
+   "text": "je",
+   "start": 14.844,
+   "end": 14.904
+  },
+  {
+   "text": "demande",
+   "start": 14.898,
+   "end": 15.116
+  },
+  {
+   "text": "un",
+   "start": 15.116,
+   "end": 15.298
+  },
+  {
+   "text": "avis",
+   "start": 15.298,
+   "end": 15.48
+  },
+  {
+   "text": "à",
+   "start": 15.735,
+   "end": 15.795
+  },
+  {
+   "text": "tous",
+   "start": 15.735,
+   "end": 15.844
+  },
+  {
+   "text": "mes",
+   "start": 15.844,
+   "end": 15.971
+  },
+  {
+   "text": "anciens",
+   "start": 15.971,
+   "end": 16.226
+  },
+  {
+   "text": "clients.",
+   "start": 16.226,
+   "end": 16.407
+  },
+  {
+   "text": "Semaine",
+   "start": 16.733,
+   "end": 16.933
+  },
+  {
+   "text": "trois",
+   "start": 16.978,
+   "end": 17.438
+  },
+  {
+   "text": ":",
+   "start": 17.403,
+   "end": 17.463
+  },
+  {
+   "text": "je",
+   "start": 17.458,
+   "end": 17.518
+  },
+  {
+   "text": "les",
+   "start": 17.518,
+   "end": 17.638
+  },
+  {
+   "text": "rappelle.",
+   "start": 17.787,
+   "end": 17.898
+  },
+  {
+   "text": "Un",
+   "start": 18.198,
+   "end": 18.278
+  },
+  {
+   "text": "entretien,",
+   "start": 18.278,
+   "end": 18.758
+  },
+  {
+   "text": "une",
+   "start": 19.078,
+   "end": 19.178
+  },
+  {
+   "text": "vérification,",
+   "start": 19.178,
+   "end": 19.698
+  },
+  {
+   "text": "une",
+   "start": 20.218,
+   "end": 20.338
+  },
+  {
+   "text": "borne.",
+   "start": 20.338,
+   "end": 20.658
+  },
+  {
+   "text": "Et",
+   "start": 20.862,
+   "end": 20.96
+  },
+  {
+   "text": "semaine",
+   "start": 20.96,
+   "end": 21.08
+  },
+  {
+   "text": "quatre",
+   "start": 21.08,
+   "end": 21.32
+  },
+  {
+   "text": "?",
+   "start": 21.32,
+   "end": 21.54
+  },
+  {
+   "text": "Je",
+   "start": 21.572,
+   "end": 21.712
+  },
+  {
+   "text": "relance",
+   "start": 21.712,
+   "end": 22.052
+  },
+  {
+   "text": "tous",
+   "start": 22.191,
+   "end": 22.312
+  },
+  {
+   "text": "mes",
+   "start": 22.312,
+   "end": 22.412
+  },
+  {
+   "text": "devis",
+   "start": 22.412,
+   "end": 22.652
+  },
+  {
+   "text": "pas",
+   "start": 22.652,
+   "end": 22.772
+  },
+  {
+   "text": "signés",
+   "start": 22.772,
+   "end": 23.072
+  },
+  {
+   "text": "des",
+   "start": 23.072,
+   "end": 23.172
+  },
+  {
+   "text": "six",
+   "start": 23.172,
+   "end": 23.372
+  },
+  {
+   "text": "derniers",
+   "start": 23.372,
+   "end": 23.672
+  },
+  {
+   "text": "mois.",
+   "start": 23.672,
+   "end": 23.772
+  },
+  {
+   "text": "Et",
+   "start": 23.982,
+   "end": 24.092
+  },
+  {
+   "text": "la",
+   "start": 24.668,
+   "end": 24.728
+  },
+  {
+   "text": "pub,",
+   "start": 24.668,
+   "end": 24.728
+  },
+  {
+   "text": "alors",
+   "start": 24.668,
+   "end": 24.728
+  },
+  {
+   "text": "?",
+   "start": 24.71,
+   "end": 25.055
+  },
+  {
+   "text": "Après.",
+   "start": 25.066,
+   "end": 25.193
+  },
+  {
+   "text": "De",
+   "start": 25.481,
+   "end": 25.757
+  },
+  {
+   "text": "la",
+   "start": 25.757,
+   "end": 25.884
+  },
+  {
+   "text": "pub",
+   "start": 25.929,
+   "end": 26.048
+  },
+  {
+   "text": "vers",
+   "start": 26.048,
+   "end": 26.248
+  },
+  {
+   "text": "une",
+   "start": 26.248,
+   "end": 26.393
+  },
+  {
+   "text": "fiche",
+   "start": 26.393,
+   "end": 26.593
+  },
+  {
+   "text": "vide,",
+   "start": 26.593,
+   "end": 26.848
+  },
+  {
+   "text": "c'est",
+   "start": 27.145,
+   "end": 27.205
+  },
+  {
+   "text": "de",
+   "start": 27.284,
+   "end": 27.344
+  },
+  {
+   "text": "l'argent",
+   "start": 27.339,
+   "end": 27.421
+  },
+  {
+   "text": "jeté.",
+   "start": 27.502,
+   "end": 27.83
+  },
+  {
+   "text": "Bon.",
+   "start": 28.395,
+   "end": 28.455
+  },
+  {
+   "text": "Je",
+   "start": 28.415,
+   "end": 28.475
+  },
+  {
+   "text": "commence",
+   "start": 28.475,
+   "end": 28.635
+  },
+  {
+   "text": "par",
+   "start": 28.635,
+   "end": 28.815
+  },
+  {
+   "text": "la",
+   "start": 28.815,
+   "end": 28.915
+  },
+  {
+   "text": "fiche.",
+   "start": 28.915,
+   "end": 29.135
+  },
+  {
+   "text": "Commente",
+   "start": 29.407,
+   "end": 29.727
+  },
+  {
+   "text": "APPEL,",
+   "start": 29.94,
+   "end": 30.267
+  },
+  {
+   "text": "je",
+   "start": 30.567,
+   "end": 30.647
+  },
+  {
+   "text": "te",
+   "start": 30.647,
+   "end": 30.767
+  },
+  {
+   "text": "dis",
+   "start": 30.767,
+   "end": 30.907
+  },
+  {
+   "text": "par",
+   "start": 30.907,
+   "end": 31.027
+  },
+  {
+   "text": "quoi",
+   "start": 31.177,
+   "end": 31.237
+  },
+  {
+   "text": "commencer",
+   "start": 31.177,
+   "end": 31.427
+  },
+  {
+   "text": "chez",
+   "start": 31.427,
+   "end": 31.587
+  },
+  {
+   "text": "toi.",
+   "start": 31.587,
+   "end": 31.767
+  }
+ ]
+}

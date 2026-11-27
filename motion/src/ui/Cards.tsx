@@ -109,7 +109,7 @@ export const Card: React.FC<{ spec: CardSpec }> = ({ spec }) => {
             {spec.lignes.map((l, k) => {
               const t0 = at(l.quand, step(k, n));
               return (
-                <div key={k} style={{ display: "flex", alignItems: "center", gap: 18, fontSize: 34, padding: "12px 0", borderBottom: k < n - 1 ? `1px solid ${C.line}` : undefined, ...slideIn(f, t0, 8, -40, 0) }}>
+                <div key={k} style={{ display: "flex", alignItems: "center", gap: 18, fontSize: 46, fontWeight: 600, padding: "14px 0", borderBottom: k < n - 1 ? `1px solid ${C.line}` : undefined, ...slideIn(f, t0, 8, -40, 0) }}>
                   {l.gauche && <span style={{ color: C.acc, fontWeight: 700, minWidth: 90 }}>{l.gauche}</span>}
                   <span style={{ flex: 1 }}>{l.texte}</span>
                   {l.ok !== undefined && <span style={{ width: 22, height: 22, borderRadius: 99, background: l.ok ? C.good : C.bad, boxShadow: `0 0 14px ${l.ok ? C.good : C.bad}` }} />}
@@ -257,7 +257,7 @@ export const Card: React.FC<{ spec: CardSpec }> = ({ spec }) => {
           <div style={{ fontSize: 24, letterSpacing: 3, color: C.dim, textTransform: "uppercase" }}>{spec.etiquette}</div>
           <div style={{ fontSize: 60, fontWeight: 800, margin: "16px 0 26px" }}>{spec.titre}</div>
           {spec.points.map((pnt, k) => (
-            <div key={k} style={{ fontSize: 36, lineHeight: 1.3, marginBottom: 18, display: "flex", gap: 18, ...slideIn(f, at(pnt.quand, step(k, spec.points.length)), 8, -30, 0) }}>
+            <div key={k} style={{ fontSize: 46, fontWeight: 600, lineHeight: 1.25, marginBottom: 20, display: "flex", gap: 18, ...slideIn(f, at(pnt.quand, step(k, spec.points.length)), 8, -30, 0) }}>
               <span style={{ color: C.acc }}>•</span><span>{pnt.texte}</span>
             </div>
           ))}

@@ -3,11 +3,12 @@
 import React from "react";
 import { Box, CityWindows, Flakes, Gem, Laptop, Mat, rng } from "./kit";
 
-export type SetId = "bureau_nuit" | "chantier" | "cuisine" | "rue" | "atelier" | "salon" | "appart_nuit";
+export type SetId = "bureau_nuit" | "chantier" | "cuisine" | "rue" | "atelier" | "salon" | "appart_nuit" | "nuit_modele";
 
 export const SET_LOOK: Record<SetId, { bg: string; fog: [string, number, number] }> = {
   bureau_nuit: { bg: "#070B18", fog: ["#0A1024", 6, 16] },
   appart_nuit: { bg: "#050A1C", fog: ["#071030", 8, 24] },
+  nuit_modele: { bg: "#02030A", fog: ["#03050F", 7, 20] },
   chantier: { bg: "#C9C2B4", fog: ["#BFB6A6", 7, 18] },
   cuisine: { bg: "#F1E3CF", fog: ["#EAD9C1", 7, 18] },
   rue: { bg: "#8EC5F0", fog: ["#BFDDF3", 12, 40] },
@@ -212,17 +213,18 @@ const Rain: React.FC<{ f: number; n?: number; area: [number, number, number, num
 // appartement de nuit (le décor des références) : baie vitrée sur la ville sous la pluie, table ronde et sa lampe chaude,
 // un fauteuil. Places : patron assis au fauteuil (-0.75, -1.25) rot 35, pose "assis" ; Volt posé sur la table (0.25, -1.05) y 0.72
 // ou par terre à droite (0.9, -0.9) ; projecteur d'hologramme au centre de la table (0, 0.74, -1.1).
-export const AppartNuit: React.FC<{ f: number }> = ({ f }) => (
+export const AppartNuit: React.FC<{ f: number; sobre?: boolean }> = ({ f, sobre }) => (
   <group>
-    <ambientLight intensity={0.35} color="#4F64FF" />
-    <directionalLight position={[1.5, 3.5, -4]} intensity={1.1} color="#7C95FF" castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0008} shadow-normalBias={0.02} />
+    <ambientLight intensity={sobre ? 0.16 : 0.35} color={sobre ? "#2A3A9A" : "#4F64FF"} />
+    {sobre && <pointLight position={[0.1, 1.45, -0.55]} intensity={2.2} distance={2.6} color="#FFB060" />}
+    <directionalLight position={[1.5, 3.5, -4]} intensity={sobre ? 0.55 : 1.1} color="#7C95FF" castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0008} shadow-normalBias={0.02} />
     <pointLight position={[0.35, 1.25, -1.05]} intensity={3.2} distance={3.6} color="#FFB35C" castShadow />
     <pointLight position={[-1.6, 2.2, 0.8]} intensity={0.6} distance={5} color="#9AA8FF" />
     <Room wall="#0E1430" floor="#121731" side="#10162E" d={9.4} />
     {/* baie vitrée : la ville, ses fenêtres allumées et la pluie */}
     <mesh position={[0, 1.45, -2.96]}><boxGeometry args={[6.2, 2.6, 0.02]} /><meshStandardMaterial color="#0B1848" transparent opacity={0.22} roughness={0.1} /></mesh>
     {/* ciel de nuit derrière la ville */}
-    <mesh position={[0, 2, -4.2]}><planeGeometry args={[14, 6]} /><meshBasicMaterial color="#0A1A5C" /></mesh>
+    <mesh position={[0, 2, -4.2]}><planeGeometry args={[14, 6]} /><meshBasicMaterial color={sobre ? "#040A26" : "#0A1A5C"} /></mesh>
     {[-3, -1.5, 0, 1.5, 3].map((x) => <Box key={x} s={[0.07, 2.7, 0.09]} p={[x, 1.45, -2.9]} c="#06080F" />)}
     <Box s={[6.3, 0.09, 0.1]} p={[0, 2.78, -2.9]} c="#06080F" />
     <Box s={[6.3, 0.09, 0.1]} p={[0, 0.14, -2.9]} c="#06080F" />
@@ -233,10 +235,33 @@ export const AppartNuit: React.FC<{ f: number }> = ({ f }) => (
     {[-3.6, -2.7, -1.9, -1.0, -0.2, 0.7, 1.5, 2.4, 3.3].map((x, i) => (
       <Box key={`b${x}`} s={[0.7, 2.2 + (i * 37 % 5) * 0.35, 0.2]} p={[x, 0.6 + (i * 37 % 5) * 0.17, -4.0]} c="#0B1230" shadow={false} />
     ))}
-    <CityWindows seed={7} n={420} area={[-3.6, 0.3, 3.6, 1.75]} z={-3.88} color="#FFC25A" size={0.38} />
-    <CityWindows seed={9} n={120} area={[-3.6, 0.4, 3.6, 1.7]} z={-3.89} color="#8FC1FF" size={0.38} />
-    <CityWindows seed={13} n={200} area={[-3.2, 0.3, 3.2, 1.6]} z={-3.41} color="#FFD27A" size={0.5} />
-    <Rain f={f} area={[-3, 0.2, 3, 2.8]} z={-3.1} />
+    <CityWindows seed={7} n={sobre ? 700 : 420} area={[-3.6, 0.3, 3.6, 1.75]} z={-3.88} color={sobre ? "#E7B56A" : "#D99A45"} size={sobre ? 0.13 : 0.22} />
+    <CityWindows seed={9} n={sobre ? 260 : 120} area={[-3.6, 0.4, 3.6, 1.7]} z={-3.89} color="#8FC1FF" size={sobre ? 0.12 : 0.22} />
+    <CityWindows seed={13} n={sobre ? 120 : 200} area={[-3.2, 0.3, 3.2, 1.6]} z={-3.41} color="#E0A85A" size={sobre ? 0.16 : 0.28} />
+    {!sobre && <Rain f={f} area={[-3, 0.2, 3, 2.8]} z={-3.1} />}
+    {/* pile de dossiers sur la table (vidéos modèles) */}
+    {/* le métier, sans cliché : un multimètre jaune et une bobine de câble posés sur la table */}
+    {sobre && (
+      <group position={[-0.2, 0.745, -0.95]} rotation={[0, 0.5, 0]} scale={1.35}>
+        <Box s={[0.1, 0.03, 0.16]} p={[0, 0.015, 0]} c="#F2B705" />
+        <Box s={[0.07, 0.005, 0.05]} p={[0, 0.032, -0.035]} c="#1B2A1E" e="#7CFF9A" ei={0.25} />
+        <mesh position={[0, 0.034, 0.03]} rotation={[Math.PI / 2, 0, 0]}><cylinderGeometry args={[0.022, 0.022, 0.006, 12]} /><Mat c="#222" /></mesh>
+        <Box s={[0.004, 0.004, 0.22]} p={[0.025, 0.006, 0.18]} r={[0, 0.3, 0]} c="#C62828" />
+        <Box s={[0.004, 0.004, 0.22]} p={[-0.02, 0.006, 0.18]} r={[0, -0.2, 0]} c="#151515" />
+      </group>
+    )}
+    {sobre && (
+      <group position={[-0.25, 0, -0.62]} rotation={[0, 0.4, 0]}>
+        {/* caisse à outils au pied du fauteuil, bobine de câble électrique dessus */}
+        <Box s={[0.42, 0.2, 0.2]} p={[0, 0.1, 0]} c="#2B2F38" />
+        <Box s={[0.3, 0.03, 0.04]} p={[0, 0.23, 0]} c="#F2B705" />
+        <group position={[0.02, 0.33, 0]}>
+          <mesh><torusGeometry args={[0.08, 0.03, 8, 20]} /><Mat c="#E0A010" /></mesh>
+          <mesh rotation={[Math.PI / 2, 0, 0]}><cylinderGeometry args={[0.05, 0.05, 0.05, 12]} /><Mat c="#1A1A1A" /></mesh>
+        </group>
+      </group>
+    )}
+    {sobre && Array.from({ length: 14 }, (_, k) => <Box key={`d${k}`} s={[0.24, 0.016, 0.17]} p={[-0.2 + Math.sin(k * 1.7) * 0.006, 0.75 + k * 0.017, -1.28]} r={[0, Math.sin(k * 2.3) * 0.08, 0]} c={k % 3 ? "#E9E3D6" : "#C9C2B4"} />)}
     {/* table ronde + lampe + tasse + carnet */}
     <mesh position={[0, 0.72, -1.1]} castShadow receiveShadow><cylinderGeometry args={[0.42, 0.42, 0.04, 14]} /><Mat c="#3B2A22" /></mesh>
     <mesh position={[0, 0.36, -1.1]} castShadow><cylinderGeometry args={[0.04, 0.06, 0.7, 8]} /><Mat c="#1C1512" /></mesh>
@@ -264,5 +289,5 @@ export const AppartNuit: React.FC<{ f: number }> = ({ f }) => (
 );
 
 export const SETS: Record<SetId, React.FC<{ f: number }>> = {
-  appart_nuit: AppartNuit, bureau_nuit: BureauNuit, chantier: Chantier, cuisine: Cuisine, rue: Rue, atelier: Atelier, salon: Salon,
+  appart_nuit: AppartNuit, nuit_modele: ({ f }) => <AppartNuit f={f} sobre />, bureau_nuit: BureauNuit, chantier: Chantier, cuisine: Cuisine, rue: Rue, atelier: Atelier, salon: Salon,
 };

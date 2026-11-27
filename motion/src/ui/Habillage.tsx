@@ -12,7 +12,36 @@ import { useReel, wordFrame } from "../context";
 import { ease, prog } from "../motion";
 
 type Bandeau = { titre: string; sous?: string };
-type Compteur = { label: string; valeur: number | string; quand?: string; bon?: boolean };
+type Progression = { etapes: string[]; actuelle: number; titre?: string };
+
+// « progression »: { "etapes": ["Semaine 1", …], "actuelle": 1, "titre": "30 jours sans pub" } : 4 segments en haut,
+// l'étape en cours se remplit pendant le plan, l'étiquette claque à chaque nouvelle étape. Remplace bandeau et compteur.
+const ProgressionView: React.FC<{ p: Progression; f: number; len: number }> = ({ p, f, len }) => {
+  const k = prog(f, 0, 8, ease.out);
+  const bump = 1 + 0.18 * Math.sin(Math.PI * prog(f, 0, 10, ease.out));
+  return (
+    <div style={{ position: "absolute", top: 120, left: 70, right: 70, fontFamily: "Poppins, system-ui, sans-serif" }}>
+      <div style={{ display: "flex", justifyContent: "center", marginBottom: 14 }}>
+        <div style={{ background: "#0066FF", color: "#fff", fontWeight: 900, fontSize: 46, textTransform: "uppercase", padding: "4px 26px", borderRadius: 14,
+          boxShadow: "0 10px 30px rgba(0,40,120,0.45)", opacity: k, transform: `translateY(${(1 - k) * -20}px) scale(${bump})` }}>
+          {p.etapes[p.actuelle - 1]}{p.titre ? <span style={{ fontWeight: 600, opacity: 0.85 }}> · {p.titre}</span> : null}
+        </div>
+      </div>
+      <div style={{ display: "flex", gap: 12 }}>
+        {p.etapes.map((_, i) => {
+          const fill = i < p.actuelle - 1 ? 1 : i === p.actuelle - 1 ? Math.min(1, f / len) : 0;
+          return (
+            <div key={i} style={{ flex: 1, height: 14, borderRadius: 7, background: "rgba(255,255,255,0.28)", overflow: "hidden", boxShadow: "0 4px 14px rgba(0,0,0,0.3)" }}>
+              <div style={{ width: `${fill * 100}%`, height: "100%", background: i === p.actuelle - 1 ? "#FFFFFF" : "#6EA8FF" }} />
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
+type Compteur ={ label: string; valeur: number | string; quand?: string; bon?: boolean };
 
 export const Habillage: React.FC = () => {
   const { reel, fps } = useReel();
@@ -38,8 +67,16 @@ export const Habillage: React.FC = () => {
       cpt = { ...sh.compteur, prev, at: at < 0 ? from : at };
     }
   }
+  // la PROGRESSION (liste en étapes : « Semaine 1 → 4 ») : on voit où on en est, on reste pour la suite
+  let pr: Progression | null = null, prFrom = 0, prTo = 0;
+  for (let i = 0; i <= si; i++) {
+    const p = reel.config.shots?.[scenes[i].id]?.progression;
+    if (p === false) pr = null;
+    else if (p) { if (p.actuelle !== pr?.actuelle) { prFrom = Math.round(scenes[i].from * fps); prTo = Math.round(scenes[i].to * fps); } pr = p; }
+  }
   const shot = reel.config.shots?.[scenes[si].id];
   if (shot?.card?.type === "fin") return null;
+  if (pr) return <ProgressionView p={pr} f={frame - prFrom} len={Math.max(1, prTo - prFrom)} />;
   const plein = !!(shot?.card as any)?.plein; // la preuve en plein écran : on garde le bandeau, on cache le compteur
 
   return (

@@ -41,6 +41,14 @@ epuises = set()
 jobs = json.loads(open(sys.argv[1], encoding="utf-8").read())
 def bodies(j):
     """deux façons de diriger : 1) consigne système (le texte à dire seul) ; 2) consigne courte en tête (« Dis, ton : … »)."""
+    if j.get("dialogue"):
+        # TOUT le dialogue d'une seule prise, deux voix (consigne d'Alexy, 27/11 : « pas fluide l'enchaînement, tu changes
+        # d'intonation ») : le modèle joue une vraie conversation, mêmes voix et même énergie du début à la fin.
+        spk = [{"speaker": n, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}} for n, v in j["voices"].items()]
+        script = "\n".join(f"{l['spk']}: {l['text']}" for l in j["dialogue"])
+        yield {"contents": [{"parts": [{"text": f"{j['direction']}\n\n{script}"}]}],
+               "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": spk}}}}
+        return
     ton = ", ".join(x for x in [j.get("ton"), j.get("perso")] if x)
     voice = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": j["voice"]}}}
     sysi = (f"Tu es un comédien français. Tu dis le texte de l'utilisateur, en français de France, de façon naturelle, comme dans un court-métrage. "
@@ -53,7 +61,7 @@ def bodies(j):
 def plausible(pcm, text):
     """un audio bien plus long que la réplique = le modèle a lu la consigne : on rejette"""
     dur = len(pcm) / 2 / 24000
-    return dur < 2.5 + 0.55 * len(text.split())
+    return dur > 0.25 * len(text.split()) and dur < 2.5 + 0.55 * len(text.split())
 
 def pcm_propre(got):
     """Gemini (modèles 3.x) renvoie parfois un fichier WAV complet au lieu de son brut : en-tête au début et métadonnées

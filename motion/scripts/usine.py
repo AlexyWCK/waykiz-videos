@@ -172,7 +172,7 @@ publication doit contenir aussi "linkedin" : texte LinkedIn à la première pers
 5 à 10 lignes courtes, une observation, le mécanisme, ce que fait le système, une question à la fin pour les commentaires, 3 hashtags max,
 pas de « écris MOT en commentaire », rien d'inventé (pas d'anecdote, pas de client fictif).
 Voix disponibles (reel.voix : nom du script -> une de ces voix) : {', '.join(voix)}.
-{"FORMAT EXPLICATIF (motion design, voix off de Volt seule, set \"explication\" dans chaque plan, voir histoires.md > Format « Explicatif ») : 8 ou 9 scènes, 25-32 s. Photos : reel.json > \"photos\" = {\"nom_local\": \"banque:<nom>\"} en choisissant UNIQUEMENT dans cette banque : " + ", ".join(banque) + ". Couverture style choc_clair." if explicatif else "FORMAT 3D (court-métrage dialogué, jamais le set explication ni du motion design 2D : retour d'Alexy du 26/11). Même un sujet éducatif (calcul, astuce, mythe, démo, analyse) se joue en 3D : les personnages et Volt dans un décor du catalogue, les chiffres et étapes sur des cartes, hologrammes et téléphones à l'écran. VARIER : un décor principal (set) et une humeur de musique différents des 2 dernières vidéos (liste ci-dessous), couleurs d'ambiance et lumière qui changent. Tout le monde doit comprendre du premier coup. Pas de clé photos."}
+{"FORMAT EXPLICATIF (motion design, voix off de Volt seule, set \"explication\" dans chaque plan, voir histoires.md > Format « Explicatif ») : 8 ou 9 scènes, 25-32 s. Photos : reel.json > \"photos\" = {\"nom_local\": \"banque:<nom>\"} en choisissant UNIQUEMENT dans cette banque : " + ", ".join(banque) + ". Couverture style choc_clair." if explicatif else "FORMAT 3D « vidéos modèles » (validé par Alexy le 27/11, exemple si-jetais-electricien, histoires.md > Retours du 27/11) : UNE CONVERSATION entre l'artisan (MARC) et VOLT, DEUX personnages seulement. L'artisan parle à Volt par son nom, Volt répond court et sec, l'artisan relance (« Pourquoi ? », « C'est tout ? », « Et … alors ? »). Répliques de 1 à 12 mots, un plan par réplique, champ / contrechamp, 12 à 15 plans + cta, 95 à 125 mots. AUCUNE direction [ton] dans script.txt (la voix est jouée d'une seule prise). Décor nuit_modele dans TOUS les plans, artisan who=artisan_sobre assis au fauteuil (x -0.78, z -1.3, rot 35, pose assis), Volt sur la table (x 0.15, z -1.0, y 0.74, rot -30). Caméra douce (avance, fixe, recule, gauche, droite), jamais de textes impact ni tampon, pas de bandeau, compteur ni progression. Les explications en cartes holo (\"holo\": true, \"flou\": 0.2, cam deux avec \"visee\": 0.75) ou fenêtre. Pas de clé photos."}
 
 Documents (n'utilise que ce qui y figure) :
 === motion/docs/histoires.md ===
@@ -186,7 +186,7 @@ Documents (n'utilise que ce qui y figure) :
 === brand/publication.md (sections 1 à 4) ===
 {lire('brand/publication.md').split('## 5.')[0]}
 === Exemple complet du même format ===
-{exemple('avis-explique' if explicatif else 'avis-concurrent')}
+{exemple('avis-explique' if explicatif else 'si-jetais-electricien')}
 
 === Les 6 dernières vidéos (interdit de reprendre leur structure ou leur modèle d'accroche) ===
 {historique()}
@@ -267,6 +267,10 @@ def verifier(rep, explicatif):
     for k in ("structure", "modele_accroche"):
         if not reel.get(k):
             errs.append(f"reel.json : « {k} » manque (histoires.md > « innover, être clair, varier »)")
+    if not explicatif:
+        spks = set(re.findall(r"^([A-ZÀ-Ý][A-ZÀ-Ý0-9_]{1,19})\s*(?:\[[^\]]*\])?:", txt, re.M))
+        if len(spks) > 2:
+            errs.append(f"deux personnages seulement (MARC et VOLT), pas {len(spks)} : {', '.join(sorted(spks))}")
     if re.search(r"\bdisons\b", " ".join(sc.values()), re.I):
         errs.append("« Disons que » est interdit : dis l'hypothèse naturellement (« Imagine : … », « Si t'en rates un par semaine… »)")
     return errs
@@ -358,7 +362,30 @@ def ecrire(ligne):
 
 
 # ---------------------------------------------------------------- 3. fabriquer et contrôler
+def modele_video(rep):
+    """Le modèle validé par Alexy le 27/11 (si-jetais-electricien) imposé quoi qu'écrive Gemini : dialogue joué d'une
+    seule prise, voix posée, plus vive après l'accroche, décor et artisan des vidéos modèles, sous-titres d'une ligne."""
+    reel = rep["reel"]
+    rep["script_txt"] = re.sub(r"^([A-ZÀ-Ý][A-ZÀ-Ý0-9_]{1,19})\s*\[[^\]]*\]\s*:", r"\1:", rep["script_txt"], flags=re.M)
+    reel.update({"dialogue": True, "vitesse": 1.0, "accelere": {"apres": 4, "vitesse": 1.1}})
+    reel.setdefault("voix_gemini", {"volt": "Charon", "_perso": {
+        "volt": "Volt, une mascotte calme et posée, pince-sans-rire, phrases nettes et sûres",
+        "artisan": "un artisan de 40 ans, naturel et détendu, un peu sceptique"}})
+    th = reel.setdefault("theme", {}); th["caption"] = {"top": 200, "size": 50, "weight": 700}
+    reel.setdefault("musique", {"humeur": "nuit", "volume": 0.1})
+    for sh in (reel.get("shots") or {}).values():
+        sh["set"] = "nuit_modele"
+        for k in ("bandeau", "compteur", "progression"):
+            sh.pop(k, None)
+        sh["textes"] = [t for t in sh.get("textes", []) if t.get("style") not in ("impact", "tampon", "lieu")]
+        for m in sh.get("cast", []):
+            if m.get("who") in ("artisan", "electricien_casque", "patron"):
+                m["who"] = "artisan_sobre"
+    return rep
+
+
 def poser(slug, rep):
+    rep = modele_video(rep)
     d = ROOT / "reels" / slug
     d.mkdir(parents=True, exist_ok=True)
     (d / "script.txt").write_text(rep["script_txt"].strip() + "\n", encoding="utf-8")

@@ -28,6 +28,8 @@ import r_devis_22h_words from "./devis-22h/words.json";
 import r_devis_22h_config from "./devis-22h/reel.json";
 import r_meme_journee_words from "./meme-journee/words.json";
 import r_meme_journee_config from "./meme-journee/reel.json";
+import r_si_jetais_electricien_words from "./si-jetais-electricien/words.json";
+import r_si_jetais_electricien_config from "./si-jetais-electricien/reel.json";
 import r_trois_appels_words from "./trois-appels/words.json";
 import r_trois_appels_config from "./trois-appels/reel.json";
 
@@ -45,5 +47,6 @@ export const reels: Record<string, Reel> = {
   "demo": { scenes: r_demo_scenes, words: r_demo_words as WordsData, config: r_demo_config as ReelConfig },
   "devis-22h": { scenes: {}, words: r_devis_22h_words as WordsData, config: r_devis_22h_config as ReelConfig },
   "meme-journee": { scenes: {}, words: r_meme_journee_words as WordsData, config: r_meme_journee_config as ReelConfig },
+  "si-jetais-electricien": { scenes: {}, words: r_si_jetais_electricien_words as WordsData, config: r_si_jetais_electricien_config as ReelConfig },
   "trois-appels": { scenes: {}, words: r_trois_appels_words as WordsData, config: r_trois_appels_config as ReelConfig },
 };

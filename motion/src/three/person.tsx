@@ -8,10 +8,10 @@ const S: React.FC<{ c: string; r?: number; e?: string; ei?: number; o?: number }
     transparent={o !== undefined} opacity={o ?? 1} />
 );
 type V3 = [number, number, number];
-const Ball: React.FC<{ r: number; p?: V3; s?: V3; rot?: V3; c: string; rough?: number; o?: number; shadow?: boolean; e?: string; ei?: number }> =
-  ({ r, p = [0, 0, 0], s = [1, 1, 1], rot = [0, 0, 0], c, rough, o, shadow = true, e, ei }) => (
+const Ball: React.FC<{ r: number; p?: V3; s?: V3; rot?: V3; c: string; rough?: number; o?: number; shadow?: boolean; e?: string; ei?: number; seg?: [number, number] }> =
+  ({ r, p = [0, 0, 0], s = [1, 1, 1], rot = [0, 0, 0], c, rough, o, shadow = true, e, ei, seg = [12, 9] }) => (
     <mesh position={p} scale={s} rotation={rot} castShadow={shadow} receiveShadow>
-      <sphereGeometry args={[r, 12, 9]} />
+      <sphereGeometry args={[r, seg[0], seg[1]]} />
       <S c={c} r={rough} o={o} e={e} ei={ei} />
     </mesh>
   );
@@ -133,6 +133,19 @@ export const SoftPerson: React.FC<{
               ))}
             </>
           )}
+          {look.metier === "electricien" && (
+            <>
+              {/* poche de poitrine + testeur de tension (manche jaune, pointe rouge) */}
+              <mesh position={[0.1, 1.26, 0.163]} rotation={[-0.2, 0.3, 0]}><boxGeometry args={[0.1, 0.09, 0.012]} /><S c={darker(look.top, 0.7)} /></mesh>
+              <mesh position={[0.085, 1.33, 0.163]} rotation={[-0.2, 0.3, 0.12]}><cylinderGeometry args={[0.011, 0.011, 0.12, 8]} /><S c="#F5C518" /></mesh>
+              <mesh position={[0.08, 1.4, 0.165]} rotation={[-0.2, 0.3, 0.12]}><cylinderGeometry args={[0.012, 0.012, 0.03, 8]} /><S c="#D62828" /></mesh>
+              {/* petit éclair brodé sur la poitrine, côté cœur */}
+              <group position={[-0.1, 1.29, 0.166]} rotation={[-0.25, -0.35, 0]}>
+                <mesh rotation={[0, 0, 0.45]} position={[0.006, 0.014, 0]}><boxGeometry args={[0.012, 0.04, 0.006]} /><S c="#F5C518" e="#F5C518" ei={0.25} /></mesh>
+                <mesh rotation={[0, 0, 0.45]} position={[-0.006, -0.014, 0]}><boxGeometry args={[0.012, 0.04, 0.006]} /><S c="#F5C518" e="#F5C518" ei={0.25} /></mesh>
+              </group>
+            </>
+          )}
           {look.vest && (
             <>
               <Cap r={0.24} l={0.2} p={[0, 1.12, 0]} s={[1.02, 1, 0.76]} c={look.vest} />
@@ -149,19 +162,24 @@ export const SoftPerson: React.FC<{
         <Arm side={1} look={look} a={P.r} phone={pose === "telephone"} />
         {/* tête : grosse et ronde */}
         <group position={[0, 1.8, 0]} rotation={[lookY + headDown, lookX, tilt]}>
-          <Ball r={0.3} s={[1, 0.97, 0.95]} c={look.skin} rough={0.6} />
+          <Ball r={0.3} s={look.sobre ? [0.98, 1.04, 0.96] : [1, 0.97, 0.95]} c={look.skin} rough={look.sobre ? 0.8 : 0.6} seg={look.sobre ? [7, 5] : [12, 9]} />
           <Ball r={0.065} p={[-0.29, -0.01, 0]} s={[0.6, 1, 1]} c={look.skin} />
           <Ball r={0.065} p={[0.29, -0.01, 0]} s={[0.6, 1, 1]} c={look.skin} />
           <Ball r={0.03} p={[0, -0.045, 0.285]} c={darker(look.skin, 0.93)} shadow={false} />
           {/* joues */}
-          {[-1, 1].map((s) => <Ball key={s} r={0.05} p={[0.165 * s, -0.08, 0.235]} s={[1, 0.65, 0.4]} c="#FF8A8A" o={0.45} shadow={false} />)}
+          {!look.sobre && [-1, 1].map((s) => <Ball key={s} r={0.05} p={[0.165 * s, -0.08, 0.235]} s={[1, 0.65, 0.4]} c="#FF8A8A" o={0.45} shadow={false} />)}
           {/* yeux : blanc, iris, reflet ; clignement = on écrase l'œil */}
           {[-1, 1].map((s) => (
+            look.sobre ? (
+              <group key={s} position={[0.1 * s, 0.03, 0.27]} scale={[1, Math.max(0.1, (1 - blink * 0.95) * (mood === "surpris" ? 1.25 : 1)), 1]}>
+                <mesh><boxGeometry args={[0.032, 0.05, 0.02]} /><S c="#120C0A" r={0.4} /></mesh>
+              </group>
+            ) : (
             <group key={s} position={[0.105 * s, 0.035, 0.248]} scale={[1, Math.max(0.08, (1 - blink * 0.95) * (mood === "surpris" ? 1.18 : 1)), 1]}>
               <Ball r={0.06} s={[0.9, 1.1, 0.55]} c="#FFFFFF" rough={0.25} shadow={false} />
               <Ball r={0.036} p={[0, -0.004, 0.024]} s={[1, 1.1, 0.6]} c="#2A1C14" rough={0.2} shadow={false} />
               <Ball r={0.012} p={[0.012, 0.016, 0.044]} c="#FFFFFF" e="#FFFFFF" ei={0.6} shadow={false} />
-            </group>
+            </group>)
           ))}
           {/* sourcils */}
           {[-1, 1].map((s) => (

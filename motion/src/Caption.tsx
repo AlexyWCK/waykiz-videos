@@ -79,11 +79,22 @@ const FilmCaption: React.FC = () => {
   if (t > last.end + 0.35) return null;
   const k = Math.min(1, (t - first.start + 0.05) / 0.12);
   return (
-    <div style={{ position: "absolute", top: 250, left: 70, right: 70, display: "flex", justifyContent: "center", pointerEvents: "none" }}>
-      <div style={{ fontFamily: "Poppins, system-ui, sans-serif", fontSize: 54, fontWeight: 600, color: "#FFFFFF", textAlign: "center", lineHeight: 1.25,
-        textShadow: "0 2px 10px rgba(0,0,0,0.85), 0 0 2px rgba(0,0,0,0.9)", opacity: k }}>
-        {block.map((i) => words[i].w).join(" ")}
-      </div>
+    <div style={{ position: "absolute", top: theme.caption.top, left: 70, right: 70, display: "flex", justifyContent: "center", pointerEvents: "none" }}>
+      {/* consigne d'Alexy (27/11) : sous-titres parfaits, TOUJOURS sur une seule ligne, bien mis en valeur :
+          pastille sombre, mot dit en blanc, mot à venir atténué, mot clé (*mot*) en bleu clair ; la taille se réduit si la ligne est longue */}
+      {(() => {
+        const txt = block.map((i) => words[i].w).join(" ");
+        const size = Math.min(theme.caption.size, Math.floor(900 / Math.max(1, txt.length * 0.56)));
+        return (
+          <div style={{ fontFamily: "Poppins, system-ui, sans-serif", fontSize: size, fontWeight: theme.caption.weight, whiteSpace: "nowrap", lineHeight: 1.2,
+            background: "rgba(5,8,20,0.55)", borderRadius: 18, padding: "10px 26px", boxShadow: "0 6px 24px rgba(0,0,0,0.35)",
+            textShadow: "0 2px 8px rgba(0,0,0,0.7)", opacity: k, transform: `scale(${0.96 + 0.04 * k})` }}>
+            {block.map((i, n) => (
+              <span key={i} style={{ color: words[i].key ? "#6EA8FF" : "#FFFFFF", opacity: words[i].start <= t ? 1 : 0.5 }}>{n ? " " : ""}{words[i].w}</span>
+            ))}
+          </div>
+        );
+      })()}
     </div>
   );
 };

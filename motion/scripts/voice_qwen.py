@@ -139,7 +139,87 @@ def main():
     # chaque réplique : jusqu'à 3 prises, on garde celle que whisper comprend le mieux (pas de mot avalé, pas de "plu" pour "plus")
     sr = 24000
     pieces = []
-    if moteur in ("chatterbox", "kyutai", "gemini"):
+    dial = bool(cfg.get("dialogue")) and moteur == "gemini"
+    if dial:
+        # MODE DIALOGUE (Alexy, 27/11, vidéos modèles) : tout le film joué d'une seule prise par Gemini à deux voix,
+        # puis découpé réplique par réplique sur les mots entendus. Enchaînement et intonation naturels, aucun
+        # silence ajouté, aucune accélération (le rythme est celui de la conversation).
+        import subprocess, hashlib, librosa
+        tmp = ROOT / "out" / "voix_cache" / a.slug; tmp.mkdir(parents=True, exist_ok=True)
+        gv = json.loads((Path(__file__).parent / "voix_gemini.json").read_text(encoding="utf-8")); gv.update(cfg.get("voix_gemini", {}))
+        nom = lambda spk: spk.capitalize()
+        voices = {}
+        for u in utts:
+            v = vmap.get(u["spk"], u["spk"])
+            voices[nom(u["spk"])] = gv.get(v) or sys.exit(f"pas de voix Gemini pour '{v}'")
+        if len(voices) > 2:
+            sys.exit("mode dialogue : deux personnages au plus (limite de Gemini)")
+        persos = "; ".join(f"{nom(s)} : {gv.get('_perso', {}).get(vmap.get(s, s), '')}" for s in dict.fromkeys(u["spk"] for u in utts))
+        direction = cfg.get("direction_dialogue") or ("Joue cette conversation en français de France, comme un court-métrage naturel. "
+            "Débit normal et fluide, ni lent ni pressé, enchaînements serrés comme une vraie discussion, ton posé et constant, "
+            "aucune exagération, pas de voix de pub. Ne dis rien d'autre que les répliques.")
+        direction += f" Personnages : {persos}."
+        lines = [{"spk": nom(u["spk"]), "text": spoken(u["text"])} for u in utts]
+        h = hashlib.md5(json.dumps([voices, direction, lines], ensure_ascii=False).encode()).hexdigest()[:10]
+        job = {"dialogue": lines, "voices": voices, "direction": direction, "text": " ".join(l["text"] for l in lines), "out": str(tmp / f"dialogue_{h}.wav")}
+        (tmp / "jobs.json").write_text(json.dumps([job], ensure_ascii=False), encoding="utf-8")
+        py = ROOT.parent / ".venv-ia" / "Scripts" / "python.exe"
+        if not py.exists():
+            py = Path(sys.executable)
+        rc = subprocess.run([str(py), str(Path(__file__).parent / "tts_gemini.py"), str(tmp / "jobs.json")]).returncode
+        if rc != 0:
+            sys.exit(f"tts_gemini (dialogue) a échoué (code {rc})")
+        full, _ = librosa.load(job["out"], sr=sr); full = full.astype(np.float32)
+        full = full[max(0, int(np.argmax(np.abs(full) > 0.01)) - int(0.05 * sr)):]
+        # les blancs du modèle (0,4 à 0,7 s) sont plus longs que dans les vidéos modèles (0,1 à 0,4 s) : on les ramène à ~0,2 s
+        full = tighten(full, sr, maxgap=float(cfg.get("blanc_max", 0.28)), keep=float(cfg.get("blanc", 0.2)))
+        heard = [w for s in hear(full, prompt=job["text"], words=True) for w in s.words]
+        try:
+            from num2words import num2words
+            enl = lambda x: re.sub(r"\d+", lambda mm: num2words(int(mm.group()), lang="fr"), x)
+        except ImportError:
+            enl = lambda x: x
+        B = [norm(enl(w.word)) for w in heard]
+        mine = [(ui, norm(x)) for ui, u in enumerate(utts) for x in spoken(u["text"]).split()]
+        starts = [None] * len(utts)
+        for blk in difflib.SequenceMatcher(None, [m[1] for m in mine], B, autojunk=False).get_matching_blocks():
+            for j in range(blk.size):
+                ui = mine[blk.a + j][0]
+                if starts[ui] is None or heard[blk.b + j].start < starts[ui]:
+                    starts[ui] = heard[blk.b + j].start  # 1er mot retrouvé de la réplique
+        starts[0] = 0.0
+        for k in range(1, len(starts)):  # réplique non retrouvée : au milieu
+            if starts[k] is None or starts[k] <= starts[k - 1]:
+                nxt = next((starts[q] for q in range(k + 1, len(starts)) if starts[q] and starts[q] > starts[k - 1]), len(full) / sr)
+                starts[k] = (starts[k - 1] + nxt) / 2
+        cuts = [0] + [max(0, int((t - 0.06) * sr)) for t in starts[1:]] + [len(full)]
+        # temps de chaque mot du script sur la prise complète (bug du 27/11 : le calage réplique par réplique perdait
+        # « je remets ma fiche… » et les sous-titres défilaient d'un coup) ; mot non retrouvé : entre ses voisins
+        allw = [(ui, x) for ui, u in enumerate(utts) for x in u["text"].split()]
+        tw = [None] * len(allw)
+        for blk in difflib.SequenceMatcher(None, [norm(enl(x)) for _, x in allw], B, autojunk=False).get_matching_blocks():
+            for j in range(blk.size):
+                tw[blk.a + j] = (heard[blk.b + j].start, heard[blk.b + j].end)
+        for j in range(len(tw)):
+            if tw[j] is None:
+                lo = next((tw[q][1] for q in range(j - 1, -1, -1) if tw[q]), 0.0)
+                hi = next((tw[q][0] for q in range(j + 1, len(tw)) if tw[q]), len(full) / sr)
+                n_miss = next((q for q in range(j, len(tw)) if tw[q]), len(tw)) - j
+                step = max(0.05, (hi - lo) / (n_miss + 1))
+                tw[j] = (lo, lo + step)
+        dial_times = {}
+        for (ui, _), tt in zip(allw, tw):
+            off = cuts[ui] / sr
+            dial_times.setdefault(ui, []).append((max(0.0, tt[0] - off), max(0.02, tt[1] - off)))
+        pieces = [full[cuts[k]:cuts[k + 1]] for k in range(len(utts))]
+        # vitesse par réplique : "vitesse" partout, et "accelere": {"apres": 4, "vitesse": 1.1} = plus vif après l'accroche
+        # (Alexy, 27/11 : « à partir de 4 secondes accélère de 1.1 »)
+        acc = cfg.get("accelere") or {}
+        vits = [float(acc.get("vitesse", 1.0)) if acc and cuts[k] / sr >= float(acc.get("apres", 4)) - 0.3 else float(cfg.get("vitesse", 1.0)) for k in range(len(utts))]
+        pieces = [speed(p, sr, v) for p, v in zip(pieces, vits)]
+        for u, p in zip(utts, pieces):
+            print(f"  {u['spk']:>10} [{len(p) / sr:4.1f} s] : {u['text'][:60]}")
+    if moteur in ("chatterbox", "kyutai", "gemini") and not dial:
         # toutes les prises d'un coup, dans ..\.venv-voix (Chatterbox a ses propres versions de bibliothèques)
         import subprocess, tempfile, librosa
         # cache par reel : une réplique déjà générée (même texte, voix, ton) n'est jamais redemandée
@@ -182,7 +262,7 @@ def main():
         def take_wav(ui, take):
             w, _ = librosa.load(next(jj["out"] for jj in jobs if jj["out"].split("\\")[-1].split("/")[-1].startswith(f"{ui}_{take}_")), sr=sr)
             return w.astype(np.float32)
-    for ui, u in enumerate(utts):
+    for ui, u in enumerate([] if dial else utts):
         target = spoken(u["text"])
         best, best_score = None, -1
         for take in range(prises if moteur in ("chatterbox", "kyutai", "gemini") else 3):
@@ -234,22 +314,37 @@ def main():
     pieces = [fondus(p) for p in pieces]
     for k, (u, p) in enumerate(zip(utts, pieces)):
         if k:
-            gap = GAP_SCENE if u["scene"] != utts[k - 1]["scene"] else GAP_SAME
+            gap = 0.0 if dial else GAP_SCENE if u["scene"] != utts[k - 1]["scene"] else GAP_SAME
             out.append(np.zeros(int(gap * sr), np.float32)); t += gap
-        heard = [w for s in hear(p, prompt=u["text"], words=True) for w in s.words]
-        # mots du script calés sur les mots entendus (orthographe du script)
         mine = u["text"].split()
-        A, B = [norm(x) for x in mine], [norm(w.word) for w in heard]
+        heard = [w for s in hear(p, prompt=u["text"], words=True) for w in s.words]
+        # mots du script calés sur les mots entendus (orthographe du script ; chiffres entendus remis en lettres)
+        A, B = [norm(x) for x in mine], [norm(enl(w.word)) if dial else norm(w.word) for w in heard]
         times = [None] * len(mine)
         for blk in difflib.SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks():
             for j in range(blk.size):
                 w = heard[blk.b + j]; times[blk.a + j] = (w.start, w.end)
         dur = len(p) / sr
+        if dial:  # mot non retrouvé dans la réplique : temps de la prise complète (bug de sous-titres du 27/11)
+            times = [tm if tm is not None else (x0 / vits[k], x1 / vits[k]) for tm, (x0, x1) in zip(times, dial_times[k])]
         for j in range(len(mine)):
             if times[j] is None:
                 lo = next((times[q][1] for q in range(j - 1, -1, -1) if times[q]), 0.0)
                 hi = next((times[q][0] for q in range(j + 1, len(mine)) if times[q]), dur)
                 times[j] = (lo, max(lo + 0.05, (lo + hi) / 2))
+        # un mot qui « commence » dans un silence (Whisper imprécis autour des pauses) est recalé au début de la voix
+        # suivante : sinon son sous-titre arrive trop tôt et efface le précédent (« Après. » / « De la pub », 27/11)
+        import librosa
+        iv = librosa.effects.split(p, top_db=32, frame_length=1024, hop_length=256) / sr
+        def snap(x):
+            inside = [(a0, a1) for a0, a1 in iv if a0 - 0.04 <= x <= a1]
+            if inside and inside[0][1] - x > 0.15:  # dans la voix, pas sur la fin du mot d'avant : bon
+                return x
+            nxt = [a0 for a0, _ in iv if a0 > x]
+            return nxt[0] if nxt and nxt[0] - x < 0.8 else x
+        prev = 0.0
+        for j, (s0, s1) in enumerate(times):
+            s0 = max(prev, snap(s0)); s1 = max(s1, s0 + 0.06); times[j] = (s0, s1); prev = s0
         for w, (s0, s1) in zip(mine, times):
             segments.append({"text": w, "start": round(t + s0, 3), "end": round(t + s1, 3)})
         # enveloppe de bouche de ce personnage

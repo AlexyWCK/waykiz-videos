@@ -54,7 +54,7 @@ Règle : **chaque réplique a au moins une action** (réaction, emote, pose ou h
 Sol à y = 0 ; sur la caisse à outils du chantier y ≈ 0.32 ; sur le bureau y ≈ 0.8.
 
 ### Textes à l'écran (`textes`)
-`{ "texte": "MARDI · 18H04", "style": "lieu" }` (cartouche lieu/heure, façon film) ·
+`{ "texte": "MARDI · 18H04", "style": "lieu" }` (cartouche lieu/heure, façon film ; **jamais dans le plan 1** : Alexy l'a pris pour un bouton parasite, la 1re image = le personnage qui parle + le texte d'accroche, 27/11) ·
 `{ "texte": "LE *CONCURRENT*", "style": "etiquette", "quand": "mot" }` ·
 `{ "texte": "CHANTIER PERDU", "style": "tampon", "quand": "mot", "y": 1200 }` (claque + secousse) ·
 `{ "texte": "22H", "style": "impact", "quand": "mot" }` (mot choc au centre). `*mot*` = en bleu.
@@ -118,6 +118,7 @@ Dans un plan, hérités par les plans suivants tant qu'on ne les change pas ; ca
 - `"bandeau": { "titre": "Tous les jours", "sous": "la même galère" }` : 2 pastilles en haut (blanche puis bleue). `"bandeau": false` le cache.
 - `"compteur": { "label": "Clients perdus", "valeur": 2, "quand": "ailleurs.", "bon": false }` : carte blanche en haut à droite ; la valeur change sur le mot `quand` (rouge + secousse si `bon: false`, vert si `bon: true`). `"compteur": false` le cache.
 - Les cartes (`card`) commencent sous le compteur (y 520).
+- `"progression": { "etapes": ["Semaine 1", "Semaine 2", "Semaine 3", "Semaine 4"], "actuelle": 1 }` : pour une liste en étapes (plan en 4 semaines, 3 erreurs, 5 étapes) : une étiquette bleue (« SEMAINE 1 ») + une barre en segments en haut, l'étape en cours se remplit pendant le plan. On veut voir la suite, on ne swipe pas. Remplace bandeau et compteur ; `"progression": false` la cache. Avec elle, mettre `"theme": {"caption": {"top": 300}}`.
 
 ### Sous-titres
 Par défaut `pilule` : 2 à 4 mots en majuscules dans une pastille bleue, vers y 1330 ; le `*mot clé*` en blanc. `"theme": {"caption": {"style": "ligne"}}` pour l'ancien style.
@@ -153,3 +154,10 @@ Cadres : gros plan artisan `{"cadre": "gros_plan", "angle": -18}` ; gros plan Vo
 - Caméra : `"visee": 0.75` vise plus haut, pour que les personnages passent sous une fenêtre ou une carte (plan 5 de trois-appels).
 
 - Voix : accélérée par défaut (`vitesse` 1.12, consigne d'Alexy : jamais lent) ; `reel.json > "vitesse"` pour ajuster.
+
+## Le modèle par défaut depuis le 27/11 (vidéos modèles d'Alexy, exemple `si-jetais-electricien`)
+- `"dialogue": true` : toute la voix jouée d'une seule prise par Gemini à deux voix (deux personnages au plus), découpée réplique par réplique ; pas de `[ton]`. `"voix_gemini": {"volt": "Charon", "_perso": {...}}` pour la voix posée de Volt. `"vitesse": 1.0` et `"accelere": {"apres": 4, "vitesse": 1.1}`.
+- Décor `nuit_modele` (pièce sombre, ville la nuit, lampe chaude, dossiers, multimètre, caisse à outils) : mêmes places que `appart_nuit`.
+- Artisan `artisan_sobre` (tête à facettes, petits yeux sombres, pull marine, testeur de tension, éclair brodé).
+- Sous-titres `"theme": {"caption": {"top": 200, "size": 50, "weight": 700}}` : une ligne, pastille sombre, mot clé en bleu.
+- L'usine (`scripts/usine.py > modele_video`) impose tout ça à chaque script.

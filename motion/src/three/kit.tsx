@@ -36,6 +36,10 @@ export type Look = {
   top: string; pants: string; helmet?: string; vest?: string; beard?: string; glasses?: boolean; shoes?: string;
   /** petit logo brodé sur la poitrine (couleur du badge) et liseré d'épaule discret */
   logo?: string; trim?: string;
+  /** style des vidéos modèles d'Alexy (27/11) : tête à grosses facettes, petits yeux sombres, pas de joues, pull uni */
+  sobre?: boolean;
+  /** détails du métier, sans cliché (Alexy 27/11) : "electricien" = testeur de tension dans la poche, petit éclair brodé */
+  metier?: "electricien";
 };
 
 export const LOOKS: Record<string, Look> = {
@@ -48,6 +52,8 @@ export const LOOKS: Record<string, Look> = {
   concurrent: { skin: "#D9A07A", hair: "#1E1A18", hairStyle: "court", top: "#7A2D2D", pants: "#2B2B30", helmet: "#F2F2F2" },
   cliente: { skin: "#F0C4A2", hair: "#2B1B14", hairStyle: "chignon", top: "#E06A4F", pants: "#3B4A6B" },
   client: { skin: "#C98E68", hair: "#9A9A9A", hairStyle: "court", top: "#3E6E5A", pants: "#2D3340", glasses: true },
+  // l'artisan au style des vidéos modèles (27/11) : pull bleu marine uni, mèches en pointes, visage sobre à facettes
+  artisan_sobre: { skin: "#E8A878", hair: "#3A2418", hairStyle: "meches", top: "#1E2A6E", pants: "#1A1F3A", sobre: true, metier: "electricien" },
   patron: { skin: "#EDBE9A", hair: "#6B4A2E", hairStyle: "boucles", top: "#34406A", pants: "#262A36" },
 };
 

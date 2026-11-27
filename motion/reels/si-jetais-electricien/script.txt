@@ -1,0 +1,36 @@
+# Script d'Alexy (27/11), joué comme ses vidéos modèles : une conversation entre l'artisan et Volt, une voix posée,
+# des répliques courtes qui s'enchaînent, une seule prise de voix pour tout le dialogue (mode "dialogue").
+== s1
+MARC: Volt, je lance de la *pub* ce mois-ci.
+== s2
+VOLT: Pas *encore*.
+== s3
+MARC: Pourquoi ?
+== s4
+VOLT: Si j'étais électricien à mon *compte*,
+voilà mes trente prochains *jours*.
+== s5
+VOLT: Semaine un : je remets ma fiche *Google* au propre.
+Même nom, même adresse, même numéro *partout*.
+Et de vraies photos de *chantier*.
+== s6
+MARC: C'est *tout* ?
+== s7
+VOLT: Semaine deux : je demande un *avis* à tous mes anciens clients.
+== s8
+VOLT: Semaine trois : je les *rappelle*.
+Un entretien, une vérification, une *borne*.
+== s9
+MARC: Et semaine *quatre* ?
+== s10
+VOLT: Je relance tous mes devis pas signés des six derniers *mois*.
+== s11
+MARC: Et la pub, *alors* ?
+== s12
+VOLT: *Après*.
+De la pub vers une fiche vide, c'est de l'argent *jeté*.
+== s13
+MARC: Bon. Je commence par la *fiche*.
+== cta
+VOLT: Commente *APPEL*,
+je te dis par quoi commencer chez *toi*.

@@ -209,7 +209,7 @@ export const Shot: React.FC<{ spec: ShotSpec }> = ({ spec: spec0 }) => {
   const settle = 1 - smooth(f / 14);
   const move: Move = cam.move ?? (["avance", "orbite", "gauche", "monte", "droite", "avance"] as Move[])[index % 6];
   let dist = D, yawOff = 0, rise = 0;
-  if (move === "avance") dist *= 1.08 - 0.14 * p;
+  if (move === "avance") dist *= 1.08 - 0.14 * p; // poussée lente, comme les vidéos modèles (27/11) : le rythme vient des coupes
   if (move === "recule") dist *= 0.92 + 0.16 * p;
   if (move === "gauche") yawOff = -10 * p;
   if (move === "droite") yawOff = 10 * p;
@@ -248,7 +248,7 @@ export const Shot: React.FC<{ spec: ShotSpec }> = ({ spec: spec0 }) => {
   return (
     <div style={{ position: "absolute", inset: 0, background: look.bg, overflow: "hidden" }}>
       <div style={{ position: "absolute", inset: 0, ...wrap }}>
-        <ThreeCanvas width={width} height={height} shadows gl={{ antialias: false, preserveDrawingBuffer: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.05 }}
+        <ThreeCanvas width={width} height={height} shadows gl={{ antialias: true, preserveDrawingBuffer: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.05 }}
           camera={{ fov, near: 0.05, far: 80, position: [camObj.position.x, camObj.position.y, camObj.position.z] }}>
           <color attach="background" args={[look.bg]} />
           <fog attach="fog" args={fogArgs} />
@@ -256,8 +256,8 @@ export const Shot: React.FC<{ spec: ShotSpec }> = ({ spec: spec0 }) => {
           <SetC f={frame} />
           <directionalLight position={[tgt.x - Math.sin(yaw) * 3, tgt.y + 2.5, tgt.z - Math.cos(yaw) * 3]} intensity={0.9} color="#9DB4FF" />
           {/* lumière de face (key) qui suit la caméra : les visages sont toujours lisibles */}
-          <directionalLight position={[camObj.position.x + Math.cos(yaw) * 1.2, camObj.position.y + 1.2, camObj.position.z - Math.sin(yaw) * 1.2]} intensity={1.6} color="#FFE8D2" />
-          <pointLight position={[camObj.position.x, camObj.position.y, camObj.position.z]} intensity={1.2} distance={6} color="#FFFFFF" />
+          <directionalLight position={[camObj.position.x + Math.cos(yaw) * 1.2, camObj.position.y + 1.2, camObj.position.z - Math.sin(yaw) * 1.2]} intensity={spec.set === "nuit_modele" ? 1.1 : 1.6} color={spec.set === "nuit_modele" ? "#FFC890" : "#FFE8D2"} />
+          <pointLight position={[camObj.position.x, camObj.position.y, camObj.position.z]} intensity={spec.set === "nuit_modele" ? 0.35 : 1.2} distance={6} color="#FFFFFF" />
           {(spec.objets ?? []).map((o, k) => {
             if (o.type === "telephone") {
               const a = safeCue(o.sonne?.[0]); const b = o.sonne?.[1] ? safeCue(o.sonne[1]) : 1e9;
