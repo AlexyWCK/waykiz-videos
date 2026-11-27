@@ -1,0 +1,23 @@
+== s1
+VOLT [face caméra, direct, mystérieux]: Ton concurrent fait pas un meilleur *boulot*.
+Il connaît juste trois règles Google.
+== s2
+MARC [surpris, il se penche]: Trois règles ? Mais *lesquelles* ?
+== s3
+VOLT [pédagogue, rapide]: Première règle : la *distance*. Google montre le plus proche.
+== s4
+VOLT [précis]: Deuxième : la *pertinence*. Avoir les bons mots-clés.
+== s5
+VOLT [insiste]: Troisième : la *notoriété*. Avoir des avis récents.
+== s6
+MARC [résigné]: Sauf que mes clients contents n'écrivent *rien*.
+== s7
+VOLT [souriant, complice]: Parce que tu leur demandes *pas*.
+Un SMS automatique part après chaque chantier.
+== s8
+MARC [curieux]: Et s'ils oublient de *répondre* ?
+== s9
+VOLT [rassurant, posé]: Une relance part *trois* jours après. Sans rien faire.
+== cta
+VOLT [chaleureux, direct]: Écris *AVIS* en commentaire.
+Je t'envoie la méthode exacte pour repasser devant.
