@@ -1,6 +1,7 @@
 // Personnages "cartoon doux" : grosse tête ronde, grands yeux brillants, joues roses, formes lisses (pas de facettes).
 // Même squelette que l'ancien Person (épaules à 1.4, hanches à 0.86) pour que Shot.tsx ne change pas.
 import React from "react";
+import * as THREE from "three";
 import { type Arms, type Look, type Pose, POSES } from "./kit";
 
 const S: React.FC<{ c: string; r?: number; e?: string; ei?: number; o?: number }> = ({ c, r = 0.55, e, ei = 1, o }) => (
@@ -22,6 +23,15 @@ const Cap: React.FC<{ r: number; l: number; p?: V3; s?: V3; rot?: V3; c: string;
     <S c={c} />
   </mesh>
 );
+
+// l'éclair de l'écusson d'électricien (contour fermé, pointe en bas)
+const ECLAIR = (() => {
+  const sh = new THREE.Shape();
+  const pts: [number, number][] = [[0.012, 0.04], [-0.022, -0.002], [-0.002, -0.002], [-0.014, -0.04], [0.024, 0.008], [0.004, 0.008], [0.016, 0.04]];
+  sh.moveTo(pts[0][0] - 0.001, pts[0][1]);
+  pts.forEach(([x, y]) => sh.lineTo(x - 0.001, y));
+  return sh;
+})();
 
 const darker = (hex: string, k = 0.82) => {
   const n = parseInt(hex.slice(1), 16);
@@ -139,10 +149,20 @@ export const SoftPerson: React.FC<{
               <mesh position={[0.1, 1.26, 0.163]} rotation={[-0.2, 0.3, 0]}><boxGeometry args={[0.1, 0.09, 0.012]} /><S c={darker(look.top, 0.7)} /></mesh>
               <mesh position={[0.085, 1.33, 0.163]} rotation={[-0.2, 0.3, 0.12]}><cylinderGeometry args={[0.011, 0.011, 0.12, 8]} /><S c="#F5C518" /></mesh>
               <mesh position={[0.08, 1.4, 0.165]} rotation={[-0.2, 0.3, 0.12]}><cylinderGeometry args={[0.012, 0.012, 0.03, 8]} /><S c="#D62828" /></mesh>
-              {/* petit éclair brodé sur la poitrine, côté cœur */}
-              <group position={[-0.1, 1.29, 0.166]} rotation={[-0.25, -0.35, 0]}>
-                <mesh rotation={[0, 0, 0.45]} position={[0.006, 0.014, 0]}><boxGeometry args={[0.012, 0.04, 0.006]} /><S c="#F5C518" e="#F5C518" ei={0.25} /></mesh>
-                <mesh rotation={[0, 0, 0.45]} position={[-0.006, -0.014, 0]}><boxGeometry args={[0.012, 0.04, 0.006]} /><S c="#F5C518" e="#F5C518" ei={0.25} /></mesh>
+              {/* écusson rond d'électricien sur la poitrine, côté cœur : un vrai éclair, net et lisible (Alexy, 27/11) */}
+              <group position={[-0.105, 1.27, 0.152]} rotation={[-0.12, -0.5, 0]}>
+                <mesh position={[0, 0, 0.001]}><circleGeometry args={[0.058, 24]} /><meshStandardMaterial color="#F5C518" roughness={0.6} /></mesh>
+                <mesh position={[0, 0, 0.003]}><circleGeometry args={[0.049, 24]} /><meshStandardMaterial color="#14193A" roughness={0.7} /></mesh>
+                <mesh position={[0, 0, 0.004]}><extrudeGeometry args={[ECLAIR, { depth: 0.003, bevelEnabled: false }]} /><meshStandardMaterial color="#F5C518" emissive="#F5C518" emissiveIntensity={0.3} roughness={0.5} /></mesh>
+              </group>
+              {/* ceinture porte-outils : sacoche à la hanche, tournevis et pince qui dépassent */}
+              <mesh position={[0, 0.9, 0]} scale={[1, 1, 0.74]}><cylinderGeometry args={[0.238, 0.238, 0.05, 24, 1, true]} /><meshStandardMaterial color="#3A2A1E" roughness={0.8} side={THREE.DoubleSide} /></mesh>
+              <mesh position={[0, 0.9, 0.177]}><boxGeometry args={[0.05, 0.04, 0.01]} /><meshStandardMaterial color="#9A9A9A" metalness={0.6} roughness={0.35} /></mesh>
+              <group position={[0.2, 0.84, 0.1]} rotation={[0, 0.9, 0]}>
+                <mesh><boxGeometry args={[0.12, 0.14, 0.06]} /><meshStandardMaterial color="#4A3324" roughness={0.85} /></mesh>
+                <mesh position={[-0.03, 0.1, 0]} rotation={[0, 0, 0.12]}><cylinderGeometry args={[0.013, 0.013, 0.08, 8]} /><meshStandardMaterial color="#F5C518" /></mesh>
+                <mesh position={[0, 0.1, 0.005]} rotation={[0, 0, -0.08]}><cylinderGeometry args={[0.013, 0.013, 0.07, 8]} /><meshStandardMaterial color="#D62828" /></mesh>
+                {[-1, 1].map((sd) => <mesh key={sd} position={[0.035 + sd * 0.008, 0.1, -0.005]} rotation={[0, 0, sd * 0.15]}><boxGeometry args={[0.012, 0.09, 0.012]} /><meshStandardMaterial color="#C0392B" /></mesh>)}
               </group>
             </>
           )}
