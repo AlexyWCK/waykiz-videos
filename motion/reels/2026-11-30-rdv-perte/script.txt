@@ -1,0 +1,19 @@
+== s1
+VOLT [direct, questionneur]: Combien te coûte un client qui oublie son *rendez-vous* ?
+== s2
+VOLT [taquin]: Cent euros ? Plus ? Faisons le *calcul*.
+== s3
+VOLT [rapide, il pose les bases]: Imagine : un seul *lapin* par semaine.
+== s4
+VOLT [précis]: Temps perdu plus essence : c'est cent euros de *frais*.
+== s5
+VOLT [appuie sur la douleur]: Résultat : quatre cents euros de *perte* chaque mois.
+== s6
+VOLT [énergique, apporte la solution]: On règle ça. Un rappel automatique part la *veille*.
+== s7
+VOLT [rassurant]: Et un second rappel part deux *heures* avant.
+== s8
+VOLT [satisfait]: Ton client peut décaler en un clic. Évite les trajets *inutiles*.
+== cta
+VOLT [chaleureux]: Écris *RDV* en commentaire.
+Je t'envoie le lien pour tester ça sur ton agenda.

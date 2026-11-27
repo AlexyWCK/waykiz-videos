@@ -1,0 +1,27 @@
+== s1
+SOPHIE [face caméra, directe, agacée]: POV : tu cherches un *électricien*,
+et ça sonne dans le vide.
+== s2
+MARC [concentré, mains occupées]: Je suis dans le *tableau*,
+je ne peux pas décrocher !
+== s3
+SOPHIE [déçue, elle s'apprête à raccrocher]: Bon... tant pis.
+J'appelle le *suivant*.
+== s4
+VOLT [vif, il surgit dans la cuisine]: Sauf que tu reçois un *message*
+dans la minute.
+== s5
+SOPHIE [surprise, elle regarde son téléphone]: "Je suis sur chantier, cliquez pour être *rappelé*."
+== s6
+MARC [étonné, il souffle]: Elle a déjà laissé ses *coordonnées* ?
+== s7
+VOLT [pédagogue, il montre l'écran]: Chaque appel manqué envoie ton lien de *rappel*
+automatiquement.
+== s8
+MARC [soulagé, il sourit]: Et je finis mon *chantier*
+tranquillement.
+== s9
+MARC [complice]: Franchement Volt,
+tu me sauves la *mise*.
+== cta
+VOLT [direct, chaleureux]: Écris *APPEL* en commentaire.

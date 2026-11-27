@@ -1,0 +1,31 @@
+{
+ "accroche": "Combien te coûte un client qui oublie son RDV ? (Le calcul en hypothèse 👇)",
+ "corps": [
+  "Chauffagiste, un seul 'lapin' par semaine, c'est 400 € de perdus par mois entre l'essence et le créneau gâché (hypothèse).",
+  "Le calcul : un oubli = 100 € de frais et de temps perdu. Sur un mois, c'est 400 €, une somme importante sur l'année.",
+  "Avec EvoRating, ton client reçoit un SMS de rappel la veille et un second deux heures avant son passage. Il peut décaler en un clic, ce qui évite les trajets inutiles."
+ ],
+ "cta": "👉 Écris RDV en commentaire et je t'envoie le lien pour tester ça sur ton agenda.",
+ "mot_cle": "RDV",
+ "mots_cles": [
+  "chauffagiste",
+  "artisan",
+  "rendez-vous",
+  "client",
+  "SMS"
+ ],
+ "hashtags": [
+  "#chauffagiste",
+  "#plombier",
+  "#artisan",
+  "#chantier",
+  "#evorating"
+ ],
+ "alt": "Vidéo explicative sur fond clair montrant le calcul des pertes liées aux rendez-vous manqués (400 € par mois en hypothèse), puis les rappels SMS automatiques la veille et deux heures avant.",
+ "commentaire_epingle": "Écris RDV ici 👇 je t'envoie le lien pour tester le système sur ton agenda.",
+ "viralite": {
+  "note": 92,
+  "pourquoi": "Accroche percutante, calcul d'hypothèse très clair et respect strict des fonctionnalités B6."
+ },
+ "linkedin": "Disons trente minutes de route, arriver devant la porte fermée, et trouver personne.\n\nFaisons le calcul avec une hypothèse simple : un seul rendez-vous oublié par semaine, c'est environ 100 € de frais (essence, temps et créneau perdu). Sur un mois, cela représente 400 €. Une perte sèche pour l'entreprise.\n\nLe souci n'est pas la mauvaise volonté du client : c'est un simple oubli.\n\nCe que fait le système EvoRating : il envoie un rappel par SMS la veille, et un second deux heures avant l'intervention. Le client peut décaler en un clic, et l'artisan évite un déplacement inutile.\n\nCombien de rendez-vous oubliés avez-vous eus ce mois-ci dans votre activité ?\n\n#artisan #chauffagiste #TPE"
+}
