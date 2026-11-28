@@ -1,0 +1,28 @@
+== s1
+MARC: La dernière fois que mon téléphone a *sonné* sur le chantier...
+== s2
+VOLT: T'en as fait *quoi* ?
+== s3
+MARC: Rien. J'étais sur mon *échelle*.
+== s4
+VOLT: Trois raisons font que ce client n'a jamais *rappelé*.
+== s5
+VOLT: Une : il était pressé. Une panne n'attend *pas*.
+== s6
+MARC: Il pouvait laisser un *message*.
+== s7
+VOLT: Deux : rien ne lui disait que tu allais *rappeler*.
+== s8
+VOLT: Trois : le suivant sur Google a *décroché*.
+== s9
+MARC: Et comment je fais les mains dans le *tableau* ?
+== s10
+VOLT: Un SMS automatique part tout de *suite* :
+« En chantier, je vous rappelle avant dix-huit *heures*. »
+== s11
+MARC: Et le client *attend* ?
+== s12
+VOLT: Il sait que tu existes, donc il *attend*.
+== cta
+VOLT: Commente *APPEL*,
+je t'envoie le SMS *type*.
