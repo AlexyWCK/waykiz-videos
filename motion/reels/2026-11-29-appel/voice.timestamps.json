@@ -1,0 +1,556 @@
+{
+ "text": "La dernière fois que mon téléphone a sonné sur le chantier... T'en as fait quoi ? Rien. J'étais sur mon échelle. Trois raisons font que ce client n'a jamais rappelé. Une : il était pressé. Une panne n'attend pas. Il pouvait laisser un message. Deux : rien ne lui disait que tu allais rappeler. Trois : le suivant sur Google a décroché. Et comment je fais les mains dans le tableau ? Un SMS automatique part tout de suite : « En chantier, je vous rappelle avant dix-huit heures. » Et le client attend ? Il sait que tu existes, donc il attend. Commente APPEL, je t'envoie le SMS type.",
+ "duration": 25.326,
+ "segments": [
+  {
+   "text": "La",
+   "start": 0.117,
+   "end": 0.3
+  },
+  {
+   "text": "dernière",
+   "start": 0.3,
+   "end": 0.54
+  },
+  {
+   "text": "fois",
+   "start": 0.54,
+   "end": 0.78
+  },
+  {
+   "text": "que",
+   "start": 0.78,
+   "end": 0.88
+  },
+  {
+   "text": "mon",
+   "start": 0.88,
+   "end": 0.96
+  },
+  {
+   "text": "téléphone",
+   "start": 0.96,
+   "end": 1.24
+  },
+  {
+   "text": "a",
+   "start": 1.24,
+   "end": 1.44
+  },
+  {
+   "text": "sonné",
+   "start": 1.44,
+   "end": 1.66
+  },
+  {
+   "text": "sur",
+   "start": 1.66,
+   "end": 1.78
+  },
+  {
+   "text": "le",
+   "start": 1.78,
+   "end": 1.86
+  },
+  {
+   "text": "chantier...",
+   "start": 1.86,
+   "end": 2.46
+  },
+  {
+   "text": "T'en",
+   "start": 2.48,
+   "end": 2.54
+  },
+  {
+   "text": "as",
+   "start": 2.54,
+   "end": 2.66
+  },
+  {
+   "text": "fait",
+   "start": 2.66,
+   "end": 2.76
+  },
+  {
+   "text": "quoi",
+   "start": 2.76,
+   "end": 2.92
+  },
+  {
+   "text": "?",
+   "start": 3.227,
+   "end": 3.287
+  },
+  {
+   "text": "Rien.",
+   "start": 3.26,
+   "end": 3.52
+  },
+  {
+   "text": "J'étais",
+   "start": 3.783,
+   "end": 3.843
+  },
+  {
+   "text": "sur",
+   "start": 4.06,
+   "end": 4.26
+  },
+  {
+   "text": "mon",
+   "start": 4.26,
+   "end": 4.38
+  },
+  {
+   "text": "échelle.",
+   "start": 4.38,
+   "end": 4.68
+  },
+  {
+   "text": "Trois",
+   "start": 4.943,
+   "end": 5.22
+  },
+  {
+   "text": "raisons",
+   "start": 5.22,
+   "end": 5.52
+  },
+  {
+   "text": "font",
+   "start": 5.52,
+   "end": 5.66
+  },
+  {
+   "text": "que",
+   "start": 5.66,
+   "end": 5.78
+  },
+  {
+   "text": "ce",
+   "start": 5.78,
+   "end": 5.9
+  },
+  {
+   "text": "client",
+   "start": 5.9,
+   "end": 6.14
+  },
+  {
+   "text": "n'a",
+   "start": 6.118,
+   "end": 6.209
+  },
+  {
+   "text": "jamais",
+   "start": 6.3,
+   "end": 6.42
+  },
+  {
+   "text": "rappelé.",
+   "start": 6.42,
+   "end": 6.8
+  },
+  {
+   "text": "Une",
+   "start": 6.995,
+   "end": 7.193
+  },
+  {
+   "text": ":",
+   "start": 7.475,
+   "end": 7.535
+  },
+  {
+   "text": "il",
+   "start": 7.475,
+   "end": 7.573
+  },
+  {
+   "text": "était",
+   "start": 7.573,
+   "end": 7.713
+  },
+  {
+   "text": "pressé.",
+   "start": 7.713,
+   "end": 8.073
+  },
+  {
+   "text": "Une",
+   "start": 8.253,
+   "end": 8.353
+  },
+  {
+   "text": "panne",
+   "start": 8.353,
+   "end": 8.713
+  },
+  {
+   "text": "n'attend",
+   "start": 8.662,
+   "end": 8.725
+  },
+  {
+   "text": "pas.",
+   "start": 8.793,
+   "end": 8.973
+  },
+  {
+   "text": "Il",
+   "start": 9.245,
+   "end": 9.405
+  },
+  {
+   "text": "pouvait",
+   "start": 9.405,
+   "end": 9.605
+  },
+  {
+   "text": "laisser",
+   "start": 9.605,
+   "end": 9.865
+  },
+  {
+   "text": "un",
+   "start": 9.865,
+   "end": 9.985
+  },
+  {
+   "text": "message.",
+   "start": 9.985,
+   "end": 10.225
+  },
+  {
+   "text": "Deux",
+   "start": 10.622,
+   "end": 10.785
+  },
+  {
+   "text": ":",
+   "start": 11.058,
+   "end": 11.118
+  },
+  {
+   "text": "rien",
+   "start": 11.087,
+   "end": 11.307
+  },
+  {
+   "text": "ne",
+   "start": 11.307,
+   "end": 11.407
+  },
+  {
+   "text": "lui",
+   "start": 11.407,
+   "end": 11.507
+  },
+  {
+   "text": "disait",
+   "start": 11.507,
+   "end": 11.787
+  },
+  {
+   "text": "que",
+   "start": 11.787,
+   "end": 11.867
+  },
+  {
+   "text": "tu",
+   "start": 11.867,
+   "end": 12.007
+  },
+  {
+   "text": "allais",
+   "start": 12.007,
+   "end": 12.127
+  },
+  {
+   "text": "rappeler.",
+   "start": 12.127,
+   "end": 12.407
+  },
+  {
+   "text": "Trois",
+   "start": 12.617,
+   "end": 12.944
+  },
+  {
+   "text": ":",
+   "start": 13.204,
+   "end": 13.264
+  },
+  {
+   "text": "le",
+   "start": 13.264,
+   "end": 13.364
+  },
+  {
+   "text": "suivant",
+   "start": 13.364,
+   "end": 13.724
+  },
+  {
+   "text": "sur",
+   "start": 13.724,
+   "end": 13.804
+  },
+  {
+   "text": "Google",
+   "start": 13.804,
+   "end": 13.984
+  },
+  {
+   "text": "a",
+   "start": 13.984,
+   "end": 14.164
+  },
+  {
+   "text": "décroché.",
+   "start": 14.164,
+   "end": 14.524
+  },
+  {
+   "text": "Et",
+   "start": 14.769,
+   "end": 14.929
+  },
+  {
+   "text": "comment",
+   "start": 15.046,
+   "end": 15.209
+  },
+  {
+   "text": "je",
+   "start": 15.209,
+   "end": 15.389
+  },
+  {
+   "text": "fais",
+   "start": 15.389,
+   "end": 15.509
+  },
+  {
+   "text": "les",
+   "start": 15.509,
+   "end": 15.589
+  },
+  {
+   "text": "mains",
+   "start": 15.589,
+   "end": 15.729
+  },
+  {
+   "text": "dans",
+   "start": 15.729,
+   "end": 15.849
+  },
+  {
+   "text": "le",
+   "start": 15.849,
+   "end": 15.909
+  },
+  {
+   "text": "tableau",
+   "start": 15.869,
+   "end": 16.129
+  },
+  {
+   "text": "?",
+   "start": 16.129,
+   "end": 16.289
+  },
+  {
+   "text": "Un",
+   "start": 16.371,
+   "end": 16.48
+  },
+  {
+   "text": "SMS",
+   "start": 16.48,
+   "end": 16.671
+  },
+  {
+   "text": "automatique",
+   "start": 16.862,
+   "end": 17.298
+  },
+  {
+   "text": "part",
+   "start": 17.298,
+   "end": 17.48
+  },
+  {
+   "text": "tout",
+   "start": 17.48,
+   "end": 17.553
+  },
+  {
+   "text": "de",
+   "start": 17.626,
+   "end": 17.698
+  },
+  {
+   "text": "suite",
+   "start": 17.698,
+   "end": 17.844
+  },
+  {
+   "text": ":",
+   "start": 18.087,
+   "end": 18.147
+  },
+  {
+   "text": "«",
+   "start": 18.087,
+   "end": 18.147
+  },
+  {
+   "text": "En",
+   "start": 18.087,
+   "end": 18.147
+  },
+  {
+   "text": "chantier,",
+   "start": 18.087,
+   "end": 18.537
+  },
+  {
+   "text": "je",
+   "start": 18.717,
+   "end": 18.837
+  },
+  {
+   "text": "vous",
+   "start": 18.837,
+   "end": 18.957
+  },
+  {
+   "text": "rappelle",
+   "start": 18.957,
+   "end": 19.157
+  },
+  {
+   "text": "avant",
+   "start": 19.157,
+   "end": 19.357
+  },
+  {
+   "text": "dix-huit",
+   "start": 19.371,
+   "end": 19.498
+  },
+  {
+   "text": "heures.",
+   "start": 19.657,
+   "end": 19.837
+  },
+  {
+   "text": "»",
+   "start": 20.071,
+   "end": 20.131
+  },
+  {
+   "text": "Et",
+   "start": 20.1,
+   "end": 20.22
+  },
+  {
+   "text": "le",
+   "start": 20.22,
+   "end": 20.4
+  },
+  {
+   "text": "client",
+   "start": 20.4,
+   "end": 20.62
+  },
+  {
+   "text": "attend",
+   "start": 20.62,
+   "end": 20.86
+  },
+  {
+   "text": "?",
+   "start": 20.86,
+   "end": 21.06
+  },
+  {
+   "text": "Il",
+   "start": 21.16,
+   "end": 21.3
+  },
+  {
+   "text": "sait",
+   "start": 21.3,
+   "end": 21.48
+  },
+  {
+   "text": "que",
+   "start": 21.48,
+   "end": 21.58
+  },
+  {
+   "text": "tu",
+   "start": 21.58,
+   "end": 21.7
+  },
+  {
+   "text": "existes,",
+   "start": 21.7,
+   "end": 22.18
+  },
+  {
+   "text": "donc",
+   "start": 22.32,
+   "end": 22.42
+  },
+  {
+   "text": "il",
+   "start": 22.42,
+   "end": 22.58
+  },
+  {
+   "text": "attend.",
+   "start": 22.58,
+   "end": 22.74
+  },
+  {
+   "text": "Commente",
+   "start": 23.073,
+   "end": 23.409
+  },
+  {
+   "text": "APPEL,",
+   "start": 23.499,
+   "end": 23.849
+  },
+  {
+   "text": "je",
+   "start": 24.109,
+   "end": 24.189
+  },
+  {
+   "text": "t'envoie",
+   "start": 24.191,
+   "end": 24.336
+  },
+  {
+   "text": "le",
+   "start": 24.489,
+   "end": 24.549
+  },
+  {
+   "text": "SMS",
+   "start": 24.549,
+   "end": 24.789
+  },
+  {
+   "text": "type.",
+   "start": 24.789,
+   "end": 25.129
+  }
+ ]
+}
