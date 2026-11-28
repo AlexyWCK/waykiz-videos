@@ -1,0 +1,25 @@
+# Style 2D v2 « EvoRating pop ». Script d'Alexy script:appel-3-raisons, version 2D (le 30/11 a aussi la 3D 2026-11-29-appel).
+== s1
+VOLT: Ton téléphone sonne sur le chantier. T'en fais *quoi* ?
+== s2
+MARC: Rien. J'suis sur mon *échelle*.
+== s3
+VOLT: Trois raisons font qu'il ne rappelle *jamais*.
+Il est *pressé*.
+Rien ne lui dit que tu vas *rappeler*.
+Et le suivant sur Google a *décroché*.
+== s4
+MARC: Il pouvait laisser un *message*.
+== s5
+VOLT: Une panne, ça n'attend *pas*.
+== s6
+MARC: Et je fais comment, les mains dans le *tableau* ?
+== s7
+VOLT: Un SMS part tout seul, dans la *minute*.
+== s8
+VOLT: Le client sait que tu existes. Alors il *attend*.
+== s9
+MARC: Et je sais déjà pour quels *travaux*.
+== cta
+VOLT: Commente *APPEL*,
+je t'envoie le SMS *type*.

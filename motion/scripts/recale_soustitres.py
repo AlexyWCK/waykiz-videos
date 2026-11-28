@@ -34,17 +34,41 @@ def main():
     except ImportError:
         enl = lambda x: x
     A, B = [norm(w["w"]) for w in words], [norm(enl(h.word)) for h in heard]
-    moved = 0
+    moved, ancre = 0, [False] * len(words)
     for blk in difflib.SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks():
         for j in range(blk.size):
             w, h = words[blk.a + j], heard[blk.b + j]
-            if abs(w["start"] - h.start) < 1.0 and (abs(w["start"] - h.start) > 0.08 or abs(w["end"] - h.end) > 0.08):
-                w["start"], w["end"] = round(h.start, 3), round(max(h.end, h.start + 0.05), 3); moved += 1
+            # un mot retrouvé dans une suite d'au moins 2 mots est sûr : on le recale même très loin (28/11 : un alignement
+            # raté avait laissé 15 s de film sur le 1er plan, mots tassés à la fin)
+            if blk.size >= 2 or abs(w["start"] - h.start) < 1.0:
+                ancre[blk.a + j] = True
+                if abs(w["start"] - h.start) > 0.08 or abs(w["end"] - h.end) > 0.08:
+                    w["start"], w["end"] = round(h.start, 3), round(max(h.end, h.start + 0.05), 3); moved += 1
+    # les mots non retrouvés : répartis entre les deux mots sûrs qui les entourent
+    k = 0
+    while k < len(words):
+        if ancre[k]:
+            k += 1; continue
+        d = k
+        while k < len(words) and not ancre[k]:
+            k += 1
+        t0 = words[d - 1]["end"] if d > 0 else 0.0
+        t1 = words[k]["start"] if k < len(words) else data.get("duration", t0 + 0.4 * (k - d))
+        pas = max(0.05, (t1 - t0) / (k - d))
+        for i in range(d, k):
+            words[i]["start"], words[i]["end"] = round(t0 + pas * (i - d), 3), round(t0 + pas * (i - d + 1), 3)
     for k in range(1, len(words)):  # toujours dans l'ordre
         if words[k]["start"] < words[k - 1]["start"]:
             words[k]["start"] = words[k - 1]["start"]
         if words[k]["end"] < words[k]["start"] + 0.05:
             words[k]["end"] = round(words[k]["start"] + 0.05, 3)
+    # chaque plan commence juste avant sa première réplique
+    sc = data.get("scenes") or []
+    for i, x in enumerate(sc):
+        if i:
+            x["from"] = round(max(sc[i - 1]["from"] + 0.2, words[x["firstWord"]]["start"] - 0.08), 3)
+    for i, x in enumerate(sc):
+        x["to"] = sc[i + 1]["from"] if i + 1 < len(sc) else round(max(data.get("duration", 0), words[-1]["end"] + 0.3), 3)
     wpath.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"  sous-titres recalés sur la voix : {moved} mots déplacés sur {len(words)}")
 

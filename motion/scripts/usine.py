@@ -24,7 +24,7 @@ PROG = PROJET / "brand" / "programme.csv"
 JOURNAL = PROJET / "journal.csv"
 PY = sys.executable
 COLS = ["date", "jour", "format", "brique", "mot", "metier", "angle", "accroche", "statut", "slug", "essais"]
-CIBLE = 4          # vidéos d’avance dans le stock du serveur (aujourd’hui compris)
+CIBLE = 6          # jours d’avance dans le stock du serveur (aujourd’hui compris), chaque jour pouvant avoir 2 vidéos
 ESSAIS_MAX = 3     # passages par ligne avant de l’abandonner
 BUDGET_S = 3.5 * 3600  # on ne commence plus de vidéo après 3h30 de passage (GitHub coupe à 5 h)
 PROG_ROWS = []
@@ -193,7 +193,8 @@ FORMAT_2D = ("FORMAT 2D « décors illustrés » (validé par Alexy le 28/11, ex
     "Chaque plan montre un grand objet qui explique : avis (téléphone avec avis Google, réponse qui s'écrit, tampon), vs (la mauvaise carte contre la bonne), liste (lignes qui se cochent sur leurs mots), "
     "et le dernier plan cta {question, mot, sous, quand}. Le plan 1 montre le problème dès l'image 0 (objet + tampon avant 1 s). "
     "transition : whip, rond ou tombe, jamais deux fois la même de suite ; cam {cadre: large ou gros_plan, move: avance, punch: un mot fort}. "
-    "fond jaune (surprise) ou rouge (problème) en voile sur un moment fort. 9 à 12 plans + cta, 85 à 110 mots, AUCUNE direction [ton]. Pas de clé photos.")
+    "fond jaune (surprise) ou rouge (problème) en voile sur un moment fort. 9 à 12 plans + cta, 85 à 110 mots, AUCUNE direction [ton]. Pas de clé photos. "
+    "Couverture : reel.json > miniature = {\"etiquette\": le thème en 1 à 3 mots (ex. Tes avis Google), \"titre\": 2 ou 3 lignes courtes séparées par | avec le mot fort entre *étoiles* (ex. Arrête de | répondre | *Merci beaucoup*), sans guillemets}.")
 
 
 def deux_d(ligne):
@@ -453,6 +454,14 @@ def modele_2d(rep):
     reel["noms"] = {"marc": "MARC", "volt": "VOLT", "cliente": "LA CLIENTE"}
     reel["theme"] = {"handover": 0.05, "caption": {"style": "pop", "top": 1060, "size": 92, "weight": 900}}
     reel.setdefault("musique", {"humeur": "positif", "volume": 0.14})
+    # la couverture 2D (Alexy 28/11) : affiche pop, thème en étiquette, titre énorme sans guillemets, l'objet VS (ou l'avis) du film, Volt
+    mini = reel.get("miniature") or {}
+    shots = list((reel.get("shots") or {}).values())
+    objet = next((("vs", sh["vs"]) for sh in shots if sh.get("vs")), None) or next((("avis", sh["avis"]) for sh in shots if sh.get("avis")), None)
+    nv = {"style": "pop", "etiquette": mini.get("etiquette") or "", "titre": re.sub(r"[«»“”\"]", "", str(mini.get("titre") or "")).replace("<br/>", " | ")}
+    if objet:
+        nv[objet[0]] = {k: v for k, v in objet[1].items() if k in ("gauche", "droite", "nom", "etoiles", "texte", "reponse", "tampon")}
+    reel["miniature"] = nv
     for sh in (reel.get("shots") or {}).values():
         sh["set"] = "sk_studio"
         who = {m.get("who") for m in sh.get("cast", [])}
@@ -552,7 +561,9 @@ def faire(ligne, deposer=True):
         if not rep:
             return "a_revoir", "", "le script n'atteint pas 8/10 et 90/100 après 4 tours"
         mot = re.sub(r"[^a-z0-9]+", "-", sans_accents(str(rep.get("mot") or "reel").lower())).strip("-")[:24] or "reel"
-        slug = f"{ligne['date']}-{mot}"
+        slug = f"{ligne['date']}-{mot}" + ("-2d" if deux_d(ligne) else "")  # deux vidéos le même jour (3D + 2D) : jamais le même slug
+        while (ROOT / "reels" / slug).exists() and slug != ligne.get("slug"):  # un nouvel essai de la même ligne réutilise son dossier
+            slug += "-b"
         poser(slug, rep)
         ligne["slug"] = slug
         prog_ecrire(PROG_ROWS)
@@ -581,8 +592,12 @@ def faire(ligne, deposer=True):
 
 
 def stock(rows, jour0):
-    """vidéos déjà dans le stock du serveur pour aujourd'hui et après"""
-    return sum(1 for r in rows if r["statut"] == "programme" and r["date"] >= jour0.isoformat())
+    """jours d'avance dans le stock du serveur : un jour compte quand toutes ses vidéos (une, ou 3D + 2D) y sont"""
+    jours = {}
+    for r in rows:
+        if r["date"] >= jour0.isoformat():
+            jours.setdefault(r["date"], []).append(r["statut"] == "programme")
+    return sum(1 for v in jours.values() if all(v))
 
 
 def candidats(rows, jour0):

@@ -28,7 +28,14 @@ const back = (x: number) => { const c = Math.max(0, Math.min(1, x)); const k = 1
 const hash = (s: string) => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 997, 7);
 const COND = "Oswald, 'Arial Narrow', sans-serif";
 
-export const SketchShot: React.FC<{ spec: any }> = ({ spec }) => {
+// Alexy 28/11 : jamais de guillemets dans les vidéos (cartes VS, avis, listes, CTA compris)
+const sansGuillemets = (v: any): any =>
+  typeof v === "string" ? v.replace(/[«»“”„‟"‹›]/g, "").replace(/\s+/g, " ").trim()
+  : Array.isArray(v) ? v.map(sansGuillemets)
+  : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, sansGuillemets(x)])) : v;
+
+export const SketchShot: React.FC<{ spec: any }> = ({ spec: brut }) => {
+  const spec = React.useMemo(() => sansGuillemets(brut), [brut]);
   const { reel } = useReel();
   const { f, cue, length, s, index } = useScene() as any;
   const frame = useCurrentFrame();

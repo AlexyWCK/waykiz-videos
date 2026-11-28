@@ -335,7 +335,11 @@ def main():
             gap = 0.0 if dial else GAP_SCENE if u["scene"] != utts[k - 1]["scene"] else GAP_SAME
             out.append(np.zeros(int(gap * sr), np.float32)); t += gap
         mine = u["text"].split()
-        heard = [w for s in hear(p, prompt=u["text"], words=True) for w in s.words]
+        try:
+            heard = [w for s in hear(p, prompt=u["text"], words=True) for w in s.words]
+        except (IndexError, ValueError) as e:  # faster-whisper plante parfois sur une réplique très courte : on répartit les mots
+            print(f"    ! mots de « {u['text'][:40]} » non entendus ({e.__class__.__name__}), répartis sur la réplique")
+            heard = []
         # mots du script calés sur les mots entendus (orthographe du script ; chiffres entendus remis en lettres)
         A, B = [norm(x) for x in mine], [norm(enl(w.word)) if dial else norm(w.word) for w in heard]
         times = [None] * len(mine)

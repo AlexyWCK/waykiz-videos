@@ -40,6 +40,18 @@ Chaque dimanche, `reel-bilan` compare les vues, les enregistrements et les comme
 8. **Les briques tournent** : B1 appels, B2 avis et B3 devis en priorité, puis B6 RDV, B7 anciens clients et B4 factures une fois par semaine ou par quinzaine.
 
 ## Calendrier
+**Du 29/11 au 03/12 : deux vidéos par jour (Alexy, 28/11)**, le même script en 3D et en 2D. n8n envoie la première à 9h00 et la seconde à 9h06 (workflow `WAYKIZ_Reels_2e_video_du_jour`). Dans `programme.csv`, il y a deux lignes à la même date, une `3D …` et une `2D …`, et l'usine donne `-2d` au slug de la 2D. Le stock visé se compte en jours (6), et un jour ne compte que si toutes ses vidéos sont prêtes.
+
+| Date | 3D | 2D |
+|---|---|---|
+| dim. 29/11 | reponse-avis | reponse-avis (2d-reponse-avis, programmée) |
+| lun. 30/11 | appel-3-raisons (programmée) | appel-3-raisons |
+| mar. 01/12 | photo-chantier | photo-chantier |
+| mer. 02/12 | page-devis | page-devis |
+| jeu. 03/12 | lien-avis | lien-avis |
+
+À partir du 04/12, on revient à une vidéo par jour selon la grille ci-dessous.
+
 | Date | Style | Script | Brique | Statut |
 |---|---|---|---|---|
 | sam. 28/11 | 3D | si-jetais-electricien (Alexy) | B2/B5 | programmé |

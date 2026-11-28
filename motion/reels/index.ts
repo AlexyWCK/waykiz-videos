@@ -15,6 +15,10 @@ import r_2026_11_29_appel_words from "./2026-11-29-appel/words.json";
 import r_2026_11_29_appel_config from "./2026-11-29-appel/reel.json";
 import r_2026_11_29_avis_words from "./2026-11-29-avis/words.json";
 import r_2026_11_29_avis_config from "./2026-11-29-avis/reel.json";
+import r_2026_11_29_reponse_avis_words from "./2026-11-29-reponse-avis/words.json";
+import r_2026_11_29_reponse_avis_config from "./2026-11-29-reponse-avis/reel.json";
+import r_2026_11_30_appel_2d_words from "./2026-11-30-appel-2d/words.json";
+import r_2026_11_30_appel_2d_config from "./2026-11-30-appel-2d/reel.json";
 import r_2026_11_30_rdv_words from "./2026-11-30-rdv/words.json";
 import r_2026_11_30_rdv_config from "./2026-11-30-rdv/reel.json";
 import r_2026_11_30_rdv_perte_words from "./2026-11-30-rdv-perte/words.json";
@@ -51,6 +55,8 @@ export const reels: Record<string, Reel> = {
   "2026-11-28-appel": { scenes: {}, words: r_2026_11_28_appel_words as WordsData, config: r_2026_11_28_appel_config as ReelConfig },
   "2026-11-29-appel": { scenes: {}, words: r_2026_11_29_appel_words as WordsData, config: r_2026_11_29_appel_config as ReelConfig },
   "2026-11-29-avis": { scenes: {}, words: r_2026_11_29_avis_words as WordsData, config: r_2026_11_29_avis_config as ReelConfig },
+  "2026-11-29-reponse-avis": { scenes: {}, words: r_2026_11_29_reponse_avis_words as WordsData, config: r_2026_11_29_reponse_avis_config as ReelConfig },
+  "2026-11-30-appel-2d": { scenes: {}, words: r_2026_11_30_appel_2d_words as WordsData, config: r_2026_11_30_appel_2d_config as ReelConfig },
   "2026-11-30-rdv": { scenes: {}, words: r_2026_11_30_rdv_words as WordsData, config: r_2026_11_30_rdv_config as ReelConfig },
   "2026-11-30-rdv-perte": { scenes: {}, words: r_2026_11_30_rdv_perte_words as WordsData, config: r_2026_11_30_rdv_perte_config as ReelConfig },
   "2026-12-01-photo-chantier": { scenes: {}, words: r_2026_12_01_photo_chantier_words as WordsData, config: r_2026_12_01_photo_chantier_config as ReelConfig },

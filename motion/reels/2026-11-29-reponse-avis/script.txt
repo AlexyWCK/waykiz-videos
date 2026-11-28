@@ -1,0 +1,30 @@
+== s1
+MARC: Volt, mes réponses aux avis Google ne servent à *rien*.
+== s2
+VOLT: Normal. Tu écris juste merci *beaucoup*.
+== s3
+MARC: Pourquoi ? C'est *poli*.
+== s4
+VOLT: Tes réponses, c'est ton prochain client qui les *lit*.
+== s5
+MARC: Et je lui dis *quoi* ?
+== s6
+VOLT: Une bonne réponse compte trois *choses*.
+== s7
+VOLT: Un : le prénom du *client*.
+== s8
+VOLT: Deux : ta ville et le *chantier*.
+Rénovation de tableau à *Chalon*.
+== s9
+VOLT: Trois : le détail pro qui *rassure*.
+Par exemple le tableau *étiqueté*.
+== s10
+MARC: Et pour un avis *négatif* ?
+== s11
+VOLT: Réponds calmement avec les *faits*.
+On juge ton sérieux *dessus*.
+== s12
+MARC: Ça fait de la pub *gratuite*.
+== cta
+VOLT: Commente *APPEL*,
+je t'envoie mes modèles de *réponse*.

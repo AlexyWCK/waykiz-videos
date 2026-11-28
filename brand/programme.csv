@@ -5,11 +5,16 @@ date,jour,format,brique,mot,metier,angle,accroche,statut,slug,essais
 2026-11-26,jeudi,explicatif mythe,B3,DEVIS,electricien,l'idée reçue,"Ton devis sans réponse, c'est pas un non. (le client a juste oublié : relances automatiques à deux, sept et quinze jours)",programme,2026-11-26-devis-oublie,1
 2026-11-27,vendredi,3D identification,B3,DEVIS,plombier,"la scène vécue · structure « Deux artisans » (au camion, rue)","« Je réfléchis et je vous redis. » Tu l'as jamais revu. (phrase de client ; relances à deux, sept et quinze jours)",programme,2026-11-27-relance-devis-plombier,1
 2026-11-28,samedi,3D dialogue (script d'Alexy),B2,APPEL,electricien,script:si-jetais-electricien,Si j'étais électricien à mon compte aujourd'hui…,programme,si-jetais-electricien,0
+2026-11-29,dimanche,3D scène vécue (même script que la 2D du jour),B2,APPEL,electricien,script:reponse-avis,Tu réponds encore « Merci beaucoup » à tes avis Google ?,programme,2026-11-29-reponse-avis,3
 2026-11-29,dimanche,2D VS,B2,APPEL,electricien,script:reponse-avis,Tu réponds encore « Merci beaucoup » à tes avis Google ?,programme,2d-reponse-avis,0
 2026-11-30,lundi,3D conseil,B1,APPEL,electricien,script:appel-3-raisons,La dernière fois que ton téléphone a sonné pendant que t'étais sur un chantier…,programme,2026-11-29-appel,2
-2026-12-01,mardi,2D méthode,B2,APPEL,electricien,script:photo-chantier,"Aujourd'hui, on prend une photo de chantier ensemble.",a_revoir,2026-12-01-photo-chantier,1
-2026-12-02,mercredi,3D scène vécue,B3,APPEL,electricien,script:page-devis,Prends ton dernier devis. Remplace ton nom par celui d'un concurrent.,a_faire,,0
-2026-12-03,jeudi,2D VS,B2,APPEL,electricien,script:lien-avis,Mais pourquoi personne n'utilise le lien d'avis de sa fiche Google ?,a_faire,,0
+2026-11-30,lundi,2D méthode (même script que la 3D du jour),B1,APPEL,electricien,script:appel-3-raisons,La dernière fois que ton téléphone a sonné pendant que t'étais sur un chantier…,programme,2026-11-30-appel-2d,0
+2026-12-01,mardi,3D conseil (même script que la 2D du jour),B2,APPEL,electricien,script:photo-chantier,"Aujourd'hui, on prend une photo de chantier ensemble.",a_faire,2026-12-01-photo-3d,0
+2026-12-01,mardi,2D méthode,B2,APPEL,electricien,script:photo-chantier,"Aujourd'hui, on prend une photo de chantier ensemble.",a_faire,2026-12-01-photo-2d,0
+2026-12-02,mercredi,3D scène vécue,B3,APPEL,electricien,script:page-devis,Prends ton dernier devis. Remplace ton nom par celui d'un concurrent.,a_faire,2026-12-02-devis-3d,0
+2026-12-02,mercredi,2D VS (même script que la 3D du jour),B3,APPEL,electricien,script:page-devis,Prends ton dernier devis. Remplace ton nom par celui d'un concurrent.,a_faire,2026-12-02-devis-2d,0
+2026-12-03,jeudi,3D scène vécue (même script que la 2D du jour),B2,APPEL,electricien,script:lien-avis,Mais pourquoi personne n'utilise le lien d'avis de sa fiche Google ?,a_faire,2026-12-03-lien-avis-3d,0
+2026-12-03,jeudi,2D VS,B2,APPEL,electricien,script:lien-avis,Mais pourquoi personne n'utilise le lien d'avis de sa fiche Google ?,a_faire,2026-12-03-lien-avis-2d,0
 2026-12-04,vendredi,3D provocation,B2,APPEL,electricien,script:fiche-15-minutes,Je m'en fous que t'aies pas le temps de t'occuper de Google.,a_faire,,0
 2026-12-05,samedi,2D POV client,B5,APPEL,electricien,script:bon-artisan-pub,On dit souvent qu'un bon artisan n'a pas besoin de pub.,a_faire,,0
 2026-12-06,dimanche,3D plan,B3,APPEL,electricien,script:devis-qui-dorment,Ouvre ta boîte mail. Compte tes devis sans réponse.,a_faire,,0

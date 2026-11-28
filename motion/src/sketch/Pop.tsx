@@ -257,7 +257,7 @@ export const CtaPop: React.FC<{ f: number; at: number; question?: string; mot: s
     <div style={{ position: "absolute", top: 240, left: 0, right: 0, display: "flex", flexDirection: "column", alignItems: "center", gap: 20, fontFamily: "Poppins, sans-serif" }}>
       {question && <div style={{ color: "#fff", fontWeight: 900, fontSize: 64, transform: `scale(${k1})`, textShadow: "0 6px 20px rgba(0,0,0,0.35)" }}>{question}</div>}
       <div style={{ background: JAUNE, color: NUIT, fontWeight: 900, fontSize: 130, padding: "4px 50px", borderRadius: 34, border: "10px solid #fff",
-        transform: `scale(${k2}) translateY(${-bounce}px) rotate(-3deg)`, boxShadow: "0 20px 50px rgba(0,0,0,0.35)" }}>« {mot} »</div>
+        transform: `scale(${k2}) translateY(${-bounce}px) rotate(-3deg)`, boxShadow: "0 20px 50px rgba(0,0,0,0.35)" }}>{mot}</div>
       {sous && <div style={{ background: "#fff", color: NUIT, fontWeight: 800, fontSize: 36, padding: "10px 26px", borderRadius: 18, transform: `scale(${k3})` }}>{sous}</div>}
     </div>
   );

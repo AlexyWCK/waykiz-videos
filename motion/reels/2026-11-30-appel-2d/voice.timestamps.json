@@ -1,0 +1,461 @@
+{
+ "text": "Ton téléphone sonne sur le chantier. T'en fais quoi ? Rien. J'suis sur mon échelle. Trois raisons font qu'il ne rappelle jamais. Il est pressé. Rien ne lui dit que tu vas rappeler. Et le suivant sur Google a décroché. Il pouvait laisser un message. Une panne, ça n'attend pas. Et je fais comment, les mains dans le tableau ? Un SMS part tout seul, dans la minute. Le client sait que tu existes. Alors il attend. Et je sais déjà pour quels travaux. Commente APPEL, je t'envoie le SMS type.",
+ "duration": 24.558,
+ "segments": [
+  {
+   "text": "Ton",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "text": "téléphone",
+   "start": 0.277,
+   "end": 0.62
+  },
+  {
+   "text": "sonne",
+   "start": 0.62,
+   "end": 1.1
+  },
+  {
+   "text": "sur",
+   "start": 1.1,
+   "end": 1.2
+  },
+  {
+   "text": "le",
+   "start": 1.2,
+   "end": 1.32
+  },
+  {
+   "text": "chantier.",
+   "start": 1.32,
+   "end": 1.72
+  },
+  {
+   "text": "T'en",
+   "start": 1.909,
+   "end": 1.969
+  },
+  {
+   "text": "fais",
+   "start": 2.02,
+   "end": 2.14
+  },
+  {
+   "text": "quoi",
+   "start": 2.187,
+   "end": 2.28
+  },
+  {
+   "text": "?",
+   "start": 2.28,
+   "end": 2.5
+  },
+  {
+   "text": "Rien.",
+   "start": 2.52,
+   "end": 2.9
+  },
+  {
+   "text": "J'suis",
+   "start": 3.3,
+   "end": 3.46
+  },
+  {
+   "text": "sur",
+   "start": 3.46,
+   "end": 3.6
+  },
+  {
+   "text": "mon",
+   "start": 3.6,
+   "end": 3.74
+  },
+  {
+   "text": "échelle.",
+   "start": 3.74,
+   "end": 4.04
+  },
+  {
+   "text": "Trois",
+   "start": 4.44,
+   "end": 4.54
+  },
+  {
+   "text": "raisons",
+   "start": 4.54,
+   "end": 4.98
+  },
+  {
+   "text": "font",
+   "start": 4.98,
+   "end": 5.12
+  },
+  {
+   "text": "qu'il",
+   "start": 5.107,
+   "end": 5.201
+  },
+  {
+   "text": "ne",
+   "start": 5.3,
+   "end": 5.38
+  },
+  {
+   "text": "rappelle",
+   "start": 5.38,
+   "end": 5.62
+  },
+  {
+   "text": "jamais.",
+   "start": 5.62,
+   "end": 5.94
+  },
+  {
+   "text": "Il",
+   "start": 6.2,
+   "end": 6.28
+  },
+  {
+   "text": "est",
+   "start": 6.385,
+   "end": 6.445
+  },
+  {
+   "text": "pressé.",
+   "start": 6.385,
+   "end": 6.72
+  },
+  {
+   "text": "Rien",
+   "start": 7.0,
+   "end": 7.32
+  },
+  {
+   "text": "ne",
+   "start": 7.32,
+   "end": 7.38
+  },
+  {
+   "text": "lui",
+   "start": 7.38,
+   "end": 7.52
+  },
+  {
+   "text": "dit",
+   "start": 7.52,
+   "end": 7.64
+  },
+  {
+   "text": "que",
+   "start": 7.719,
+   "end": 7.779
+  },
+  {
+   "text": "tu",
+   "start": 7.719,
+   "end": 7.8
+  },
+  {
+   "text": "vas",
+   "start": 7.8,
+   "end": 7.9
+  },
+  {
+   "text": "rappeler.",
+   "start": 7.9,
+   "end": 8.24
+  },
+  {
+   "text": "Et",
+   "start": 8.54,
+   "end": 8.6
+  },
+  {
+   "text": "le",
+   "start": 8.56,
+   "end": 8.72
+  },
+  {
+   "text": "suivant",
+   "start": 8.72,
+   "end": 9.12
+  },
+  {
+   "text": "sur",
+   "start": 9.12,
+   "end": 9.22
+  },
+  {
+   "text": "Google",
+   "start": 9.22,
+   "end": 9.44
+  },
+  {
+   "text": "a",
+   "start": 9.44,
+   "end": 9.64
+  },
+  {
+   "text": "décroché.",
+   "start": 9.64,
+   "end": 10.02
+  },
+  {
+   "text": "Il",
+   "start": 10.308,
+   "end": 10.547
+  },
+  {
+   "text": "pouvait",
+   "start": 10.628,
+   "end": 10.767
+  },
+  {
+   "text": "laisser",
+   "start": 10.767,
+   "end": 11.027
+  },
+  {
+   "text": "un",
+   "start": 11.027,
+   "end": 11.127
+  },
+  {
+   "text": "message.",
+   "start": 11.127,
+   "end": 11.427
+  },
+  {
+   "text": "Une",
+   "start": 11.753,
+   "end": 11.918
+  },
+  {
+   "text": "panne,",
+   "start": 12.041,
+   "end": 12.418
+  },
+  {
+   "text": "ça",
+   "start": 12.51,
+   "end": 12.638
+  },
+  {
+   "text": "n'attend",
+   "start": 12.622,
+   "end": 12.716
+  },
+  {
+   "text": "pas.",
+   "start": 12.818,
+   "end": 12.978
+  },
+  {
+   "text": "Et",
+   "start": 13.231,
+   "end": 13.517
+  },
+  {
+   "text": "je",
+   "start": 13.517,
+   "end": 13.677
+  },
+  {
+   "text": "fais",
+   "start": 13.839,
+   "end": 13.899
+  },
+  {
+   "text": "comment,",
+   "start": 13.839,
+   "end": 14.037
+  },
+  {
+   "text": "les",
+   "start": 14.237,
+   "end": 14.357
+  },
+  {
+   "text": "mains",
+   "start": 14.357,
+   "end": 14.497
+  },
+  {
+   "text": "dans",
+   "start": 14.497,
+   "end": 14.597
+  },
+  {
+   "text": "le",
+   "start": 14.692,
+   "end": 14.752
+  },
+  {
+   "text": "tableau",
+   "start": 14.692,
+   "end": 14.937
+  },
+  {
+   "text": "?",
+   "start": 14.937,
+   "end": 15.057
+  },
+  {
+   "text": "Un",
+   "start": 15.128,
+   "end": 15.288
+  },
+  {
+   "text": "SMS",
+   "start": 15.47,
+   "end": 15.868
+  },
+  {
+   "text": "part",
+   "start": 15.868,
+   "end": 16.348
+  },
+  {
+   "text": "tout",
+   "start": 16.6,
+   "end": 16.66
+  },
+  {
+   "text": "seul,",
+   "start": 16.748,
+   "end": 17.088
+  },
+  {
+   "text": "dans",
+   "start": 17.368,
+   "end": 17.588
+  },
+  {
+   "text": "la",
+   "start": 17.588,
+   "end": 17.728
+  },
+  {
+   "text": "minute.",
+   "start": 17.728,
+   "end": 17.908
+  },
+  {
+   "text": "Le",
+   "start": 18.294,
+   "end": 18.43
+  },
+  {
+   "text": "client",
+   "start": 18.465,
+   "end": 18.71
+  },
+  {
+   "text": "sait",
+   "start": 18.924,
+   "end": 19.17
+  },
+  {
+   "text": "que",
+   "start": 19.297,
+   "end": 19.357
+  },
+  {
+   "text": "tu",
+   "start": 19.297,
+   "end": 19.37
+  },
+  {
+   "text": "existes.",
+   "start": 19.37,
+   "end": 19.93
+  },
+  {
+   "text": "Alors",
+   "start": 19.99,
+   "end": 20.07
+  },
+  {
+   "text": "il",
+   "start": 20.07,
+   "end": 20.25
+  },
+  {
+   "text": "attend.",
+   "start": 20.25,
+   "end": 20.39
+  },
+  {
+   "text": "Et",
+   "start": 20.619,
+   "end": 20.795
+  },
+  {
+   "text": "je",
+   "start": 20.795,
+   "end": 20.995
+  },
+  {
+   "text": "sais",
+   "start": 20.995,
+   "end": 21.155
+  },
+  {
+   "text": "déjà",
+   "start": 21.155,
+   "end": 21.395
+  },
+  {
+   "text": "pour",
+   "start": 21.395,
+   "end": 21.555
+  },
+  {
+   "text": "quels",
+   "start": 21.555,
+   "end": 21.715
+  },
+  {
+   "text": "travaux.",
+   "start": 21.715,
+   "end": 21.975
+  },
+  {
+   "text": "Commente",
+   "start": 22.149,
+   "end": 22.589
+  },
+  {
+   "text": "APPEL,",
+   "start": 22.853,
+   "end": 23.229
+  },
+  {
+   "text": "je",
+   "start": 23.489,
+   "end": 23.589
+  },
+  {
+   "text": "t'envoie",
+   "start": 23.583,
+   "end": 23.715
+  },
+  {
+   "text": "le",
+   "start": 23.829,
+   "end": 23.889
+  },
+  {
+   "text": "SMS",
+   "start": 23.869,
+   "end": 24.129
+  },
+  {
+   "text": "type.",
+   "start": 24.129,
+   "end": 24.449
+  }
+ ]
+}
