@@ -86,7 +86,7 @@ def main():
     paquet = {
         "slug": slug, "statut": "pret" if not problemes else "a_corriger",
         "video": "reel.mp4", "couverture": "couverture.jpg", "legende": legende,
-        "titre_couverture": re.sub(r"<[^>]+>", "", re.sub(r"\s+", " ", re.sub(r"<br\s*/?>", " ", mini.get("titre", ""))).replace("*", "")), "alt": pub.get("alt", ""),
+        "titre_couverture": re.sub(r"<[^>]+>", "", re.sub(r"\s+", " ", re.sub(r"<br\s*/?>", " ", mini.get("titre", ""))).replace("*", "").replace(" | ", " ").replace("|", " ")), "alt": pub.get("alt", ""),
         "commentaire_epingle": pub.get("commentaire_epingle", ""), "mot_cle": mot, "hashtags": tags,
         "duree_s": round(dur, 1), "viralite": pub.get("viralite"), "linkedin": pub.get("linkedin", ""), "controle": {"problemes": problemes, "notes": notes},
     }

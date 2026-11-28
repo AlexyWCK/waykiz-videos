@@ -346,9 +346,19 @@
   }
  },
  "miniature": {
-  "plan": "s1",
-  "moment": 0.6,
-  "titre": "« Merci beaucoup ! »<br/>*Ça sert à rien*"
+  "style": "pop",
+  "etiquette": "Tes avis Google",
+  "titre": "Arrête de | répondre | *Merci beaucoup*",
+  "vs": {
+   "gauche": {
+    "titre": "Ça sert à rien",
+    "texte": "Merci beaucoup !"
+   },
+   "droite": {
+    "titre": "Ça rassure",
+    "texte": "Merci Julie pour le tableau à Chalon !"
+   }
+  }
  },
  "mouth": {
   "fps": 30,

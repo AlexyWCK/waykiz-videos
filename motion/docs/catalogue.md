@@ -193,6 +193,12 @@ Un style **à part** : un film est soit tout en 3D (modèle `si-jetais-electrici
 - **Code** : `src/sketch/` (`SketchShot.tsx`, `persos.tsx`, `decors.tsx`) ; décor `sk_*` = ce moteur.
 
 ## Le style 2D v2 « EvoRating pop » (Alexy 28/11, remplace la saynète copiée ; exemple `2d-reponse-avis`)
+
+**La couverture 2D** (Alexy 28/11 : « on voit pas bien le thème, l'écriture ressort pas ») : `"miniature": {"style": "pop", "etiquette": "Tes avis Google", "titre": "Arrête de | répondre | *Merci beaucoup*", "vs": {...}}` (`src/sketch/MiniaturePop.tsx`).
+- Fond bleu vif, une étiquette jaune qui dit le thème, puis un titre énorme en blanc contour marine, avec le mot fort en jaune.
+- Dessous : l'objet du film (l'écran VS, ou l'avis Google), puis Volt.
+- `|` force un retour à la ligne, et la taille s'ajuste à la ligne la plus longue.
+- Jamais de guillemets, jamais de titre posé sur un objet. L'usine impose ce style et reprend le VS ou l'avis du film.
 Consigne d'Alexy : « différencie-toi niveau design, du contenu viral, presque aussi fluide qu'un dessin animé, le hook doit attirer à la première seconde par tous les moyens ».
 - **Décor** `"set": "sk_studio"`, `"fond"` : `bleu` (défaut), `jaune`, `rouge` ou `nuit`.
   - Fond v2 (Alexy 28/11 : « plus détaillé, plus dynamique, plus pro ») : dégradé qui bouge, faisceaux de lumière, sol en perspective lumineux qui défile, icônes en verre qui flottent en profondeur, poussières, vignettage.

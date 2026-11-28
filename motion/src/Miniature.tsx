@@ -19,6 +19,7 @@ import { BRAND } from "./theme";
 import { ShotOverride } from "./three/Shot";
 import { Fond } from "./explainer/Explainer";
 import { staticFile } from "remotion";
+import { MiniaturePop } from "./sketch/MiniaturePop";
 
 // largeur utile ~960 px : la police rétrécit pour qu'un mot long (« MESSAGE », « 36 000 € ») ne sorte jamais de l'image
 const fit = (txt: any, base: number, k = 0.62) => Math.min(base, Math.floor(960 / Math.max(1, String(txt ?? "").length * k)));
@@ -33,6 +34,7 @@ export const miniatureFrame = (slug: string, fps = 30) => {
 
 export const Miniature: React.FC<{ slug: string }> = ({ slug }) => {
   const cfg = (reels[slug].config as any).miniature ?? {};
+  if (cfg.style === "pop") return <MiniaturePop cfg={cfg} />;
   if (cfg.style === "titre") return <MiniatureTitre slug={slug} cfg={cfg} />;
   if (cfg.style === "choc") return <MiniatureChoc slug={slug} cfg={cfg} />;
   if (cfg.style === "choc_clair") return <MiniatureChocClair slug={slug} cfg={cfg} />;
