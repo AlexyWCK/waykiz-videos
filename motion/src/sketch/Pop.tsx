@@ -27,6 +27,11 @@ export const StickerDefs: React.FC = () => (
       <feComposite in2="o" operator="in" result="ombre" />
       <feMerge><feMergeNode in="ombre" /><feMergeNode in="contour" /><feMergeNode in="SourceGraphic" /></feMerge>
     </filter>
+    <filter id="ombreDouce" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12" /><feOffset dy="16" result="o" />
+      <feFlood floodColor="#000A33" floodOpacity="0.3" /><feComposite in2="o" operator="in" result="ombre" />
+      <feMerge><feMergeNode in="ombre" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
     <radialGradient id="studioFond" cx="0.5" cy="0.38" r="0.85">
       <stop offset="0" stopColor="#2F86FF" /><stop offset="0.55" stopColor="#0066FF" /><stop offset="1" stopColor="#0A3BB8" />
     </radialGradient>

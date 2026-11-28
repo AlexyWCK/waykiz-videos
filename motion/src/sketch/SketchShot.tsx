@@ -17,6 +17,7 @@ import { useReel, useScene, norm } from "../context";
 import type { Mood } from "../three/Shot";
 import { Perso, TENUES, Volt2DComptoir } from "./persos";
 import { SK_PLACES, SK_SETS, type SkSetId } from "./decors";
+import { DECORS2, type Decor2 } from "./decors2";
 import { AvisTel, CtaPop, ListePop, StickerDefs, StudioFond, VS, useRessort } from "./Pop";
 
 export const isSketch = (spec?: { set?: string }) => !!spec?.set && String(spec.set).startsWith("sk_");
@@ -123,15 +124,15 @@ export const SketchShot: React.FC<{ spec: any }> = ({ spec }) => {
         <svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
           <StickerDefs />
           <g transform={`translate(${tx.toFixed(2)} ${ty.toFixed(2)}) scale(${z.toFixed(4)})`}>
-            {studio ? <StudioFond f={frame} teinte={spec.fond} decor={spec.decor} /> : <SetC f={f} layer="fond" nuit={spec.nuit} enseigne={spec.enseigne} />}
+            {studio && DECORS2[spec.decor as Decor2] ? <DecorIllustre f={frame} decor={spec.decor} teinte={spec.fond} /> : studio ? <StudioFond f={frame} teinte={spec.fond} decor={spec.decor} /> : <SetC f={f} layer="fond" nuit={spec.nuit} enseigne={spec.enseigne} />}
             {state.filter((q) => !q.isVolt).map((q) => (
-              <g key={q.id} transform={`translate(${q.x} ${q.y}) scale(${q.taille})`} filter={studio ? "url(#sticker)" : undefined}>
+              <g key={q.id} transform={`translate(${q.x} ${q.y}) scale(${q.taille})`} filter={studio ? (DECORS2[spec.decor as Decor2] ? "url(#ombreDouce)" : "url(#sticker)") : undefined}>
                 <Perso t={TENUES[q.m.who] ?? TENUES.artisan} f={f + hash(q.id)} speak={q.speak} talk={q.talk} blink={q.blink} mood={q.mood}
                   pose={q.pose} regarde={q.m.regarde ?? 0} nod={q.nod} shake={q.shake} hop={q.hop} sueur={q.sueur} />
               </g>
             ))}
             {state.filter((q) => q.isVolt).map((q) => (
-              <g key={q.id} transform={`translate(${q.x} ${q.y - q.hop}) scale(${q.taille})`} filter={studio ? "url(#sticker)" : undefined}>
+              <g key={q.id} transform={`translate(${q.x} ${q.y - q.hop}) scale(${q.taille})`} filter={studio ? (DECORS2[spec.decor as Decor2] ? "url(#ombreDouce)" : "url(#sticker)") : undefined}>
                 <Volt2DComptoir f={f} speak={q.speak} blink={q.blink} mood={q.mood} regarde={q.m.regarde ?? 0} pattes={studio} casque={!studio} />
               </g>
             ))}
@@ -264,5 +265,19 @@ const Habillage2D: React.FC<{ spec: any; index: number; f: number; safeCue: (w?:
         </div>
       )}
     </>
+  );
+};
+
+/** un décor illustré (decors2.tsx) + l'humeur du plan en léger voile de couleur (jaune = surprise, rouge = problème) */
+const DecorIllustre: React.FC<{ f: number; decor: string; teinte?: string }> = ({ f, decor, teinte }) => {
+  const D = DECORS2[decor as Decor2];
+  const voile = teinte === "rouge" ? "#E5484D" : teinte === "jaune" ? "#FFB800" : teinte === "nuit" ? "#0A1B4D" : undefined;
+  return (
+    <g>
+      <D f={f} />
+      {voile && <rect width="1080" height="1920" fill={voile} opacity="0.22" />}
+      <defs><radialGradient id="vigDecor" cx="0.5" cy="0.45" r="0.8"><stop offset="0.6" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.35" /></radialGradient></defs>
+      <rect width="1080" height="1920" fill="url(#vigDecor)" />
+    </g>
   );
 };

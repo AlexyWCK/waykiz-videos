@@ -197,6 +197,8 @@ Consigne d'Alexy : « différencie-toi niveau design, du contenu viral, presque 
 - **Décor** `"set": "sk_studio"`, `"fond"` : `bleu` (défaut), `jaune`, `rouge` ou `nuit`.
   - Fond v2 (Alexy 28/11 : « plus détaillé, plus dynamique, plus pro ») : dégradé qui bouge, faisceaux de lumière, sol en perspective lumineux qui défile, icônes en verre qui flottent en profondeur, poussières, vignettage.
   - `"decor"` : `ville` (Volt, défaut), `chantier` (Marc) ou `maison` (la cliente), une silhouette floue qui dit où l'on est.
+  - **Par défaut, un VRAI décor illustré selon la situation** (Alexy 28/11, avec sa grille de miniatures en référence : « il faut des fonds détaillés suivant la situation, pas juste un fond bleu »). `"decor"` = `bureau` (le bureau de Volt : fenêtre sur la ville, étagère, affiche EvoRating, écran avec avis), `chantier` (tableau électrique ouvert, escabeau, gaines, projecteur), `cuisine` (la cliente : carrelage, placards, frigo) ou `salon_nuit` (le soir : lune, lampe, canapé). Code : `src/sketch/decors2.tsx`. Un décor par lieu de l'histoire ; `fond` `jaune` ou `rouge` devient un léger voile d'humeur. Volt n'apparaît que dans son bureau (ailleurs, il parle hors champ).
+  - Voix de Volt en 2D : **Charon** (posée, chaleureuse, comme en 3D ; Puck refusée par Alexy le 28/11 : « pas agréable à écouter »).
   - Un fond plein qui vit : dégradé, points qui défilent, grands ronds qui flottent.
   - Changer de `fond` sur un coup de théâtre (« Bah… c'est poli, non ? » en jaune, le mauvais avis en rouge).
 - **Personnages** : des autocollants détourés de blanc avec une ombre.
@@ -214,7 +216,7 @@ Consigne d'Alexy : « différencie-toi niveau design, du contenu viral, presque 
   - 1 à 4 mots au centre, chaque mot surgit quand il est dit.
   - Blanc très gras à contour marine, `*mot clé*` en jaune.
   - Toujours une ligne.
-- **Voix** : `"dialogue": true`, Volt = Puck (vif), `direction_dialogue` « vidéo virale de créateur : énergie, punch, articulé », `"accelere": {"apres": 3, "vitesse": 1.08}`.
+- **Voix** : `"dialogue": true`, Volt = Charon (posé, chaleureux), `direction_dialogue` « deux personnes qui se parlent vraiment, posé, chaleureux, fluide », `"accelere": {"apres": 3, "vitesse": 1.08}`.
 - **Le hook** : un objet qui raconte le problème est à l'écran dès l'image 0 (ex. l'avis + « Merci beaucoup ! »), et un tampon qui claque avant 1 s (« ÇA SERT À RIEN »).
   - La 1re réplique est une question qui pique, en « tu ».
   - Une réaction de l'artisan dans les 3 s.
