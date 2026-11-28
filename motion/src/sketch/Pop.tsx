@@ -36,22 +36,105 @@ export const StickerDefs: React.FC = () => (
   </defs>
 );
 
-/** le fond « studio » : couleur pleine qui respire, grands ronds et points qui flottent lentement (parallaxe) */
-export const StudioFond: React.FC<{ f: number; teinte?: "bleu" | "jaune" | "rouge" | "nuit" }> = ({ f, teinte = "bleu" }) => {
-  const id = { bleu: "studioFond", jaune: "studioJaune", rouge: "studioRouge", nuit: "studioNuit" }[teinte];
-  const clair = teinte === "jaune" ? "rgba(255,255,255,0.35)" : "rgba(255,255,255,0.09)";
-  const ronds = [[180, 360, 220, 0.2], [930, 520, 300, 0.12], [820, 1500, 260, 0.16], [140, 1260, 180, 0.24], [560, 900, 420, 0.06]];
-  const points = [];
-  for (let y = 0; y < 2000; y += 90) for (let x = (y / 90) % 2 ? 45 : 0; x < 1100; x += 90) points.push([x, y]);
+// palettes du fond v2 : [haut, milieu, bas, lueur, lignes]
+const PAL: Record<string, [string, string, string, string, string]> = {
+  bleu: ["#0B2A8F", "#0066FF", "#071A5C", "#5FB4FF", "rgba(140,200,255,0.55)"],
+  jaune: ["#B86E00", "#FFB800", "#7A3D00", "#FFF0A8", "rgba(255,240,180,0.6)"],
+  rouge: ["#7A0F1E", "#E5484D", "#3D0710", "#FFB0B0", "rgba(255,190,190,0.55)"],
+  nuit: ["#050B26", "#14286B", "#03061A", "#6E8BFF", "rgba(120,150,255,0.5)"],
+};
+
+/** une icône « verre » qui flotte en profondeur (étoile, éclair, téléphone, coche, G, bulle) */
+const Icone: React.FC<{ kind: string; x: number; y: number; s: number; f: number; i: number; prof: number }> = ({ kind, x, y, s, f, i, prof }) => {
+  const dx = Math.sin(f / (70 + i * 7) + i) * 26 * prof, dy = Math.cos(f / (60 + i * 5) + i * 2) * 34 * prof;
+  const rot = Math.sin(f / (90 + i * 9) + i) * 14;
+  return (
+    <g transform={`translate(${(x + dx).toFixed(1)} ${(y + dy).toFixed(1)}) rotate(${rot.toFixed(2)}) scale(${s})`} opacity={0.35 + 0.65 * prof} filter={prof < 0.5 ? "url(#flouLoin)" : undefined}>
+      <rect x="-60" y="-60" width="120" height="120" rx="32" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.45)" strokeWidth="3" />
+      {kind === "etoile" && <path d="M0 -34 L10 -10 L35 -8 L16 8 L22 33 L0 20 L-22 33 L-16 8 L-35 -8 L-10 -10 Z" fill="#FFD23F" />}
+      {kind === "eclair" && <path d="M8 -36 L-20 6 L-2 6 L-10 36 L22 -8 L4 -8 Z" fill="#FFD23F" />}
+      {kind === "tel" && <g><rect x="-20" y="-34" width="40" height="68" rx="9" fill="#fff" /><rect x="-14" y="-26" width="28" height="46" rx="4" fill="#5FD38A" /></g>}
+      {kind === "coche" && <path d="M-24 2 L-6 20 L26 -16" stroke="#5FD38A" strokeWidth="13" fill="none" strokeLinecap="round" strokeLinejoin="round" />}
+      {kind === "G" && <text x="0" y="22" textAnchor="middle" fontFamily="Poppins" fontWeight="900" fontSize="64" fill="#fff">G</text>}
+      {kind === "bulle" && <g><rect x="-34" y="-26" width="68" height="44" rx="14" fill="#fff" /><path d="M-14 18 L-22 32 L0 18 Z" fill="#fff" /></g>}
+    </g>
+  );
+};
+
+/** silhouettes de fond selon la scène, en aplats clairs (profondeur, sans voler la vedette) */
+const Silhouette: React.FC<{ decor: string; f: number; c: string }> = ({ decor, f, c }) => {
+  const off = Math.sin(f / 120) * 12;
+  if (decor === "chantier") return (
+    <g transform={`translate(${off.toFixed(1)} 0)`} fill={c}>
+      <rect x="60" y="760" width="16" height="560" /><rect x="60" y="760" width="520" height="16" /><rect x="540" y="776" width="4" height={120 + Math.sin(f / 20) * 10} />
+      <rect x="520" y={896 + Math.sin(f / 20) * 10} width="44" height="30" />
+      <rect x="640" y="980" width="320" height="340" /><rect x="660" y="1000" width="80" height="80" fill="rgba(0,0,0,0.12)" /><rect x="760" y="1000" width="80" height="80" fill="rgba(0,0,0,0.12)" />
+      {[0, 1, 2, 3].map((k) => <rect key={k} x={640} y={1000 + k * 80} width="320" height="6" fill="rgba(0,0,0,0.1)" />)}
+    </g>
+  );
+  if (decor === "maison") return (
+    <g transform={`translate(${off.toFixed(1)} 0)`} fill={c}>
+      <path d="M120 1320 L120 1040 L330 860 L540 1040 L540 1320 Z" /><rect x="290" y="1160" width="80" height="160" fill="rgba(0,0,0,0.12)" />
+      <path d="M600 1320 L600 1100 L780 950 L960 1100 L960 1320 Z" /><rect x="720" y="1150" width="60" height="60" fill="rgba(255,230,140,0.5)" />
+    </g>
+  );
+  // la ville par défaut : immeubles dont les fenêtres s'allument
+  const b = [[20, 900, 160], [200, 760, 140], [360, 980, 120], [500, 700, 170], [690, 860, 150], [860, 760, 180]];
+  return (
+    <g transform={`translate(${off.toFixed(1)} 0)`}>
+      {b.map(([x, y, w], i) => (
+        <g key={i}>
+          <rect x={x} y={y} width={w} height={1320 - y} fill={c} />
+          {Array.from({ length: Math.floor((1300 - y) / 70) }, (_, r) => [0, 1, 2].map((k) => (
+            <rect key={`${r}-${k}`} x={x + 18 + (k * (w - 36)) / 3} y={y + 24 + r * 70} width={(w - 60) / 3} height="34" rx="4"
+              fill={(i * 7 + r * 3 + k + Math.floor(f / 45)) % 5 === 0 ? "rgba(255,226,140,0.55)" : "rgba(0,0,0,0.08)"} />
+          )))}
+        </g>
+      ))}
+    </g>
+  );
+};
+
+/** le fond v2 (Alexy 28/11 : « plus détaillé, plus dynamique, plus pro ») : dégradé qui bouge, silhouettes du décor,
+ *  sol en perspective lumineux qui défile, faisceaux de lumière, icônes en verre qui flottent en profondeur, poussières,
+ *  vignettage. teinte = l'humeur du plan ; decor = où l'on est (ville, chantier, maison). */
+export const StudioFond: React.FC<{ f: number; teinte?: "bleu" | "jaune" | "rouge" | "nuit"; decor?: string }> = ({ f, teinte = "bleu", decor = "ville" }) => {
+  const [haut, milieu, bas, lueur, ligne] = PAL[teinte] ?? PAL.bleu;
+  const icones: [string, number, number, number, number][] = [["etoile", 140, 300, 0.9, 1], ["eclair", 930, 420, 0.75, 0.8], ["tel", 860, 860, 0.55, 0.45], ["coche", 180, 980, 0.6, 0.5], ["G", 560, 240, 0.5, 0.35], ["bulle", 330, 620, 0.45, 0.3], ["etoile", 760, 1160, 0.5, 0.4]];
+  const sol: React.ReactNode[] = [];
+  for (let k = 0; k < 12; k++) {
+    const t = (k + ((f * 0.04) % 1)) / 12;
+    const y = 1320 + Math.pow(t, 2.2) * 620;
+    sol.push(<line key={`h${k}`} x1="0" y1={y} x2="1080" y2={y} stroke={ligne} strokeWidth={1 + t * 4} opacity={t} />);
+  }
+  for (let k = -8; k <= 8; k++) sol.push(<line key={`v${k}`} x1={540 + k * 30} y1="1320" x2={540 + k * 260} y2="1940" stroke={ligne} strokeWidth="2" opacity="0.6" />);
   return (
     <g>
-      <rect width="1080" height="1920" fill={`url(#${id})`} />
-      <g opacity="0.55" transform={`translate(0 ${(-f * 0.6) % 90})`}>
-        {points.map(([x, y], i) => <circle key={i} cx={x} cy={y} r="4" fill={clair} />)}
-      </g>
-      {ronds.map(([x, y, r, k], i) => (
-        <circle key={i} cx={x + Math.sin(f / 60 + i) * 30 * k * 4} cy={y + Math.cos(f / 70 + i * 2) * 40 * k * 4} r={r} fill={clair} />
+      <defs>
+        <linearGradient id={`fv-${teinte}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={haut} /><stop offset="0.62" stopColor={milieu} /><stop offset="1" stopColor={bas} /></linearGradient>
+        <radialGradient id={`lueur-${teinte}`} cx="0.5" cy="0.5" r="0.5"><stop offset="0" stopColor={lueur} stopOpacity="0.7" /><stop offset="1" stopColor={lueur} stopOpacity="0" /></radialGradient>
+        <linearGradient id="rayon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff" stopOpacity="0.22" /><stop offset="1" stopColor="#fff" stopOpacity="0" /></linearGradient>
+        <radialGradient id="vignette2" cx="0.5" cy="0.45" r="0.75"><stop offset="0.55" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.5" /></radialGradient>
+        <filter id="flouLoin"><feGaussianBlur stdDeviation="5" /></filter>
+        <filter id="flouSil"><feGaussianBlur stdDeviation="3" /></filter>
+      </defs>
+      <rect width="1080" height="1920" fill={`url(#fv-${teinte})`} />
+      <circle cx={300 + Math.sin(f / 80) * 160} cy={520 + Math.cos(f / 95) * 120} r="520" fill={`url(#lueur-${teinte})`} />
+      <circle cx={820 + Math.cos(f / 70) * 140} cy={1100 + Math.sin(f / 85) * 140} r="460" fill={`url(#lueur-${teinte})`} opacity="0.7" />
+      {[0, 1, 2, 3].map((k) => (
+        <path key={k} d={`M${200 + k * 230} -40 L${(120 + k * 230 + Math.sin(f / 60 + k) * 60).toFixed(1)} 1400 L${(280 + k * 230 + Math.sin(f / 60 + k) * 60).toFixed(1)} 1400 Z`} fill="url(#rayon)" opacity={0.5 + 0.5 * Math.sin(f / 40 + k * 1.7)} />
       ))}
+      <g filter="url(#flouSil)" opacity="0.55"><Silhouette decor={decor} f={f} c="rgba(255,255,255,0.14)" /></g>
+      <rect x="0" y="1300" width="1080" height="40" fill={lueur} opacity="0.35" filter="url(#flouLoin)" />
+      <rect x="0" y="1320" width="1080" height="600" fill={bas} opacity="0.55" />
+      <g>{sol}</g>
+      {icones.map(([k, x, y, s, p], i) => <Icone key={i} kind={k} x={x} y={y} s={s} f={f} i={i} prof={p} />)}
+      {Array.from({ length: 26 }, (_, i) => {
+        const x = (i * 137 + f * (0.3 + (i % 5) * 0.1)) % 1080;
+        const y = (i * 263 - f * (0.6 + (i % 3) * 0.3) + 4000) % 1920;
+        return <circle key={`p${i}`} cx={x} cy={y} r={2 + (i % 4)} fill="#fff" opacity={0.25 + 0.25 * Math.sin(f / 10 + i)} />;
+      })}
+      <rect width="1080" height="1920" fill="url(#vignette2)" />
     </g>
   );
 };

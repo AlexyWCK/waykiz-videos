@@ -64,7 +64,8 @@
      "mood": "neutre",
      "regarde": -1
     }
-   ]
+   ],
+   "decor": "ville"
   },
   "s2": {
    "set": "sk_studio",
@@ -91,7 +92,8 @@
       }
      ]
     }
-   ]
+   ],
+   "decor": "chantier"
   },
   "s3": {
    "set": "sk_studio",
@@ -123,7 +125,8 @@
      "entre": "bas",
      "mood": "content"
     }
-   ]
+   ],
+   "decor": "ville"
   },
   "s4": {
    "set": "sk_studio",
@@ -163,7 +166,8 @@
     },
     "droite_quand": "contre",
     "deja": true
-   }
+   },
+   "decor": "chantier"
   },
   "s5": {
    "set": "sk_studio",
@@ -201,7 +205,8 @@
      "entre": "droite",
      "regarde": -1
     }
-   ]
+   ],
+   "decor": "maison"
   },
   "s6": {
    "set": "sk_studio",
@@ -238,7 +243,8 @@
      "entre": "bas",
      "mood": "content"
     }
-   ]
+   ],
+   "decor": "ville"
   },
   "s7": {
    "set": "sk_studio",
@@ -269,7 +275,8 @@
      "mood": "content",
      "regarde": -1
     }
-   ]
+   ],
+   "decor": "ville"
   },
   "s8": {
    "set": "sk_studio",
@@ -292,7 +299,8 @@
      "mood": "triste",
      "sueur": true
     }
-   ]
+   ],
+   "decor": "chantier"
   },
   "s9": {
    "set": "sk_studio",
@@ -322,7 +330,8 @@
      "mood": "neutre",
      "regarde": -1
     }
-   ]
+   ],
+   "decor": "ville"
   },
   "cta": {
    "set": "sk_studio",
@@ -348,7 +357,8 @@
      "entre": "bas",
      "mood": "content"
     }
-   ]
+   ],
+   "decor": "ville"
   }
  },
  "miniature": {

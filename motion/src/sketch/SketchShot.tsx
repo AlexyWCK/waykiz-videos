@@ -123,7 +123,7 @@ export const SketchShot: React.FC<{ spec: any }> = ({ spec }) => {
         <svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
           <StickerDefs />
           <g transform={`translate(${tx.toFixed(2)} ${ty.toFixed(2)}) scale(${z.toFixed(4)})`}>
-            {studio ? <StudioFond f={frame} teinte={spec.fond} /> : <SetC f={f} layer="fond" nuit={spec.nuit} enseigne={spec.enseigne} />}
+            {studio ? <StudioFond f={frame} teinte={spec.fond} decor={spec.decor} /> : <SetC f={f} layer="fond" nuit={spec.nuit} enseigne={spec.enseigne} />}
             {state.filter((q) => !q.isVolt).map((q) => (
               <g key={q.id} transform={`translate(${q.x} ${q.y}) scale(${q.taille})`} filter={studio ? "url(#sticker)" : undefined}>
                 <Perso t={TENUES[q.m.who] ?? TENUES.artisan} f={f + hash(q.id)} speak={q.speak} talk={q.talk} blink={q.blink} mood={q.mood}

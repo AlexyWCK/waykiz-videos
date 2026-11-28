@@ -195,6 +195,8 @@ Un style **à part** : un film est soit tout en 3D (modèle `si-jetais-electrici
 ## Le style 2D v2 « EvoRating pop » (Alexy 28/11, remplace la saynète copiée ; exemple `2d-reponse-avis`)
 Consigne d'Alexy : « différencie-toi niveau design, du contenu viral, presque aussi fluide qu'un dessin animé, le hook doit attirer à la première seconde par tous les moyens ».
 - **Décor** `"set": "sk_studio"`, `"fond"` : `bleu` (défaut), `jaune`, `rouge` ou `nuit`.
+  - Fond v2 (Alexy 28/11 : « plus détaillé, plus dynamique, plus pro ») : dégradé qui bouge, faisceaux de lumière, sol en perspective lumineux qui défile, icônes en verre qui flottent en profondeur, poussières, vignettage.
+  - `"decor"` : `ville` (Volt, défaut), `chantier` (Marc) ou `maison` (la cliente), une silhouette floue qui dit où l'on est.
   - Un fond plein qui vit : dégradé, points qui défilent, grands ronds qui flottent.
   - Changer de `fond` sur un coup de théâtre (« Bah… c'est poli, non ? » en jaune, le mauvais avis en rouge).
 - **Personnages** : des autocollants détourés de blanc avec une ombre.
