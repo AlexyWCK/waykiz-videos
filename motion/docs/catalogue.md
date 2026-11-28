@@ -191,3 +191,29 @@ Un style **à part** : un film est soit tout en 3D (modèle `si-jetais-electrici
   - `noms` donne le nom affiché au-dessus du sous-titre (`{"cliente": "MME DURAND", "marc": "MARC · ÉLECTRICIEN", "volt": "VOLT · ASSISTANT"}`).
 - **Sous-titres** : `"theme": {"caption": {"style": "boite", "top": 1250, "size": 68}}`, en MAJUSCULES serrées (Oswald). La case est bleue pour Volt et noire pour les autres, avec le nom de celui qui parle au-dessus, sur une seule ligne.
 - **Code** : `src/sketch/` (`SketchShot.tsx`, `persos.tsx`, `decors.tsx`) ; décor `sk_*` = ce moteur.
+
+## Le style 2D v2 « EvoRating pop » (Alexy 28/11, remplace la saynète copiée ; exemple `2d-reponse-avis`)
+Consigne d'Alexy : « différencie-toi niveau design, du contenu viral, presque aussi fluide qu'un dessin animé, le hook doit attirer à la première seconde par tous les moyens ».
+- **Décor** `"set": "sk_studio"`, `"fond"` : `bleu` (défaut), `jaune`, `rouge` ou `nuit`.
+  - Un fond plein qui vit : dégradé, points qui défilent, grands ronds qui flottent.
+  - Changer de `fond` sur un coup de théâtre (« Bah… c'est poli, non ? » en jaune, le mauvais avis en rouge).
+- **Personnages** : des autocollants détourés de blanc avec une ombre.
+  - Placement : `x`, `y` (les pieds), `taille`.
+  - Entrée en ressort : `"entre": "bas" | "gauche" | "droite"`.
+  - En studio, Volt a des pattes et pas de casque.
+- **Grands objets** (au-dessus, en ressort) :
+  - `avis` : un téléphone avec l'avis Google `{nom, etoiles, texte, reponse, reponse_quand, tampon, tampon_quand, bon, y}`. La réponse s'écrit lettre par lettre, puis le tampon claque.
+  - `vs` : `{gauche: {titre, texte}, droite: {…}, droite_quand}`, la mauvaise carte ✕ contre la bonne ✓ avec la pastille VS.
+  - `liste` : `{titre, lignes: [{texte, quand}]}`, une ligne qui se coche par mot.
+  - `cta` : `{question, mot, sous, quand}`, le mot dans une grosse pastille jaune qui rebondit.
+- **Caméra** : dérive continue, `move: avance`, `punch` sur le mot fort, `cadre: gros_plan` pour une réaction.
+- **Transitions** : `whip` (filé, par défaut), `rond` (ouverture en cercle), `tombe` (le plan tombe d'en haut). Jamais deux fois la même de suite.
+- **Sous-titres** `"caption": {"style": "pop", "top": 1060, "size": 92}`.
+  - 1 à 4 mots au centre, chaque mot surgit quand il est dit.
+  - Blanc très gras à contour marine, `*mot clé*` en jaune.
+  - Toujours une ligne.
+- **Voix** : `"dialogue": true`, Volt = Puck (vif), `direction_dialogue` « vidéo virale de créateur : énergie, punch, articulé », `"accelere": {"apres": 3, "vitesse": 1.08}`.
+- **Le hook** : un objet qui raconte le problème est à l'écran dès l'image 0 (ex. l'avis + « Merci beaucoup ! »), et un tampon qui claque avant 1 s (« ÇA SERT À RIEN »).
+  - La 1re réplique est une question qui pique, en « tu ».
+  - Une réaction de l'artisan dans les 3 s.
+- **Rythme** : une nouveauté toutes les 1 à 2 s (objet, mot, fond, transition) et une réplique par plan.

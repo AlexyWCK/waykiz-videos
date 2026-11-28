@@ -155,22 +155,25 @@ export const Perso: React.FC<PersoProps> = ({ t, f, speak, talk, blink, mood, po
 };
 
 /** Volt en 2D au comptoir (bloc bleu, yeux rectangulaires, étoile), avec un casque micro de standardiste. Origine = bas du corps. */
-export const Volt2DComptoir: React.FC<{ f: number; speak: number; blink: number; mood: Mood; regarde?: number }> = ({ f, speak, blink, mood, regarde = 0 }) => {
+export const Volt2DComptoir: React.FC<{ f: number; speak: number; blink: number; mood: Mood; regarde?: number; pattes?: boolean; casque?: boolean }> = ({ f, speak, blink, mood, regarde = 0, pattes = false, casque = true }) => {
   const bounce = speak * 8 * Math.abs(Math.sin(f / 3.2));
   const tilt = Math.sin(f / 31) * 2 + (mood === "surpris" ? -5 : 0) + regarde * -3;
   const eyeH = (mood === "surpris" ? 62 : mood === "content" ? 26 : 50) * Math.max(0.08, 1 - blink);
   const ex = regarde * 10;
   const W = 360, H = 270;
   return (
-    <g transform={`translate(0 ${-bounce}) rotate(${tilt} 0 -130)`}>
+    <g>
+    {pattes && <ellipse cx="0" cy="8" rx="190" ry="22" fill="#000A33" opacity="0.25" />}
+    {pattes && [-120, -45, 45, 120].map((x, i) => <rect key={x} x={x - 20} y={-70 + bounce * 0.4} width="40" height={72 - bounce * 0.4} rx="16" fill="#0052CC" transform={`rotate(${(Math.sin(f / 6 + i) * speak * 6).toFixed(2)} ${x} 0)`} />)}
+    <g transform={`translate(0 ${(pattes ? -60 : 0) - bounce}) rotate(${tilt} 0 -130)`}>
       {/* oreilles + casque */}
       {[-1, 1].map((s) => <rect key={s} x={s > 0 ? W / 2 - 6 : -W / 2 - 34} y={-H + 80} width="40" height="90" rx="14" fill="#1A5CE0" />)}
       <rect x={-W / 2} y={-H} width={W} height={H} rx="56" fill="#1F6BFF" />
       <rect x={-W / 2 + 20} y={-H + 14} width={W - 40} height="40" rx="20" fill="#4C8BFF" opacity="0.9" />
-      <path d={`M${-W / 2 - 8} ${-H + 120} C${-W / 2 - 10} ${-H - 70} ${W / 2 + 10} ${-H - 70} ${W / 2 + 8} ${-H + 120}`} stroke="#151A28" strokeWidth="22" fill="none" />
-      {[-1, 1].map((s) => <rect key={`e${s}`} x={s > 0 ? W / 2 - 4 : -W / 2 - 50} y={-H + 86} width="54" height="96" rx="20" fill="#151A28" />)}
-      <path d={`M${-W / 2 - 20} ${-H + 160} Q${-W / 2 + 40} ${-H + 250} ${-40} ${-H + 205}`} stroke="#151A28" strokeWidth="12" fill="none" strokeLinecap="round" />
-      <circle cx="-40" cy={-H + 205} r="14" fill="#151A28" />
+      {casque && <path d={`M${-W / 2 - 8} ${-H + 120} C${-W / 2 - 10} ${-H - 70} ${W / 2 + 10} ${-H - 70} ${W / 2 + 8} ${-H + 120}`} stroke="#151A28" strokeWidth="22" fill="none" />}
+      {casque && [-1, 1].map((s) => <rect key={`e${s}`} x={s > 0 ? W / 2 - 4 : -W / 2 - 50} y={-H + 86} width="54" height="96" rx="20" fill="#151A28" />)}
+      {casque && <path d={`M${-W / 2 - 20} ${-H + 160} Q${-W / 2 + 40} ${-H + 250} ${-40} ${-H + 205}`} stroke="#151A28" strokeWidth="12" fill="none" strokeLinecap="round" />}
+      {casque && <circle cx="-40" cy={-H + 205} r="14" fill="#151A28" />}
       {/* yeux */}
       {[-1, 1].map((s) => <rect key={s} x={s * 72 - 21 + ex} y={-H / 2 - 20 - eyeH / 2} width="42" height={Math.max(6, eyeH)} rx="14" fill="#0A0D14" />)}
       {mood === "content" && [-1, 1].map((s) => <ellipse key={`j${s}`} cx={s * 116} cy={-H / 2 + 34} rx="24" ry="13" fill="#FF7A93" opacity="0.55" />)}
@@ -186,6 +189,7 @@ export const Volt2DComptoir: React.FC<{ f: number; speak: number; blink: number;
       {/* badge prénom sur le corps */}
       <rect x="70" y={-70} width="80" height="34" rx="8" fill="#fff" />
       <text x="110" y={-47} textAnchor="middle" fontSize="18" fontWeight="800" fill="#1F6BFF" fontFamily="Poppins">VOLT</text>
+    </g>
     </g>
   );
 };

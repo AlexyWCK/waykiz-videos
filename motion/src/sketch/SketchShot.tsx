@@ -17,6 +17,7 @@ import { useReel, useScene, norm } from "../context";
 import type { Mood } from "../three/Shot";
 import { Perso, TENUES, Volt2DComptoir } from "./persos";
 import { SK_PLACES, SK_SETS, type SkSetId } from "./decors";
+import { AvisTel, CtaPop, ListePop, StickerDefs, StudioFond, VS, useRessort } from "./Pop";
 
 export const isSketch = (spec?: { set?: string }) => !!spec?.set && String(spec.set).startsWith("sk_");
 
@@ -33,8 +34,10 @@ export const SketchShot: React.FC<{ spec: any }> = ({ spec }) => {
   const { fps } = useVideoConfig();
   const t = frame / fps;
   const setId = (spec.set as SkSetId) in SK_SETS ? (spec.set as SkSetId) : "sk_comptoir";
+  const studio = spec.set === "sk_studio"; // style 2D v2 « EvoRating pop » (fond bleu vivant, autocollants, grands objets)
   const SetC = SK_SETS[setId];
-  const place = SK_PLACES[setId];
+  const place = studio ? { sol: 1960, x: 540, volt: { x: 540, y: 1700 } } : SK_PLACES[setId];
+  const R = useRessort();
   const safeCue = (w?: string) => { if (!w) return -1; try { return cue(w); } catch { return -1; } };
 
   // qui parle, et l'énergie de sa voix (bouche)
@@ -68,9 +71,15 @@ export const SketchShot: React.FC<{ spec: any }> = ({ spec }) => {
     const blink = ((frame + hash(id) * 13) % 97) < 4 ? 1 : 0;
     const isVolt = m.who === "volt";
     const x = m.x ?? (isVolt ? place.volt?.x ?? 540 : place.x);
-    const y = isVolt ? (place.volt?.y ?? 1330) + 10 : place.sol;
-    const head = isVolt ? { x, y: y - 140 } : { x, y: y - 770 };
-    return { m, id, mood, pose, sueur, hop, nod, shake, blink, isVolt, x, y, head, speak: speakOf(id), talk: talkOf(id) };
+    const taille = m.taille ?? 1;
+    const y0 = studio ? (m.y ?? (isVolt ? 1780 : 1960)) : isVolt ? (place.volt?.y ?? 1330) + 10 : place.sol;
+    // entrée en ressort (« entre » : bas, gauche, droite) : le personnage surgit dans le plan
+    const ke = m.entre ? R(f, 0, 160, 12) : 1;
+    const dx = m.entre === "gauche" ? -(1 - ke) * 900 : m.entre === "droite" ? (1 - ke) * 900 : 0;
+    const dy = m.entre === "bas" ? (1 - ke) * 1100 : 0;
+    const y = y0 + dy;
+    const head = isVolt ? { x, y: y - 140 * taille } : { x, y: y - 770 * taille };
+    return { m, id, mood, pose, sueur, hop, nod, shake, blink, isVolt, x: x + dx, y, head, taille, ke, speak: speakOf(id), talk: talkOf(id) };
   });
 
   // caméra : on cadre un personnage (ou le décor entier) dans le 1080 x 1920
@@ -85,9 +94,13 @@ export const SketchShot: React.FC<{ spec: any }> = ({ spec }) => {
   if (pa >= 0 && f >= pa) z *= 1 + 0.1 * smooth((f - pa) / 5);
   const fx = cadre === "large" || !cible ? 540 : cible.x;
   const fy = cadre === "large" || !cible ? 960 : cadre === "gros_plan" ? cible.head.y + (cible.isVolt ? 40 : 60) : cible.head.y + (cible.isVolt ? 160 : 330);
+  if (studio) { z = (cadre === "gros_plan" ? 1.35 : 1) * (1 + 0.035 * p) * (pa >= 0 && f >= pa ? 1 + 0.08 * smooth((f - pa) / 5) : 1); }
   let tx = 540 - fx * z, ty = (cadre === "gros_plan" ? 1000 : 1000) - fy * z;
-  tx = Math.min(0, Math.max(1080 - 1080 * z, tx));
-  ty = Math.min(0, Math.max(1920 - 1920 * z, ty));
+  if (studio) { const cy = cadre === "gros_plan" ? 1500 : 960; tx = 540 - 540 * z + Math.sin(f / 40) * 8; ty = cy - cy * z + Math.cos(f / 50) * 8; }
+  if (!studio) {
+    tx = Math.min(0, Math.max(1080 - 1080 * z, tx));
+    ty = Math.min(0, Math.max(1920 - 1920 * z, ty));
+  }
   // secousse sur le tampon
   const tAt = safeCue(spec.tampon?.quand);
   const sh = tAt >= 0 ? bump((f - tAt) / 9) : 0;
@@ -98,31 +111,39 @@ export const SketchShot: React.FC<{ spec: any }> = ({ spec }) => {
   const tk = f / 9;
   let wrap: React.CSSProperties = {};
   if (tr === "glisse" && tk < 1) wrap = { transform: `translateX(${(1 - smooth(tk)) * 30}%)`, filter: `blur(${(1 - tk) * 22}px)` };
+  if (tr === "whip" && f < 7) { const k = smooth(f / 7); wrap = { transform: `translateX(${(1 - k) * 100}%) skewX(${(1 - k) * -12}deg)`, filter: `blur(${(1 - k) * 30}px)` }; }
+  if (tr === "rond" && f < 12) { const k = smooth(f / 12); wrap = { clipPath: `circle(${(k * 120).toFixed(1)}% at 50% 55%)` }; }
+  if (tr === "tombe" && f < 12) { const k = R(f, 0, 200, 14); wrap = { transform: `translateY(${((1 - k) * -100).toFixed(2)}%)` }; }
   const rew = tr === "rembobine" && f < 30;
   if (rew) wrap = { filter: `saturate(0.5) contrast(1.15) brightness(${0.9 + 0.1 * Math.sin(f)})`, transform: `translateX(${Math.sin(f * 5) * 6}px)` };
 
   return (
-    <div style={{ position: "absolute", inset: 0, overflow: "hidden", background: "#EFE2CF" }}>
+    <div style={{ position: "absolute", inset: 0, overflow: "hidden", background: studio ? "#0A1B4D" : "#EFE2CF" }}>
       <div style={{ position: "absolute", inset: 0, ...wrap }}>
         <svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
+          <StickerDefs />
           <g transform={`translate(${tx.toFixed(2)} ${ty.toFixed(2)}) scale(${z.toFixed(4)})`}>
-            <SetC f={f} layer="fond" nuit={spec.nuit} enseigne={spec.enseigne} />
+            {studio ? <StudioFond f={frame} teinte={spec.fond} /> : <SetC f={f} layer="fond" nuit={spec.nuit} enseigne={spec.enseigne} />}
             {state.filter((q) => !q.isVolt).map((q) => (
-              <g key={q.id} transform={`translate(${q.x} ${q.y})`}>
+              <g key={q.id} transform={`translate(${q.x} ${q.y}) scale(${q.taille})`} filter={studio ? "url(#sticker)" : undefined}>
                 <Perso t={TENUES[q.m.who] ?? TENUES.artisan} f={f + hash(q.id)} speak={q.speak} talk={q.talk} blink={q.blink} mood={q.mood}
                   pose={q.pose} regarde={q.m.regarde ?? 0} nod={q.nod} shake={q.shake} hop={q.hop} sueur={q.sueur} />
               </g>
             ))}
             {state.filter((q) => q.isVolt).map((q) => (
-              <g key={q.id} transform={`translate(${q.x} ${q.y - q.hop})`}>
-                <Volt2DComptoir f={f} speak={q.speak} blink={q.blink} mood={q.mood} regarde={q.m.regarde ?? 0} />
+              <g key={q.id} transform={`translate(${q.x} ${q.y - q.hop}) scale(${q.taille})`} filter={studio ? "url(#sticker)" : undefined}>
+                <Volt2DComptoir f={f} speak={q.speak} blink={q.blink} mood={q.mood} regarde={q.m.regarde ?? 0} pattes={studio} casque={!studio} />
               </g>
             ))}
-            <SetC f={f} layer="devant" nuit={spec.nuit} enseigne={spec.enseigne} />
+            {!studio && <SetC f={f} layer="devant" nuit={spec.nuit} enseigne={spec.enseigne} />}
             {spec.telephone?.sonne && <TelSonne f={f} />}
           </g>
         </svg>
       </div>
+      {spec.avis && <AvisTel a={{ ...spec.avis, reponse_quand: spec.avis.reponse_quand ? safeCue(spec.avis.reponse_quand) : undefined, tampon_quand: spec.avis.tampon_quand ? safeCue(spec.avis.tampon_quand) : undefined }} f={f} at={index === 0 ? -9 : 0} y={spec.avis.y ?? 640} />}
+      {spec.vs && <VS f={f} gauche={spec.vs.gauche} droite={spec.vs.droite} droite_quand={spec.vs.deja ? 0 : Math.max(4, safeCue(spec.vs.droite_quand))} deja={!!spec.vs.deja} />}
+      {spec.liste && <ListePop f={f} titre={spec.liste.titre} lignes={(spec.liste.lignes ?? []).map((l: any) => ({ texte: l.texte, at: l.quand ? Math.max(0, safeCue(l.quand)) : 0 }))} />}
+      {studio && spec.cta && <CtaPop f={f} at={Math.max(0, safeCue(spec.cta.quand))} question={spec.cta.question} mot={spec.cta.mot} sous={spec.cta.sous} />}
       {rew && <Rembobine f={f} />}
       <Habillage2D spec={spec} index={index} f={f} safeCue={safeCue} />
     </div>
@@ -234,7 +255,7 @@ const Habillage2D: React.FC<{ spec: any; index: number; f: number; safeCue: (w?:
           </div>
         </div>
       )}
-      {cta && f >= ctaAt && (
+      {cta && f >= ctaAt && spec.set !== "sk_studio" && (
         <div style={{ position: "absolute", top: 150, left: 0, right: 0, display: "flex", flexDirection: "column", alignItems: "center", gap: 14 }}>
           <div style={{ background: "#FFFFFF", color: "#141414", fontFamily: COND, fontWeight: 700, fontSize: 66, padding: "2px 24px", transform: `scale(${back((f - ctaAt) / 9)})` }}>{cta.question}</div>
           <div style={{ background: "#2F6BFF", color: "#FFFFFF", fontFamily: COND, fontWeight: 700, fontSize: 110, padding: "0 40px", borderRadius: 18,

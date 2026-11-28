@@ -5,6 +5,7 @@
 // top slot or the bottom slot (@bottom / @top in script.txt).
 import React from "react";
 import { useCurrentFrame } from "remotion";
+import { spring } from "remotion";
 import { useReel } from "./context";
 import { ease, prog } from "./motion";
 
@@ -107,6 +108,7 @@ export const Caption: React.FC = () => {
   if (sc && reel.config.shots?.[sc.id]?.card?.type === "fin") return null;
   if (theme.caption.style === "aucun") return null; // le plan affiche lui-même sa phrase (style explicatif)
   if (theme.caption.style === "boite") return <BoiteCaption />;
+  if ((theme.caption.style as string) === "pop") return <PopCaption />;
   return theme.caption.style === "ligne" ? <LineCaption /> : theme.caption.style === "pilule" ? <PillCaption /> : <FilmCaption />;
 };
 
@@ -206,6 +208,41 @@ const BoiteCaption: React.FC = () => {
         background: bleu ? "#2F6BFF" : "#141414", padding: "4px 22px", borderRadius: 8, transform: `scale(${0.9 + 0.1 * k})`, opacity: k,
         boxShadow: "0 8px 22px rgba(0,0,0,0.25)" }}>
         {block.map((i, n) => <span key={i} style={{ color: words[i].key ? (bleu ? "#FFE066" : "#6EA8FF") : "#FFFFFF" }}>{n ? " " : ""}{words[i].w.toUpperCase()}</span>)}
+      </div>
+    </div>
+  );
+};
+
+/** Sous-titre « pop » du style 2D EvoRating (Alexy 28/11 : viral, fluide) : 1 à 4 mots au centre, chaque mot surgit quand il
+ *  est dit (ressort), blanc très gras avec un contour sombre épais, le *mot clé* en jaune et plus gros. Toujours une ligne. */
+const PopCaption: React.FC = () => {
+  const { reel, theme, fps } = useReel();
+  const frame = useCurrentFrame();
+  const t = frame / fps + 0.04;
+  const words = reel.words.words;
+  let cur = -1;
+  for (let i = 0; i < words.length; i++) if (words[i].start <= t) cur = i;
+  if (cur < 0) return null;
+  const block = reel.words.blocks[words[cur].block];
+  const last = words[block[block.length - 1]];
+  if (t > last.end + 0.3) return null;
+  const txt = block.map((i) => words[i].w).join(" ");
+  const size = Math.min(theme.caption.size, Math.floor(960 / Math.max(1, txt.length * 0.6)));
+  return (
+    <div style={{ position: "absolute", top: theme.caption.top, left: 30, right: 30, display: "flex", justifyContent: "center", pointerEvents: "none" }}>
+      <div style={{ whiteSpace: "pre", fontFamily: "Poppins, sans-serif", fontWeight: 900, fontSize: size, lineHeight: 1.1, letterSpacing: -1, wordSpacing: size * 0.22 }}>
+        {block.map((i, n) => {
+          const w = words[i];
+          const at = Math.round(w.start * fps);
+          if (frame < at - 1) return <React.Fragment key={i}>{n ? " " : ""}<span style={{ opacity: 0, display: "inline-block" }}>{w.w}</span></React.Fragment>;
+          const k = spring({ frame: frame - at + 1, fps, config: { stiffness: 320, damping: 14, mass: 0.6 } });
+          const actif = i === cur;
+          return (
+            <React.Fragment key={i}>{n ? " " : ""}<span style={{ display: "inline-block", color: w.key ? "#FFD23F" : "#FFFFFF", WebkitTextStroke: "14px #0A1B4D", paintOrder: "stroke fill",
+              transform: `scale(${Math.min(1.06, 0.4 + 0.6 * k)}) translateY(${(1 - k) * 30}px)`, fontSize: w.key ? size * 1.08 : size,
+              textShadow: "0 8px 0 rgba(10,27,77,0.55)" }}>{w.w}</span></React.Fragment>
+          );
+        })}
       </div>
     </div>
   );

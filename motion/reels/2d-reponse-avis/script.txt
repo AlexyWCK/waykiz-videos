@@ -1,0 +1,28 @@
+# Style 2D v2 « EvoRating pop » (Alexy 28/11 : viral, fluide, hook à la 1re seconde). Script d'Alexy script:reponse-avis.
+== s1
+VOLT: Tu réponds encore « Merci *beaucoup* » à tes avis Google ?
+== s2
+MARC: Bah… c'est *poli*, non ?
+== s3
+VOLT: Regarde. *Ça*…
+contre *ça*.
+== s4
+MARC: Ah ouais. Ça change *tout*.
+== s5
+VOLT: Ta réponse, c'est pas ton client qui la lit.
+C'est le *prochain*.
+== s6
+VOLT: Une bonne réponse, c'est trois *choses*.
+Le *prénom*.
+Les travaux et la *ville*.
+Un détail qui montre ton *sérieux*.
+== s7
+VOLT: Merci Julie pour la rénovation de votre tableau à *Chalon*.
+== s8
+MARC: Et si c'est un *mauvais* avis ?
+== s9
+VOLT: Tu réponds calmement, avec les *faits*.
+C'est là qu'on juge ton *sérieux*.
+== cta
+VOLT: Commente *APPEL*,
+je t'envoie mes modèles de *réponse*.

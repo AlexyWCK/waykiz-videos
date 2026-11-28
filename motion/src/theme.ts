@@ -29,7 +29,7 @@ export type Theme = {
     weight: number; // words already said
     activeWeight: number; // the word being said
     /** "pilule" : 2 à 4 mots en majuscules dans une pastille bleue, en bas (le plus lisible) ; "ligne" : la phrase entière, mot à mot */
-    style?: "pilule" | "ligne" | "film" | "boite" | "aucun" | "aucun";
+    style?: "pilule" | "ligne" | "film" | "boite" | "pop" | "aucun" | "aucun";
     pill?: number; // hauteur (y) de la pastille
   };
   /** the key word of a caption line turns to this colour with a small bounce ("none": it stays white) */
