@@ -50,5 +50,6 @@ Correctifs :
 
 ## Modèle du 27/11 (prime sur la grille ci-dessus)
 Les vidéos sont maintenant une conversation Marc / Volt jouée d'une seule prise (exemple `motion/reels/si-jetais-electricien`) :
+- un guillemet (« », "", “ ”) dans script.txt est un correctif obligatoire (Alexy 28/11 : jamais de guillemets dans les sous-titres) ;
 - ne pénalise pas l'absence de directions `[ton]` ni de textes choc à l'écran ;
 - un script qui vient d'Alexy (`brand/scripts-alexy.md`) garde son hook et ses phrases : juge l'adaptation en dialogue (clarté, enchaînement, cartes), pas ses choix de fond, qui sont des arbitrages déjà faits.

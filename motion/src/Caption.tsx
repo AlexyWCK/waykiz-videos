@@ -9,6 +9,12 @@ import { spring } from "remotion";
 import { useReel } from "./context";
 import { ease, prog } from "./motion";
 
+// Alexy, 28/11 : jamais de guillemets dans les sous-titres (ni « », ni "", ni “ ”), en 2D comme en 3D.
+const GUILLEMETS = /[«»“”„‟"‹›]/g;
+function sansGuillemets<T extends { w: string }>(ws: T[]): T[] {
+  return ws.map((x) => ({ ...x, w: x.w.replace(GUILLEMETS, "").replace(/\s+/g, " ").trim() }));
+}
+
 /** mixes two #RRGGBB colours, t = 0 -> a, t = 1 -> b */
 const mix = (a: string, b: string, t: number) => {
   const p = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
@@ -23,7 +29,7 @@ const PillCaption: React.FC = () => {
   const { reel, theme, fps } = useReel();
   const frame = useCurrentFrame();
   const t = frame / fps + theme.caption.lead;
-  const words = reel.words.words;
+  const words = sansGuillemets(reel.words.words);
   let cur = -1;
   for (let i = 0; i < words.length; i++) if (words[i].start <= t) cur = i;
   if (cur < 0) return null;
@@ -71,7 +77,7 @@ const FilmCaption: React.FC = () => {
   const { reel, theme, fps } = useReel();
   const frame = useCurrentFrame();
   const t = frame / fps + 0.05;
-  const words = reel.words.words;
+  const words = sansGuillemets(reel.words.words);
   let cur = -1;
   for (let i = 0; i < words.length; i++) if (words[i].start <= t) cur = i;
   if (cur < 0) return null;
@@ -116,7 +122,7 @@ const LineCaption: React.FC = () => {
   const { reel, theme, fps } = useReel();
   const frame = useCurrentFrame();
   const t = frame / fps + theme.caption.lead;
-  const words = reel.words.words;
+  const words = sansGuillemets(reel.words.words);
   let cur = -1;
   for (let i = 0; i < words.length; i++) if (words[i].start <= t) cur = i;
   if (cur < 0) return null;
@@ -186,7 +192,7 @@ const BoiteCaption: React.FC = () => {
   const { reel, theme, fps } = useReel();
   const frame = useCurrentFrame();
   const t = frame / fps + 0.05;
-  const words = reel.words.words;
+  const words = sansGuillemets(reel.words.words);
   let cur = -1;
   for (let i = 0; i < words.length; i++) if (words[i].start <= t) cur = i;
   if (cur < 0) return null;
@@ -219,7 +225,7 @@ const PopCaption: React.FC = () => {
   const { reel, theme, fps } = useReel();
   const frame = useCurrentFrame();
   const t = frame / fps + 0.04;
-  const words = reel.words.words;
+  const words = sansGuillemets(reel.words.words);
   let cur = -1;
   for (let i = 0; i < words.length; i++) if (words[i].start <= t) cur = i;
   if (cur < 0) return null;

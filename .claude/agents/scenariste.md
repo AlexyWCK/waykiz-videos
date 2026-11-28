@@ -13,6 +13,8 @@ Lis une seule fois, et rien d'autre :
 - `brand/publication.md`, `brand/faits.md`, `brand/scripts-alexy.md` ;
 - **l'exemple à reproduire** : `motion/reels/si-jetais-electricien/script.txt`, `reel.json` (sans la clé `mouth`) et `publication.json`.
 
+**Jamais de guillemets** (Alexy 28/11) : ni « », ni "", ni “ ” dans script.txt (2D comme 3D) ; une phrase citée s'écrit sans guillemets.
+
 Pour chaque pitch ou script reçu :
 1. **`script.txt`** : une conversation à deux, MARC et VOLT, avec 12 à 15 scènes + `cta` et 95 à 125 mots.
    - **Contenu** :
