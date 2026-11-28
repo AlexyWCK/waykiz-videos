@@ -1,0 +1,28 @@
+# Modèle 3D du 27/11. Script d'Alexy script:lien-avis (le 03/12 a aussi la 2D 2026-12-03-lien-avis-2d).
+== s1
+VOLT: Pourquoi personne n'utilise le lien d'avis de sa fiche *Google* ?
+== s2
+MARC: Moi je dis au client : laissez-moi un *avis*.
+== s3
+VOLT: Et t'en reçois *jamais*.
+== s4
+MARC: Bah… pas *beaucoup*.
+== s5
+VOLT: Pour lui, c'est chercher ta fiche. Trouver le *bouton*.
+== s6
+VOLT: Se connecter. Il le fera *jamais*.
+== s7
+MARC: Il est pas *content* ?
+== s8
+VOLT: Si. C'est juste trop *compliqué*.
+== s9
+VOLT: Ta fiche te donne un lien qui ouvre direct la fenêtre d'*avis*.
+== s10
+VOLT: Tu l'envoies par SMS le jour où tu finis le *chantier*.
+== s11
+VOLT: Et tu le mets en QR code sur ta *facture*.
+== s12
+MARC: Un clic, et l'avis est *écrit*.
+== cta
+VOLT: Commente *APPEL*,
+je te montre où trouver ton *lien*.

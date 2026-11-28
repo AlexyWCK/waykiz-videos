@@ -23,8 +23,20 @@ import r_2026_11_30_rdv_words from "./2026-11-30-rdv/words.json";
 import r_2026_11_30_rdv_config from "./2026-11-30-rdv/reel.json";
 import r_2026_11_30_rdv_perte_words from "./2026-11-30-rdv-perte/words.json";
 import r_2026_11_30_rdv_perte_config from "./2026-11-30-rdv-perte/reel.json";
+import r_2026_12_01_photo_2d_words from "./2026-12-01-photo-2d/words.json";
+import r_2026_12_01_photo_2d_config from "./2026-12-01-photo-2d/reel.json";
+import r_2026_12_01_photo_3d_words from "./2026-12-01-photo-3d/words.json";
+import r_2026_12_01_photo_3d_config from "./2026-12-01-photo-3d/reel.json";
 import r_2026_12_01_photo_chantier_words from "./2026-12-01-photo-chantier/words.json";
 import r_2026_12_01_photo_chantier_config from "./2026-12-01-photo-chantier/reel.json";
+import r_2026_12_02_devis_2d_words from "./2026-12-02-devis-2d/words.json";
+import r_2026_12_02_devis_2d_config from "./2026-12-02-devis-2d/reel.json";
+import r_2026_12_02_devis_3d_words from "./2026-12-02-devis-3d/words.json";
+import r_2026_12_02_devis_3d_config from "./2026-12-02-devis-3d/reel.json";
+import r_2026_12_03_lien_avis_2d_words from "./2026-12-03-lien-avis-2d/words.json";
+import r_2026_12_03_lien_avis_2d_config from "./2026-12-03-lien-avis-2d/reel.json";
+import r_2026_12_03_lien_avis_3d_words from "./2026-12-03-lien-avis-3d/words.json";
+import r_2026_12_03_lien_avis_3d_config from "./2026-12-03-lien-avis-3d/reel.json";
 import r_2d_appel_3_raisons_words from "./2d-appel-3-raisons/words.json";
 import r_2d_appel_3_raisons_config from "./2d-appel-3-raisons/reel.json";
 import r_2d_reponse_avis_words from "./2d-reponse-avis/words.json";
@@ -59,7 +71,13 @@ export const reels: Record<string, Reel> = {
   "2026-11-30-appel-2d": { scenes: {}, words: r_2026_11_30_appel_2d_words as WordsData, config: r_2026_11_30_appel_2d_config as ReelConfig },
   "2026-11-30-rdv": { scenes: {}, words: r_2026_11_30_rdv_words as WordsData, config: r_2026_11_30_rdv_config as ReelConfig },
   "2026-11-30-rdv-perte": { scenes: {}, words: r_2026_11_30_rdv_perte_words as WordsData, config: r_2026_11_30_rdv_perte_config as ReelConfig },
+  "2026-12-01-photo-2d": { scenes: {}, words: r_2026_12_01_photo_2d_words as WordsData, config: r_2026_12_01_photo_2d_config as ReelConfig },
+  "2026-12-01-photo-3d": { scenes: {}, words: r_2026_12_01_photo_3d_words as WordsData, config: r_2026_12_01_photo_3d_config as ReelConfig },
   "2026-12-01-photo-chantier": { scenes: {}, words: r_2026_12_01_photo_chantier_words as WordsData, config: r_2026_12_01_photo_chantier_config as ReelConfig },
+  "2026-12-02-devis-2d": { scenes: {}, words: r_2026_12_02_devis_2d_words as WordsData, config: r_2026_12_02_devis_2d_config as ReelConfig },
+  "2026-12-02-devis-3d": { scenes: {}, words: r_2026_12_02_devis_3d_words as WordsData, config: r_2026_12_02_devis_3d_config as ReelConfig },
+  "2026-12-03-lien-avis-2d": { scenes: {}, words: r_2026_12_03_lien_avis_2d_words as WordsData, config: r_2026_12_03_lien_avis_2d_config as ReelConfig },
+  "2026-12-03-lien-avis-3d": { scenes: {}, words: r_2026_12_03_lien_avis_3d_words as WordsData, config: r_2026_12_03_lien_avis_3d_config as ReelConfig },
   "2d-appel-3-raisons": { scenes: {}, words: r_2d_appel_3_raisons_words as WordsData, config: r_2d_appel_3_raisons_config as ReelConfig },
   "2d-reponse-avis": { scenes: {}, words: r_2d_reponse_avis_words as WordsData, config: r_2d_reponse_avis_config as ReelConfig },
   "avis-concurrent": { scenes: {}, words: r_avis_concurrent_words as WordsData, config: r_avis_concurrent_config as ReelConfig },

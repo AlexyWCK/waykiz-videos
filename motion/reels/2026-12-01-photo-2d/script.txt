@@ -1,0 +1,23 @@
+# Style 2D v2 « EvoRating pop ». Script d'Alexy script:photo-chantier (le 01/12 a aussi la 3D 2026-12-01-photo-3d).
+== s1
+VOLT: Aujourd'hui, on prend une photo de chantier *ensemble*.
+== s2
+MARC: Bah… ça paraît *évident*, non ?
+== s3
+VOLT: La plupart des électriciens la prennent *mal*.
+== s4
+VOLT: Un : chantier *terminé*, rien qui traîne.
+Deux : de la *lumière*, volets ouverts.
+Trois : un tableau propre et *étiqueté*.
+== s5
+MARC: Et ça change *vraiment* quelque chose ?
+== s6
+VOLT: Quatre : un avant et un *après*.
+Cinq : sur ta fiche Google, chaque *semaine*.
+== s7
+MARC: Et une belle photo trouvée sur *internet* ?
+== s8
+VOLT: Jamais. Le client veut voir *ton* travail.
+== cta
+VOLT: Commente *APPEL*,
+je regarde les photos de ta *fiche*.

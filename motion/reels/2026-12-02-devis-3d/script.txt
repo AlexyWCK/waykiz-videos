@@ -1,0 +1,28 @@
+# Modèle 3D du 27/11. Script d'Alexy script:page-devis (le 02/12 a aussi la 2D 2026-12-02-devis-2d).
+== s1
+VOLT: Prends ton dernier devis. Remplace ton nom par celui d'un *concurrent*.
+== s2
+MARC: Pour quoi *faire* ?
+== s3
+VOLT: Est-ce que le client verrait la *différence* ?
+== s4
+MARC: Euh… *non*.
+== s5
+VOLT: Alors il choisira le moins *cher*.
+== s6
+MARC: Et je fais *comment* ?
+== s7
+VOLT: Tu ajoutes une seule page à ton *devis*.
+== s8
+VOLT: Qui tu es, avec une photo de ton *équipe*.
+== s9
+VOLT: Tes avis clients. Et deux ou trois vrais *chantiers*.
+== s10
+VOLT: Et pourquoi toi. Comme ton tableau étiqueté, schéma *remis*.
+== s11
+MARC: Et je dis que je suis plus cher à cause des *charges* ?
+== s12
+VOLT: Jamais. Il veut savoir ce qu'il *gagne* à te choisir.
+== cta
+VOLT: Commente *APPEL*,
+je t'envoie le modèle de cette *page*.

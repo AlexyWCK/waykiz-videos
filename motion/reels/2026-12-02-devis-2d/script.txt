@@ -1,0 +1,22 @@
+# Style 2D v2 « EvoRating pop ». Script d'Alexy script:page-devis (le 02/12 a aussi la 3D 2026-12-02-devis-3d).
+== s1
+VOLT: Prends ton dernier devis. Remplace ton nom par celui d'un *concurrent*.
+== s2
+MARC: Bah… le client verrait la *différence*, non ?
+== s3
+VOLT: Non. Alors il choisira le moins *cher*.
+== s4
+VOLT: Ajoute une seule page à ton devis.
+Qui tu es, avec ton *équipe*.
+Tes avis *clients*.
+Deux ou trois vrais *chantiers*.
+== s5
+MARC: Et je dis que je suis plus cher à cause des *charges* ?
+== s6
+VOLT: Jamais. Le client s'en *fiche*.
+Montre ce qu'il *gagne*, comme ton tableau étiqueté.
+== s7
+MARC: Une page, et je sors du *lot*.
+== cta
+VOLT: Commente *APPEL*,
+je t'envoie le modèle de cette *page*.
