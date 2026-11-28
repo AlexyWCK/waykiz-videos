@@ -5,22 +5,18 @@ date,jour,format,brique,mot,metier,angle,accroche,statut,slug,essais
 2026-11-26,jeudi,explicatif mythe,B3,DEVIS,electricien,l'idée reçue,"Ton devis sans réponse, c'est pas un non. (le client a juste oublié : relances automatiques à deux, sept et quinze jours)",programme,2026-11-26-devis-oublie,1
 2026-11-27,vendredi,3D identification,B3,DEVIS,plombier,"la scène vécue · structure « Deux artisans » (au camion, rue)","« Je réfléchis et je vous redis. » Tu l'as jamais revu. (phrase de client ; relances à deux, sept et quinze jours)",programme,2026-11-27-relance-devis-plombier,1
 2026-11-28,samedi,3D dialogue (script d'Alexy),B2,APPEL,electricien,script:si-jetais-electricien,Si j'étais électricien à mon compte aujourd'hui…,programme,si-jetais-electricien,0
-2026-11-29,dimanche,3D dialogue (script d'Alexy),B1,APPEL,electricien,script:appel-3-raisons,La dernière fois que ton téléphone a sonné pendant que t'étais sur un chantier…,a_revoir,2026-11-29-appel,1
-2026-11-30,lundi,3D dialogue (script d'Alexy),B2,APPEL,electricien,script:photo-chantier,"Aujourd'hui, on prend une photo de chantier ensemble.",a_faire,,0
-2026-12-01,mardi,3D dialogue (script d'Alexy),B3,APPEL,electricien,script:page-devis,Prends ton dernier devis. Remplace ton nom par celui d'un concurrent.,a_faire,,0
-2026-12-02,mercredi,3D dialogue (script d'Alexy),B2,APPEL,electricien,script:lien-avis,Mais pourquoi personne n'utilise le lien d'avis de sa fiche Google ?,a_faire,,0
-2026-12-03,jeudi,3D dialogue (script d'Alexy),B2,APPEL,electricien,script:fiche-15-minutes,Je m'en fous que t'aies pas le temps de t'occuper de Google.,a_faire,,0
-2026-12-04,vendredi,3D dialogue (script d'Alexy),B5,APPEL,electricien,script:bon-artisan-pub,On dit souvent qu'un bon artisan n'a pas besoin de pub.,a_faire,,0
-2026-12-05,samedi,3D dialogue (script d'Alexy),B2,APPEL,electricien,script:reponse-avis,Je comprends toujours pas pourquoi tu réponds à tes avis Google avec un simple « Merci beaucoup ! »,a_faire,,0
-2026-12-06,dimanche,3D analyse,B2,AVIS,electricien,le pourquoi · structure « la liste »,"Ton concurrent a pas un meilleur travail que toi. Il a juste ça. (pertinence, distance, notoriété : critères publiés par Google, source à l'écran)",a_faire,,0
-2026-12-07,lundi,3D calcul,B6,RDV,chauffagiste,la perte · structure « le calcul en direct »,Combien te coûte un client qui oublie son rendez-vous ? (calcul : hypothèses posées à l'écran ; rappels la veille et deux heures avant),a_faire,,
-2026-12-08,mardi,3D identification,B8,ADMIN,electricien,"la scène vécue · structure « Le compte à rebours » (8 h, 13 h, 22 h)","Il est vingt-deux heures. T'as encore tes mails à trier. (assistant admin : tri, brouillons, résumé sur Telegram)",a_faire,,
-2026-12-09,mercredi,3D astuce,B4,CASH,chauffagiste,l'idée reçue · structure « le vrai / faux »,"La facture électronique, ça concerne pas les artisans ? Faux. (PME et micro-entreprises : émission au 1er septembre 2027, source à l'écran)",a_faire,,
-2026-12-10,jeudi,3D mythe,B5,CLIENTS,plombier,l'erreur · structure « avant / après »,Arrête de laisser une demande de devis attendre jusqu'au soir. (rappel du lead en moins de cinq minutes),a_faire,,
-2026-12-11,vendredi,3D identification,B7,ENTRETIEN,chauffagiste,la scène vécue · structure « Côté client » (cuisine),Personne t'a rappelé pour l'entretien de ta chaudière ? Ton chauffagiste non plus. (relance des anciens clients au bon moment),a_faire,,
-2026-12-12,samedi,3D demo,B3,DEVIS,electricien,la preuve · structure « Pris sur le fait » (chantier),"Ton devis dort dans sa boîte mail. Regarde ce qui le réveille. (relances à deux, sept et quinze jours, montrées à l'écran)",a_faire,,
-2026-12-13,dimanche,3D analyse,B2,AVIS,plombier,le pourquoi · structure « la question du commentaire »,"On m'a demandé : est-ce que je peux demander un avis à un client ? (oui, le lien Google officiel ; relance trois jours après)",a_faire,,
-2026-12-14,lundi,3D calcul,B1,APPEL,electricien,la perte · structure « Le conseil de Volt »,"Ton pire concurrent, c'est ta messagerie. (B1 : un SMS part dans la minute)",a_faire,,
-2026-12-15,mardi,3D identification,B1,APPEL,climaticien,la scène vécue · structure « Pris sur le fait » (chantier),POV : tu installes une clim en hauteur et ton téléphone sonne.,a_faire,,
-2026-12-16,mercredi,3D astuce,B3,DEVIS,electricien,l'astuce · structure « le pas-à-pas »,Envoie ce SMS exact à tes devis restés sans réponse.,a_faire,,
-2026-12-17,jeudi,3D mythe,B6,RDV,plombier,l'idée reçue · structure « le vrai / faux » (bureau_nuit),"« Un lapin sur un chantier, tu peux rien y faire. » Faux.",a_faire,,
+2026-11-29,dimanche,2D VS,B2,APPEL,electricien,script:reponse-avis,Tu réponds encore « Merci beaucoup » à tes avis Google ?,programme,2d-reponse-avis,0
+2026-11-30,lundi,3D conseil,B1,APPEL,electricien,script:appel-3-raisons,La dernière fois que ton téléphone a sonné pendant que t'étais sur un chantier…,a_revoir,2026-11-29-appel,1
+2026-12-01,mardi,2D méthode,B2,APPEL,electricien,script:photo-chantier,"Aujourd'hui, on prend une photo de chantier ensemble.",a_faire,,0
+2026-12-02,mercredi,3D scène vécue,B3,APPEL,electricien,script:page-devis,Prends ton dernier devis. Remplace ton nom par celui d'un concurrent.,a_faire,,0
+2026-12-03,jeudi,2D VS,B2,APPEL,electricien,script:lien-avis,Mais pourquoi personne n'utilise le lien d'avis de sa fiche Google ?,a_faire,,0
+2026-12-04,vendredi,3D provocation,B2,APPEL,electricien,script:fiche-15-minutes,Je m'en fous que t'aies pas le temps de t'occuper de Google.,a_faire,,0
+2026-12-05,samedi,2D POV client,B5,APPEL,electricien,script:bon-artisan-pub,On dit souvent qu'un bon artisan n'a pas besoin de pub.,a_faire,,0
+2026-12-06,dimanche,3D plan,B3,APPEL,electricien,script:devis-qui-dorment,Ouvre ta boîte mail. Compte tes devis sans réponse.,a_faire,,0
+2026-12-07,lundi,3D conseil,B6,APPEL,electricien,script:rdv-lapin,T'as déjà fait quarante minutes de route pour trouver une porte fermée ?,a_faire,,0
+2026-12-08,mardi,2D méthode,B7,APPEL,electricien,script:anciens-clients-3-messages,Tes prochains chantiers sont peut-être déjà dans ton téléphone.,a_faire,,0
+2026-12-09,mercredi,3D scène vécue,B1,APPEL,electricien,script:samedi-8h,"Samedi, huit heures. T'es enfin au calme.",a_faire,,0
+2026-12-10,jeudi,2D VS,B3,APPEL,electricien,script:relance-devis-vs,"« Alors, vous avez réfléchi ? »",a_faire,,0
+2026-12-11,vendredi,3D provocation,B4,APPEL,electricien,script:facture-electronique,"La facture électronique, ça concerne pas les artisans ? Faux.",a_faire,,0
+2026-12-12,samedi,2D POV client,B1,APPEL,plombier,script:pov-client-sms,POV : t'as une fuite. T'appelles un plombier.,a_faire,,0
+2026-12-13,dimanche,3D plan,B2,APPEL,plombier,script:si-jetais-plombier,Si j'étais plombier à mon compte aujourd'hui…,a_faire,,0

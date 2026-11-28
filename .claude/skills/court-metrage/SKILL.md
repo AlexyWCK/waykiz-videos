@@ -11,6 +11,8 @@ description: Fabrique UN Reel Instagram Waykiz au modèle validé par Alexy le 2
 - Cartes en hologramme.
 - Sous-titres sur une ligne, recalés sur la voix.
 
+**Deuxième style, la 2D** : le modèle est `motion/reels/2d-reponse-avis`, validé le 28/11. Ce sont de vrais décors illustrés selon la situation, Volt seulement dans son bureau, la voix Charon et des sous-titres pop (`catalogue.md > Le style 2D v2`). Un film est soit tout en 3D, soit tout en 2D.
+
 Si Alexy donne un script, range-le d'abord dans `brand/scripts-alexy.md` (`## script:<id>`), puis adapte-le sans le réécrire.
 
 Tout se passe dans `motion/` (moteur Remotion + 3D). Python IA : `..\.venv-ia\Scripts\python`. Toujours `$env:PYTHONIOENCODING='utf-8'`.

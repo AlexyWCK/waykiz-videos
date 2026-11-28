@@ -112,13 +112,13 @@ Apprentissages : {lire('brand/apprentissages.md')[:3000]}
 Veille : {lire('brand/veille.md')[:3000]}
 
 Propose une ligne pour chacune de ces dates : {', '.join(f'{d.isoformat()} ({JOURS[d.weekday()]})' for d in dates)}.
-Le format suit la grille du jour de la semaine. TOUS les formats sont des films 3D (Alexy, 26/11 : le motion design 2D est retiré) ; l'angle précise la structure 3D (décors du catalogue) et un décor différent des 2 lignes précédentes. Accroche : la 1re phrase dite, style meilleurs créateurs, en « tu », 12 mots max,
+Le format suit la grille du jour de la semaine de strategie-contenu.md : 4 films 3D et 3 vidéos 2D par semaine, jamais deux jours de suite dans le même style (format = « 3D … » ou « 2D … »). L'angle précise la structure. Accroche : la 1re phrase dite, style meilleurs créateurs, en « tu », 12 mots max,
 chiffrée seulement si le calcul (hypothèse) est montré, aucun chiffre absent de faits.md (pas de « 48 h », « 20 clients », « 50 avis »).
 VARIER (retour d'Alexy) : chaque accroche prend un modèle différent des 6 précédentes (situation vécue, question qui pique,
 contre-intuitif, erreur, ordre, POV, phrase de client, confidence) ; jamais deux accroches de suite qui commencent par le métier suivi de « : »
 ni deux qui commencent par « Pourquoi » ou « Voilà ». Modèles d'accroche et structures : voir ci-dessous.
 {lire('motion/docs/histoires.md').split('## Retours d' + chr(39) + 'Alexy du 24/11/2026 au soir')[-1]} Rien d'inventé (pas de statistique sans source, pas de faux client).
-Réponds en JSON : {{"lignes": [{{"date": "AAAA-MM-JJ", "jour": "...", "format": "3D identification|3D calcul|3D astuce|3D mythe|3D demo|3D analyse", "brique": "B1..B9", "mot": "MOTCLE", "metier": "electricien|plombier|chauffagiste|climaticien", "angle": "...", "accroche": "..."}}]}}"""
+Réponds en JSON : {{"lignes": [{{"date": "AAAA-MM-JJ", "jour": "...", "format": "3D conseil|3D scène vécue|3D provocation|3D plan|2D méthode|2D VS|2D POV client", "brique": "B1..B9", "mot": "MOTCLE", "metier": "electricien|plombier|chauffagiste|climaticien", "angle": "...", "accroche": "..."}}]}}"""
     rep = demander(consigne, json_out=True, temperature=0.9)
     for l in rep.get("lignes", []):
         if l.get("date") in [d.isoformat() for d in dates] and not any(r["date"] == l["date"] for r in rows):
@@ -164,9 +164,13 @@ def script_alexy(ligne):
     ang = (ligne.get("angle") or "").strip()
     if not ang.startswith("script:"):
         return ""
-    txt = lire("brand/scripts-alexy.md")
-    regles = txt.split("## script:")[0]
-    bloc = next((b for b in txt.split("## script:")[1:] if b.split(chr(10), 1)[0].strip().startswith(ang[7:])), "")
+    bloc, d_alexy = "", True
+    for fich in ("brand/scripts-alexy.md", "brand/scripts-programme.md"):
+        txt = lire(fich)
+        b = next((b for b in txt.split("## script:")[1:] if b.split(chr(10), 1)[0].strip() == ang[7:]), "")
+        if b:
+            bloc, d_alexy, regles = b, fich.endswith("alexy.md"), lire("brand/scripts-alexy.md").split("## script:")[0]
+            break
     if not bloc:
         return ""
     return f"""
@@ -178,7 +182,22 @@ def script_alexy(ligne):
 --- fin ---
 Adapte CE script au modèle (conversation Marc / Volt, une prise) : garde son hook et ses phrases clés presque mot pour mot,
 garde son ordre et son CTA (mot-clé {ligne['mot']}), écris les chiffres en lettres. N'invente rien qui n'y soit pas.
-Ses phrases sont validées par Alexy : elles sont autorisées même si elles ne sont pas dans faits.md."""
+""" + ("Ses phrases sont validées par Alexy : elles sont autorisées même si elles ne sont pas dans faits.md." if d_alexy
+           else "Ce script a été écrit pour la grille : garde-le, mais tout fait doit rester dans faits.md.")
+
+
+FORMAT_2D = ("FORMAT 2D « décors illustrés » (validé par Alexy le 28/11, exemple 2d-reponse-avis, catalogue.md > Le style 2D v2) : "
+    "une petite comédie dessinée. Personnages : MARC (who artisan, l'électricien), VOLT (who volt) et si besoin la CLIENTE (who cliente), trois au plus. "
+    "Tous les plans : \"set\": \"sk_studio\" et un \"decor\" selon la situation : bureau (Volt, chez lui), chantier (Marc au travail), cuisine ou salon_nuit (la cliente chez elle). "
+    "Volt n'apparaît QUE dans le décor bureau (ailleurs il parle hors champ). Placement : x, y (pieds, 1880 à 2080), taille (0.8 à 1.1), entre (bas, gauche, droite). "
+    "Chaque plan montre un grand objet qui explique : avis (téléphone avec avis Google, réponse qui s'écrit, tampon), vs (la mauvaise carte contre la bonne), liste (lignes qui se cochent sur leurs mots), "
+    "et le dernier plan cta {question, mot, sous, quand}. Le plan 1 montre le problème dès l'image 0 (objet + tampon avant 1 s). "
+    "transition : whip, rond ou tombe, jamais deux fois la même de suite ; cam {cadre: large ou gros_plan, move: avance, punch: un mot fort}. "
+    "fond jaune (surprise) ou rouge (problème) en voile sur un moment fort. 9 à 12 plans + cta, 85 à 110 mots, AUCUNE direction [ton]. Pas de clé photos.")
+
+
+def deux_d(ligne):
+    return str(ligne.get("format", "")).strip().upper().startswith("2D")
 
 
 def consignes_ecriture(ligne):
@@ -194,7 +213,7 @@ publication doit contenir aussi "linkedin" : texte LinkedIn à la première pers
 5 à 10 lignes courtes, une observation, le mécanisme, ce que fait le système, une question à la fin pour les commentaires, 3 hashtags max,
 pas de « écris MOT en commentaire », rien d'inventé (pas d'anecdote, pas de client fictif).
 Voix disponibles (reel.voix : nom du script -> une de ces voix) : {', '.join(voix)}.
-{"FORMAT EXPLICATIF (motion design, voix off de Volt seule, set \"explication\" dans chaque plan, voir histoires.md > Format « Explicatif ») : 8 ou 9 scènes, 25-32 s. Photos : reel.json > \"photos\" = {\"nom_local\": \"banque:<nom>\"} en choisissant UNIQUEMENT dans cette banque : " + ", ".join(banque) + ". Couverture style choc_clair." if explicatif else "FORMAT 3D « vidéos modèles » (validé par Alexy le 27/11, exemple si-jetais-electricien, histoires.md > Retours du 27/11) : UNE CONVERSATION entre l'artisan (MARC) et VOLT, DEUX personnages seulement. L'artisan parle à Volt par son nom, Volt répond court et sec, l'artisan relance (« Pourquoi ? », « C'est tout ? », « Et … alors ? »). Répliques de 1 à 12 mots, un plan par réplique, champ / contrechamp, 12 à 15 plans + cta, 95 à 125 mots. AUCUNE direction [ton] dans script.txt (la voix est jouée d'une seule prise). Décor nuit_modele dans TOUS les plans, artisan who=artisan_sobre assis au fauteuil (x -0.78, z -1.3, rot 35, pose assis), Volt sur la table (x 0.15, z -1.0, y 0.74, rot -30). Caméra douce (avance, fixe, recule, gauche, droite), jamais de textes impact ni tampon, pas de bandeau, compteur ni progression. Les explications en cartes holo (\"holo\": true, \"flou\": 0.2, cam deux avec \"visee\": 0.75) ou fenêtre. Pas de clé photos."}
+{FORMAT_2D if deux_d(ligne) else "FORMAT EXPLICATIF (motion design, voix off de Volt seule, set \"explication\" dans chaque plan, voir histoires.md > Format « Explicatif ») : 8 ou 9 scènes, 25-32 s. Photos : reel.json > \"photos\" = {\"nom_local\": \"banque:<nom>\"} en choisissant UNIQUEMENT dans cette banque : " + ", ".join(banque) + ". Couverture style choc_clair." if explicatif else "FORMAT 3D « vidéos modèles » (validé par Alexy le 27/11, exemple si-jetais-electricien, histoires.md > Retours du 27/11) : UNE CONVERSATION entre l'artisan (MARC) et VOLT, DEUX personnages seulement. L'artisan parle à Volt par son nom, Volt répond court et sec, l'artisan relance (« Pourquoi ? », « C'est tout ? », « Et … alors ? »). Répliques de 1 à 12 mots, un plan par réplique, champ / contrechamp, 12 à 15 plans + cta, 95 à 125 mots. AUCUNE direction [ton] dans script.txt (la voix est jouée d'une seule prise). Décor nuit_modele dans TOUS les plans, artisan who=artisan_sobre assis au fauteuil (x -0.78, z -1.3, rot 35, pose assis), Volt sur la table (x 0.15, z -1.0, y 0.74, rot -30). Caméra douce (avance, fixe, recule, gauche, droite), jamais de textes impact ni tampon, pas de bandeau, compteur ni progression. Les explications en cartes holo (\"holo\": true, \"flou\": 0.2, cam deux avec \"visee\": 0.75) ou fenêtre. Pas de clé photos."}
 
 Documents (n'utilise que ce qui y figure) :
 === motion/docs/histoires.md ===
@@ -208,7 +227,7 @@ Documents (n'utilise que ce qui y figure) :
 === brand/publication.md (sections 1 à 4) ===
 {lire('brand/publication.md').split('## 5.')[0]}
 === Exemple complet du même format ===
-{exemple('avis-explique' if explicatif else 'si-jetais-electricien')}
+{exemple('2d-reponse-avis' if deux_d(ligne) else 'si-jetais-electricien')}
 
 === Les 6 dernières vidéos (interdit de reprendre leur structure ou leur modèle d'accroche) ===
 {historique()}
@@ -235,7 +254,7 @@ def scenes_du_script(txt):
     return scenes
 
 
-def verifier(rep, explicatif):
+def verifier(rep, explicatif, d2=False):
     errs = []
     txt, reel, pub = rep.get("script_txt", ""), rep.get("reel") or {}, rep.get("publication") or {}
     sc = scenes_du_script(txt)
@@ -289,7 +308,14 @@ def verifier(rep, explicatif):
     for k in ("structure", "modele_accroche"):
         if not reel.get(k):
             errs.append(f"reel.json : « {k} » manque (histoires.md > « innover, être clair, varier »)")
-    if not explicatif:
+    if d2:
+        spks = set(re.findall(r"^([A-ZÀ-Ý][A-ZÀ-Ý0-9_]{1,19})\s*(?:\[[^\]]*\])?:", txt, re.M))
+        if len(spks) > 3:
+            errs.append(f"2D : trois personnages au plus (MARC, VOLT, CLIENTE), pas {len(spks)}")
+        for k, sh in shots.items():
+            if sh.get("decor") not in ("bureau", "chantier", "cuisine", "salon_nuit"):
+                errs.append(f"plan {k} : \"decor\" doit être bureau, chantier, cuisine ou salon_nuit (le lieu de la scène)")
+    elif not explicatif:
         spks = set(re.findall(r"^([A-ZÀ-Ý][A-ZÀ-Ý0-9_]{1,19})\s*(?:\[[^\]]*\])?:", txt, re.M))
         if len(spks) > 2:
             errs.append(f"deux personnages seulement (MARC et VOLT), pas {len(spks)} : {', '.join(sorted(spks))}")
@@ -352,7 +378,7 @@ def ecrire(ligne):
         consigne = base if rep is None else (base + "\n\n=== Ta version précédente ===\n" + json.dumps(rep, ensure_ascii=False)
                                              + "\n\n=== À corriger (obligatoire) ===\n" + retour)
         rep = demander(consigne, json_out=True, temperature=0.8)
-        errs = verifier(rep, explicatif)
+        errs = verifier(rep, explicatif, deux_d(ligne))
         if errs:
             retour = "\n".join("- " + e for e in errs)
             print(f"  tour {tour + 1} : {len(errs)} erreur(s) de forme")
@@ -370,6 +396,7 @@ def ecrire(ligne):
                 retour = "Faits inventés ou non autorisés (à reformuler en hypothèse ou à retirer) :\n" + "\n".join("- " + f for f in fautes)
                 continue
             rep["publication"]["viralite"] = {"note": vir, "pourquoi": r.get("pourquoi", "")}
+            rep["_2d"] = deux_d(ligne)
             return rep
         retour = f"Note {note}/10, viralité {vir}/100 (il faut 8 et 90). Correctifs du relecteur :\n" + "\n".join("- " + c for c in r.get("correctifs", []))
     # dernier recours : un bon script qui n'a plus que des fautes de faits -> on corrige seulement ces phrases
@@ -378,9 +405,10 @@ def ecrire(ligne):
         rep = demander("Corrige UNIQUEMENT ces phrases dans l'objet JSON ci-dessous (script_txt, reel, publication), sans rien changer d'autre, "
                        "en suivant la reformulation proposée. Réponds par l'objet JSON complet corrigé.\n\nFautes :\n"
                        + "\n".join("- " + f for f in fautes) + "\n\nObjet :\n" + json.dumps(rep, ensure_ascii=False), json_out=True, temperature=0.1)
-        if not verifier(rep, explicatif) and not verifier_faits(rep):
+        if not verifier(rep, explicatif, deux_d(ligne)) and not verifier_faits(rep):
             print("  faits corrigés en dernier recours")
             rep["publication"]["viralite"] = {"note": vir, "pourquoi": r.get("pourquoi", "")}
+            rep["_2d"] = deux_d(ligne)
             return rep
     return None
 
@@ -408,8 +436,37 @@ def modele_video(rep):
     return rep
 
 
+def modele_2d(rep):
+    """Le modèle 2D validé par Alexy le 28/11 (2d-reponse-avis) imposé quoi qu'écrive Gemini : décors illustrés selon la
+    situation, Volt seulement dans son bureau, voix posée de Volt (Charon), sous-titres pop d'une ligne, dialogue d'une prise."""
+    reel = rep["reel"]
+    rep["script_txt"] = re.sub(r"^([A-ZÀ-Ý][A-ZÀ-Ý0-9_]{1,19})\s*\[[^\]]*\]\s*:", r"\1:", rep["script_txt"], flags=re.M)
+    reel.update({"dialogue": True, "vitesse": 1.0, "accelere": {"apres": 3, "vitesse": 1.06}})
+    reel["voix"] = {"marc": "artisan", "volt": "volt", "cliente": "cliente", **{k: v for k, v in (reel.get("voix") or {}).items() if k not in ("marc", "volt", "cliente")}}
+    reel["voix_gemini"] = {"volt": "Charon", "_perso": {
+        "volt": "Volt, la mascotte : voix posée, chaleureuse et souriante, qui donne un bon conseil à un ami artisan",
+        "artisan": "Marc, un électricien de 40 ans, naturel, un peu pris en défaut puis convaincu",
+        "cliente": "une cliente de 45 ans, naturelle, pressée puis rassurée"}}
+    reel["direction_dialogue"] = ("Joue ce dialogue en français de France, naturellement, comme des personnes qui se parlent vraiment : ton posé et chaleureux, "
+                                  "sourire dans la voix, débit fluide et vivant, bien articulé, aucune voix de pub ni d'exagération. Ne dis rien d'autre que les répliques.")
+    reel["noms"] = {"marc": "MARC", "volt": "VOLT", "cliente": "LA CLIENTE"}
+    reel["theme"] = {"handover": 0.05, "caption": {"style": "pop", "top": 1060, "size": 92, "weight": 900}}
+    reel.setdefault("musique", {"humeur": "positif", "volume": 0.14})
+    for sh in (reel.get("shots") or {}).values():
+        sh["set"] = "sk_studio"
+        who = {m.get("who") for m in sh.get("cast", [])}
+        if sh.get("decor") not in ("bureau", "chantier", "cuisine", "salon_nuit"):
+            sh["decor"] = "chantier" if "artisan" in who else "cuisine" if "cliente" in who else "bureau"
+        if sh["decor"] != "bureau":
+            sh["cast"] = [m for m in sh.get("cast", []) if m.get("who") != "volt"]
+        for m in sh.get("cast", []):
+            if m.get("who") in ("artisan_sobre", "electricien_casque", "patron"):
+                m["who"] = "artisan"
+    return rep
+
+
 def poser(slug, rep):
-    rep = modele_video(rep)
+    rep = modele_2d(rep) if rep.pop("_2d", False) else modele_video(rep)
     d = ROOT / "reels" / slug
     d.mkdir(parents=True, exist_ok=True)
     (d / "script.txt").write_text(rep["script_txt"].strip() + "\n", encoding="utf-8")

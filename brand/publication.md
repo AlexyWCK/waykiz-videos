@@ -48,7 +48,7 @@ Les boutons sont des liens à usage unique, valables 7 jours. Telegram demande �
 
 ### Ce qui manque avant d'activer
 1. **Dans evorating.com : les 3 adresses internes** décrites dans `brand/evorating-api-reels.md` (à coder dans le dépôt Evorating, tester, puis déployer avec l'accord d'Alexy). Le workflow n8n est déjà écrit pour elles.
-2. **Sur le serveur** (`le serveur d'evorating.com`), Alexy crée une fois le dossier `/var/www/evorating/public/reels` et autorise la clé `~/.ssh/reels_evorating` (commandes dans la conversation du 22/11/2026). La connexion se fait par mot de passe : Claude ne s'y connecte pas.
+2. **Sur le serveur** (le serveur d'evorating.com, accès dans les secrets du dépôt), Alexy crée une fois le dossier `/var/www/evorating/public/reels` et autorise la clé `~/.ssh/reels_evorating` (commandes dans la conversation du 22/11/2026). La connexion se fait par mot de passe : Claude ne s'y connecte pas.
 3. **`motion/.env`** (exclu de git) : `REELS_SCP_CIBLE`, `REELS_SSH_CLE`, `REELS_URL_BASE`, `N8N_REELS_DEMANDE_URL`, `N8N_REELS_ETAT_URL`. C'est déjà rempli. Les deux adresses n8n sont secrètes : elles ne doivent pas aller dans git.
 4. Un test sur un reel, puis l'activation du workflow, **par Alexy**.
 
