@@ -37,6 +37,8 @@ import r_2026_12_03_lien_avis_2d_words from "./2026-12-03-lien-avis-2d/words.jso
 import r_2026_12_03_lien_avis_2d_config from "./2026-12-03-lien-avis-2d/reel.json";
 import r_2026_12_03_lien_avis_3d_words from "./2026-12-03-lien-avis-3d/words.json";
 import r_2026_12_03_lien_avis_3d_config from "./2026-12-03-lien-avis-3d/reel.json";
+import r_2026_12_04_fiche_quinze_minutes_words from "./2026-12-04-fiche-quinze-minutes/words.json";
+import r_2026_12_04_fiche_quinze_minutes_config from "./2026-12-04-fiche-quinze-minutes/reel.json";
 import r_2d_appel_3_raisons_words from "./2d-appel-3-raisons/words.json";
 import r_2d_appel_3_raisons_config from "./2d-appel-3-raisons/reel.json";
 import r_2d_reponse_avis_words from "./2d-reponse-avis/words.json";
@@ -78,6 +80,7 @@ export const reels: Record<string, Reel> = {
   "2026-12-02-devis-3d": { scenes: {}, words: r_2026_12_02_devis_3d_words as WordsData, config: r_2026_12_02_devis_3d_config as ReelConfig },
   "2026-12-03-lien-avis-2d": { scenes: {}, words: r_2026_12_03_lien_avis_2d_words as WordsData, config: r_2026_12_03_lien_avis_2d_config as ReelConfig },
   "2026-12-03-lien-avis-3d": { scenes: {}, words: r_2026_12_03_lien_avis_3d_words as WordsData, config: r_2026_12_03_lien_avis_3d_config as ReelConfig },
+  "2026-12-04-fiche-quinze-minutes": { scenes: {}, words: r_2026_12_04_fiche_quinze_minutes_words as WordsData, config: r_2026_12_04_fiche_quinze_minutes_config as ReelConfig },
   "2d-appel-3-raisons": { scenes: {}, words: r_2d_appel_3_raisons_words as WordsData, config: r_2d_appel_3_raisons_config as ReelConfig },
   "2d-reponse-avis": { scenes: {}, words: r_2d_reponse_avis_words as WordsData, config: r_2d_reponse_avis_config as ReelConfig },
   "avis-concurrent": { scenes: {}, words: r_avis_concurrent_words as WordsData, config: r_avis_concurrent_config as ReelConfig },
