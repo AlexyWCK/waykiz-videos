@@ -1,18 +1,18 @@
 # Modèle 3D du 27/11. Script d'Alexy script:lien-avis (le 03/12 a aussi la 2D 2026-12-03-lien-avis-2d).
 == s1
-VOLT: Pourquoi personne n'utilise le lien d'avis de sa fiche *Google* ?
+VOLT: Tes clients sont contents, mais personne te laisse d'avis ? *Normal*.
 == s2
-MARC: Moi je dis au client : laissez-moi un *avis*.
+MARC: Pourtant je leur demande à chaque *fois*.
 == s3
-VOLT: Et t'en reçois *jamais*.
+VOLT: Tu leur dis *quoi* ?
 == s4
-MARC: Bah… pas *beaucoup*.
+MARC: Laissez-moi un avis sur *Google*.
 == s5
 VOLT: Pour lui, c'est chercher ta fiche. Trouver le *bouton*.
 == s6
 VOLT: Se connecter. Il le fera *jamais*.
 == s7
-MARC: Il est pas *content* ?
+MARC: Mais il est *content* !
 == s8
 VOLT: Si. C'est juste trop *compliqué*.
 == s9

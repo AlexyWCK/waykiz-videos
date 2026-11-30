@@ -18,6 +18,12 @@ Lis une fois : `motion/docs/histoires.md`, `brand/strategie.md`, puis pour chaqu
 | Appel | 15 | Un seul appel, le mot-clé de la brique (strategie.md), ce qu'on reçoit en échange est dit. Relis aussi `publication.json` : accroche qui donne envie de lire la suite, mots-clés de recherche, CTA identique à l'écran de fin, titre de couverture concret. |
 | Ton et règles | 15 | **Le sens d'abord** : chaque réplique veut dire quelque chose de précis, en français parlé correct (aucune expression inventée ou traduite, aucune phrase qu'il faudrait expliquer) ; une réplique sans sens = note plafonnée à 6. Phrases qu'un artisan dit vraiment, aucune abréviation dans les répliques, rien d'inventé, on promet ce que le système fait (jamais un résultat), tout chiffre de marché sourcé. |
 
+## La note d'accroche (Alexy 30/11 : « on veut le million de vues ») : à part, sur 100, 90 minimum
+Note le hook seul avec la grille de `brand/accroches.md` (arrêt du pouce 25, « c'est moi » 20, enjeu 20, boucle ouverte 20,
+clair en 2 s 15), en regardant ses 3 couches : la 1re réplique, le titre à l'écran (`"accroche"` du plan s1, obligatoire) et
+la 1re image (l'enjeu visible, plan serré). Sois dur : 90+ seulement si un électricien s'arrête de scroller à coup sûr.
+Sous 90, la viralité est plafonnée à 85 et ton premier correctif propose 3 meilleures accroches. Un script d'Alexy n'y échappe pas.
+
 ## Trois verdicts éliminatoires (retour d'Alexy du 24/11 au soir)
 - **Déjà vu** : même structure ou même modèle d'accroche qu'une des 6 dernières vidéos (liste fournie), ou accroche qui commence encore par « Métier : » → viralité plafonnée à 80.
 - **Pas clair** : une réplique qu'il faut relire pour comprendre, qui sonne écrite, qui ne découle pas de la précédente, ou une béquille (« Disons que… ») → note plafonnée à 7.

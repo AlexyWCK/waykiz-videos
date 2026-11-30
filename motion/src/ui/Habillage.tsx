@@ -10,6 +10,7 @@ import React from "react";
 import { useCurrentFrame } from "remotion";
 import { useReel, wordFrame } from "../context";
 import { ease, prog } from "../motion";
+import { AccrocheView, AccrocheSpec } from "./Accroche";
 
 type Bandeau = { titre: string; sous?: string };
 type Progression = { etapes: string[]; actuelle: number; titre?: string };
@@ -77,11 +78,15 @@ export const Habillage: React.FC = () => {
   const shot = reel.config.shots?.[scenes[si].id];
   if (shot?.card?.type === "fin") return null;
   if (String(shot?.set ?? "").startsWith("sk_")) return null; // le style 2D a son propre habillage (sketch/SketchShot.tsx)
-  if (pr) return <ProgressionView p={pr} f={frame - prFrom} len={Math.max(1, prTo - prFrom)} />;
+  const acc = (shot as any)?.accroche as AccrocheSpec | undefined;
+  const sFrom = Math.round(scenes[si].from * fps), sTo = Math.round(scenes[si].to * fps);
+  const accView = acc ? <AccrocheView a={acc} f={frame - sFrom} len={Math.max(1, sTo - sFrom)} /> : null;
+  if (pr) return <>{accView}<ProgressionView p={pr} f={frame - prFrom} len={Math.max(1, prTo - prFrom)} /></>;
   const plein = !!(shot?.card as any)?.plein; // la preuve en plein écran : on garde le bandeau, on cache le compteur
 
   return (
     <>
+      {accView}
       {band && <BandeauView b={band} f={frame - bandFrom} />}
       {cpt && !plein && <CompteurView c={cpt} frame={frame} />}
     </>

@@ -1,506 +1,511 @@
 {
- "text": "Pourquoi personne n'utilise le lien d'avis de sa fiche Google ? Moi je dis au client : laissez-moi un avis. Et t'en reçois jamais. Bah… pas beaucoup. Pour lui, c'est chercher ta fiche. Trouver le bouton. Se connecter. Il le fera jamais. Il est pas content ? Si. C'est juste trop compliqué. Ta fiche te donne un lien qui ouvre direct la fenêtre d'avis. Tu l'envoies par SMS le jour où tu finis le chantier. Et tu le mets en QR code sur ta facture. Un clic, et l'avis est écrit. Commente APPEL, je te montre où trouver ton lien.",
- "duration": 26.227,
+ "text": "Tes clients sont contents, mais personne te laisse d'avis ? Normal. Pourtant je leur demande à chaque fois. Tu leur dis quoi ? Laissez-moi un avis sur Google. Pour lui, c'est chercher ta fiche. Trouver le bouton. Se connecter. Il le fera jamais. Mais il est content ! Si. C'est juste trop compliqué. Ta fiche te donne un lien qui ouvre direct la fenêtre d'avis. Tu l'envoies par SMS le jour où tu finis le chantier. Et tu le mets en QR code sur ta facture. Un clic, et l'avis est écrit. Commente APPEL, je te montre où trouver ton lien.",
+ "duration": 21.914,
  "segments": [
   {
-   "text": "Pourquoi",
-   "start": 0.0,
-   "end": 0.3
+   "text": "Tes",
+   "start": 0.043,
+   "end": 0.103
+  },
+  {
+   "text": "clients",
+   "start": 0.08,
+   "end": 0.36
+  },
+  {
+   "text": "sont",
+   "start": 0.36,
+   "end": 0.58
+  },
+  {
+   "text": "contents,",
+   "start": 0.58,
+   "end": 0.96
+  },
+  {
+   "text": "mais",
+   "start": 1.24,
+   "end": 1.34
   },
   {
    "text": "personne",
-   "start": 0.459,
-   "end": 0.72
+   "start": 1.515,
+   "end": 1.74
   },
   {
-   "text": "n'utilise",
-   "start": 0.74,
-   "end": 1.02
+   "text": "te",
+   "start": 1.74,
+   "end": 1.98
   },
   {
-   "text": "le",
-   "start": 1.32,
-   "end": 1.44
-  },
-  {
-   "text": "lien",
-   "start": 1.44,
-   "end": 1.7
+   "text": "laisse",
+   "start": 1.98,
+   "end": 2.1
   },
   {
    "text": "d'avis",
-   "start": 1.7,
-   "end": 1.89
-  },
-  {
-   "text": "de",
-   "start": 2.12,
-   "end": 2.2
-  },
-  {
-   "text": "sa",
-   "start": 2.2,
-   "end": 2.36
-  },
-  {
-   "text": "fiche",
-   "start": 2.36,
-   "end": 2.62
-  },
-  {
-   "text": "Google",
-   "start": 2.62,
-   "end": 2.78
+   "start": 2.1,
+   "end": 2.25
   },
   {
    "text": "?",
-   "start": 2.78,
-   "end": 3.14
+   "start": 2.624,
+   "end": 2.684
   },
   {
-   "text": "Moi",
-   "start": 3.344,
-   "end": 3.52
+   "text": "Normal.",
+   "start": 2.624,
+   "end": 2.8
+  },
+  {
+   "text": "Pourtant",
+   "start": 3.248,
+   "end": 3.5
   },
   {
    "text": "je",
-   "start": 3.52,
-   "end": 3.62
+   "start": 3.5,
+   "end": 3.6
   },
   {
-   "text": "dis",
-   "start": 3.62,
-   "end": 3.76
+   "text": "leur",
+   "start": 3.6,
+   "end": 3.68
   },
   {
-   "text": "au",
-   "start": 3.76,
-   "end": 3.84
+   "text": "demande",
+   "start": 3.68,
+   "end": 3.96
   },
   {
-   "text": "client",
-   "start": 3.84,
-   "end": 4.12
+   "text": "à",
+   "start": 3.96,
+   "end": 4.08
   },
   {
-   "text": ":",
-   "start": 4.1,
-   "end": 4.407
+   "text": "chaque",
+   "start": 4.08,
+   "end": 4.2
   },
   {
-   "text": "laissez-moi",
-   "start": 4.517,
-   "end": 4.713
-  },
-  {
-   "text": "un",
-   "start": 5.04,
-   "end": 5.14
-  },
-  {
-   "text": "avis.",
-   "start": 5.14,
-   "end": 5.32
-  },
-  {
-   "text": "Et",
-   "start": 5.66,
-   "end": 5.8
-  },
-  {
-   "text": "t'en",
-   "start": 5.927,
-   "end": 5.987
-  },
-  {
-   "text": "reçois",
-   "start": 6.04,
-   "end": 6.26
-  },
-  {
-   "text": "jamais.",
-   "start": 6.26,
-   "end": 6.4
-  },
-  {
-   "text": "Bah…",
-   "start": 6.886,
-   "end": 7.25
-  },
-  {
-   "text": "pas",
-   "start": 7.272,
-   "end": 7.392
-  },
-  {
-   "text": "beaucoup.",
-   "start": 7.392,
-   "end": 7.552
-  },
-  {
-   "text": "Pour",
-   "start": 7.91,
-   "end": 8.024
-  },
-  {
-   "text": "lui,",
-   "start": 8.024,
-   "end": 8.224
-  },
-  {
-   "text": "c'est",
-   "start": 8.411,
-   "end": 8.471
-  },
-  {
-   "text": "chercher",
-   "start": 8.604,
-   "end": 8.824
-  },
-  {
-   "text": "ta",
-   "start": 8.824,
-   "end": 9.064
-  },
-  {
-   "text": "fiche.",
-   "start": 9.064,
-   "end": 9.344
-  },
-  {
-   "text": "Trouver",
-   "start": 9.604,
-   "end": 9.844
-  },
-  {
-   "text": "le",
-   "start": 9.844,
-   "end": 9.924
-  },
-  {
-   "text": "bouton.",
-   "start": 9.924,
-   "end": 10.204
-  },
-  {
-   "text": "Se",
-   "start": 10.507,
-   "end": 10.647
-  },
-  {
-   "text": "connecter.",
-   "start": 10.647,
-   "end": 11.167
-  },
-  {
-   "text": "Il",
-   "start": 11.347,
-   "end": 11.487
-  },
-  {
-   "text": "le",
-   "start": 11.487,
-   "end": 11.607
-  },
-  {
-   "text": "fera",
-   "start": 11.607,
-   "end": 11.747
-  },
-  {
-   "text": "jamais.",
-   "start": 11.747,
-   "end": 11.887
-  },
-  {
-   "text": "Il",
-   "start": 12.229,
-   "end": 12.365
-  },
-  {
-   "text": "est",
-   "start": 12.365,
-   "end": 12.485
-  },
-  {
-   "text": "pas",
-   "start": 12.485,
-   "end": 12.605
-  },
-  {
-   "text": "content",
-   "start": 12.605,
-   "end": 12.805
-  },
-  {
-   "text": "?",
-   "start": 12.805,
-   "end": 13.025
-  },
-  {
-   "text": "Si.",
-   "start": 13.179,
-   "end": 13.384
-  },
-  {
-   "text": "C'est",
-   "start": 13.377,
-   "end": 13.595
-  },
-  {
-   "text": "juste",
-   "start": 13.824,
-   "end": 13.964
-  },
-  {
-   "text": "trop",
-   "start": 14.021,
-   "end": 14.264
-  },
-  {
-   "text": "compliqué.",
-   "start": 14.264,
-   "end": 14.544
-  },
-  {
-   "text": "Ta",
-   "start": 14.961,
-   "end": 15.057
-  },
-  {
-   "text": "fiche",
-   "start": 15.057,
-   "end": 15.337
-  },
-  {
-   "text": "te",
-   "start": 15.409,
-   "end": 15.477
-  },
-  {
-   "text": "donne",
-   "start": 15.477,
-   "end": 15.637
-  },
-  {
-   "text": "un",
-   "start": 15.637,
-   "end": 15.737
-  },
-  {
-   "text": "lien",
-   "start": 15.737,
-   "end": 15.957
-  },
-  {
-   "text": "qui",
-   "start": 16.135,
-   "end": 16.257
-  },
-  {
-   "text": "ouvre",
-   "start": 16.257,
-   "end": 16.557
-  },
-  {
-   "text": "direct",
-   "start": 16.557,
-   "end": 16.817
-  },
-  {
-   "text": "la",
-   "start": 16.945,
-   "end": 17.097
-  },
-  {
-   "text": "fenêtre",
-   "start": 17.097,
-   "end": 17.397
-  },
-  {
-   "text": "d'avis.",
-   "start": 17.388,
-   "end": 17.652
+   "text": "fois.",
+   "start": 4.2,
+   "end": 4.4
   },
   {
    "text": "Tu",
-   "start": 17.941,
-   "end": 18.037
+   "start": 4.615,
+   "end": 4.705
   },
   {
-   "text": "l'envoies",
-   "start": 18.041,
-   "end": 18.205
+   "text": "leur",
+   "start": 4.705,
+   "end": 4.833
   },
   {
-   "text": "par",
-   "start": 18.397,
-   "end": 18.517
+   "text": "dis",
+   "start": 4.833,
+   "end": 4.96
   },
   {
-   "text": "SMS",
-   "start": 18.517,
-   "end": 18.817
+   "text": "quoi",
+   "start": 4.96,
+   "end": 5.087
   },
   {
-   "text": "le",
-   "start": 18.817,
-   "end": 19.077
+   "text": "?",
+   "start": 5.339,
+   "end": 5.399
   },
   {
-   "text": "jour",
-   "start": 19.077,
-   "end": 19.277
+   "text": "Laissez-moi",
+   "start": 5.625,
+   "end": 5.685
   },
   {
-   "text": "où",
-   "start": 19.277,
-   "end": 19.397
+   "text": "un",
+   "start": 5.705,
+   "end": 5.805
   },
   {
-   "text": "tu",
-   "start": 19.397,
-   "end": 19.457
-  },
-  {
-   "text": "finis",
-   "start": 19.437,
-   "end": 19.717
-  },
-  {
-   "text": "le",
-   "start": 19.717,
-   "end": 19.777
-  },
-  {
-   "text": "chantier.",
-   "start": 19.717,
-   "end": 19.997
-  },
-  {
-   "text": "Et",
-   "start": 20.218,
-   "end": 20.336
-  },
-  {
-   "text": "tu",
-   "start": 20.336,
-   "end": 20.476
-  },
-  {
-   "text": "le",
-   "start": 20.476,
-   "end": 20.556
-  },
-  {
-   "text": "mets",
-   "start": 20.556,
-   "end": 20.676
-  },
-  {
-   "text": "en",
-   "start": 20.676,
-   "end": 20.776
-  },
-  {
-   "text": "QR",
-   "start": 20.776,
-   "end": 20.956
-  },
-  {
-   "text": "code",
-   "start": 21.093,
-   "end": 21.236
+   "text": "avis",
+   "start": 5.805,
+   "end": 5.925
   },
   {
    "text": "sur",
-   "start": 21.236,
-   "end": 21.376
+   "start": 5.925,
+   "end": 6.065
+  },
+  {
+   "text": "Google.",
+   "start": 6.065,
+   "end": 6.205
+  },
+  {
+   "text": "Pour",
+   "start": 6.535,
+   "end": 6.631
+  },
+  {
+   "text": "lui,",
+   "start": 6.631,
+   "end": 6.791
+  },
+  {
+   "text": "c'est",
+   "start": 6.798,
+   "end": 6.953
+  },
+  {
+   "text": "chercher",
+   "start": 7.131,
+   "end": 7.451
   },
   {
    "text": "ta",
-   "start": 21.376,
-   "end": 21.496
+   "start": 7.451,
+   "end": 7.711
   },
   {
-   "text": "facture.",
-   "start": 21.496,
-   "end": 21.876
+   "text": "fiche.",
+   "start": 7.711,
+   "end": 8.031
   },
   {
-   "text": "Un",
-   "start": 22.125,
-   "end": 22.261
+   "text": "Trouver",
+   "start": 8.338,
+   "end": 8.511
   },
   {
-   "text": "clic,",
-   "start": 22.261,
-   "end": 22.501
+   "text": "le",
+   "start": 8.511,
+   "end": 8.591
   },
   {
-   "text": "et",
-   "start": 22.821,
-   "end": 22.921
+   "text": "bouton.",
+   "start": 8.732,
+   "end": 8.931
   },
   {
-   "text": "l'avis",
-   "start": 22.897,
-   "end": 23.025
+   "text": "Se",
+   "start": 9.288,
+   "end": 9.38
+  },
+  {
+   "text": "connecter.",
+   "start": 9.38,
+   "end": 9.84
+  },
+  {
+   "text": "Il",
+   "start": 10.024,
+   "end": 10.14
+  },
+  {
+   "text": "le",
+   "start": 10.14,
+   "end": 10.24
+  },
+  {
+   "text": "fera",
+   "start": 10.24,
+   "end": 10.34
+  },
+  {
+   "text": "jamais.",
+   "start": 10.34,
+   "end": 10.48
+  },
+  {
+   "text": "Mais",
+   "start": 10.717,
+   "end": 10.843
+  },
+  {
+   "text": "il",
+   "start": 10.843,
+   "end": 10.903
   },
   {
    "text": "est",
-   "start": 23.181,
-   "end": 23.261
+   "start": 10.903,
+   "end": 10.963
   },
   {
-   "text": "écrit.",
-   "start": 23.261,
-   "end": 23.481
+   "text": "content",
+   "start": 10.963,
+   "end": 11.123
   },
   {
-   "text": "Commente",
-   "start": 23.792,
-   "end": 24.188
+   "text": "!",
+   "start": 11.123,
+   "end": 11.303
   },
   {
-   "text": "APPEL,",
-   "start": 24.304,
-   "end": 24.708
+   "text": "Si.",
+   "start": 11.367,
+   "end": 11.587
   },
   {
-   "text": "je",
-   "start": 24.908,
-   "end": 24.968
+   "text": "C'est",
+   "start": 11.761,
+   "end": 11.821
+  },
+  {
+   "text": "juste",
+   "start": 11.927,
+   "end": 12.007
+  },
+  {
+   "text": "trop",
+   "start": 12.007,
+   "end": 12.167
+  },
+  {
+   "text": "compliqué.",
+   "start": 12.167,
+   "end": 12.427
+  },
+  {
+   "text": "Ta",
+   "start": 12.665,
+   "end": 12.774
+  },
+  {
+   "text": "fiche",
+   "start": 12.774,
+   "end": 12.974
   },
   {
    "text": "te",
-   "start": 24.968,
-   "end": 25.108
+   "start": 12.951,
+   "end": 13.091
   },
   {
-   "text": "montre",
-   "start": 25.108,
-   "end": 25.348
+   "text": "donne",
+   "start": 13.091,
+   "end": 13.251
+  },
+  {
+   "text": "un",
+   "start": 13.251,
+   "end": 13.351
+  },
+  {
+   "text": "lien",
+   "start": 13.351,
+   "end": 13.551
+  },
+  {
+   "text": "qui",
+   "start": 13.816,
+   "end": 13.891
+  },
+  {
+   "text": "ouvre",
+   "start": 13.891,
+   "end": 14.111
+  },
+  {
+   "text": "direct",
+   "start": 14.111,
+   "end": 14.371
+  },
+  {
+   "text": "la",
+   "start": 14.467,
+   "end": 14.611
+  },
+  {
+   "text": "fenêtre",
+   "start": 14.611,
+   "end": 14.871
+  },
+  {
+   "text": "d'avis.",
+   "start": 14.865,
+   "end": 15.074
+  },
+  {
+   "text": "Tu",
+   "start": 15.286,
+   "end": 15.363
+  },
+  {
+   "text": "l'envoies",
+   "start": 15.352,
+   "end": 15.47
+  },
+  {
+   "text": "par",
+   "start": 15.603,
+   "end": 15.703
+  },
+  {
+   "text": "SMS",
+   "start": 15.703,
+   "end": 15.943
+  },
+  {
+   "text": "le",
+   "start": 15.943,
+   "end": 16.163
+  },
+  {
+   "text": "jour",
+   "start": 16.163,
+   "end": 16.283
   },
   {
    "text": "où",
-   "start": 25.477,
-   "end": 25.568
+   "start": 16.283,
+   "end": 16.383
+  },
+  {
+   "text": "tu",
+   "start": 16.383,
+   "end": 16.443
+  },
+  {
+   "text": "finis",
+   "start": 16.443,
+   "end": 16.703
+  },
+  {
+   "text": "le",
+   "start": 16.703,
+   "end": 16.763
+  },
+  {
+   "text": "chantier.",
+   "start": 16.703,
+   "end": 16.963
+  },
+  {
+   "text": "Et",
+   "start": 17.148,
+   "end": 17.248
+  },
+  {
+   "text": "tu",
+   "start": 17.248,
+   "end": 17.328
+  },
+  {
+   "text": "le",
+   "start": 17.328,
+   "end": 17.408
+  },
+  {
+   "text": "mets",
+   "start": 17.408,
+   "end": 17.488
+  },
+  {
+   "text": "en",
+   "start": 17.488,
+   "end": 17.548
+  },
+  {
+   "text": "QR",
+   "start": 17.548,
+   "end": 17.728
+  },
+  {
+   "text": "code",
+   "start": 17.728,
+   "end": 17.928
+  },
+  {
+   "text": "sur",
+   "start": 17.928,
+   "end": 18.048
+  },
+  {
+   "text": "ta",
+   "start": 18.048,
+   "end": 18.188
+  },
+  {
+   "text": "facture.",
+   "start": 18.188,
+   "end": 18.468
+  },
+  {
+   "text": "Un",
+   "start": 18.648,
+   "end": 18.784
+  },
+  {
+   "text": "clic,",
+   "start": 18.784,
+   "end": 19.004
+  },
+  {
+   "text": "et",
+   "start": 19.404,
+   "end": 19.464
+  },
+  {
+   "text": "l'avis",
+   "start": 19.457,
+   "end": 19.566
+  },
+  {
+   "text": "est",
+   "start": 19.704,
+   "end": 19.784
+  },
+  {
+   "text": "écrit.",
+   "start": 19.784,
+   "end": 19.964
+  },
+  {
+   "text": "Commente",
+   "start": 20.248,
+   "end": 20.482
+  },
+  {
+   "text": "APPEL,",
+   "start": 20.653,
+   "end": 20.822
+  },
+  {
+   "text": "je",
+   "start": 21.062,
+   "end": 21.122
+  },
+  {
+   "text": "te",
+   "start": 21.102,
+   "end": 21.162
+  },
+  {
+   "text": "montre",
+   "start": 21.162,
+   "end": 21.282
+  },
+  {
+   "text": "où",
+   "start": 21.282,
+   "end": 21.422
   },
   {
    "text": "trouver",
-   "start": 25.568,
-   "end": 25.808
+   "start": 21.422,
+   "end": 21.562
   },
   {
    "text": "ton",
-   "start": 25.808,
-   "end": 25.928
+   "start": 21.562,
+   "end": 21.662
   },
   {
    "text": "lien.",
-   "start": 25.928,
-   "end": 26.068
+   "start": 21.662,
+   "end": 21.802
   }
  ]
 }

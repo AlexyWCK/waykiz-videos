@@ -1,511 +1,556 @@
 {
- "text": "Aujourd'hui, on prend une photo de chantier ensemble. Une photo ? Ça paraît évident. La plupart des électriciens la prennent mal. Bon. Je fais quoi ? Un : chantier terminé. Pas de câbles en vrac. Deux : de la lumière. Tu ouvres les volets. Et je montre quoi ? Trois : un tableau propre et étiqueté. Quatre : si tu peux, un avant et un après. Cinq : tu la publies sur ta fiche Google, chaque semaine. Et une belle photo trouvée sur internet ? Jamais. Le client veut voir ton travail. Commente APPEL, je regarde les photos de ta fiche.",
- "duration": 25.332,
+ "text": "Cette photo fait fuir tes clients. Et elle est sur ta fiche. Quoi ? C'est mon dernier chantier ! Câbles en vrac, dans le noir. Le client appelle le suivant. Bon. Je fais quoi ? Un : chantier terminé. Pas de câbles en vrac. Deux : de la lumière. Tu ouvres les volets. Et je montre quoi ? Trois : un tableau propre et étiqueté. Quatre : si tu peux, un avant et un après. Cinq : tu la publies sur ta fiche Google, chaque semaine. Et une belle photo trouvée sur internet ? Jamais. Le client veut voir ton travail. Commente APPEL, je regarde les photos de ta fiche.",
+ "duration": 26.762,
  "segments": [
   {
-   "text": "Aujourd'hui,",
-   "start": 0.043,
-   "end": 0.103
-  },
-  {
-   "text": "on",
-   "start": 0.043,
-   "end": 0.22
-  },
-  {
-   "text": "prend",
-   "start": 0.22,
-   "end": 0.72
-  },
-  {
-   "text": "une",
-   "start": 1.22,
-   "end": 1.38
+   "text": "Cette",
+   "start": 0.064,
+   "end": 0.26
   },
   {
    "text": "photo",
-   "start": 1.38,
-   "end": 1.58
+   "start": 0.26,
+   "end": 0.52
   },
   {
-   "text": "de",
-   "start": 1.611,
-   "end": 1.8
+   "text": "fait",
+   "start": 0.565,
+   "end": 0.78
   },
   {
-   "text": "chantier",
-   "start": 1.8,
-   "end": 2.2
+   "text": "fuir",
+   "start": 0.565,
+   "end": 0.625
   },
   {
-   "text": "ensemble.",
-   "start": 2.2,
-   "end": 2.46
+   "text": "tes",
+   "start": 0.565,
+   "end": 0.625
   },
   {
-   "text": "Une",
-   "start": 1.98,
-   "end": 2.96
-  },
-  {
-   "text": "photo",
-   "start": 2.96,
-   "end": 3.28
-  },
-  {
-   "text": "?",
-   "start": 3.612,
-   "end": 3.672
-  },
-  {
-   "text": "Ça",
-   "start": 3.612,
-   "end": 3.8
-  },
-  {
-   "text": "paraît",
-   "start": 3.857,
-   "end": 4.0
-  },
-  {
-   "text": "évident.",
-   "start": 4.0,
-   "end": 4.06
-  },
-  {
-   "text": "La",
-   "start": 4.02,
-   "end": 4.64
-  },
-  {
-   "text": "plupart",
-   "start": 4.745,
-   "end": 4.88
-  },
-  {
-   "text": "des",
-   "start": 4.88,
-   "end": 5.16
-  },
-  {
-   "text": "électriciens",
-   "start": 5.16,
-   "end": 5.7
-  },
-  {
-   "text": "la",
-   "start": 5.844,
-   "end": 5.904
-  },
-  {
-   "text": "prennent",
-   "start": 5.844,
-   "end": 6.06
-  },
-  {
-   "text": "mal.",
-   "start": 6.06,
-   "end": 6.2
-  },
-  {
-   "text": "Bon.",
-   "start": 6.484,
-   "end": 6.63
-  },
-  {
-   "text": "Je",
-   "start": 6.81,
-   "end": 6.97
-  },
-  {
-   "text": "fais",
-   "start": 6.97,
-   "end": 7.07
-  },
-  {
-   "text": "quoi",
-   "start": 7.07,
-   "end": 7.19
-  },
-  {
-   "text": "?",
-   "start": 7.19,
-   "end": 7.35
-  },
-  {
-   "text": "Un",
-   "start": 7.474,
-   "end": 7.629
-  },
-  {
-   "text": ":",
-   "start": 7.848,
-   "end": 7.908
-  },
-  {
-   "text": "chantier",
-   "start": 7.889,
-   "end": 8.189
-  },
-  {
-   "text": "terminé.",
-   "start": 8.189,
-   "end": 8.569
-  },
-  {
-   "text": "Pas",
-   "start": 8.744,
-   "end": 8.829
-  },
-  {
-   "text": "de",
-   "start": 8.861,
-   "end": 8.921
-  },
-  {
-   "text": "câbles",
-   "start": 8.909,
-   "end": 9.109
-  },
-  {
-   "text": "en",
-   "start": 9.109,
-   "end": 9.189
-  },
-  {
-   "text": "vrac.",
-   "start": 9.189,
-   "end": 9.369
-  },
-  {
-   "text": "Deux",
-   "start": 9.553,
-   "end": 9.793
-  },
-  {
-   "text": ":",
-   "start": 9.99,
-   "end": 10.05
-  },
-  {
-   "text": "de",
-   "start": 9.99,
-   "end": 10.093
-  },
-  {
-   "text": "la",
-   "start": 10.093,
-   "end": 10.213
-  },
-  {
-   "text": "lumière.",
-   "start": 10.213,
-   "end": 10.413
-  },
-  {
-   "text": "Tu",
-   "start": 10.801,
-   "end": 10.873
-  },
-  {
-   "text": "ouvres",
-   "start": 10.873,
-   "end": 11.053
-  },
-  {
-   "text": "les",
-   "start": 11.053,
-   "end": 11.153
-  },
-  {
-   "text": "volets.",
-   "start": 11.153,
-   "end": 11.373
+   "text": "clients.",
+   "start": 0.565,
+   "end": 0.625
   },
   {
    "text": "Et",
-   "start": 11.544,
-   "end": 11.64
+   "start": 0.565,
+   "end": 0.625
   },
   {
-   "text": "je",
-   "start": 11.64,
-   "end": 11.72
+   "text": "elle",
+   "start": 0.565,
+   "end": 0.625
   },
   {
-   "text": "montre",
-   "start": 11.72,
-   "end": 11.86
-  },
-  {
-   "text": "quoi",
-   "start": 11.86,
-   "end": 12.08
-  },
-  {
-   "text": "?",
-   "start": 12.08,
-   "end": 12.24
-  },
-  {
-   "text": "Trois",
-   "start": 12.351,
-   "end": 12.726
-  },
-  {
-   "text": ":",
-   "start": 12.799,
-   "end": 12.859
-  },
-  {
-   "text": "un",
-   "start": 12.97,
-   "end": 13.03
-  },
-  {
-   "text": "tableau",
-   "start": 12.97,
-   "end": 13.266
-  },
-  {
-   "text": "propre",
-   "start": 13.266,
-   "end": 13.546
-  },
-  {
-   "text": "et",
-   "start": 13.802,
-   "end": 13.906
-  },
-  {
-   "text": "étiqueté.",
-   "start": 13.994,
-   "end": 14.226
-  },
-  {
-   "text": "Quatre",
-   "start": 14.451,
-   "end": 14.707
-  },
-  {
-   "text": ":",
-   "start": 14.952,
-   "end": 15.012
-  },
-  {
-   "text": "si",
-   "start": 15.007,
-   "end": 15.087
-  },
-  {
-   "text": "tu",
-   "start": 15.262,
-   "end": 15.322
-  },
-  {
-   "text": "peux,",
-   "start": 15.262,
-   "end": 15.347
-  },
-  {
-   "text": "un",
-   "start": 15.587,
-   "end": 15.687
-  },
-  {
-   "text": "avant",
-   "start": 15.687,
-   "end": 15.947
-  },
-  {
-   "text": "et",
-   "start": 16.222,
-   "end": 16.287
-  },
-  {
-   "text": "un",
-   "start": 16.287,
-   "end": 16.387
-  },
-  {
-   "text": "après.",
-   "start": 16.387,
-   "end": 16.567
-  },
-  {
-   "text": "Cinq",
-   "start": 16.841,
-   "end": 17.261
-  },
-  {
-   "text": ":",
-   "start": 17.396,
-   "end": 17.456
-  },
-  {
-   "text": "tu",
-   "start": 17.396,
-   "end": 17.461
-  },
-  {
-   "text": "la",
-   "start": 17.62,
-   "end": 17.68
-  },
-  {
-   "text": "publies",
-   "start": 17.62,
-   "end": 17.901
+   "text": "est",
+   "start": 0.565,
+   "end": 0.86
   },
   {
    "text": "sur",
-   "start": 18.036,
-   "end": 18.096
+   "start": 0.86,
+   "end": 0.92
   },
   {
    "text": "ta",
-   "start": 18.036,
-   "end": 18.101
-  },
-  {
-   "text": "fiche",
-   "start": 18.101,
-   "end": 18.241
-  },
-  {
-   "text": "Google,",
-   "start": 18.241,
-   "end": 18.461
-  },
-  {
-   "text": "chaque",
-   "start": 18.782,
-   "end": 18.921
-  },
-  {
-   "text": "semaine.",
-   "start": 18.921,
-   "end": 19.161
-  },
-  {
-   "text": "Et",
-   "start": 19.408,
-   "end": 19.485
-  },
-  {
-   "text": "une",
-   "start": 19.485,
-   "end": 19.625
-  },
-  {
-   "text": "belle",
-   "start": 19.625,
-   "end": 19.745
-  },
-  {
-   "text": "photo",
-   "start": 19.745,
-   "end": 20.005
-  },
-  {
-   "text": "trouvée",
-   "start": 20.133,
-   "end": 20.405
-  },
-  {
-   "text": "sur",
-   "start": 20.405,
-   "end": 20.565
-  },
-  {
-   "text": "internet",
-   "start": 20.565,
-   "end": 20.785
-  },
-  {
-   "text": "?",
-   "start": 20.923,
-   "end": 21.065
-  },
-  {
-   "text": "Jamais.",
-   "start": 21.174,
-   "end": 21.549
-  },
-  {
-   "text": "Le",
-   "start": 21.857,
-   "end": 21.917
-  },
-  {
-   "text": "client",
-   "start": 21.857,
-   "end": 22.069
-  },
-  {
-   "text": "veut",
-   "start": 22.069,
-   "end": 22.229
-  },
-  {
-   "text": "voir",
-   "start": 22.229,
-   "end": 22.389
-  },
-  {
-   "text": "ton",
-   "start": 22.582,
-   "end": 22.669
-  },
-  {
-   "text": "travail.",
-   "start": 22.669,
-   "end": 23.029
-  },
-  {
-   "text": "Commente",
-   "start": 23.145,
-   "end": 23.463
-  },
-  {
-   "text": "APPEL,",
-   "start": 23.593,
-   "end": 23.943
-  },
-  {
-   "text": "je",
-   "start": 24.203,
-   "end": 24.263
-  },
-  {
-   "text": "regarde",
-   "start": 24.263,
-   "end": 24.523
-  },
-  {
-   "text": "les",
-   "start": 24.523,
-   "end": 24.663
-  },
-  {
-   "text": "photos",
-   "start": 24.663,
-   "end": 24.823
-  },
-  {
-   "text": "de",
-   "start": 24.937,
-   "end": 24.997
-  },
-  {
-   "text": "ta",
-   "start": 24.937,
-   "end": 25.043
+   "start": 0.91,
+   "end": 0.97
   },
   {
    "text": "fiche.",
-   "start": 25.043,
-   "end": 25.223
+   "start": 0.96,
+   "end": 1.02
+  },
+  {
+   "text": "Quoi",
+   "start": 3.157,
+   "end": 3.38
+  },
+  {
+   "text": "?",
+   "start": 3.659,
+   "end": 3.719
+  },
+  {
+   "text": "C'est",
+   "start": 3.659,
+   "end": 3.719
+  },
+  {
+   "text": "mon",
+   "start": 3.8,
+   "end": 3.88
+  },
+  {
+   "text": "dernier",
+   "start": 3.88,
+   "end": 4.12
+  },
+  {
+   "text": "chantier",
+   "start": 4.12,
+   "end": 4.48
+  },
+  {
+   "text": "!",
+   "start": 4.48,
+   "end": 4.68
+  },
+  {
+   "text": "Câbles",
+   "start": 4.7,
+   "end": 5.0
+  },
+  {
+   "text": "en",
+   "start": 5.0,
+   "end": 5.1
+  },
+  {
+   "text": "vrac,",
+   "start": 5.1,
+   "end": 5.44
+  },
+  {
+   "text": "dans",
+   "start": 5.724,
+   "end": 5.88
+  },
+  {
+   "text": "le",
+   "start": 5.88,
+   "end": 5.96
+  },
+  {
+   "text": "noir.",
+   "start": 5.96,
+   "end": 6.18
+  },
+  {
+   "text": "Le",
+   "start": 6.54,
+   "end": 6.6
+  },
+  {
+   "text": "client",
+   "start": 6.6,
+   "end": 6.88
+  },
+  {
+   "text": "appelle",
+   "start": 7.047,
+   "end": 7.107
+  },
+  {
+   "text": "le",
+   "start": 7.1,
+   "end": 7.28
+  },
+  {
+   "text": "suivant.",
+   "start": 7.28,
+   "end": 7.66
+  },
+  {
+   "text": "Bon.",
+   "start": 7.762,
+   "end": 7.922
+  },
+  {
+   "text": "Je",
+   "start": 8.142,
+   "end": 8.242
+  },
+  {
+   "text": "fais",
+   "start": 8.242,
+   "end": 8.302
+  },
+  {
+   "text": "quoi",
+   "start": 8.302,
+   "end": 8.442
+  },
+  {
+   "text": "?",
+   "start": 8.442,
+   "end": 8.662
+  },
+  {
+   "text": "Un",
+   "start": 8.7,
+   "end": 8.9
+  },
+  {
+   "text": ":",
+   "start": 9.138,
+   "end": 9.198
+  },
+  {
+   "text": "chantier",
+   "start": 9.22,
+   "end": 9.52
+  },
+  {
+   "text": "terminé.",
+   "start": 9.564,
+   "end": 9.96
+  },
+  {
+   "text": "Pas",
+   "start": 10.098,
+   "end": 10.2
+  },
+  {
+   "text": "de",
+   "start": 10.226,
+   "end": 10.3
+  },
+  {
+   "text": "câbles",
+   "start": 10.3,
+   "end": 10.52
+  },
+  {
+   "text": "en",
+   "start": 10.52,
+   "end": 10.6
+  },
+  {
+   "text": "vrac.",
+   "start": 10.6,
+   "end": 10.82
+  },
+  {
+   "text": "Deux",
+   "start": 11.099,
+   "end": 11.395
+  },
+  {
+   "text": ":",
+   "start": 11.59,
+   "end": 11.65
+  },
+  {
+   "text": "de",
+   "start": 11.59,
+   "end": 11.695
+  },
+  {
+   "text": "la",
+   "start": 11.695,
+   "end": 11.795
+  },
+  {
+   "text": "lumière.",
+   "start": 11.795,
+   "end": 12.055
+  },
+  {
+   "text": "Tu",
+   "start": 12.435,
+   "end": 12.515
+  },
+  {
+   "text": "ouvres",
+   "start": 12.515,
+   "end": 12.775
+  },
+  {
+   "text": "les",
+   "start": 12.775,
+   "end": 12.875
+  },
+  {
+   "text": "volets.",
+   "start": 12.875,
+   "end": 13.115
+  },
+  {
+   "text": "Et",
+   "start": 13.257,
+   "end": 13.394
+  },
+  {
+   "text": "je",
+   "start": 13.394,
+   "end": 13.514
+  },
+  {
+   "text": "montre",
+   "start": 13.514,
+   "end": 13.674
+  },
+  {
+   "text": "quoi",
+   "start": 13.674,
+   "end": 13.894
+  },
+  {
+   "text": "?",
+   "start": 13.894,
+   "end": 14.034
+  },
+  {
+   "text": "Trois",
+   "start": 14.166,
+   "end": 14.502
+  },
+  {
+   "text": ":",
+   "start": 14.635,
+   "end": 14.695
+  },
+  {
+   "text": "un",
+   "start": 14.785,
+   "end": 14.845
+  },
+  {
+   "text": "tableau",
+   "start": 14.785,
+   "end": 15.062
+  },
+  {
+   "text": "propre",
+   "start": 15.062,
+   "end": 15.382
+  },
+  {
+   "text": "et",
+   "start": 15.617,
+   "end": 15.702
+  },
+  {
+   "text": "étiqueté.",
+   "start": 15.83,
+   "end": 16.102
+  },
+  {
+   "text": "Quatre",
+   "start": 16.313,
+   "end": 16.593
+  },
+  {
+   "text": ":",
+   "start": 16.804,
+   "end": 16.864
+  },
+  {
+   "text": "si",
+   "start": 16.853,
+   "end": 16.913
+  },
+  {
+   "text": "tu",
+   "start": 16.913,
+   "end": 17.033
+  },
+  {
+   "text": "peux,",
+   "start": 17.124,
+   "end": 17.233
+  },
+  {
+   "text": "un",
+   "start": 17.473,
+   "end": 17.573
+  },
+  {
+   "text": "avant",
+   "start": 17.573,
+   "end": 17.833
+  },
+  {
+   "text": "et",
+   "start": 18.105,
+   "end": 18.193
+  },
+  {
+   "text": "un",
+   "start": 18.193,
+   "end": 18.293
+  },
+  {
+   "text": "après.",
+   "start": 18.425,
+   "end": 18.513
+  },
+  {
+   "text": "Cinq",
+   "start": 18.81,
+   "end": 19.1
+  },
+  {
+   "text": ":",
+   "start": 19.203,
+   "end": 19.263
+  },
+  {
+   "text": "tu",
+   "start": 19.21,
+   "end": 19.27
+  },
+  {
+   "text": "la",
+   "start": 19.895,
+   "end": 19.955
+  },
+  {
+   "text": "publies",
+   "start": 19.895,
+   "end": 19.955
+  },
+  {
+   "text": "sur",
+   "start": 19.895,
+   "end": 19.955
+  },
+  {
+   "text": "ta",
+   "start": 19.895,
+   "end": 19.955
+  },
+  {
+   "text": "fiche",
+   "start": 19.919,
+   "end": 20.082
+  },
+  {
+   "text": "Google,",
+   "start": 20.184,
+   "end": 20.319
+  },
+  {
+   "text": "chaque",
+   "start": 20.654,
+   "end": 20.791
+  },
+  {
+   "text": "semaine.",
+   "start": 20.835,
+   "end": 21.082
+  },
+  {
+   "text": "Et",
+   "start": 21.227,
+   "end": 21.365
+  },
+  {
+   "text": "une",
+   "start": 21.365,
+   "end": 21.585
+  },
+  {
+   "text": "belle",
+   "start": 21.585,
+   "end": 21.805
+  },
+  {
+   "text": "photo",
+   "start": 21.805,
+   "end": 22.005
+  },
+  {
+   "text": "trouvée",
+   "start": 22.005,
+   "end": 22.365
+  },
+  {
+   "text": "sur",
+   "start": 22.365,
+   "end": 22.465
+  },
+  {
+   "text": "internet",
+   "start": 22.465,
+   "end": 22.665
+  },
+  {
+   "text": "?",
+   "start": 22.817,
+   "end": 22.945
+  },
+  {
+   "text": "Jamais.",
+   "start": 23.062,
+   "end": 23.396
+  },
+  {
+   "text": "Le",
+   "start": 23.516,
+   "end": 23.576
+  },
+  {
+   "text": "client",
+   "start": 23.576,
+   "end": 23.816
+  },
+  {
+   "text": "veut",
+   "start": 23.816,
+   "end": 23.956
+  },
+  {
+   "text": "voir",
+   "start": 23.956,
+   "end": 24.116
+  },
+  {
+   "text": "ton",
+   "start": 24.116,
+   "end": 24.276
+  },
+  {
+   "text": "travail.",
+   "start": 24.276,
+   "end": 24.596
+  },
+  {
+   "text": "Commente",
+   "start": 24.721,
+   "end": 25.058
+  },
+  {
+   "text": "APPEL,",
+   "start": 25.148,
+   "end": 25.518
+  },
+  {
+   "text": "je",
+   "start": 25.698,
+   "end": 25.758
+  },
+  {
+   "text": "regarde",
+   "start": 25.738,
+   "end": 25.938
+  },
+  {
+   "text": "les",
+   "start": 25.938,
+   "end": 26.078
+  },
+  {
+   "text": "photos",
+   "start": 26.078,
+   "end": 26.218
+  },
+  {
+   "text": "de",
+   "start": 26.353,
+   "end": 26.413
+  },
+  {
+   "text": "ta",
+   "start": 26.353,
+   "end": 26.438
+  },
+  {
+   "text": "fiche.",
+   "start": 26.588,
+   "end": 26.658
   }
  ]
 }

@@ -1,14 +1,14 @@
 # Modèle 3D du 27/11. Script d'Alexy script:page-devis (le 02/12 a aussi la 2D 2026-12-02-devis-2d).
 == s1
-VOLT: Prends ton dernier devis. Remplace ton nom par celui d'un *concurrent*.
+VOLT: Ton client prend toujours le moins cher ? C'est la faute de ton *devis*.
 == s2
-MARC: Pour quoi *faire* ?
+MARC: Non, les gens regardent que le *prix*.
 == s3
-VOLT: Est-ce que le client verrait la *différence* ?
+VOLT: Fais le test. Mets le nom d'un concurrent sur ton *devis*.
 == s4
-MARC: Euh… *non*.
+MARC: Euh… ça change *rien*.
 == s5
-VOLT: Alors il choisira le moins *cher*.
+VOLT: Voilà. Alors il prend le moins *cher*.
 == s6
 MARC: Et je fais *comment* ?
 == s7

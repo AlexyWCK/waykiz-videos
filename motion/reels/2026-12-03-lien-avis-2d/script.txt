@@ -1,10 +1,10 @@
 # Style 2D v2 « EvoRating pop ». Script d'Alexy script:lien-avis (le 03/12 a aussi la 3D 2026-12-03-lien-avis-3d).
 == s1
-VOLT: Pourquoi personne n'utilise le lien d'avis de sa fiche *Google* ?
+VOLT: Tes clients sont contents, mais personne te laisse d'avis ? *Normal*.
 == s2
-MARC: Bah… je dis au client : laissez-moi un *avis*.
+MARC: Pourtant je leur dis : laissez-moi un *avis*.
 == s3
-VOLT: Et t'en reçois *jamais*.
+VOLT: Voilà le *problème*.
 == s4
 VOLT: Pour lui, c'est chercher ta *fiche*.
 Trouver le *bouton*.

@@ -7,7 +7,7 @@ description: Bilan hebdo des Reels Instagram Waykiz — récupère les stats de 
 
 1. **Stats** : avec le connecteur Meta Ads, `ads_get_ig_accounts` (une fois, pour trouver le compte Instagram d'Alexy) puis `ads_get_ig_media` pour les Reels des 14 derniers jours. Récupère par Reel : vues/portée, likes, commentaires, partages, enregistrements. Si le connecteur ne donne pas ces chiffres, demande à Alexy une capture des statistiques.
 2. Fais correspondre chaque Reel à sa ligne de `journal.csv` (par date ou légende) et remplis les colonnes de stats.
-3. **Analyse courte** : classe les Reels par (commentaires + partages + enregistrements) / vues. Regarde quel pilier, quelle brique, quel type d'accroche et quelle durée gagnent. Compte les commentaires avec un mot-clé CTA : c'est le seul chiffre qui compte vraiment (des prospects).
+3. **Analyse courte** : classe les Reels par (commentaires + partages + enregistrements) / vues. Regarde quel pilier, quelle brique, quel type d'accroche et quelle durée gagnent. **Le hook d'abord** (Alexy 30/11) : pour chaque Reel, la rétention à 3 s (ou vues / impressions) en face de son accroche et de son modèle ; écris ce qui a marché et ce qui a raté dans `brand/accroches.md > Ce qui a marché`, pour que l'atelier d'accroche s'améliore chaque semaine. Compte les commentaires avec un mot-clé CTA : c'est le seul chiffre qui compte vraiment (des prospects).
 4. Réécris `brand/apprentissages.md` (**25 lignes maximum**) : ce qui marche, ce qui ne marche pas, 3 consignes pour la semaine suivante. C'est ce fichier que lisent `reel-semaine` et l'agent scénariste.
 5. Envoie à Alexy un résumé de 5 lignes sur Telegram (workflow `WAYKIZ_Notif_Telegram`).
 

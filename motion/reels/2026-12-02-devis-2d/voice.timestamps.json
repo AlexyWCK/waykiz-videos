@@ -1,451 +1,526 @@
 {
- "text": "Prends ton dernier devis. Remplace ton nom par celui d'un concurrent. Bah… le client verrait la différence, non ? Non. Alors il choisira le moins cher. Ajoute une seule page à ton devis. Qui tu es, avec ton équipe. Tes avis clients. Deux ou trois vrais chantiers. Et je dis que je suis plus cher à cause des charges ? Jamais. Le client s'en fiche. Montre ce qu'il gagne, comme ton tableau étiqueté. Une page, et je sors du lot. Commente APPEL, je t'envoie le modèle de cette page.",
- "duration": 23.678,
+ "text": "Ton client prend toujours le moins cher ? C'est la faute de ton devis. Bah… les gens regardent que le prix, non ? Mets le nom d'un concurrent sur ton devis. Ça change rien ? Alors il prend le moins cher. Ajoute une seule page à ton devis. Qui tu es, avec ton équipe. Tes avis clients. Deux ou trois vrais chantiers. Et je dis que je suis plus cher à cause des charges ? Jamais. Le client s'en fiche. Montre ce qu'il gagne, comme ton tableau étiqueté. Une page, et je sors du lot. Commente APPEL, je t'envoie le modèle de cette page.",
+ "duration": 25.717,
  "segments": [
   {
-   "text": "Prends",
-   "start": 0.0,
-   "end": 0.34
+   "text": "Ton",
+   "start": 0.043,
+   "end": 0.12
   },
   {
-   "text": "ton",
-   "start": 0.34,
+   "text": "client",
+   "start": 0.12,
    "end": 0.42
   },
   {
-   "text": "dernier",
-   "start": 0.42,
+   "text": "prend",
+   "start": 0.587,
    "end": 0.72
   },
   {
-   "text": "devis.",
-   "start": 0.72,
-   "end": 1.1
-  },
-  {
-   "text": "Remplace",
-   "start": 1.38,
-   "end": 1.62
-  },
-  {
-   "text": "ton",
-   "start": 1.749,
-   "end": 1.86
-  },
-  {
-   "text": "nom",
-   "start": 1.86,
-   "end": 2.04
-  },
-  {
-   "text": "par",
-   "start": 2.123,
-   "end": 2.2
-  },
-  {
-   "text": "celui",
-   "start": 2.2,
-   "end": 2.4
-  },
-  {
-   "text": "d'un",
-   "start": 2.4,
-   "end": 2.5
-  },
-  {
-   "text": "concurrent.",
-   "start": 2.6,
-   "end": 2.9
-  },
-  {
-   "text": "Bah…",
-   "start": 3.657,
-   "end": 4.034
+   "text": "toujours",
+   "start": 0.885,
+   "end": 1.14
   },
   {
    "text": "le",
-   "start": 3.657,
-   "end": 4.14
-  },
-  {
-   "text": "client",
-   "start": 4.14,
-   "end": 4.44
-  },
-  {
-   "text": "verrait",
-   "start": 4.44,
-   "end": 4.72
-  },
-  {
-   "text": "la",
-   "start": 4.72,
-   "end": 4.78
-  },
-  {
-   "text": "différence,",
-   "start": 4.76,
-   "end": 5.18
-  },
-  {
-   "text": "non",
-   "start": 5.3,
-   "end": 5.38
-  },
-  {
-   "text": "?",
-   "start": 5.38,
-   "end": 5.56
-  },
-  {
-   "text": "Non.",
-   "start": 5.749,
-   "end": 6.002
-  },
-  {
-   "text": "Alors",
-   "start": 6.389,
-   "end": 6.522
-  },
-  {
-   "text": "il",
-   "start": 6.522,
-   "end": 6.682
-  },
-  {
-   "text": "choisira",
-   "start": 6.682,
-   "end": 7.002
-  },
-  {
-   "text": "le",
-   "start": 7.002,
-   "end": 7.102
+   "start": 1.14,
+   "end": 1.3
   },
   {
    "text": "moins",
-   "start": 7.102,
-   "end": 7.222
-  },
-  {
-   "text": "cher.",
-   "start": 7.222,
-   "end": 7.442
-  },
-  {
-   "text": "Ajoute",
-   "start": 7.694,
-   "end": 8.034
-  },
-  {
-   "text": "une",
-   "start": 8.121,
-   "end": 8.254
-  },
-  {
-   "text": "seule",
-   "start": 8.254,
-   "end": 8.474
-  },
-  {
-   "text": "page",
-   "start": 8.569,
-   "end": 8.754
-  },
-  {
-   "text": "à",
-   "start": 8.754,
-   "end": 8.854
-  },
-  {
-   "text": "ton",
-   "start": 8.854,
-   "end": 8.954
-  },
-  {
-   "text": "devis.",
-   "start": 8.954,
-   "end": 9.314
-  },
-  {
-   "text": "Qui",
-   "start": 9.434,
-   "end": 9.554
-  },
-  {
-   "text": "tu",
-   "start": 9.554,
-   "end": 9.754
-  },
-  {
-   "text": "es,",
-   "start": 9.754,
-   "end": 9.914
-  },
-  {
-   "text": "avec",
-   "start": 10.074,
-   "end": 10.194
-  },
-  {
-   "text": "ton",
-   "start": 10.318,
-   "end": 10.414
-  },
-  {
-   "text": "équipe.",
-   "start": 10.414,
-   "end": 10.814
-  },
-  {
-   "text": "Tes",
-   "start": 11.074,
-   "end": 11.174
-  },
-  {
-   "text": "avis",
-   "start": 11.174,
-   "end": 11.354
-  },
-  {
-   "text": "clients.",
-   "start": 11.449,
-   "end": 11.654
-  },
-  {
-   "text": "Deux",
-   "start": 12.089,
-   "end": 12.334
-  },
-  {
-   "text": "ou",
-   "start": 12.334,
-   "end": 12.414
-  },
-  {
-   "text": "trois",
-   "start": 12.414,
-   "end": 12.654
-  },
-  {
-   "text": "vrais",
-   "start": 12.654,
-   "end": 12.774
-  },
-  {
-   "text": "chantiers.",
-   "start": 12.774,
-   "end": 13.094
-  },
-  {
-   "text": "Et",
-   "start": 13.342,
-   "end": 13.482
-  },
-  {
-   "text": "je",
-   "start": 13.482,
-   "end": 13.622
-  },
-  {
-   "text": "dis",
-   "start": 13.622,
-   "end": 13.782
-  },
-  {
-   "text": "que",
-   "start": 13.782,
-   "end": 13.922
-  },
-  {
-   "text": "je",
-   "start": 13.922,
-   "end": 14.022
-  },
-  {
-   "text": "suis",
-   "start": 14.022,
-   "end": 14.182
-  },
-  {
-   "text": "plus",
-   "start": 14.182,
-   "end": 14.362
+   "start": 1.3,
+   "end": 1.44
   },
   {
    "text": "cher",
-   "start": 14.362,
-   "end": 14.582
-  },
-  {
-   "text": "à",
-   "start": 14.582,
-   "end": 14.722
-  },
-  {
-   "text": "cause",
-   "start": 14.722,
-   "end": 14.842
-  },
-  {
-   "text": "des",
-   "start": 14.842,
-   "end": 14.982
-  },
-  {
-   "text": "charges",
-   "start": 14.982,
-   "end": 15.222
+   "start": 1.44,
+   "end": 1.66
   },
   {
    "text": "?",
-   "start": 15.222,
-   "end": 15.442
+   "start": 1.899,
+   "end": 1.959
   },
   {
-   "text": "Jamais.",
-   "start": 15.64,
-   "end": 16.146
+   "text": "C'est",
+   "start": 1.899,
+   "end": 2.007
   },
   {
-   "text": "Le",
-   "start": 16.333,
-   "end": 16.446
+   "text": "la",
+   "start": 2.18,
+   "end": 2.3
   },
   {
-   "text": "client",
-   "start": 16.446,
-   "end": 16.666
-  },
-  {
-   "text": "s'en",
-   "start": 16.681,
-   "end": 16.775
-  },
-  {
-   "text": "fiche.",
-   "start": 16.886,
-   "end": 17.186
-  },
-  {
-   "text": "Montre",
-   "start": 17.366,
-   "end": 17.686
-  },
-  {
-   "text": "ce",
-   "start": 17.686,
-   "end": 17.786
-  },
-  {
-   "text": "qu'il",
-   "start": 17.794,
-   "end": 17.869
-  },
-  {
-   "text": "gagne,",
-   "start": 17.966,
-   "end": 18.286
-  },
-  {
-   "text": "comme",
-   "start": 18.53,
-   "end": 18.646
-  },
-  {
-   "text": "ton",
-   "start": 18.646,
-   "end": 18.806
-  },
-  {
-   "text": "tableau",
-   "start": 18.806,
-   "end": 19.086
-  },
-  {
-   "text": "étiqueté.",
-   "start": 19.086,
-   "end": 19.386
-  },
-  {
-   "text": "Une",
-   "start": 19.723,
-   "end": 19.87
-  },
-  {
-   "text": "page,",
-   "start": 19.969,
-   "end": 20.21
-  },
-  {
-   "text": "et",
-   "start": 20.53,
-   "end": 20.59
-  },
-  {
-   "text": "je",
-   "start": 20.57,
-   "end": 20.67
-  },
-  {
-   "text": "sors",
-   "start": 20.67,
-   "end": 20.87
-  },
-  {
-   "text": "du",
-   "start": 20.87,
-   "end": 20.97
-  },
-  {
-   "text": "lot.",
-   "start": 20.97,
-   "end": 21.09
-  },
-  {
-   "text": "Commente",
-   "start": 21.303,
-   "end": 21.621
-  },
-  {
-   "text": "APPEL,",
-   "start": 21.709,
-   "end": 22.101
-  },
-  {
-   "text": "je",
-   "start": 22.381,
-   "end": 22.441
-  },
-  {
-   "text": "t'envoie",
-   "start": 22.468,
-   "end": 22.61
-  },
-  {
-   "text": "le",
-   "start": 22.761,
-   "end": 22.821
-  },
-  {
-   "text": "modèle",
-   "start": 22.801,
-   "end": 23.001
+   "text": "faute",
+   "start": 2.3,
+   "end": 2.56
   },
   {
    "text": "de",
-   "start": 23.001,
-   "end": 23.141
+   "start": 2.56,
+   "end": 2.7
+  },
+  {
+   "text": "ton",
+   "start": 2.784,
+   "end": 2.92
+  },
+  {
+   "text": "devis.",
+   "start": 2.92,
+   "end": 3.32
+  },
+  {
+   "text": "Bah…",
+   "start": 3.48,
+   "end": 3.92
+  },
+  {
+   "text": "les",
+   "start": 3.92,
+   "end": 4.02
+  },
+  {
+   "text": "gens",
+   "start": 4.02,
+   "end": 4.2
+  },
+  {
+   "text": "regardent",
+   "start": 4.2,
+   "end": 4.56
+  },
+  {
+   "text": "que",
+   "start": 4.56,
+   "end": 4.62
+  },
+  {
+   "text": "le",
+   "start": 4.6,
+   "end": 4.72
+  },
+  {
+   "text": "prix,",
+   "start": 4.72,
+   "end": 4.94
+  },
+  {
+   "text": "non",
+   "start": 5.379,
+   "end": 5.439
+  },
+  {
+   "text": "?",
+   "start": 5.379,
+   "end": 5.439
+  },
+  {
+   "text": "Mets",
+   "start": 5.44,
+   "end": 5.62
+  },
+  {
+   "text": "le",
+   "start": 5.62,
+   "end": 5.7
+  },
+  {
+   "text": "nom",
+   "start": 5.7,
+   "end": 5.84
+  },
+  {
+   "text": "d'un",
+   "start": 5.836,
+   "end": 5.912
+  },
+  {
+   "text": "concurrent",
+   "start": 5.98,
+   "end": 6.3
+  },
+  {
+   "text": "sur",
+   "start": 6.3,
+   "end": 6.52
+  },
+  {
+   "text": "ton",
+   "start": 6.52,
+   "end": 6.68
+  },
+  {
+   "text": "devis.",
+   "start": 6.68,
+   "end": 6.92
+  },
+  {
+   "text": "Ça",
+   "start": 7.08,
+   "end": 7.26
+  },
+  {
+   "text": "change",
+   "start": 7.26,
+   "end": 7.42
+  },
+  {
+   "text": "rien",
+   "start": 7.42,
+   "end": 7.62
+  },
+  {
+   "text": "?",
+   "start": 7.851,
+   "end": 7.94
+  },
+  {
+   "text": "Alors",
+   "start": 7.94,
+   "end": 8.02
+  },
+  {
+   "text": "il",
+   "start": 8.02,
+   "end": 8.2
+  },
+  {
+   "text": "prend",
+   "start": 8.246,
+   "end": 8.34
+  },
+  {
+   "text": "le",
+   "start": 8.34,
+   "end": 8.4
+  },
+  {
+   "text": "moins",
+   "start": 8.4,
+   "end": 8.5
+  },
+  {
+   "text": "cher.",
+   "start": 8.5,
+   "end": 8.68
+  },
+  {
+   "text": "Ajoute",
+   "start": 8.982,
+   "end": 9.321
+  },
+  {
+   "text": "une",
+   "start": 9.522,
+   "end": 9.699
+  },
+  {
+   "text": "seule",
+   "start": 9.699,
+   "end": 9.963
+  },
+  {
+   "text": "page",
+   "start": 10.098,
+   "end": 10.246
+  },
+  {
+   "text": "à",
+   "start": 10.365,
+   "end": 10.425
+  },
+  {
+   "text": "ton",
+   "start": 10.365,
+   "end": 10.453
+  },
+  {
+   "text": "devis.",
+   "start": 10.453,
+   "end": 10.736
+  },
+  {
+   "text": "Qui",
+   "start": 11.048,
+   "end": 11.108
+  },
+  {
+   "text": "tu",
+   "start": 11.048,
+   "end": 11.208
+  },
+  {
+   "text": "es,",
+   "start": 11.208,
+   "end": 11.378
+  },
+  {
+   "text": "avec",
+   "start": 11.604,
+   "end": 11.755
+  },
+  {
+   "text": "ton",
+   "start": 11.858,
+   "end": 11.944
+  },
+  {
+   "text": "équipe.",
+   "start": 12.082,
+   "end": 12.359
+  },
+  {
+   "text": "Tes",
+   "start": 12.529,
+   "end": 12.623
+  },
+  {
+   "text": "avis",
+   "start": 12.623,
+   "end": 12.812
+  },
+  {
+   "text": "clients.",
+   "start": 12.812,
+   "end": 13.095
+  },
+  {
+   "text": "Deux",
+   "start": 13.567,
+   "end": 13.736
+  },
+  {
+   "text": "ou",
+   "start": 13.736,
+   "end": 13.812
+  },
+  {
+   "text": "trois",
+   "start": 13.812,
+   "end": 14.114
+  },
+  {
+   "text": "vrais",
+   "start": 14.114,
+   "end": 14.378
+  },
+  {
+   "text": "chantiers.",
+   "start": 14.378,
+   "end": 14.718
+  },
+  {
+   "text": "Et",
+   "start": 15.013,
+   "end": 15.193
+  },
+  {
+   "text": "je",
+   "start": 15.193,
+   "end": 15.273
+  },
+  {
+   "text": "dis",
+   "start": 15.273,
+   "end": 15.413
+  },
+  {
+   "text": "que",
+   "start": 15.413,
+   "end": 15.533
+  },
+  {
+   "text": "je",
+   "start": 15.533,
+   "end": 15.653
+  },
+  {
+   "text": "suis",
+   "start": 15.653,
+   "end": 15.793
+  },
+  {
+   "text": "plus",
+   "start": 15.793,
+   "end": 16.013
+  },
+  {
+   "text": "cher",
+   "start": 16.013,
+   "end": 16.233
+  },
+  {
+   "text": "à",
+   "start": 16.233,
+   "end": 16.353
+  },
+  {
+   "text": "cause",
+   "start": 16.353,
+   "end": 16.453
+  },
+  {
+   "text": "des",
+   "start": 16.453,
+   "end": 16.613
+  },
+  {
+   "text": "charges",
+   "start": 16.613,
+   "end": 16.833
+  },
+  {
+   "text": "?",
+   "start": 16.833,
+   "end": 17.013
+  },
+  {
+   "text": "Jamais.",
+   "start": 17.157,
+   "end": 17.737
+  },
+  {
+   "text": "Le",
+   "start": 18.075,
+   "end": 18.135
+  },
+  {
+   "text": "client",
+   "start": 18.075,
+   "end": 18.277
+  },
+  {
+   "text": "s'en",
+   "start": 18.27,
+   "end": 18.393
+  },
+  {
+   "text": "fiche.",
+   "start": 18.555,
+   "end": 18.957
+  },
+  {
+   "text": "Montre",
+   "start": 19.157,
+   "end": 19.557
+  },
+  {
+   "text": "ce",
+   "start": 19.557,
+   "end": 19.657
+  },
+  {
+   "text": "qu'il",
+   "start": 19.667,
+   "end": 19.727
+  },
+  {
+   "text": "gagne,",
+   "start": 19.797,
+   "end": 20.117
+  },
+  {
+   "text": "comme",
+   "start": 20.315,
+   "end": 20.417
+  },
+  {
+   "text": "ton",
+   "start": 20.496,
+   "end": 20.617
+  },
+  {
+   "text": "tableau",
+   "start": 20.617,
+   "end": 20.897
+  },
+  {
+   "text": "étiqueté.",
+   "start": 20.897,
+   "end": 21.237
+  },
+  {
+   "text": "Une",
+   "start": 21.478,
+   "end": 21.634
+  },
+  {
+   "text": "page,",
+   "start": 21.713,
+   "end": 22.094
+  },
+  {
+   "text": "et",
+   "start": 22.438,
+   "end": 22.694
+  },
+  {
+   "text": "je",
+   "start": 22.694,
+   "end": 22.834
+  },
+  {
+   "text": "sors",
+   "start": 22.834,
+   "end": 22.954
+  },
+  {
+   "text": "du",
+   "start": 22.954,
+   "end": 23.074
+  },
+  {
+   "text": "lot.",
+   "start": 23.074,
+   "end": 23.174
+  },
+  {
+   "text": "Commente",
+   "start": 23.395,
+   "end": 23.711
+  },
+  {
+   "text": "APPEL,",
+   "start": 23.907,
+   "end": 24.271
+  },
+  {
+   "text": "je",
+   "start": 24.491,
+   "end": 24.631
+  },
+  {
+   "text": "t'envoie",
+   "start": 24.675,
+   "end": 24.756
+  },
+  {
+   "text": "le",
+   "start": 24.911,
+   "end": 24.971
+  },
+  {
+   "text": "modèle",
+   "start": 24.931,
+   "end": 25.151
+  },
+  {
+   "text": "de",
+   "start": 25.151,
+   "end": 25.291
   },
   {
    "text": "cette",
-   "start": 23.141,
-   "end": 23.281
+   "start": 25.465,
+   "end": 25.525
   },
   {
    "text": "page.",
-   "start": 23.33,
-   "end": 23.501
+   "start": 25.465,
+   "end": 25.591
   }
  ]
 }

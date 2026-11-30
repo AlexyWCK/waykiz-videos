@@ -1,10 +1,10 @@
 # Modèle 3D du 27/11. Script d'Alexy script:photo-chantier (le 01/12 a aussi la 2D 2026-12-01-photo-2d).
 == s1
-VOLT: Aujourd'hui, on prend une photo de chantier *ensemble*.
+VOLT: Cette photo fait fuir tes *clients*. Et elle est sur ta fiche.
 == s2
-MARC: Une photo ? Ça paraît *évident*.
+MARC: Quoi ? C'est mon dernier *chantier* !
 == s3
-VOLT: La plupart des électriciens la prennent *mal*.
+VOLT: Câbles en vrac, dans le noir. Le client appelle le *suivant*.
 == s4
 MARC: Bon. Je fais *quoi* ?
 == s5

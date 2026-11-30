@@ -113,6 +113,12 @@ node render.mjs <slug>
 ..\.venv\Scripts\python scripts\finish.py out\<slug>.mp4
 ```
 
+### Titre d'accroche (obligatoire au plan 1, 3D et 2D ; Alexy 30/11)
+`"accroche": { "texte": "Cette photo fait | *fuir tes clients*", "top": 290 }` dans le plan s1 : un énorme texte blanc contour noir,
+le `*mot fort*` en jaune, `|` = retour à la ligne, là dès la 1re image (petit coup de zoom), effacé à la fin du plan.
+6 à 9 mots : l'idée choc de la 1re réplique, en plus court. En 2D, pas d'écran VS au plan 1 (il se chevaucherait) : le VS
+arrive au plan suivant. Code : `src/ui/Accroche.tsx`. Grille et modèles : `brand/accroches.md`.
+
 ### Bandeau et compteur (la clarté en 2 s, voir histoires.md)
 Dans un plan, hérités par les plans suivants tant qu'on ne les change pas ; cachés sur la carte `fin`.
 - `"bandeau": { "titre": "Tous les jours", "sous": "la même galère" }` : 2 pastilles en haut (blanche puis bleue). `"bandeau": false` le cache.

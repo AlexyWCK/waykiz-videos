@@ -180,7 +180,8 @@ def script_alexy(ligne):
 --- le script ---
 {bloc.split(chr(10), 1)[1].strip()}
 --- fin ---
-Adapte CE script au modèle (conversation Marc / Volt, une prise) : garde son hook et ses phrases clés presque mot pour mot,
+Adapte CE script au modèle (conversation Marc / Volt, une prise) : garde ses phrases clés presque mot pour mot (SAUF le hook :
+la 1re réplique est l'accroche gagnante de l'atelier, donnée plus bas ; le hook d'Alexy peut devenir la 2e ou 3e réplique),
 garde son ordre et son CTA (mot-clé {ligne['mot']}), écris les chiffres en lettres. N'invente rien qui n'y soit pas.
 """ + ("Ses phrases sont validées par Alexy : elles sont autorisées même si elles ne sont pas dans faits.md." if d_alexy
            else "Ce script a été écrit pour la grille : garde-le, mais tout fait doit rester dans faits.md.")
@@ -238,6 +239,11 @@ OBLIGATOIRE (retour d'Alexy du 24/11 au soir, histoires.md > « innover, être c
 "structure" (le nom d'une structure de cette section, différente des 6 dernières) et "modele_accroche" (le nom du modèle, différent des 6 dernières).
 Tu peux réécrire l'accroche proposée si elle reprend un modèle déjà utilisé. Les répliques s'enchaînent comme une vraie
 conversation (chacune répond à la précédente), une idée par réplique, mots simples, jamais « Disons que ».
+
+ACCROCHE IMPOSÉE (atelier d'accroche, brand/accroches.md) : la 1re réplique du film est « {ligne['accroche']} » (presque mot pour mot),
+dite face au spectateur. Le plan s1 contient "accroche": {{"texte": "{ligne.get('titre_accroche', '')}"}} : le titre énorme à l'écran dès la 1re image
+(6 à 9 mots, `|` = retour à la ligne, *mot fort*). Dès la 1re image on VOIT l'enjeu (l'objet du problème), en plan serré qui bouge.
+Juste après, la tension : l'artisan conteste ou réagit, et la réponse n'arrive qu'à la fin (boucle ouverte).
 
 Le pitch :
 format : {ligne['format']} · brique : {ligne['brique']} · mot-clé CTA : {ligne['mot']} · métier : {ligne['metier']} · angle : {ligne['angle']}
@@ -321,6 +327,14 @@ def verifier(rep, explicatif, d2=False):
         spks = set(re.findall(r"^([A-ZÀ-Ý][A-ZÀ-Ý0-9_]{1,19})\s*(?:\[[^\]]*\])?:", txt, re.M))
         if len(spks) > 2:
             errs.append(f"deux personnages seulement (MARC et VOLT), pas {len(spks)} : {', '.join(sorted(spks))}")
+    premiere = next(iter(sc.values()), "").strip()
+    if len(premiere.split()) > 14:
+        errs.append(f"la 1re réplique (l'accroche) fait {len(premiere.split())} mots : 12 mots max (brand/accroches.md)")
+    if re.match(r"(aujourd'hui|salut|bonjour|tu savais|dans cette vidéo|pourquoi personne)", premiere, re.I):
+        errs.append("l'accroche commence par une formule bannie (Aujourd'hui, Salut, Tu savais, Dans cette vidéo, Pourquoi personne) : réécris-la")
+    s1 = shots.get(next(iter(sc), ""), {})
+    if not (s1.get("accroche") or {}).get("texte"):
+        errs.append("plan s1 : il manque \"accroche\": {\"texte\": \"...\"} (le titre énorme à l'écran dès la 1re image)")
     if re.search(r"\bdisons\b", " ".join(sc.values()), re.I):
         errs.append("« Disons que » est interdit : dis l'hypothèse naturellement (« Imagine : … », « Si t'en rates un par semaine… »)")
     return errs
@@ -332,8 +346,10 @@ def relire(rep, ligne):
     consigne = f"""{rel}
 
 Tu n'as pas accès aux fichiers : les voici. Réponds en JSON :
-{{"note": <sur 10>, "viralite": <sur 100>, "pourquoi": "1 ligne pour Telegram", "correctifs": ["…", "…"]}}
+{{"note": <sur 10>, "viralite": <sur 100>, "note_accroche": <sur 100 : réplique + titre à l'écran + 1re image, grille de accroches.md>, "pourquoi": "1 ligne pour Telegram", "correctifs": ["…", "…"]}}
 
+=== accroches.md (la grille du hook : sois dur, c'est elle qui fait les vues) ===
+{lire('brand/accroches.md').split('## Atelier du', 1)[0]}
 === histoires.md ===
 {lire('motion/docs/histoires.md')}
 === strategie.md ===
@@ -371,7 +387,41 @@ Réponds en JSON : {{"fautes": ["« citation » : pourquoi, et comment la reform
     return demander(consigne, json_out=True, temperature=0.1).get("fautes", [])
 
 
+def atelier_accroche(ligne):
+    """Alexy, 30/11 : « on veut le million de vues, travaille le hook, analyse constamment ». 10 accroches de modèles
+    différents, notées sur la grille de brand/accroches.md ; on garde la meilleure si elle fait 90 ou plus (2 essais)."""
+    alexy = script_alexy(ligne)
+    retour, meilleure = "", None
+    for essai in range(2):
+        r = demander(f"""Tu es le meilleur auteur de hooks de vidéos courtes en France (Reels, TikTok), pour des artisans.
+{lire('brand/accroches.md').split('## Atelier du', 1)[0]}
+=== faits autorisés ===
+{lire('brand/faits.md')}
+=== les 6 dernières vidéos (modèle d'accroche différent obligatoire) ===
+{historique()}
+=== la vidéo ===
+format : {ligne['format']} · métier : {ligne['metier']} · angle : {ligne['angle']} · accroche proposée : {ligne['accroche']}{alexy}
+{retour}
+Écris 10 accroches de 10 modèles différents (dont l'accroche proposée et, s'il y en a un, le hook du script d'Alexy), en français parlé,
+12 mots max, sans guillemets. Pour chacune : le titre à l'écran (6 à 9 mots, `|` pour couper en 2 lignes, le mot fort entre *étoiles*),
+le modèle, la note sur 100 avec la grille (sois dur : 90+ seulement si un électricien s'arrête de scroller à coup sûr).
+Réponds en JSON : {{"accroches": [{{"accroche": "...", "titre_ecran": "...", "modele": "...", "note": 0, "pourquoi": "..."}}]}}""",
+                     json_out=True, temperature=0.9)
+        cands = sorted(r.get("accroches") or [], key=lambda c: -int(c.get("note", 0) or 0))
+        if cands and (not meilleure or int(cands[0].get("note", 0) or 0) > int(meilleure.get("note", 0) or 0)):
+            meilleure = cands[0]
+        if meilleure and int(meilleure.get("note", 0) or 0) >= 90:
+            break
+        retour = "Aucune n'atteint 90 : écris 10 nouvelles accroches plus fortes (plus d'enjeu, plus de tension, une boucle ouverte)."
+    if meilleure:
+        print(f"  accroche ({meilleure.get('note')}/100, {meilleure.get('modele')}) : {meilleure.get('accroche')}")
+        ligne["accroche"] = meilleure["accroche"]
+        ligne["titre_accroche"] = meilleure.get("titre_ecran") or ""
+    return meilleure
+
+
 def ecrire(ligne):
+    atelier_accroche(ligne)
     explicatif = False  # Alexy, 26/11 : « que des vidéos 3D », le motion design 2D est retiré (même l'éducatif se fait en 3D)
     base = consignes_ecriture(ligne)
     rep, retour, meilleure = None, "", None
@@ -386,8 +436,10 @@ def ecrire(ligne):
             print(f"  tour {tour + 1} : {len(errs)} erreur(s) de forme")
             continue
         r = relire(rep, ligne)
-        note, vir = float(r.get("note", 0)), int(r.get("viralite", 0))
-        print(f"  tour {tour + 1} : {note}/10 · viralité {vir}/100")
+        note, vir, acc = float(r.get("note", 0)), int(r.get("viralite", 0)), int(r.get("note_accroche", 0) or 0)
+        print(f"  tour {tour + 1} : {note}/10 · viralité {vir}/100 · accroche {acc}/100")
+        if acc < 90:
+            vir = min(vir, 85)  # Alexy, 30/11 : un hook sous 90 ne part pas, quelle que soit la qualité du reste
         if not meilleure or vir > meilleure[1]:
             meilleure = (rep, vir, note, r)
         if note >= 8 and vir >= (80 if script_alexy(ligne) else 90):  # script d'Alexy : contenu déjà validé par lui
@@ -400,7 +452,7 @@ def ecrire(ligne):
             rep["publication"]["viralite"] = {"note": vir, "pourquoi": r.get("pourquoi", "")}
             rep["_2d"] = deux_d(ligne)
             return rep
-        retour = f"Note {note}/10, viralité {vir}/100 (il faut 8 et 90). Correctifs du relecteur :\n" + "\n".join("- " + c for c in r.get("correctifs", []))
+        retour = f"Note {note}/10, viralité {vir}/100, accroche {acc}/100 (il faut 8, 90 et 90 ; l'accroche d'abord). Correctifs du relecteur :\n" + "\n".join("- " + c for c in r.get("correctifs", []))
     # dernier recours : un bon script qui n'a plus que des fautes de faits -> on corrige seulement ces phrases
     if fautes_restantes:
         rep, vir, r, fautes = fautes_restantes

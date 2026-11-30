@@ -18,7 +18,7 @@ Si Alexy donne un script, range-le d'abord dans `brand/scripts-alexy.md` (`## sc
 
 Tout se passe dans `motion/` (moteur Remotion + 3D). Python IA : `..\.venv-ia\Scripts\python`. Toujours `$env:PYTHONIOENCODING='utf-8'`.
 
-1. **Pitch** (toi, court) : format (tableau de `motion/docs/histoires.md`), brique, mot-clé CTA (`brand/strategie.md`), slug en minuscules avec tirets. Montre-le à Alexy en 3 lignes : accroche, chute, CTA.
+1. **Pitch** (toi, court) : format (tableau de `motion/docs/histoires.md`), brique, mot-clé CTA (`brand/strategie.md`), slug en minuscules avec tirets. Montre-le à Alexy en 3 lignes : accroche, chute, CTA. **L'accroche sort de l'atelier** (`brand/accroches.md`) : 10 candidates notées, la meilleure (90 minimum), avec son titre à l'écran pour le plan 1.
 2. **Écriture** : lance l'agent `scenariste` avec le pitch. Ne lis pas `catalogue.md` ni `histoires.md` toi-même : l'agent le fait.
    Puis l'agent `relecteur` sur le slug : sous 8/10 **ou sous 90/100 de viralité**, applique ses correctifs (ou relance le scenariste avec) et relis, jusqu'à passer les deux seuils. Écris la note dans `reels/<slug>/publication.json > viralite` (`{"note": 92, "pourquoi": "une ligne"}`) : elle part dans le message Telegram.
 3. **Validation du texte** : affiche la note de viralité et les répliques de `script.txt` (sans les `==`). **Rien n'est voisé avant le feu vert d'Alexy.** Corrige le script s'il le demande.

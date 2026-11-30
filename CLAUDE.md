@@ -14,7 +14,8 @@
 
 ## Où est quoi
 - `motion/` : le moteur (Remotion + Three.js). `motion/docs/catalogue.md` = tout ce qu'un plan peut utiliser ; `motion/docs/histoires.md` = comment écrire.
-- `brand/scripts-alexy.md` : les scripts donnés par Alexy, tournés tels quels (programme : `angle` = `script:<id>`).
+- `brand/scripts-alexy.md` : les scripts donnés par Alexy, tournés tels quels sauf le hook (programme : `angle` = `script:<id>`).
+- `brand/accroches.md` : l'atelier d'accroche (Alexy 30/11, « le million de vues ») : 10 hooks notés, 90 minimum, titre énorme à l'écran au plan 1 ; la grille, et ce qui a marché d'après les stats.
 - `motion/reels/<slug>/` : `script.txt` (répliques `NOM: texte`), `reel.json` (un plan 3D par scène, voix), `publication.json` (légende, CTA, hashtags, alt).
 - `motion/src/three/` : personnages et mascotte (`kit.tsx`), décors (`sets.tsx`), plan piloté par JSON (`Shot.tsx`) ; `motion/src/ui/Cards.tsx` : cartes.
 - `motion/voices/` : une voix de référence par personnage (Qwen3-TTS VoiceDesign, `scripts/voices_design.py`).

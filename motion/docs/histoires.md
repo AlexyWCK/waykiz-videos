@@ -27,6 +27,14 @@ convaincu (chute courte). Test qui prime sur tout : **coupé à 2 secondes, un a
 
 Autre format possible (ancien) : « Même journée » avant/après avec bandeau et compteur (`reels/meme-journee/`).
 
+## L'atelier d'accroche (Alexy 30/11 : « on veut le million de vues, travaille le hook, analyse constamment »)
+**Avant d'écrire le reste, on passe par `brand/accroches.md`** : 10 accroches de modèles différents, notées sur 100 (arrêt du
+pouce, « c'est moi », enjeu, boucle ouverte, clair en 2 s), on garde la meilleure, 90 minimum. Le hook a 3 couches qui disent
+la même chose dès la 1re image : la phrase dite, **le titre énorme à l'écran** (`"accroche": {"texte": "…"}` sur le plan 1,
+catalogue.md) et l'image qui montre l'enjeu (plan serré, objet du problème visible). Un script d'Alexy garde son corps, mais son
+hook n'est qu'une candidate : s'il ne gagne pas, il passe en 2e ou 3e réplique. L'usine le fait seule (`atelier_accroche`), le
+relecteur donne une `note_accroche` et rien ne part sous 90.
+
 ## L'accroche (la 1re seconde) : comme les meilleurs créateurs (consigne d'Alexy, 22/11/2026)
 L'accroche est ce qui fait ou défait la vidéo. Elle **parle directement au spectateur** (« tu »), **face caméra**, dès la première image :
 Volt en gros plan qui regarde l'objectif (`rot: 0`, caméra de face), ou l'artisan qui s'adresse à nous. Elle tient en une phrase, 12 mots max.

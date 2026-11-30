@@ -18,6 +18,7 @@ import type { Mood } from "../three/Shot";
 import { Perso, TENUES, Volt2DComptoir } from "./persos";
 import { SK_PLACES, SK_SETS, type SkSetId } from "./decors";
 import { DECORS2, type Decor2 } from "./decors2";
+import { AccrocheView } from "../ui/Accroche";
 import { AvisTel, CtaPop, ListePop, StickerDefs, StudioFond, VS, useRessort } from "./Pop";
 
 export const isSketch = (spec?: { set?: string }) => !!spec?.set && String(spec.set).startsWith("sk_");
@@ -154,6 +155,7 @@ export const SketchShot: React.FC<{ spec: any }> = ({ spec: brut }) => {
       {studio && spec.cta && <CtaPop f={f} at={Math.max(0, safeCue(spec.cta.quand))} question={spec.cta.question} mot={spec.cta.mot} sous={spec.cta.sous} />}
       {rew && <Rembobine f={f} />}
       <Habillage2D spec={spec} index={index} f={f} safeCue={safeCue} />
+      {spec.accroche && <AccrocheView a={spec.accroche} f={f} len={Math.max(1, length ?? 9999)} />}
     </div>
   );
 };

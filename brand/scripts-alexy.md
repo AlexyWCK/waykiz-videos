@@ -6,7 +6,9 @@ dans `motion/docs/histoires.md > Retours d'Alexy du 27/11`). Ce modèle, c'est :
 - le décor de nuit, des sous-titres sur une ligne et des cartes en hologramme.
 
 **Règles d'adaptation (usine.py et scenariste) :**
-- On garde le hook et les phrases clés d'Alexy, mot pour mot autant que possible.
+- On garde les phrases clés d'Alexy, mot pour mot autant que possible. **Le hook passe par l'atelier d'accroche**
+  (`brand/accroches.md`, Alexy 30/11 : « on veut le million de vues ») : le sien est une des 10 candidates ; s'il ne gagne
+  pas (90 minimum), le meilleur hook ouvre le film et celui d'Alexy passe en 2e ou 3e réplique.
 - On les répartit en dialogue :
   - Volt porte le conseil (« je » ou « tu », comme dans le script) ;
   - Marc dit le hook quand c'est sa situation (« La dernière fois que mon téléphone a sonné sur un chantier… ») ;
