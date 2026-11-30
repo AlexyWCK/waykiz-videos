@@ -1,0 +1,24 @@
+== s1
+VOLT: Tu crois encore qu'un bon artisan a pas besoin de *pub* ?
+== s2
+MARC: Bah oui, le bouche-à-oreille suffit *largement*.
+== s3
+VOLT: Pour un électricien aujourd'hui, c'est complètement *faux*.
+== s4
+MARC: Ah bon ? Et *pourquoi* ?
+== s5
+VOLT: Regarde ce que fait ton client avant de *t'appeler*.
+== s6
+MARC: Même recommandé, il vérifie sur *Google* ?
+== s7
+CLIENTE: Trois avis et une fiche vide ? J'appelle un *concurrent*.
+== s8
+MARC: Il compare quand *même* ?
+== s9
+VOLT: Toujours. Et sans recommandation, il tape électricien dans sa *ville*.
+== s10
+MARC: Et s'il me trouve *pas* ?
+== s11
+VOLT: Si t'es pas là, pour lui tu *n'existes* pas.
+== cta
+VOLT: Commente *APPEL*, je te montre ce que voit ton *client*.
