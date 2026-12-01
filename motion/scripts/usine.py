@@ -239,6 +239,12 @@ Documents (n'utilise que ce qui y figure) :
 === Les 6 dernières vidéos (interdit de reprendre leur structure ou leur modèle d'accroche) ===
 {historique()}
 
+=== brand/apprentissages.md (ce que disent les VRAIES stats Instagram : prioritaire sur tout le reste) ===
+{lire('brand/apprentissages.md')[:3500]}
+PARTAGE ET BOUCLE (stats du 01/12) : la vidéo doit contenir un moment qu'un artisan a envie d'envoyer à un collègue
+(la phrase de client que tout le monde connaît, le piège que personne voit), et la dernière réplique avant le CTA renvoie
+à la première (même objet ou même phrase) pour que le Reel se revoie.
+
 OBLIGATOIRE (retour d'Alexy du 24/11 au soir, histoires.md > « innover, être clair, varier ») : dans reel, ajoute
 "structure" (le nom d'une structure de cette section, différente des 6 dernières) et "modele_accroche" (le nom du modèle, différent des 6 dernières).
 Tu peux réécrire l'accroche proposée si elle reprend un modèle déjà utilisé. Les répliques s'enchaînent comme une vraie
@@ -575,6 +581,33 @@ Réponds en JSON : {{"ok": true|false, "problemes": ["image N : …"]}}"""
     return demander(consigne, json_out=True, images=imgs, temperature=0.2)
 
 
+def spectateur(slug):
+    """Gemini regarde la vidéo ENTIÈRE avec le son, comme un artisan qui scrolle (bilan du 01/12 : il faut des vidéos
+    qu'on regarde jusqu'au bout et qu'on envoie à un collègue). Rangé dans sortie/<slug>/publication.json > spectateur ;
+    reel-bilan compare ce pronostic aux vraies stats. N'arrête jamais l'usine."""
+    video = PROJET / "sortie" / f"{slug}.mp4"
+    petit = ROOT / "out" / f"{slug}-spectateur.mp4"
+    try:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-vf", "scale=360:-2", "-r", "15", "-c:v", "libx264",
+                        "-crf", "32", "-preset", "veryfast", "-c:a", "aac", "-b:a", "48k", str(petit)], check=True)
+        avis = demander(f"""Tu es électricien à ton compte, 38 ans, tu scrolles Instagram le soir. Regarde ce Reel en entier, avec le son.
+Réponds honnêtement, comme un vrai spectateur pressé, pas comme un critique bienveillant.
+{lire('brand/apprentissages.md')[:2000]}
+Réponds en JSON : {{"reste_3s": true|false, "decroche_a": <seconde où tu scrollerais, ou null si tu regardes jusqu'au bout>,
+"pourquoi": "1 phrase", "partage": <0 à 10 : envie de l'envoyer à un collègue>, "a_qui": "à qui tu l'enverrais, ou personne",
+"commente": true|false, "a_corriger": ["1 à 3 corrections précises pour la PROCHAINE vidéo"]}}""",
+                        json_out=True, images=[petit], temperature=0.3)
+    except Exception as e:  # pas de quota, ffmpeg, réponse illisible : on publie quand même
+        print(f"  spectateur indisponible : {e}")
+        return None
+    f = PROJET / "sortie" / slug / "publication.json"
+    pub = json.loads(f.read_text(encoding="utf-8"))
+    pub["spectateur"] = avis
+    f.write_text(json.dumps(pub, ensure_ascii=False, indent=2), encoding="utf-8")
+    print("  spectateur :", json.dumps(avis, ensure_ascii=False)[:400])
+    return avis
+
+
 def retoucher(slug, problemes):
     d = ROOT / "reels" / slug
     reel = json.loads((d / "reel.json").read_text(encoding="utf-8"))
@@ -640,6 +673,7 @@ def faire(ligne, deposer=True):
         ctl = controler(slug)
     if not ctl.get("ok") or pub.get("statut") != "pret":
         return "a_revoir", slug, "images : " + "; ".join(ctl.get("problemes", []))[:600]
+    spectateur(slug)
     if deposer:
         r = subprocess.run([PY, "scripts/publier.py", "programmer", slug, ligne["date"]], cwd=ROOT, capture_output=True, text=True,
                            encoding="utf-8", errors="replace")

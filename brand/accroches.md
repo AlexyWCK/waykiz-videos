@@ -41,14 +41,27 @@ Hook qui annonce un tuto sans enjeu (« on va voir comment… ») → 60 max. Ch
 comme hypothèse) → 0. Promesse que la vidéo ne tient pas → 0.
 
 ## Les modèles (varier : jamais le même que les 6 dernières vidéos)
-L'ennemi caché (« Cette photo fait fuir tes clients. ») · la faute de l'artisan (« Ton client prend le moins cher ? C'est la
+**La question souvenir** (« La dernière fois que ton téléphone a sonné sur le chantier… qu'est-ce que t'en as fait ? » :
+notre meilleur score, 368 vues) · l'ennemi caché (« Cette photo fait fuir tes clients. ») · la faute de l'artisan (« Ton client prend le moins cher ? C'est la
 faute de ton devis. ») · la douleur + « normal » (« Tes clients sont contents mais personne laisse d'avis ? Normal. ») ·
 la perte chiffrée (hypothèse posée) · le POV · l'ordre (« Ouvre ta fiche Google. Maintenant. ») · la phrase de client ·
 le contre-intuitif · le test (« Fais le test : … ») · la confidence (« Personne te dit ça quand tu montes ta boîte. »).
 Bannis : « Aujourd'hui on… », « Pourquoi personne… » (vague), « Tu savais que », salutation, présentation, « IA ».
 
 ## Ce qui a marché (mis à jour par reel-bilan avec la rétention à 3 s)
-- (pas encore de données : premier bilan après les vidéos du 01/12)
+Bilan du 01/12 (9 Reels du 22/11 au 30/11, 12 abonnés : chaque Reel est d'abord montré à ~150 inconnus).
+| Vues | Accroche | Modèle | Lecture |
+|---|---|---|---|
+| **368** | La dernière fois que ton téléphone a sonné sur le chantier… qu'est-ce que t'en as fait ? | question souvenir | seule vidéo poussée plus loin : tout artisan revit la scène et répond dans sa tête |
+| 177 | Je réfléchis et je vous redis (phrase de client) | phrase de client | bonne : phrase que tout le monde a entendue |
+| 161 | Électricien à ton compte ? Voici mon plan en 4 semaines | promesse de plan | moyenne |
+| 150 | Électricien, un concurrent mieux noté peut te coûter 3 000 € par mois | perte chiffrée | moyenne : le chiffre n'accroche pas plus |
+| 146 | Électricien : ton téléphone sonne quand t'es sur l'échelle ? | identification | moyenne |
+| 142 | Tes réponses aux avis Google ne servent pas à remercier | contre-intuitif | moyenne |
+| 138 | 3 appels manqués aujourd'hui… 3 clients partis | perte | moyenne |
+| 35 / 29 | Un devis sans réponse n'est pas un non · Copie ce message… | explicatif voix off | coupées tout de suite : le format, pas le hook |
+**Règle tirée** : le modèle « question souvenir » (« La dernière fois que… », « T'as déjà eu… ? ») prend d'office les 20 points
+« c'est moi » et doit figurer dans chaque atelier ; les hooks qui commencent par « Électricien, » plafonnent (ils trient au lieu d'attirer : métier à la fin, cf. entonnoir).
 
 ---
 

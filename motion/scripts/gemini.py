@@ -32,8 +32,9 @@ class Epuise(Exception):
 def demander(consigne, json_out=False, images=(), systeme=None, temperature=0.8, essais=4):
     """renvoie le texte (ou l'objet JSON) ; lève Epuise si tout est saturé"""
     parts = [{"text": consigne}]
-    for im in images:
-        parts.append({"inline_data": {"mime_type": "image/png" if str(im).endswith(".png") else "image/jpeg",
+    for im in images:  # images, ou une petite vidéo .mp4 (moins de 15 Mo : envoyée telle quelle dans la requête)
+        mime = {".png": "image/png", ".mp4": "video/mp4"}.get(Path(im).suffix.lower(), "image/jpeg")
+        parts.append({"inline_data": {"mime_type": mime,
                                       "data": base64.b64encode(Path(im).read_bytes()).decode()}})
     corps = {"contents": [{"role": "user", "parts": parts}], "generationConfig": {"temperature": temperature}}
     if systeme:
