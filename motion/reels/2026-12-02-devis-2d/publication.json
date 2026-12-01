@@ -1,7 +1,7 @@
 {
  "accroche": "Ton client prend toujours le moins cher ? C'est la faute de ton devis 👇",
  "corps": [
-  "Si la réponse est non, il choisira le moins cher.",
+  "Fais le test : mets le nom d'un concurrent sur ton devis. Si ça ne change rien pour le client, il prendra le moins cher.",
   "Alors ajoute une seule page à ton devis :",
   "1. Qui tu es, avec une photo de ton équipe.",
   "2. Tes avis clients.",
@@ -28,5 +28,9 @@
  "commentaire_epingle": "Commente APPEL ici 👇 et je t'envoie le modèle de cette page.",
  "linkedin": "Un test simple pour un artisan : prendre son dernier devis et remplacer son nom par celui d'un concurrent.\n\nSi le client ne voit pas la différence, il comparera le seul chiffre qui reste : le prix.\n\nUne page ajoutée au devis suffit à changer ça : qui vous êtes et votre équipe, vos avis clients, 2 ou 3 vrais chantiers, et ce que vous faites mieux que les autres.\n\nEt jamais « je suis plus cher à cause des charges » : le client veut savoir ce qu'il gagne.\n\nQu'est-ce qui distingue vos devis de ceux de vos concurrents ?\n\n#artisanat #electricien #devis",
  "alt": "Dessin animé : Volt montre à Marc, électricien, que son devis ressemble à celui d'un concurrent, puis la page qui fait signer.",
- "valide_par_alexy": "2026-11-28 (style 2D validé ; publication à confirmer par Oui sur Telegram)"
+ "valide_par_alexy": "2026-11-28 (style 2D validé ; publication à confirmer par Oui sur Telegram)",
+ "viralite": {
+  "note": 94,
+  "pourquoi": "Hook atelier 94/100 : tout artisan comparé au prix se reconnaît ; le test du concurrent prouve, une page règle tout."
+ }
 }

@@ -12,11 +12,26 @@ le hook. Après publication, `reel-bilan` compare la rétention à 3 s au hook c
 3. **L'image** : dès la 1re image on voit l'enjeu (la mauvaise photo, le devis, le téléphone), en plan serré qui bouge.
    Jamais un plan large sombre où rien ne se passe.
 
+## Large au début, niché à la fin, et des sujets qui alternent (Alexy 01/12)
+« Des sujets larges aussi, faut alterner ; plus on avance dans la vidéo, plus faut être niché. »
+- **L'entonnoir dans chaque vidéo** : le hook parle au public le plus large possible, par exemple tout artisan, tout
+  indépendant, tout patron d'une petite boîte, ou toute personne qui a déjà attendu un artisan. Ensuite on resserre plan après
+  plan sur les artisans du bâtiment, puis sur l'électricien (son tableau, sa ville, ses chantiers). L'appel de la fin vise le
+  métier : « T'es électricien ? Commente APPEL ».
+  Exemple : « Ton client te recommande à un ami. Et l'ami appelle un concurrent. » (tout le monde) → l'ami vérifie Google
+  (tout artisan) → « Il tape électricien et le nom de sa ville » (l'électricien).
+- **Un jour sur deux, un sujet large** : un sujet qui concerne tout le monde, comme les prix, le bouche-à-oreille, Google,
+  les avis, le temps, les clients qui disparaissent ou les devis. **Le lendemain, un sujet niché** : une galère d'électricien
+  précise, comme le tableau, la borne, le dépannage ou le Consuel. Le programme note `large` ou `niche` dans l'angle, et on ne
+  met jamais deux jours de suite du même type.
+- Le hook d'un sujet niché commence quand même par une douleur que beaucoup partagent (« Un client qui rappelle jamais »),
+  pas par le jargon du métier.
+
 ## La grille (sur 100)
 | Critère | Points | Question |
 |---|---|---|
 | Arrêt du pouce | 25 | Coupé à 1 s, est-ce que ça surprend, dérange ou pique ? Une perte, une erreur, un ennemi, une phrase qu'on n'attend pas. |
-| « C'est moi » | 20 | Un électricien (ou artisan) se reconnaît tout de suite : sa situation, ses mots, son problème. |
+| « C'est moi » | 20 | Le plus de gens possible se reconnaissent tout de suite (tout artisan, tout indépendant), avec leur situation, leurs mots et leur problème. Le métier précis vient après. |
 | Enjeu | 20 | Ce qu'il perd ou gagne est concret : des clients, des chantiers, des appels, de l'argent (chiffre posé comme hypothèse). |
 | Boucle ouverte | 20 | Une question naît (« pourquoi ? », « c'est quoi la 5e ? ») dont la réponse n'arrive qu'à la fin. |
 | Clair en 2 s | 15 | Compris sans relire, sans le son (titre) et sans l'image (voix). Aucun mot technique. |

@@ -117,6 +117,10 @@ chiffrée seulement si le calcul (hypothèse) est montré, aucun chiffre absent 
 VARIER (retour d'Alexy) : chaque accroche prend un modèle différent des 6 précédentes (situation vécue, question qui pique,
 contre-intuitif, erreur, ordre, POV, phrase de client, confidence) ; jamais deux accroches de suite qui commencent par le métier suivi de « : »
 ni deux qui commencent par « Pourquoi » ou « Voilà ». Modèles d'accroche et structures : voir ci-dessous.
+ALTERNER LARGE / NICHÉ (Alexy, 01/12) : un jour sur deux, un sujet LARGE qui parle à tous les artisans et indépendants
+(prix, bouche-à-oreille, Google, avis, temps, clients qui disparaissent, devis), le lendemain un sujet NICHÉ du métier
+(tableau, borne, dépannage, Consuel...). Jamais deux jours de suite du même type. L'angle commence par « large : » ou « niche : ».
+Dans les deux cas, l'accroche parle au public le plus large possible ; c'est la suite de la vidéo qui se resserre sur le métier.
 {lire('motion/docs/histoires.md').split('## Retours d' + chr(39) + 'Alexy du 24/11/2026 au soir')[-1]} Rien d'inventé (pas de statistique sans source, pas de faux client).
 Réponds en JSON : {{"lignes": [{{"date": "AAAA-MM-JJ", "jour": "...", "format": "3D conseil|3D scène vécue|3D provocation|3D plan|2D méthode|2D VS|2D POV client", "brique": "B1..B9", "mot": "MOTCLE", "metier": "electricien|plombier|chauffagiste|climaticien", "angle": "...", "accroche": "..."}}]}}"""
     rep = demander(consigne, json_out=True, temperature=0.9)
@@ -244,6 +248,8 @@ ACCROCHE IMPOSÉE (atelier d'accroche, brand/accroches.md) : la 1re réplique du
 dite face au spectateur. Le plan s1 contient "accroche": {{"texte": "{ligne.get('titre_accroche', '')}"}} : le titre énorme à l'écran dès la 1re image
 (6 à 9 mots, `|` = retour à la ligne, *mot fort*). Dès la 1re image on VOIT l'enjeu (l'objet du problème), en plan serré qui bouge.
 Juste après, la tension : l'artisan conteste ou réagit, et la réponse n'arrive qu'à la fin (boucle ouverte).
+LARGE PUIS NICHÉ (Alexy, 01/12) : l'accroche et les premiers plans parlent à tout artisan ou indépendant ; plus la vidéo avance,
+plus elle se resserre sur le métier ({ligne['metier']}) : ses chantiers, ses mots, sa ville, et l'appel de la fin pour lui.
 
 Le pitch :
 format : {ligne['format']} · brique : {ligne['brique']} · mot-clé CTA : {ligne['mot']} · métier : {ligne['metier']} · angle : {ligne['angle']}

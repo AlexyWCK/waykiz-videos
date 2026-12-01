@@ -1,15 +1,15 @@
 == s1
-VOLT: Je m'en fous que t'aies pas le temps pour *Google*.
+VOLT: Ta fiche Google bouge plus ? Ton client croit que t'as *fermé*.
 == s2
 MARC: Sympa. Mais j'ai pas le *temps*.
 == s3
-VOLT: Fais ces trois choses chaque semaine, en *boucle*.
+VOLT: Quinze minutes par semaine. Trois choses, en *boucle*.
 == s4
-VOLT: D'ici le printemps, ta fiche ne ressemblera plus à une boîte *fermée*.
+VOLT: Et ta fiche a enfin l'air *vivante*.
 == s5
-MARC: Combien de *temps* par semaine ?
+MARC: Quinze minutes ? *Vraiment* ?
 == s6
-VOLT: Quinze minutes par semaine, pas *plus*.
+VOLT: Pas une de *plus*.
 == s7
 VOLT: Un : une vraie *photo* d'un chantier de la semaine.
 == s8

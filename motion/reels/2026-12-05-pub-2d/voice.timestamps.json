@@ -1,491 +1,461 @@
 {
- "text": "Tu crois encore qu'un bon artisan a pas besoin de pub ? Bah oui, le bouche-à-oreille suffit largement. Pour un électricien aujourd'hui, c'est complètement faux. Ah bon ? Et pourquoi ? Regarde ce que fait ton client avant de t'appeler. Même recommandé, il vérifie sur Google ? Trois avis et une fiche vide ? J'appelle un concurrent. Il compare quand même ? Toujours. Et sans recommandation, il tape électricien dans sa ville. Et s'il me trouve pas ? Si t'es pas là, pour lui tu n'existes pas. Commente APPEL, je te montre ce que voit ton client.",
- "duration": 27.713,
+ "text": "Ton client te recommande à un ami. Et l'ami appelle un concurrent. Impossible. Le bouche-à-oreille, ça marche ! Ça marche. Mais l'ami vérifie toujours avant d'appeler. Il vérifie quoi ? Ton nom sur Google. Tes avis. Tes photos. Même recommandé, il compare ? Trois avis et une fiche vide ? J'appelle un concurrent. Et sans recommandation ? Il tape électricien et le nom de sa ville. Et s'il me trouve pas ? Si t'es pas là, pour lui tu n'existes pas. Commente APPEL, je te montre ce que voit ton client.",
+ "duration": 27.794,
  "segments": [
   {
-   "text": "Tu",
+   "text": "Ton",
    "start": 0.0,
    "end": 0.12
   },
   {
-   "text": "crois",
-   "start": 0.12,
-   "end": 0.34
-  },
-  {
-   "text": "encore",
-   "start": 0.34,
-   "end": 0.56
-  },
-  {
-   "text": "qu'un",
-   "start": 0.56,
-   "end": 0.72
-  },
-  {
-   "text": "bon",
-   "start": 0.88,
-   "end": 1.14
-  },
-  {
-   "text": "artisan",
-   "start": 1.14,
-   "end": 1.7
-  },
-  {
-   "text": "a",
-   "start": 1.877,
-   "end": 1.98
-  },
-  {
-   "text": "pas",
-   "start": 2.155,
-   "end": 2.24
-  },
-  {
-   "text": "besoin",
-   "start": 2.24,
-   "end": 2.54
-  },
-  {
-   "text": "de",
-   "start": 2.54,
-   "end": 2.72
-  },
-  {
-   "text": "pub",
-   "start": 2.72,
-   "end": 2.86
-  },
-  {
-   "text": "?",
-   "start": 2.86,
-   "end": 3.04
-  },
-  {
-   "text": "Bah",
-   "start": 3.157,
-   "end": 3.402
-  },
-  {
-   "text": "oui,",
-   "start": 3.402,
-   "end": 3.798
-  },
-  {
-   "text": "le",
-   "start": 3.402,
-   "end": 3.8
-  },
-  {
-   "text": "bouche-à-oreille",
-   "start": 4.175,
-   "end": 4.44
-  },
-  {
-   "text": "suffit",
-   "start": 4.72,
-   "end": 4.96
-  },
-  {
-   "text": "largement.",
-   "start": 4.96,
-   "end": 5.3
-  },
-  {
-   "text": "Pour",
-   "start": 5.521,
-   "end": 5.618
-  },
-  {
-   "text": "un",
-   "start": 5.618,
-   "end": 5.798
-  },
-  {
-   "text": "électricien",
-   "start": 5.798,
-   "end": 6.478
-  },
-  {
-   "text": "aujourd'hui,",
-   "start": 6.588,
-   "end": 6.824
-  },
-  {
-   "text": "c'est",
-   "start": 6.824,
-   "end": 7.189
-  },
-  {
-   "text": "complètement",
-   "start": 7.697,
-   "end": 8.158
-  },
-  {
-   "text": "faux.",
-   "start": 8.209,
-   "end": 8.618
-  },
-  {
-   "text": "Ah",
-   "start": 8.826,
-   "end": 8.943
-  },
-  {
-   "text": "bon",
-   "start": 9.231,
-   "end": 9.291
-  },
-  {
-   "text": "?",
-   "start": 9.231,
-   "end": 9.291
-  },
-  {
-   "text": "Et",
-   "start": 9.243,
-   "end": 9.303
-  },
-  {
-   "text": "pourquoi",
-   "start": 9.303,
-   "end": 9.483
-  },
-  {
-   "text": "?",
-   "start": 9.786,
-   "end": 9.846
-  },
-  {
-   "text": "Regarde",
-   "start": 9.89,
-   "end": 10.29
-  },
-  {
-   "text": "ce",
-   "start": 10.29,
-   "end": 10.39
-  },
-  {
-   "text": "que",
-   "start": 10.39,
-   "end": 10.47
-  },
-  {
-   "text": "fait",
-   "start": 10.47,
-   "end": 10.59
-  },
-  {
-   "text": "ton",
-   "start": 10.658,
-   "end": 10.77
-  },
-  {
    "text": "client",
-   "start": 10.807,
-   "end": 11.05
-  },
-  {
-   "text": "avant",
-   "start": 11.277,
-   "end": 11.57
-  },
-  {
-   "text": "de",
-   "start": 11.57,
-   "end": 11.79
-  },
-  {
-   "text": "t'appeler.",
-   "start": 11.917,
-   "end": 12.117
-  },
-  {
-   "text": "Même",
-   "start": 12.436,
-   "end": 12.851
-  },
-  {
-   "text": "recommandé,",
-   "start": 12.851,
-   "end": 13.379
-  },
-  {
-   "text": "il",
-   "start": 13.691,
-   "end": 13.775
-  },
-  {
-   "text": "vérifie",
-   "start": 13.775,
-   "end": 14.191
-  },
-  {
-   "text": "sur",
-   "start": 14.191,
-   "end": 14.36
-  },
-  {
-   "text": "Google",
-   "start": 14.36,
-   "end": 14.511
-  },
-  {
-   "text": "?",
-   "start": 14.511,
-   "end": 14.851
-  },
-  {
-   "text": "Trois",
-   "start": 14.825,
-   "end": 15.222
-  },
-  {
-   "text": "avis",
-   "start": 15.222,
-   "end": 15.502
-  },
-  {
-   "text": "et",
-   "start": 15.828,
-   "end": 15.922
-  },
-  {
-   "text": "une",
-   "start": 15.922,
-   "end": 16.042
-  },
-  {
-   "text": "fiche",
-   "start": 16.042,
-   "end": 16.322
-  },
-  {
-   "text": "vide",
-   "start": 16.322,
-   "end": 16.622
-  },
-  {
-   "text": "?",
-   "start": 16.622,
-   "end": 16.902
-  },
-  {
-   "text": "J'appelle",
-   "start": 16.958,
-   "end": 17.065
-  },
-  {
-   "text": "un",
-   "start": 17.242,
-   "end": 17.382
-  },
-  {
-   "text": "concurrent.",
-   "start": 17.382,
-   "end": 17.642
-  },
-  {
-   "text": "Il",
-   "start": 17.945,
-   "end": 18.081
-  },
-  {
-   "text": "compare",
-   "start": 18.081,
-   "end": 18.381
-  },
-  {
-   "text": "quand",
-   "start": 18.381,
-   "end": 18.581
-  },
-  {
-   "text": "même",
-   "start": 18.745,
-   "end": 18.805
-  },
-  {
-   "text": "?",
-   "start": 18.745,
-   "end": 18.961
-  },
-  {
-   "text": "Toujours.",
-   "start": 19.041,
-   "end": 19.342
-  },
-  {
-   "text": "Et",
-   "start": 19.701,
-   "end": 19.761
-  },
-  {
-   "text": "sans",
-   "start": 19.739,
-   "end": 19.871
-  },
-  {
-   "text": "recommandation,",
-   "start": 19.871,
-   "end": 20.456
-  },
-  {
-   "text": "il",
-   "start": 20.936,
-   "end": 20.996
-  },
-  {
-   "text": "tape",
-   "start": 20.936,
-   "end": 21.116
-  },
-  {
-   "text": "électricien",
-   "start": 21.245,
-   "end": 21.852
-  },
-  {
-   "text": "dans",
-   "start": 21.852,
-   "end": 22.059
-  },
-  {
-   "text": "sa",
-   "start": 22.059,
-   "end": 22.229
-  },
-  {
-   "text": "ville.",
-   "start": 22.229,
-   "end": 22.399
-  },
-  {
-   "text": "Et",
-   "start": 22.655,
-   "end": 22.752
-  },
-  {
-   "text": "s'il",
-   "start": 22.763,
-   "end": 22.829
-  },
-  {
-   "text": "me",
-   "start": 22.912,
-   "end": 22.972
-  },
-  {
-   "text": "trouve",
-   "start": 22.972,
-   "end": 23.112
-  },
-  {
-   "text": "pas",
-   "start": 23.188,
-   "end": 23.272
-  },
-  {
-   "text": "?",
-   "start": 23.272,
-   "end": 23.472
-  },
-  {
-   "text": "Si",
-   "start": 23.534,
-   "end": 23.714
-  },
-  {
-   "text": "t'es",
-   "start": 23.854,
-   "end": 23.914
-  },
-  {
-   "text": "pas",
-   "start": 23.854,
-   "end": 23.954
-  },
-  {
-   "text": "là,",
-   "start": 24.28,
-   "end": 24.34
-  },
-  {
-   "text": "pour",
-   "start": 24.314,
-   "end": 24.394
-  },
-  {
-   "text": "lui",
-   "start": 24.394,
-   "end": 24.534
-  },
-  {
-   "text": "tu",
-   "start": 24.6,
-   "end": 24.694
-  },
-  {
-   "text": "n'existes",
-   "start": 24.666,
-   "end": 24.93
-  },
-  {
-   "text": "pas.",
-   "start": 25.134,
-   "end": 25.234
-  },
-  {
-   "text": "Commente",
-   "start": 25.52,
-   "end": 25.784
-  },
-  {
-   "text": "APPEL,",
-   "start": 25.925,
-   "end": 26.264
-  },
-  {
-   "text": "je",
-   "start": 26.544,
-   "end": 26.604
+   "start": 0.213,
+   "end": 0.48
   },
   {
    "text": "te",
-   "start": 26.604,
-   "end": 26.684
+   "start": 0.64,
+   "end": 0.72
+  },
+  {
+   "text": "recommande",
+   "start": 0.72,
+   "end": 1.2
+  },
+  {
+   "text": "à",
+   "start": 1.2,
+   "end": 1.28
+  },
+  {
+   "text": "un",
+   "start": 1.28,
+   "end": 1.38
+  },
+  {
+   "text": "ami.",
+   "start": 1.38,
+   "end": 1.6
+  },
+  {
+   "text": "Et",
+   "start": 1.92,
+   "end": 1.98
+  },
+  {
+   "text": "l'ami",
+   "start": 1.96,
+   "end": 2.13
+  },
+  {
+   "text": "appelle",
+   "start": 2.485,
+   "end": 2.72
+  },
+  {
+   "text": "un",
+   "start": 2.72,
+   "end": 2.94
+  },
+  {
+   "text": "concurrent.",
+   "start": 3.019,
+   "end": 3.32
+  },
+  {
+   "text": "Impossible.",
+   "start": 3.957,
+   "end": 4.114
+  },
+  {
+   "text": "Le",
+   "start": 4.341,
+   "end": 4.68
+  },
+  {
+   "text": "bouche-à-oreille,",
+   "start": 4.774,
+   "end": 5.038
+  },
+  {
+   "text": "ça",
+   "start": 5.38,
+   "end": 5.44
+  },
+  {
+   "text": "marche",
+   "start": 5.44,
+   "end": 5.66
+  },
+  {
+   "text": "!",
+   "start": 5.66,
+   "end": 5.82
+  },
+  {
+   "text": "Ça",
+   "start": 5.94,
+   "end": 6.047
+  },
+  {
+   "text": "marche.",
+   "start": 6.047,
+   "end": 6.347
+  },
+  {
+   "text": "Mais",
+   "start": 6.612,
+   "end": 6.807
+  },
+  {
+   "text": "l'ami",
+   "start": 6.812,
+   "end": 6.934
+  },
+  {
+   "text": "vérifie",
+   "start": 7.087,
+   "end": 7.647
+  },
+  {
+   "text": "toujours",
+   "start": 7.828,
+   "end": 8.347
+  },
+  {
+   "text": "avant",
+   "start": 8.447,
+   "end": 8.647
+  },
+  {
+   "text": "d'appeler.",
+   "start": 8.661,
+   "end": 8.953
+  },
+  {
+   "text": "Il",
+   "start": 9.204,
+   "end": 9.344
+  },
+  {
+   "text": "vérifie",
+   "start": 9.344,
+   "end": 9.764
+  },
+  {
+   "text": "quoi",
+   "start": 9.764,
+   "end": 9.884
+  },
+  {
+   "text": "?",
+   "start": 9.884,
+   "end": 9.964
+  },
+  {
+   "text": "Ton",
+   "start": 10.113,
+   "end": 10.207
+  },
+  {
+   "text": "nom",
+   "start": 10.207,
+   "end": 10.396
+  },
+  {
+   "text": "sur",
+   "start": 10.396,
+   "end": 10.565
+  },
+  {
+   "text": "Google.",
+   "start": 10.565,
+   "end": 10.811
+  },
+  {
+   "text": "Tes",
+   "start": 11.169,
+   "end": 11.264
+  },
+  {
+   "text": "avis.",
+   "start": 11.264,
+   "end": 11.509
+  },
+  {
+   "text": "Tes",
+   "start": 11.811,
+   "end": 11.905
+  },
+  {
+   "text": "photos.",
+   "start": 11.905,
+   "end": 12.094
+  },
+  {
+   "text": "Même",
+   "start": 12.465,
+   "end": 12.725
+  },
+  {
+   "text": "recommandé,",
+   "start": 12.725,
+   "end": 13.465
+  },
+  {
+   "text": "il",
+   "start": 13.565,
+   "end": 13.645
+  },
+  {
+   "text": "compare",
+   "start": 13.645,
+   "end": 13.925
+  },
+  {
+   "text": "?",
+   "start": 14.236,
+   "end": 14.296
+  },
+  {
+   "text": "Trois",
+   "start": 14.849,
+   "end": 15.23
+  },
+  {
+   "text": "avis",
+   "start": 15.23,
+   "end": 15.513
+  },
+  {
+   "text": "et",
+   "start": 15.513,
+   "end": 15.72
+  },
+  {
+   "text": "une",
+   "start": 15.72,
+   "end": 15.89
+  },
+  {
+   "text": "fiche",
+   "start": 15.89,
+   "end": 16.135
+  },
+  {
+   "text": "vide",
+   "start": 16.135,
+   "end": 16.588
+  },
+  {
+   "text": "?",
+   "start": 16.588,
+   "end": 17.135
+  },
+  {
+   "text": "J'appelle",
+   "start": 17.249,
+   "end": 17.309
+  },
+  {
+   "text": "un",
+   "start": 17.47,
+   "end": 17.63
+  },
+  {
+   "text": "concurrent.",
+   "start": 17.63,
+   "end": 17.97
+  },
+  {
+   "text": "Et",
+   "start": 18.305,
+   "end": 18.525
+  },
+  {
+   "text": "sans",
+   "start": 18.525,
+   "end": 18.945
+  },
+  {
+   "text": "recommandation",
+   "start": 18.945,
+   "end": 19.585
+  },
+  {
+   "text": "?",
+   "start": 19.585,
+   "end": 19.725
+  },
+  {
+   "text": "Il",
+   "start": 19.809,
+   "end": 19.936
+  },
+  {
+   "text": "tape",
+   "start": 20.033,
+   "end": 20.176
+  },
+  {
+   "text": "électricien",
+   "start": 20.31,
+   "end": 20.916
+  },
+  {
+   "text": "et",
+   "start": 21.164,
+   "end": 21.236
+  },
+  {
+   "text": "le",
+   "start": 21.236,
+   "end": 21.356
+  },
+  {
+   "text": "nom",
+   "start": 21.356,
+   "end": 21.496
+  },
+  {
+   "text": "de",
+   "start": 21.496,
+   "end": 21.556
+  },
+  {
+   "text": "sa",
+   "start": 21.556,
+   "end": 21.656
+  },
+  {
+   "text": "ville.",
+   "start": 21.656,
+   "end": 21.796
+  },
+  {
+   "text": "Et",
+   "start": 22.032,
+   "end": 22.172
+  },
+  {
+   "text": "s'il",
+   "start": 22.183,
+   "end": 22.258
+  },
+  {
+   "text": "me",
+   "start": 22.352,
+   "end": 22.432
+  },
+  {
+   "text": "trouve",
+   "start": 22.432,
+   "end": 22.572
+  },
+  {
+   "text": "pas",
+   "start": 22.651,
+   "end": 22.752
+  },
+  {
+   "text": "?",
+   "start": 22.752,
+   "end": 22.872
+  },
+  {
+   "text": "Si",
+   "start": 23.018,
+   "end": 23.152
+  },
+  {
+   "text": "t'es",
+   "start": 23.317,
+   "end": 23.377
+  },
+  {
+   "text": "pas",
+   "start": 23.317,
+   "end": 23.412
+  },
+  {
+   "text": "là,",
+   "start": 23.412,
+   "end": 23.572
+  },
+  {
+   "text": "pour",
+   "start": 23.892,
+   "end": 24.012
+  },
+  {
+   "text": "lui",
+   "start": 24.012,
+   "end": 24.172
+  },
+  {
+   "text": "tu",
+   "start": 24.533,
+   "end": 24.612
+  },
+  {
+   "text": "n'existes",
+   "start": 24.629,
+   "end": 24.893
+  },
+  {
+   "text": "pas.",
+   "start": 25.232,
+   "end": 25.292
+  },
+  {
+   "text": "Commente",
+   "start": 25.551,
+   "end": 25.872
+  },
+  {
+   "text": "APPEL,",
+   "start": 26.02,
+   "end": 26.352
+  },
+  {
+   "text": "je",
+   "start": 26.612,
+   "end": 26.672
+  },
+  {
+   "text": "te",
+   "start": 26.672,
+   "end": 26.792
   },
   {
    "text": "montre",
-   "start": 26.684,
-   "end": 26.844
+   "start": 26.792,
+   "end": 26.972
   },
   {
    "text": "ce",
-   "start": 26.844,
-   "end": 27.024
+   "start": 26.972,
+   "end": 27.152
   },
   {
    "text": "que",
-   "start": 27.024,
-   "end": 27.104
+   "start": 27.152,
+   "end": 27.212
   },
   {
    "text": "voit",
-   "start": 27.104,
-   "end": 27.244
+   "start": 27.212,
+   "end": 27.332
   },
   {
    "text": "ton",
-   "start": 27.244,
-   "end": 27.404
+   "start": 27.332,
+   "end": 27.472
   },
   {
    "text": "client.",
-   "start": 27.404,
-   "end": 27.544
+   "start": 27.472,
+   "end": 27.592
   }
  ]
 }

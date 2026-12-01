@@ -1,626 +1,596 @@
 {
- "text": "Je m'en fous que t'aies pas le temps pour Google. Sympa. Mais j'ai pas le temps. Fais ces trois choses chaque semaine, en boucle. D'ici le printemps, ta fiche ne ressemblera plus à une boîte fermée. Combien de temps par semaine ? Quinze minutes par semaine, pas plus. Un : une vraie photo d'un chantier de la semaine. Et de deux ? Deux : tu demandes un avis à chaque client terminé. Et de trois ? Trois : tu réponds à chaque nouvel avis. C'est tout. Un client qui voit de l'activité sait que l'entreprise tourne. Fiche figée depuis deux ans, il file chez le suivant. Sans même t'appeler. Bon. Quinze minutes, c'est jouable. Commente APPEL, je te dis par quoi commencer chez toi.",
- "duration": 29.906,
+ "text": "Ta fiche Google bouge plus ? Ton client croit que t'as fermé. Sympa. Mais j'ai pas le temps. Quinze minutes par semaine. Trois choses, en boucle. Et ta fiche a enfin l'air vivante. Quinze minutes ? Vraiment ? Pas une de plus. Un : une vraie photo d'un chantier de la semaine. Et de deux ? Deux : tu demandes un avis à chaque client terminé. Et de trois ? Trois : tu réponds à chaque nouvel avis. C'est tout. Un client qui voit de l'activité sait que l'entreprise tourne. Fiche figée depuis deux ans, il file chez le suivant. Sans même t'appeler. Bon. Quinze minutes, c'est jouable. Commente APPEL, je te dis par quoi commencer chez toi.",
+ "duration": 28.51,
  "segments": [
   {
-   "text": "Je",
-   "start": 0.064,
-   "end": 0.18
-  },
-  {
-   "text": "m'en",
-   "start": 0.2,
-   "end": 0.29
-  },
-  {
-   "text": "fous",
-   "start": 0.38,
-   "end": 0.78
-  },
-  {
-   "text": "que",
-   "start": 0.896,
-   "end": 0.956
-  },
-  {
-   "text": "t'aies",
-   "start": 0.896,
-   "end": 0.956
-  },
-  {
-   "text": "pas",
-   "start": 1.067,
-   "end": 1.16
-  },
-  {
-   "text": "le",
-   "start": 1.323,
-   "end": 1.383
-  },
-  {
-   "text": "temps",
-   "start": 1.323,
-   "end": 1.42
-  },
-  {
-   "text": "pour",
-   "start": 1.42,
-   "end": 1.62
-  },
-  {
-   "text": "Google.",
-   "start": 1.696,
-   "end": 1.88
-  },
-  {
-   "text": "Sympa.",
-   "start": 2.344,
-   "end": 2.72
-  },
-  {
-   "text": "Mais",
-   "start": 2.931,
-   "end": 3.08
-  },
-  {
-   "text": "j'ai",
-   "start": 3.24,
-   "end": 3.3
-  },
-  {
-   "text": "pas",
-   "start": 3.24,
-   "end": 3.32
-  },
-  {
-   "text": "le",
-   "start": 3.4,
-   "end": 3.46
-  },
-  {
-   "text": "temps.",
-   "start": 3.4,
-   "end": 3.48
-  },
-  {
-   "text": "Fais",
-   "start": 3.72,
-   "end": 3.94
-  },
-  {
-   "text": "ces",
-   "start": 3.94,
-   "end": 4.14
-  },
-  {
-   "text": "trois",
-   "start": 4.204,
-   "end": 4.38
-  },
-  {
-   "text": "choses",
-   "start": 4.38,
-   "end": 4.8
-  },
-  {
-   "text": "chaque",
-   "start": 4.887,
-   "end": 5.1
-  },
-  {
-   "text": "semaine,",
-   "start": 5.143,
-   "end": 5.5
-  },
-  {
-   "text": "en",
-   "start": 5.7,
-   "end": 5.82
-  },
-  {
-   "text": "boucle.",
-   "start": 6.039,
-   "end": 6.12
-  },
-  {
-   "text": "D'ici",
-   "start": 6.54,
-   "end": 6.6
-  },
-  {
-   "text": "le",
-   "start": 6.62,
-   "end": 6.7
-  },
-  {
-   "text": "printemps,",
-   "start": 6.7,
-   "end": 7.28
-  },
-  {
-   "text": "ta",
-   "start": 7.351,
-   "end": 7.44
+   "text": "Ta",
+   "start": 0.0,
+   "end": 0.542
   },
   {
    "text": "fiche",
-   "start": 7.44,
-   "end": 7.68
+   "start": 0.542,
+   "end": 1.083
   },
   {
-   "text": "ne",
-   "start": 7.68,
-   "end": 7.8
+   "text": "Google",
+   "start": 1.205,
+   "end": 1.625
   },
   {
-   "text": "ressemblera",
-   "start": 7.8,
-   "end": 8.26
+   "text": "bouge",
+   "start": 1.625,
+   "end": 2.167
   },
   {
    "text": "plus",
-   "start": 8.321,
-   "end": 8.42
-  },
-  {
-   "text": "à",
-   "start": 8.42,
-   "end": 8.54
-  },
-  {
-   "text": "une",
-   "start": 8.54,
-   "end": 8.62
-  },
-  {
-   "text": "boîte",
-   "start": 8.62,
-   "end": 8.92
-  },
-  {
-   "text": "fermée.",
-   "start": 8.92,
-   "end": 9.22
-  },
-  {
-   "text": "Combien",
-   "start": 9.324,
-   "end": 9.609
-  },
-  {
-   "text": "de",
-   "start": 9.609,
-   "end": 9.669
-  },
-  {
-   "text": "temps",
-   "start": 9.649,
-   "end": 9.769
-  },
-  {
-   "text": "par",
-   "start": 9.769,
-   "end": 9.929
-  },
-  {
-   "text": "semaine",
-   "start": 9.929,
-   "end": 10.129
+   "start": 2.167,
+   "end": 2.709
   },
   {
    "text": "?",
-   "start": 10.129,
-   "end": 10.309
+   "start": 2.965,
+   "end": 3.25
   },
   {
-   "text": "Quinze",
-   "start": 10.401,
-   "end": 10.619
-  },
-  {
-   "text": "minutes",
-   "start": 10.619,
-   "end": 10.855
-  },
-  {
-   "text": "par",
-   "start": 10.933,
-   "end": 11.128
-  },
-  {
-   "text": "semaine,",
-   "start": 11.128,
-   "end": 11.419
-  },
-  {
-   "text": "pas",
-   "start": 11.669,
-   "end": 11.729
-  },
-  {
-   "text": "plus.",
-   "start": 11.669,
-   "end": 11.819
-  },
-  {
-   "text": "Un",
-   "start": 12.079,
-   "end": 12.238
-  },
-  {
-   "text": ":",
-   "start": 12.505,
-   "end": 12.565
-  },
-  {
-   "text": "une",
-   "start": 12.518,
-   "end": 12.619
-  },
-  {
-   "text": "vraie",
-   "start": 12.619,
-   "end": 12.958
-  },
-  {
-   "text": "photo",
-   "start": 12.958,
-   "end": 13.198
-  },
-  {
-   "text": "d'un",
-   "start": 13.188,
-   "end": 13.324
-  },
-  {
-   "text": "chantier",
-   "start": 13.438,
-   "end": 13.758
-  },
-  {
-   "text": "de",
-   "start": 13.758,
-   "end": 13.818
-  },
-  {
-   "text": "la",
-   "start": 13.818,
-   "end": 13.898
-  },
-  {
-   "text": "semaine.",
-   "start": 13.898,
-   "end": 14.058
-  },
-  {
-   "text": "Et",
-   "start": 14.23,
-   "end": 14.326
-  },
-  {
-   "text": "de",
-   "start": 14.326,
-   "end": 14.426
-  },
-  {
-   "text": "deux",
-   "start": 14.426,
-   "end": 14.506
-  },
-  {
-   "text": "?",
-   "start": 14.506,
-   "end": 14.626
-  },
-  {
-   "text": "Deux",
-   "start": 14.725,
-   "end": 15.045
-  },
-  {
-   "text": ":",
-   "start": 15.215,
-   "end": 15.275
-  },
-  {
-   "text": "tu",
-   "start": 15.245,
-   "end": 15.305
-  },
-  {
-   "text": "demandes",
-   "start": 15.305,
-   "end": 15.605
-  },
-  {
-   "text": "un",
-   "start": 15.605,
-   "end": 15.665
-  },
-  {
-   "text": "avis",
-   "start": 15.645,
-   "end": 15.905
-  },
-  {
-   "text": "à",
-   "start": 16.026,
-   "end": 16.125
-  },
-  {
-   "text": "chaque",
-   "start": 16.125,
-   "end": 16.465
+   "text": "Ton",
+   "start": 3.25,
+   "end": 3.792
   },
   {
    "text": "client",
-   "start": 16.474,
-   "end": 16.845
+   "start": 3.792,
+   "end": 4.334
   },
   {
-   "text": "terminé.",
-   "start": 16.954,
-   "end": 17.345
-  },
-  {
-   "text": "Et",
-   "start": 17.408,
-   "end": 17.505
-  },
-  {
-   "text": "de",
-   "start": 17.505,
-   "end": 17.565
-  },
-  {
-   "text": "trois",
-   "start": 17.565,
-   "end": 17.785
-  },
-  {
-   "text": "?",
-   "start": 17.785,
-   "end": 17.845
-  },
-  {
-   "text": "Trois",
-   "start": 17.973,
-   "end": 18.264
-  },
-  {
-   "text": ":",
-   "start": 18.441,
-   "end": 18.501
-  },
-  {
-   "text": "tu",
-   "start": 18.441,
-   "end": 18.518
-  },
-  {
-   "text": "réponds",
-   "start": 18.697,
-   "end": 18.858
-  },
-  {
-   "text": "à",
-   "start": 18.921,
-   "end": 19.018
-  },
-  {
-   "text": "chaque",
-   "start": 19.018,
-   "end": 19.298
-  },
-  {
-   "text": "nouvel",
-   "start": 19.369,
-   "end": 19.698
-  },
-  {
-   "text": "avis.",
-   "start": 19.977,
-   "end": 20.037
-  },
-  {
-   "text": "C'est",
-   "start": 19.977,
-   "end": 20.037
-  },
-  {
-   "text": "tout.",
-   "start": 20.118,
-   "end": 20.218
-  },
-  {
-   "text": "Un",
-   "start": 20.367,
-   "end": 20.487
-  },
-  {
-   "text": "client",
-   "start": 20.487,
-   "end": 20.747
-  },
-  {
-   "text": "qui",
-   "start": 20.747,
-   "end": 20.947
-  },
-  {
-   "text": "voit",
-   "start": 20.947,
-   "end": 21.087
-  },
-  {
-   "text": "de",
-   "start": 21.087,
-   "end": 21.187
-  },
-  {
-   "text": "l'activité",
-   "start": 21.338,
-   "end": 21.431
-  },
-  {
-   "text": "sait",
-   "start": 21.935,
-   "end": 22.107
+   "text": "croit",
+   "start": 4.629,
+   "end": 4.876
   },
   {
    "text": "que",
-   "start": 22.148,
-   "end": 22.208
+   "start": 4.876,
+   "end": 5.417
   },
   {
-   "text": "l'entreprise",
-   "start": 22.203,
-   "end": 22.376
+   "text": "t'as",
+   "start": 5.417,
+   "end": 5.959
   },
   {
-   "text": "tourne.",
-   "start": 22.66,
-   "end": 22.927
+   "text": "fermé.",
+   "start": 5.959,
+   "end": 6.501
   },
   {
-   "text": "Fiche",
-   "start": 23.07,
-   "end": 23.293
+   "text": "Sympa.",
+   "start": 6.597,
+   "end": 6.963
   },
   {
-   "text": "figée",
-   "start": 23.293,
-   "end": 23.593
+   "text": "Mais",
+   "start": 7.173,
+   "end": 7.456
   },
   {
-   "text": "depuis",
-   "start": 23.753,
-   "end": 23.813
+   "text": "j'ai",
+   "start": 7.456,
+   "end": 7.948
   },
   {
-   "text": "deux",
-   "start": 23.773,
-   "end": 23.993
-  },
-  {
-   "text": "ans,",
-   "start": 23.993,
-   "end": 24.173
-  },
-  {
-   "text": "il",
-   "start": 24.433,
-   "end": 24.533
-  },
-  {
-   "text": "file",
-   "start": 24.533,
-   "end": 24.693
-  },
-  {
-   "text": "chez",
-   "start": 24.693,
-   "end": 24.833
+   "text": "pas",
+   "start": 10.19,
+   "end": 10.31
   },
   {
    "text": "le",
-   "start": 24.833,
-   "end": 24.893
+   "start": 10.19,
+   "end": 10.25
   },
   {
-   "text": "suivant.",
-   "start": 24.893,
-   "end": 25.173
-  },
-  {
-   "text": "Sans",
-   "start": 25.342,
-   "end": 25.473
-  },
-  {
-   "text": "même",
-   "start": 25.473,
-   "end": 25.573
-  },
-  {
-   "text": "t'appeler.",
-   "start": 25.589,
-   "end": 25.834
-  },
-  {
-   "text": "Bon.",
-   "start": 26.09,
-   "end": 26.308
+   "text": "temps.",
+   "start": 10.19,
+   "end": 10.25
   },
   {
    "text": "Quinze",
-   "start": 26.599,
-   "end": 26.762
+   "start": 11.843,
+   "end": 11.903
   },
   {
-   "text": "minutes,",
-   "start": 26.762,
-   "end": 26.944
-  },
-  {
-   "text": "c'est",
-   "start": 27.006,
-   "end": 27.066
-  },
-  {
-   "text": "jouable.",
-   "start": 27.126,
-   "end": 27.326
-  },
-  {
-   "text": "Commente",
-   "start": 28.036,
-   "end": 28.153
-  },
-  {
-   "text": "APPEL,",
-   "start": 28.217,
-   "end": 28.407
-  },
-  {
-   "text": "je",
-   "start": 28.68,
-   "end": 28.74
-  },
-  {
-   "text": "te",
-   "start": 28.716,
-   "end": 28.807
-  },
-  {
-   "text": "dis",
-   "start": 28.807,
-   "end": 28.935
+   "text": "minutes",
+   "start": 11.843,
+   "end": 11.903
   },
   {
    "text": "par",
-   "start": 29.124,
-   "end": 29.184
+   "start": 11.843,
+   "end": 11.903
   },
   {
-   "text": "quoi",
-   "start": 29.124,
-   "end": 29.189
+   "text": "semaine.",
+   "start": 11.843,
+   "end": 11.903
   },
   {
-   "text": "commencer",
-   "start": 29.189,
-   "end": 29.535
+   "text": "Trois",
+   "start": 11.897,
+   "end": 11.957
+  },
+  {
+   "text": "choses,",
+   "start": 11.897,
+   "end": 11.957
+  },
+  {
+   "text": "en",
+   "start": 11.943,
+   "end": 12.003
+  },
+  {
+   "text": "boucle.",
+   "start": 11.988,
+   "end": 12.048
+  },
+  {
+   "text": "Et",
+   "start": 12.319,
+   "end": 12.379
+  },
+  {
+   "text": "ta",
+   "start": 12.319,
+   "end": 12.379
+  },
+  {
+   "text": "fiche",
+   "start": 12.319,
+   "end": 12.379
+  },
+  {
+   "text": "a",
+   "start": 12.539,
+   "end": 12.599
+  },
+  {
+   "text": "enfin",
+   "start": 12.539,
+   "end": 12.599
+  },
+  {
+   "text": "l'air",
+   "start": 12.539,
+   "end": 12.599
+  },
+  {
+   "text": "vivante.",
+   "start": 12.539,
+   "end": 12.599
+  },
+  {
+   "text": "Quinze",
+   "start": 12.572,
+   "end": 12.632
+  },
+  {
+   "text": "minutes",
+   "start": 12.572,
+   "end": 12.632
+  },
+  {
+   "text": "?",
+   "start": 12.572,
+   "end": 12.632
+  },
+  {
+   "text": "Vraiment",
+   "start": 12.572,
+   "end": 12.632
+  },
+  {
+   "text": "?",
+   "start": 12.572,
+   "end": 12.632
+  },
+  {
+   "text": "Pas",
+   "start": 12.697,
+   "end": 12.757
+  },
+  {
+   "text": "une",
+   "start": 12.697,
+   "end": 12.757
+  },
+  {
+   "text": "de",
+   "start": 12.697,
+   "end": 12.757
+  },
+  {
+   "text": "plus.",
+   "start": 12.726,
+   "end": 12.786
+  },
+  {
+   "text": "Un",
+   "start": 12.778,
+   "end": 12.838
+  },
+  {
+   "text": ":",
+   "start": 12.823,
+   "end": 12.883
+  },
+  {
+   "text": "une",
+   "start": 12.869,
+   "end": 12.929
+  },
+  {
+   "text": "vraie",
+   "start": 12.914,
+   "end": 12.974
+  },
+  {
+   "text": "photo",
+   "start": 12.959,
+   "end": 13.019
+  },
+  {
+   "text": "d'un",
+   "start": 13.005,
+   "end": 13.065
+  },
+  {
+   "text": "chantier",
+   "start": 13.05,
+   "end": 13.11
+  },
+  {
+   "text": "de",
+   "start": 13.096,
+   "end": 13.156
+  },
+  {
+   "text": "la",
+   "start": 13.096,
+   "end": 13.156
+  },
+  {
+   "text": "semaine.",
+   "start": 13.187,
+   "end": 13.247
+  },
+  {
+   "text": "Et",
+   "start": 13.238,
+   "end": 13.298
+  },
+  {
+   "text": "de",
+   "start": 13.284,
+   "end": 13.344
+  },
+  {
+   "text": "deux",
+   "start": 13.284,
+   "end": 13.344
+  },
+  {
+   "text": "?",
+   "start": 13.284,
+   "end": 13.344
+  },
+  {
+   "text": "Deux",
+   "start": 13.005,
+   "end": 13.485
+  },
+  {
+   "text": ":",
+   "start": 13.581,
+   "end": 13.641
+  },
+  {
+   "text": "tu",
+   "start": 14.045,
+   "end": 14.125
+  },
+  {
+   "text": "demandes",
+   "start": 14.125,
+   "end": 14.505
+  },
+  {
+   "text": "un",
+   "start": 14.505,
+   "end": 14.565
+  },
+  {
+   "text": "avis",
+   "start": 14.525,
+   "end": 14.725
+  },
+  {
+   "text": "à",
+   "start": 14.725,
+   "end": 14.865
+  },
+  {
+   "text": "chaque",
+   "start": 14.865,
+   "end": 15.085
+  },
+  {
+   "text": "client",
+   "start": 15.16,
+   "end": 15.365
+  },
+  {
+   "text": "terminé.",
+   "start": 15.365,
+   "end": 15.765
+  },
+  {
+   "text": "Et",
+   "start": 16.07,
+   "end": 16.13
+  },
+  {
+   "text": "de",
+   "start": 16.07,
+   "end": 16.13
+  },
+  {
+   "text": "trois",
+   "start": 16.104,
+   "end": 16.344
+  },
+  {
+   "text": "?",
+   "start": 16.255,
+   "end": 16.527
+  },
+  {
+   "text": "Trois",
+   "start": 16.483,
+   "end": 16.803
+  },
+  {
+   "text": ":",
+   "start": 16.931,
+   "end": 16.991
+  },
+  {
+   "text": "tu",
+   "start": 16.931,
+   "end": 17.023
+  },
+  {
+   "text": "réponds",
+   "start": 17.023,
+   "end": 17.343
+  },
+  {
+   "text": "à",
+   "start": 17.343,
+   "end": 17.443
+  },
+  {
+   "text": "chaque",
+   "start": 17.443,
+   "end": 17.583
+  },
+  {
+   "text": "nouvel",
+   "start": 17.583,
+   "end": 17.903
+  },
+  {
+   "text": "avis.",
+   "start": 17.903,
+   "end": 18.083
+  },
+  {
+   "text": "C'est",
+   "start": 18.254,
+   "end": 18.314
+  },
+  {
+   "text": "tout.",
+   "start": 18.702,
+   "end": 18.762
+  },
+  {
+   "text": "Un",
+   "start": 18.735,
+   "end": 18.815
+  },
+  {
+   "text": "client",
+   "start": 18.815,
+   "end": 19.015
+  },
+  {
+   "text": "qui",
+   "start": 19.015,
+   "end": 19.195
+  },
+  {
+   "text": "voit",
+   "start": 19.195,
+   "end": 19.335
+  },
+  {
+   "text": "de",
+   "start": 19.335,
+   "end": 19.415
+  },
+  {
+   "text": "l'activité",
+   "start": 19.408,
+   "end": 19.644
+  },
+  {
+   "text": "sait",
+   "start": 20.143,
+   "end": 20.315
+  },
+  {
+   "text": "que",
+   "start": 20.315,
+   "end": 20.415
+  },
+  {
+   "text": "l'entreprise",
+   "start": 20.408,
+   "end": 20.572
+  },
+  {
+   "text": "tourne.",
+   "start": 20.735,
+   "end": 21.035
+  },
+  {
+   "text": "Fiche",
+   "start": 21.228,
+   "end": 21.474
+  },
+  {
+   "text": "figée",
+   "start": 21.474,
+   "end": 21.734
+  },
+  {
+   "text": "depuis",
+   "start": 21.815,
+   "end": 21.875
+  },
+  {
+   "text": "deux",
+   "start": 21.854,
+   "end": 22.034
+  },
+  {
+   "text": "ans,",
+   "start": 22.034,
+   "end": 22.194
+  },
+  {
+   "text": "il",
+   "start": 22.414,
+   "end": 22.494
+  },
+  {
+   "text": "file",
+   "start": 22.494,
+   "end": 22.674
   },
   {
    "text": "chez",
-   "start": 29.535,
-   "end": 29.68
+   "start": 22.674,
+   "end": 22.854
+  },
+  {
+   "text": "le",
+   "start": 22.854,
+   "end": 22.914
+  },
+  {
+   "text": "suivant.",
+   "start": 22.894,
+   "end": 23.174
+  },
+  {
+   "text": "Sans",
+   "start": 23.274,
+   "end": 23.454
+  },
+  {
+   "text": "même",
+   "start": 23.454,
+   "end": 23.594
+  },
+  {
+   "text": "t'appeler.",
+   "start": 23.59,
+   "end": 23.826
+  },
+  {
+   "text": "Bon.",
+   "start": 24.061,
+   "end": 24.258
+  },
+  {
+   "text": "Quinze",
+   "start": 25.149,
+   "end": 25.358
+  },
+  {
+   "text": "minutes,",
+   "start": 25.358,
+   "end": 25.558
+  },
+  {
+   "text": "c'est",
+   "start": 25.545,
+   "end": 25.645
+  },
+  {
+   "text": "jouable.",
+   "start": 25.758,
+   "end": 25.998
+  },
+  {
+   "text": "Commente",
+   "start": 26.34,
+   "end": 26.594
+  },
+  {
+   "text": "APPEL,",
+   "start": 26.766,
+   "end": 27.094
+  },
+  {
+   "text": "je",
+   "start": 27.354,
+   "end": 27.414
+  },
+  {
+   "text": "te",
+   "start": 27.414,
+   "end": 27.514
+  },
+  {
+   "text": "dis",
+   "start": 27.514,
+   "end": 27.634
+  },
+  {
+   "text": "par",
+   "start": 27.634,
+   "end": 27.714
+  },
+  {
+   "text": "quoi",
+   "start": 27.714,
+   "end": 27.834
+  },
+  {
+   "text": "commencer",
+   "start": 27.834,
+   "end": 28.154
+  },
+  {
+   "text": "chez",
+   "start": 28.154,
+   "end": 28.294
   },
   {
    "text": "toi.",
-   "start": 29.68,
-   "end": 29.807
+   "start": 28.294,
+   "end": 28.474
   }
  ]
 }

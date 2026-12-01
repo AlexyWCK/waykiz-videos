@@ -34,6 +34,8 @@ la même chose dès la 1re image : la phrase dite, **le titre énorme à l'écra
 catalogue.md) et l'image qui montre l'enjeu (plan serré, objet du problème visible). Un script d'Alexy garde son corps, mais son
 hook n'est qu'une candidate : s'il ne gagne pas, il passe en 2e ou 3e réplique. L'usine le fait seule (`atelier_accroche`), le
 relecteur donne une `note_accroche` et rien ne part sous 90.
+**Large puis niché** (Alexy 01/12) : le hook vise le public le plus large, puis la vidéo se resserre plan après plan jusqu'à
+l'électricien et son appel. D'un jour à l'autre, on alterne un sujet large et un sujet niché (`brand/accroches.md`).
 
 ## L'accroche (la 1re seconde) : comme les meilleurs créateurs (consigne d'Alexy, 22/11/2026)
 L'accroche est ce qui fait ou défait la vidéo. Elle **parle directement au spectateur** (« tu »), **face caméra**, dès la première image :

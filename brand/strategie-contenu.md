@@ -27,6 +27,11 @@ Ce document complète `strategie.md` (cible, douleurs, briques, ton, règles). I
 
 Chaque dimanche, `reel-bilan` compare les vues, les enregistrements et les commentaires MOT-CLÉ de chaque format. Le format le plus fort gagne une place la semaine suivante et le plus faible en perd une, sans jamais passer à moins de 2 vidéos 2D ou 3D par semaine.
 
+## Sujets larges et sujets nichés (Alexy 01/12)
+« Des sujets larges aussi, faut alterner ; plus on avance dans la vidéo, plus faut être niché. »
+- **Un jour sur deux, un sujet large**, qui touche tous les artisans et indépendants : prix, bouche-à-oreille, Google, avis, temps, devis. **Le lendemain, un sujet niché** d'électricien : tableau, borne, dépannage, Consuel. Jamais deux jours de suite du même type.
+- **Dans chaque vidéo, l'entonnoir** : le hook parle à un public large, puis la vidéo se resserre jusqu'à l'électricien et son appel. Détails et exemples dans `brand/accroches.md`.
+
 ## Les règles qui font que ça marche (pour les deux styles)
 1. **Le hook se voit et s'entend dans la 1re seconde.**
    - L'image 0 montre déjà le problème : l'avis tamponné, le téléphone qui sonne, Marc face caméra.
