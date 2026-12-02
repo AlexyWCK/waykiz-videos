@@ -128,6 +128,12 @@ Dans un plan, hérités par les plans suivants tant qu'on ne les change pas ; ca
 
 ### Sous-titres
 Par défaut `pilule` : 2 à 4 mots en majuscules dans une pastille bleue, vers y 1330 ; le `*mot clé*` en blanc. `"theme": {"caption": {"style": "ligne"}}` pour l'ancien style.
+**Synchro avec la voix** (Alexy, 02/12 : « les sous-titres sont pas synchro avec la voix ») : chaque mot s'affiche au moment où
+il est dit, 0,06 s avant au plus. `scripts/recale_soustitres.py` (lancé par `fabrique.py`) réécoute la voix avec Whisper et cale
+chaque mot du script sur le mot entendu. Il écoute d'abord sans le texte du script en amorce : avec l'amorce, Whisper avait
+sauté 11 s de voix sur devis-3d. Il recolle aussi les élisions coupées (« t » + « 'as ») et lit les chiffres en lettres. Il note
+dans `words.json > synchro` la part des mots calés. `publication.py` refuse le paquet sous 85 %, et l'usine refait alors la voix
+une fois. Pour éviter les ratés : écrire les nombres en lettres dans le script, sans sigles collés.
 
 ### Son
 Bruitages automatiques, palette propre `public/sfx/palette/` (Kenney CC0, Mixkit, sons générés ; `LICENCES.md`) + `sonnerie.wav` et `rate.wav` (générés par `scripts/sons.py`).

@@ -60,6 +60,13 @@ def main():
     tags = pub.get("hashtags", [])
     legende = "\n\n".join([acc, *corps, cta, " ".join(tags)]).strip()
     (out / "legende.txt").write_text(legende, encoding="utf-8")
+    # sous-titres synchro avec la voix (Alexy, 02/12 : « les sous-titres sont pas synchro avec la voix ») : recale_soustitres.py
+    # note la part des mots calés sur la voix entendue ; sous 85 %, des sous-titres sont posés au hasard
+    sync = (json.loads((reel_dir / "words.json").read_text(encoding="utf-8")).get("synchro") or {}) if (reel_dir / "words.json").exists() else {}
+    if sync and sync.get("taux", 1) < 0.85:
+        problemes.append(f"sous-titres pas synchro : {sync['mots_cales']}/{sync['mots']} mots calés sur la voix (85 % minimum)")
+    elif sync:
+        notes.append(f"sous-titres calés sur la voix : {round(sync['taux'] * 100)} % des mots")
     if not acc: problemes.append("pas d'accroche")
     elif len(acc) > 125: problemes.append(f"accroche de {len(acc)} caractères (125 max : c'est ce qu'on voit avant « plus »)")
     mot = pub.get("mot_cle") or (cfg.get("shots", {}).get("cta", {}).get("card", {}) or {}).get("mot")

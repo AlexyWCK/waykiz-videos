@@ -659,6 +659,10 @@ def faire(ligne, deposer=True):
         ligne["slug"] = slug
         prog_ecrire(PROG_ROWS)
     pub = fabriquer(slug)
+    if any("synchro" in p for p in pub.get("controle", {}).get("problemes", [])):
+        # sous-titres pas calés sur la voix (Alexy, 02/12) : une nouvelle prise de voix, souvent mieux comprise par Whisper
+        print("  sous-titres pas synchro : nouvelle voix")
+        pub = fabriquer(slug)
     if pub.get("statut") != "pret":
         return "a_revoir", slug, "paquet à corriger : " + "; ".join(pub.get("controle", {}).get("problemes", []))
     ctl = controler(slug)
