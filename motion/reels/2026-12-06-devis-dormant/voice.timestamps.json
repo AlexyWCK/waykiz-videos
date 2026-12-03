@@ -1,0 +1,581 @@
+{
+ "text": "Tu laisses peut-être dix mille euros dormir dans ta boîte mail. Ouvre tes messages. Compte tes devis sans réponse. Si tu en as plus de cinq, regarde ça. Parce que ces clients n'ont pas dit non. Un client sans réponse a souvent juste oublié. Dix mille euros sur la table quand même. La plupart des artisans relancent une fois. Ou jamais. On fait comment alors ? Une relance à deux, sept et quinze jours. Courte, polie, avec une question simple. Et je rappelle quand ? Dès qu'il répond, tu l'appelles tout de suite. On envoie tout ça automatiquement pour toi. Bon. On commence par les mails. Commente APPEL, je t'envoie les trois messages de relance.",
+ "duration": 28.244,
+ "segments": [
+  {
+   "text": "Tu",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "text": "laisses",
+   "start": 0.395,
+   "end": 0.464
+  },
+  {
+   "text": "peut-être",
+   "start": 0.464,
+   "end": 0.696
+  },
+  {
+   "text": "dix",
+   "start": 0.696,
+   "end": 0.928
+  },
+  {
+   "text": "mille",
+   "start": 0.928,
+   "end": 1.159
+  },
+  {
+   "text": "euros",
+   "start": 1.159,
+   "end": 1.391
+  },
+  {
+   "text": "dormir",
+   "start": 1.391,
+   "end": 1.623
+  },
+  {
+   "text": "dans",
+   "start": 1.623,
+   "end": 1.855
+  },
+  {
+   "text": "ta",
+   "start": 1.855,
+   "end": 2.087
+  },
+  {
+   "text": "boîte",
+   "start": 2.087,
+   "end": 2.319
+  },
+  {
+   "text": "mail.",
+   "start": 2.389,
+   "end": 2.551
+  },
+  {
+   "text": "Ouvre",
+   "start": 4.422,
+   "end": 4.482
+  },
+  {
+   "text": "tes",
+   "start": 4.422,
+   "end": 4.482
+  },
+  {
+   "text": "messages.",
+   "start": 4.422,
+   "end": 4.482
+  },
+  {
+   "text": "Compte",
+   "start": 4.422,
+   "end": 4.482
+  },
+  {
+   "text": "tes",
+   "start": 4.422,
+   "end": 4.482
+  },
+  {
+   "text": "devis",
+   "start": 4.422,
+   "end": 4.482
+  },
+  {
+   "text": "sans",
+   "start": 4.422,
+   "end": 4.482
+  },
+  {
+   "text": "réponse.",
+   "start": 4.422,
+   "end": 4.482
+  },
+  {
+   "text": "Si",
+   "start": 6.198,
+   "end": 6.258
+  },
+  {
+   "text": "tu",
+   "start": 6.198,
+   "end": 6.258
+  },
+  {
+   "text": "en",
+   "start": 6.198,
+   "end": 6.258
+  },
+  {
+   "text": "as",
+   "start": 6.198,
+   "end": 6.258
+  },
+  {
+   "text": "plus",
+   "start": 6.198,
+   "end": 6.258
+  },
+  {
+   "text": "de",
+   "start": 6.198,
+   "end": 6.258
+  },
+  {
+   "text": "cinq,",
+   "start": 6.198,
+   "end": 6.258
+  },
+  {
+   "text": "regarde",
+   "start": 6.198,
+   "end": 6.258
+  },
+  {
+   "text": "ça.",
+   "start": 6.198,
+   "end": 6.305
+  },
+  {
+   "text": "Parce",
+   "start": 7.354,
+   "end": 7.463
+  },
+  {
+   "text": "que",
+   "start": 7.463,
+   "end": 7.583
+  },
+  {
+   "text": "ces",
+   "start": 7.583,
+   "end": 7.683
+  },
+  {
+   "text": "clients",
+   "start": 7.683,
+   "end": 7.923
+  },
+  {
+   "text": "n'ont",
+   "start": 7.683,
+   "end": 7.743
+  },
+  {
+   "text": "pas",
+   "start": 8.122,
+   "end": 8.182
+  },
+  {
+   "text": "dit",
+   "start": 8.143,
+   "end": 8.203
+  },
+  {
+   "text": "non.",
+   "start": 8.143,
+   "end": 8.203
+  },
+  {
+   "text": "Un",
+   "start": 8.164,
+   "end": 8.464
+  },
+  {
+   "text": "client",
+   "start": 8.633,
+   "end": 8.924
+  },
+  {
+   "text": "sans",
+   "start": 8.924,
+   "end": 9.144
+  },
+  {
+   "text": "réponse",
+   "start": 9.144,
+   "end": 9.424
+  },
+  {
+   "text": "a",
+   "start": 9.424,
+   "end": 9.764
+  },
+  {
+   "text": "souvent",
+   "start": 9.764,
+   "end": 9.964
+  },
+  {
+   "text": "juste",
+   "start": 9.964,
+   "end": 10.164
+  },
+  {
+   "text": "oublié.",
+   "start": 10.244,
+   "end": 10.584
+  },
+  {
+   "text": "Dix",
+   "start": 10.836,
+   "end": 11.036
+  },
+  {
+   "text": "mille",
+   "start": 11.036,
+   "end": 11.256
+  },
+  {
+   "text": "euros",
+   "start": 11.256,
+   "end": 11.356
+  },
+  {
+   "text": "sur",
+   "start": 11.356,
+   "end": 11.536
+  },
+  {
+   "text": "la",
+   "start": 11.536,
+   "end": 11.676
+  },
+  {
+   "text": "table",
+   "start": 11.711,
+   "end": 11.856
+  },
+  {
+   "text": "quand",
+   "start": 11.856,
+   "end": 12.036
+  },
+  {
+   "text": "même.",
+   "start": 12.036,
+   "end": 12.176
+  },
+  {
+   "text": "La",
+   "start": 12.414,
+   "end": 12.511
+  },
+  {
+   "text": "plupart",
+   "start": 12.563,
+   "end": 12.691
+  },
+  {
+   "text": "des",
+   "start": 12.691,
+   "end": 12.891
+  },
+  {
+   "text": "artisans",
+   "start": 12.891,
+   "end": 13.271
+  },
+  {
+   "text": "relancent",
+   "start": 13.271,
+   "end": 13.571
+  },
+  {
+   "text": "une",
+   "start": 13.571,
+   "end": 13.671
+  },
+  {
+   "text": "fois.",
+   "start": 13.671,
+   "end": 13.831
+  },
+  {
+   "text": "Ou",
+   "start": 14.091,
+   "end": 14.151
+  },
+  {
+   "text": "jamais.",
+   "start": 14.131,
+   "end": 14.271
+  },
+  {
+   "text": "On",
+   "start": 14.524,
+   "end": 14.62
+  },
+  {
+   "text": "fait",
+   "start": 14.62,
+   "end": 14.7
+  },
+  {
+   "text": "comment",
+   "start": 14.7,
+   "end": 14.88
+  },
+  {
+   "text": "alors",
+   "start": 14.88,
+   "end": 15.08
+  },
+  {
+   "text": "?",
+   "start": 15.08,
+   "end": 15.28
+  },
+  {
+   "text": "Une",
+   "start": 15.36,
+   "end": 15.477
+  },
+  {
+   "text": "relance",
+   "start": 15.477,
+   "end": 15.857
+  },
+  {
+   "text": "à",
+   "start": 15.857,
+   "end": 15.977
+  },
+  {
+   "text": "deux,",
+   "start": 15.977,
+   "end": 16.217
+  },
+  {
+   "text": "sept",
+   "start": 16.512,
+   "end": 16.757
+  },
+  {
+   "text": "et",
+   "start": 16.821,
+   "end": 17.137
+  },
+  {
+   "text": "quinze",
+   "start": 17.195,
+   "end": 17.397
+  },
+  {
+   "text": "jours.",
+   "start": 17.397,
+   "end": 17.537
+  },
+  {
+   "text": "Courte,",
+   "start": 17.783,
+   "end": 18.087
+  },
+  {
+   "text": "polie,",
+   "start": 18.251,
+   "end": 18.523
+  },
+  {
+   "text": "avec",
+   "start": 18.871,
+   "end": 18.931
+  },
+  {
+   "text": "une",
+   "start": 18.871,
+   "end": 18.978
+  },
+  {
+   "text": "question",
+   "start": 18.978,
+   "end": 19.196
+  },
+  {
+   "text": "simple.",
+   "start": 19.196,
+   "end": 19.523
+  },
+  {
+   "text": "Et",
+   "start": 19.692,
+   "end": 19.832
+  },
+  {
+   "text": "je",
+   "start": 19.832,
+   "end": 19.952
+  },
+  {
+   "text": "rappelle",
+   "start": 19.952,
+   "end": 20.172
+  },
+  {
+   "text": "quand",
+   "start": 20.375,
+   "end": 20.472
+  },
+  {
+   "text": "?",
+   "start": 20.472,
+   "end": 20.632
+  },
+  {
+   "text": "Dès",
+   "start": 20.721,
+   "end": 20.901
+  },
+  {
+   "text": "qu'il",
+   "start": 20.913,
+   "end": 20.973
+  },
+  {
+   "text": "répond,",
+   "start": 21.233,
+   "end": 21.301
+  },
+  {
+   "text": "tu",
+   "start": 21.541,
+   "end": 21.621
+  },
+  {
+   "text": "l'appelles",
+   "start": 21.766,
+   "end": 21.826
+  },
+  {
+   "text": "tout",
+   "start": 22.054,
+   "end": 22.114
+  },
+  {
+   "text": "de",
+   "start": 22.054,
+   "end": 22.114
+  },
+  {
+   "text": "suite.",
+   "start": 22.236,
+   "end": 22.296
+  },
+  {
+   "text": "On",
+   "start": 22.439,
+   "end": 22.537
+  },
+  {
+   "text": "envoie",
+   "start": 22.537,
+   "end": 22.797
+  },
+  {
+   "text": "tout",
+   "start": 22.797,
+   "end": 22.877
+  },
+  {
+   "text": "ça",
+   "start": 22.877,
+   "end": 23.037
+  },
+  {
+   "text": "automatiquement",
+   "start": 23.101,
+   "end": 23.617
+  },
+  {
+   "text": "pour",
+   "start": 23.741,
+   "end": 23.801
+  },
+  {
+   "text": "toi.",
+   "start": 23.797,
+   "end": 23.957
+  },
+  {
+   "text": "Bon.",
+   "start": 24.164,
+   "end": 24.318
+  },
+  {
+   "text": "On",
+   "start": 24.538,
+   "end": 24.618
+  },
+  {
+   "text": "commence",
+   "start": 24.618,
+   "end": 24.878
+  },
+  {
+   "text": "par",
+   "start": 24.878,
+   "end": 25.018
+  },
+  {
+   "text": "les",
+   "start": 25.018,
+   "end": 25.098
+  },
+  {
+   "text": "mails.",
+   "start": 25.098,
+   "end": 25.278
+  },
+  {
+   "text": "Commente",
+   "start": 25.503,
+   "end": 25.858
+  },
+  {
+   "text": "APPEL,",
+   "start": 26.101,
+   "end": 26.458
+  },
+  {
+   "text": "je",
+   "start": 26.738,
+   "end": 26.818
+  },
+  {
+   "text": "t'envoie",
+   "start": 26.818,
+   "end": 26.973
+  },
+  {
+   "text": "les",
+   "start": 27.274,
+   "end": 27.334
+  },
+  {
+   "text": "trois",
+   "start": 27.274,
+   "end": 27.458
+  },
+  {
+   "text": "messages",
+   "start": 27.458,
+   "end": 27.678
+  },
+  {
+   "text": "de",
+   "start": 27.678,
+   "end": 27.858
+  },
+  {
+   "text": "relance.",
+   "start": 27.858,
+   "end": 28.138
+  }
+ ]
+}

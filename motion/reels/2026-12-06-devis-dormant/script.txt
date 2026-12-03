@@ -1,0 +1,30 @@
+== s1
+MARC: Tu laisses peut-être dix mille euros dormir dans ta boîte *mail*.
+== s2
+MARC: Ouvre tes messages. Compte tes devis sans *réponse*.
+== s3
+VOLT: Si tu en as plus de cinq, regarde *ça*.
+== s4
+MARC: Parce que ces clients n'ont pas dit *non*.
+== s5
+VOLT: Un client sans réponse a souvent juste *oublié*.
+== s6
+MARC: Dix mille euros sur la table quand *même*.
+== s7
+VOLT: La plupart des artisans relancent une fois. Ou *jamais*.
+== s8
+MARC: On fait comment *alors* ?
+== s9
+VOLT: Une relance à deux, sept et quinze *jours*.
+== s10
+VOLT: Courte, polie, avec une question *simple*.
+== s11
+MARC: Et je rappelle *quand* ?
+== s12
+VOLT: Dès qu'il répond, tu l'appelles tout de *suite*.
+== s13
+VOLT: On envoie tout ça *automatiquement* pour toi.
+== s14
+MARC: Bon. On commence par les *mails*.
+== cta
+VOLT: Commente *APPEL*, je t'envoie les trois messages de *relance*.
