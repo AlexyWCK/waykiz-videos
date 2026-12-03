@@ -17,7 +17,7 @@ date,jour,format,brique,mot,metier,angle,accroche,statut,slug,essais
 2026-12-03,jeudi,2D VS,B2,APPEL,electricien,script:lien-avis,Mais pourquoi personne n'utilise le lien d'avis de sa fiche Google ?,programme,2026-12-03-lien-avis-2d,0
 2026-12-04,vendredi,3D provocation,B2,APPEL,electricien,script:fiche-15-minutes,Je m'en fous que t'aies pas le temps de t'occuper de Google.,programme,2026-12-04-fiche-quinze-minutes,1
 2026-12-05,samedi,2D POV client,B5,APPEL,electricien,script:bon-artisan-pub,On dit souvent qu'un bon artisan n'a pas besoin de pub.,programme,2026-12-05-pub-2d,1
-2026-12-06,dimanche,3D plan,B3,APPEL,electricien,script:devis-qui-dorment,Tu laisses peut-être dix mille euros dormir dans ta boîte mail.,a_revoir,2026-12-06-devis-dormant,2
+2026-12-06,dimanche,3D plan,B3,APPEL,electricien,script:devis-qui-dorment,Tu laisses peut-être dix mille euros dormir dans ta boîte mail.,a_revoir,2026-12-06-devis-dormant,3
 2026-12-07,lundi,3D conseil,B6,APPEL,electricien,script:rdv-lapin,T'as déjà fait quarante minutes de route pour trouver une porte fermée ?,a_faire,,0
 2026-12-08,mardi,2D méthode,B7,APPEL,electricien,script:anciens-clients-3-messages,Tes prochains chantiers sont peut-être déjà dans ton téléphone.,a_faire,,0
 2026-12-09,mercredi,3D scène vécue,B1,APPEL,electricien,script:samedi-8h,"Samedi, huit heures. T'es enfin au calme.",a_faire,,0
