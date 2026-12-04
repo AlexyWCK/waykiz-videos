@@ -1,0 +1,24 @@
+== s1
+VOLT: Tes prochains chantiers dorment déjà dans ton *téléphone*.
+== s2
+MARC: Dans mon *répertoire* ?
+== s3
+VOLT: Tes anciens clients te connaissent *déjà*.
+== s4
+VOLT: Voilà trois *messages* à leur envoyer.
+== s5
+VOLT: Message un, un an après : Bonjour, tout fonctionne sur votre *tableau* ?
+== s6
+VOLT: Message deux, avant l'hiver : Le chauffage repart, on *vérifie* tout ?
+== s7
+VOLT: Message trois, au garage : Vous pensez installer une *borne* de recharge ?
+== s8
+MARC: C'est vrai qu'ils me font *confiance*.
+== s9
+VOLT: Ils ont juste besoin qu'on pense à eux au bon *moment*.
+== s10
+MARC: Mais je peux pas tout gérer à la *main*.
+== s11
+VOLT: Ces relances partent *automatiquement*.
+== cta
+VOLT: Commente *APPEL*, je t'envoie les trois messages.
