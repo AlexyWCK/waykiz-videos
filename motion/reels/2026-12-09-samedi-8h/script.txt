@@ -1,0 +1,29 @@
+== s1
+MARC: Samedi matin huit heures, ton *téléphone* sonne en numéro inconnu.
+== s2
+MARC: T'es enfin au calme, tu *décroches* pas.
+== s3
+VOLT: Et t'as bien *raison*.
+== s4
+MARC: Sauf que le client a une *panne*.
+== s5
+VOLT: S'il tombe sur rien, il appelle un autre *électricien*.
+== s6
+MARC: Je vais pas bosser le *week-end* !
+== s7
+VOLT: Non. Mais un SMS automatique peut partir dans la *minute*.
+== s8
+VOLT: Bonjour, je suis indisponible ce week-end, je vous rappelle lundi *matin*.
+== s9
+VOLT: C'est pour quel type de *travaux* ?
+== s10
+MARC: Et le client *répond* ?
+== s11
+VOLT: Il répond. Tu lis ça lundi, avec son adresse et son *tableau*.
+== s12
+MARC: Mon samedi reste à moi, et le *chantier* aussi.
+== s13
+VOLT: Exactement. Plus besoin de stresser sur un numéro *inconnu*.
+== cta
+VOLT: Commente *APPEL*,
+je t'envoie le SMS type pour ton *entreprise*.

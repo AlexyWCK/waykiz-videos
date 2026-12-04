@@ -49,6 +49,8 @@ import r_2026_12_08_anciens_clients_2d_words from "./2026-12-08-anciens-clients-
 import r_2026_12_08_anciens_clients_2d_config from "./2026-12-08-anciens-clients-2d/reel.json";
 import r_2026_12_08_appel_2d_words from "./2026-12-08-appel-2d/words.json";
 import r_2026_12_08_appel_2d_config from "./2026-12-08-appel-2d/reel.json";
+import r_2026_12_09_samedi_8h_words from "./2026-12-09-samedi-8h/words.json";
+import r_2026_12_09_samedi_8h_config from "./2026-12-09-samedi-8h/reel.json";
 import r_2d_appel_3_raisons_words from "./2d-appel-3-raisons/words.json";
 import r_2d_appel_3_raisons_config from "./2d-appel-3-raisons/reel.json";
 import r_2d_reponse_avis_words from "./2d-reponse-avis/words.json";
@@ -96,6 +98,7 @@ export const reels: Record<string, Reel> = {
   "2026-12-07-rdv-lapin": { scenes: {}, words: r_2026_12_07_rdv_lapin_words as WordsData, config: r_2026_12_07_rdv_lapin_config as ReelConfig },
   "2026-12-08-anciens-clients-2d": { scenes: {}, words: r_2026_12_08_anciens_clients_2d_words as WordsData, config: r_2026_12_08_anciens_clients_2d_config as ReelConfig },
   "2026-12-08-appel-2d": { scenes: {}, words: r_2026_12_08_appel_2d_words as WordsData, config: r_2026_12_08_appel_2d_config as ReelConfig },
+  "2026-12-09-samedi-8h": { scenes: {}, words: r_2026_12_09_samedi_8h_words as WordsData, config: r_2026_12_09_samedi_8h_config as ReelConfig },
   "2d-appel-3-raisons": { scenes: {}, words: r_2d_appel_3_raisons_words as WordsData, config: r_2d_appel_3_raisons_config as ReelConfig },
   "2d-reponse-avis": { scenes: {}, words: r_2d_reponse_avis_words as WordsData, config: r_2d_reponse_avis_config as ReelConfig },
   "avis-concurrent": { scenes: {}, words: r_avis_concurrent_words as WordsData, config: r_avis_concurrent_config as ReelConfig },

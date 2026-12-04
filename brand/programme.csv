@@ -20,7 +20,7 @@ date,jour,format,brique,mot,metier,angle,accroche,statut,slug,essais
 2026-12-06,dimanche,3D plan,B3,APPEL,electricien,script:devis-qui-dorment,Tu laisses peut-être dix mille euros dormir dans ta boîte mail.,a_revoir,2026-12-06-devis-dormant,3
 2026-12-07,lundi,3D conseil,B6,APPEL,electricien,script:rdv-lapin,T'as déjà fait quarante minutes de route pour trouver une porte fermée ?,programme,2026-12-07-rdv-lapin,2
 2026-12-08,mardi,2D méthode,B7,APPEL,electricien,script:anciens-clients-3-messages,"La dernière fois qu'un ancien client t'a rappelé, c'était quand ?",programme,2026-12-08-appel-2d,3
-2026-12-09,mercredi,3D scène vécue,B1,APPEL,electricien,script:samedi-8h,"Samedi, huit heures. T'es enfin au calme.",a_faire,,0
+2026-12-09,mercredi,3D scène vécue,B1,APPEL,electricien,script:samedi-8h,"Samedi matin huit heures, ton téléphone sonne en numéro inconnu.",programme,2026-12-09-samedi-8h,1
 2026-12-10,jeudi,2D VS,B3,APPEL,electricien,script:relance-devis-vs,"« Alors, vous avez réfléchi ? »",a_faire,,0
 2026-12-11,vendredi,3D provocation,B4,APPEL,electricien,script:facture-electronique,"La facture électronique, ça concerne pas les artisans ? Faux.",a_faire,,0
 2026-12-12,samedi,2D POV client,B1,APPEL,plombier,script:pov-client-sms,POV : t'as une fuite. T'appelles un plombier.,a_faire,,0
