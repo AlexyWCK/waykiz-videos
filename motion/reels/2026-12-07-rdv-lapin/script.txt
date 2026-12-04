@@ -1,0 +1,31 @@
+== s1
+MARC: T'as déjà fait quarante minutes de route pour trouver une *porte* fermée ?
+== s2
+VOLT: Et le client avait juste *oublié*.
+== s3
+MARC: Rendez-vous pris trois semaines plus tôt, sa vie a *continué*.
+== s4
+VOLT: Exactement. Il n'est pas de mauvaise *foi*.
+== s5
+MARC: Mais moi, je perds ma matinée sur le *trottoir*.
+== s6
+VOLT: Voilà comment ça n'arrive *plus*.
+== s7
+VOLT: Un premier rappel automatique part la *veille*.
+== s8
+MARC: Et le jour du *chantier* ?
+== s9
+VOLT: Un second rappel deux heures *avant*.
+== s10
+VOLT: Avec un lien simple pour décaler en un *clic*.
+== s11
+MARC: Et s'il annule au dernier *moment* ?
+== s12
+VOLT: Tu le sais avant de partir, pas devant sa *porte*.
+== s13
+MARC: Mon carburant reste dans le réservoir, et ma journée *pleine*.
+== s14
+VOLT: Fini les quarante minutes de route pour *rien*.
+== cta
+VOLT: Commente *APPEL*,
+et je t'envoie le message de rappel pour tes chantiers.

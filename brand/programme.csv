@@ -18,7 +18,7 @@ date,jour,format,brique,mot,metier,angle,accroche,statut,slug,essais
 2026-12-04,vendredi,3D provocation,B2,APPEL,electricien,script:fiche-15-minutes,Je m'en fous que t'aies pas le temps de t'occuper de Google.,programme,2026-12-04-fiche-quinze-minutes,1
 2026-12-05,samedi,2D POV client,B5,APPEL,electricien,script:bon-artisan-pub,On dit souvent qu'un bon artisan n'a pas besoin de pub.,programme,2026-12-05-pub-2d,1
 2026-12-06,dimanche,3D plan,B3,APPEL,electricien,script:devis-qui-dorment,Tu laisses peut-être dix mille euros dormir dans ta boîte mail.,a_revoir,2026-12-06-devis-dormant,3
-2026-12-07,lundi,3D conseil,B6,APPEL,electricien,script:rdv-lapin,T'as déjà fait quarante minutes de route pour trouver une porte fermée ?,a_revoir,,1
+2026-12-07,lundi,3D conseil,B6,APPEL,electricien,script:rdv-lapin,T'as déjà fait quarante minutes de route pour trouver une porte fermée ?,programme,2026-12-07-rdv-lapin,2
 2026-12-08,mardi,2D méthode,B7,APPEL,electricien,script:anciens-clients-3-messages,Tes prochains chantiers sont peut-être déjà dans ton téléphone.,a_faire,,0
 2026-12-09,mercredi,3D scène vécue,B1,APPEL,electricien,script:samedi-8h,"Samedi, huit heures. T'es enfin au calme.",a_faire,,0
 2026-12-10,jeudi,2D VS,B3,APPEL,electricien,script:relance-devis-vs,"« Alors, vous avez réfléchi ? »",a_faire,,0
@@ -27,3 +27,5 @@ date,jour,format,brique,mot,metier,angle,accroche,statut,slug,essais
 2026-12-13,dimanche,3D plan,B2,APPEL,plombier,script:si-jetais-plombier,Si j'étais plombier à mon compte aujourd'hui…,a_faire,,0
 2026-12-14,lundi,3D conseil,B5,CLIENTS,electricien,large : le piège de la dépendance exclusive au bouche-à-oreille,Qu'est-ce que tu fais quand ton bouche-à-oreille s'arrête net ?,a_faire,,
 2026-12-15,mardi,2D méthode,B7,ENTRETIEN,chauffagiste,niche : les 4 étapes pour automatiser les rappels d'entretien annuel,Arrête de chercher de nouveaux chantiers quand tes entretiens dorment.,a_faire,,
+2026-12-16,mercredi,3D scène vécue,B3,DEVIS,electricien,large : structure La fausse bonne idée au bureau de nuit sur la relance manuelle,T'as déjà envoyé un devis sans jamais recevoir la moindre réponse ?,a_faire,,
+2026-12-17,jeudi,2D VS,B1,APPEL,plombier,niche : l'écran VS entre le répondeur saturé et le SMS immédiat sur une fuite,"Un ballon d'eau chaude qui fuit, le client n'attendra jamais ton rappel.",a_faire,,
