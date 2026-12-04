@@ -1,0 +1,481 @@
+{
+ "text": "Ne demande plus jamais à un client s'il a réfléchi à ton devis. Bah… je lui dis quoi alors ? Pour ton client, cette question veut dire : il faut dire non. Et c'est pour ça qu'il ne répond jamais ! Exactement. Regarde la différence. Bonjour Madame Martin. Je reviens pour le devis du tableau électrique. On bloque une date en janvier ? Une question nette, une date, et elle n'a qu'à dire oui ! Relance automatique à deux jours après le devis, puis sept, puis quinze. Commente DEVIS, et je t'envoie mes trois relances.",
+ "duration": 26.369,
+ "segments": [
+  {
+   "text": "Ne",
+   "start": 0.043,
+   "end": 0.2
+  },
+  {
+   "text": "demande",
+   "start": 0.2,
+   "end": 0.56
+  },
+  {
+   "text": "plus",
+   "start": 0.8,
+   "end": 1.0
+  },
+  {
+   "text": "jamais",
+   "start": 1.0,
+   "end": 1.44
+  },
+  {
+   "text": "à",
+   "start": 1.44,
+   "end": 1.74
+  },
+  {
+   "text": "un",
+   "start": 1.845,
+   "end": 1.905
+  },
+  {
+   "text": "client",
+   "start": 1.845,
+   "end": 2.1
+  },
+  {
+   "text": "s'il",
+   "start": 2.1,
+   "end": 2.28
+  },
+  {
+   "text": "a",
+   "start": 2.48,
+   "end": 2.58
+  },
+  {
+   "text": "réfléchi",
+   "start": 2.58,
+   "end": 3.14
+  },
+  {
+   "text": "à",
+   "start": 3.296,
+   "end": 3.356
+  },
+  {
+   "text": "ton",
+   "start": 3.296,
+   "end": 3.4
+  },
+  {
+   "text": "devis.",
+   "start": 3.4,
+   "end": 3.74
+  },
+  {
+   "text": "Bah…",
+   "start": 4.097,
+   "end": 4.512
+  },
+  {
+   "text": "je",
+   "start": 4.097,
+   "end": 4.6
+  },
+  {
+   "text": "lui",
+   "start": 4.6,
+   "end": 4.72
+  },
+  {
+   "text": "dis",
+   "start": 4.72,
+   "end": 4.86
+  },
+  {
+   "text": "quoi",
+   "start": 4.86,
+   "end": 5.04
+  },
+  {
+   "text": "alors",
+   "start": 5.04,
+   "end": 5.22
+  },
+  {
+   "text": "?",
+   "start": 5.22,
+   "end": 5.42
+  },
+  {
+   "text": "Pour",
+   "start": 5.539,
+   "end": 5.69
+  },
+  {
+   "text": "ton",
+   "start": 5.739,
+   "end": 5.841
+  },
+  {
+   "text": "client,",
+   "start": 5.841,
+   "end": 6.105
+  },
+  {
+   "text": "cette",
+   "start": 6.613,
+   "end": 6.673
+  },
+  {
+   "text": "question",
+   "start": 6.613,
+   "end": 6.973
+  },
+  {
+   "text": "veut",
+   "start": 6.973,
+   "end": 7.181
+  },
+  {
+   "text": "dire",
+   "start": 7.181,
+   "end": 7.483
+  },
+  {
+   "text": ":",
+   "start": 7.723,
+   "end": 7.783
+  },
+  {
+   "text": "il",
+   "start": 7.723,
+   "end": 7.86
+  },
+  {
+   "text": "faut",
+   "start": 7.86,
+   "end": 8.105
+  },
+  {
+   "text": "dire",
+   "start": 8.105,
+   "end": 8.351
+  },
+  {
+   "text": "non.",
+   "start": 8.351,
+   "end": 8.615
+  },
+  {
+   "text": "Et",
+   "start": 9.333,
+   "end": 9.393
+  },
+  {
+   "text": "c'est",
+   "start": 9.333,
+   "end": 9.393
+  },
+  {
+   "text": "pour",
+   "start": 9.333,
+   "end": 9.427
+  },
+  {
+   "text": "ça",
+   "start": 9.427,
+   "end": 9.727
+  },
+  {
+   "text": "qu'il",
+   "start": 9.834,
+   "end": 9.894
+  },
+  {
+   "text": "ne",
+   "start": 9.967,
+   "end": 10.087
+  },
+  {
+   "text": "répond",
+   "start": 10.229,
+   "end": 10.307
+  },
+  {
+   "text": "jamais",
+   "start": 10.307,
+   "end": 10.527
+  },
+  {
+   "text": "!",
+   "start": 10.527,
+   "end": 10.887
+  },
+  {
+   "text": "Exactement.",
+   "start": 11.041,
+   "end": 11.673
+  },
+  {
+   "text": "Regarde",
+   "start": 12.215,
+   "end": 12.484
+  },
+  {
+   "text": "la",
+   "start": 12.536,
+   "end": 12.596
+  },
+  {
+   "text": "différence.",
+   "start": 12.579,
+   "end": 12.786
+  },
+  {
+   "text": "Bonjour",
+   "start": 13.193,
+   "end": 13.433
+  },
+  {
+   "text": "Madame",
+   "start": 13.433,
+   "end": 13.633
+  },
+  {
+   "text": "Martin.",
+   "start": 13.633,
+   "end": 13.893
+  },
+  {
+   "text": "Je",
+   "start": 14.373,
+   "end": 14.533
+  },
+  {
+   "text": "reviens",
+   "start": 14.533,
+   "end": 14.773
+  },
+  {
+   "text": "pour",
+   "start": 14.847,
+   "end": 14.933
+  },
+  {
+   "text": "le",
+   "start": 14.933,
+   "end": 15.053
+  },
+  {
+   "text": "devis",
+   "start": 15.053,
+   "end": 15.313
+  },
+  {
+   "text": "du",
+   "start": 15.313,
+   "end": 15.413
+  },
+  {
+   "text": "tableau",
+   "start": 15.413,
+   "end": 15.673
+  },
+  {
+   "text": "électrique.",
+   "start": 15.673,
+   "end": 15.973
+  },
+  {
+   "text": "On",
+   "start": 16.156,
+   "end": 16.276
+  },
+  {
+   "text": "bloque",
+   "start": 16.276,
+   "end": 16.436
+  },
+  {
+   "text": "une",
+   "start": 16.455,
+   "end": 16.596
+  },
+  {
+   "text": "date",
+   "start": 16.596,
+   "end": 16.696
+  },
+  {
+   "text": "en",
+   "start": 16.696,
+   "end": 16.796
+  },
+  {
+   "text": "janvier",
+   "start": 16.796,
+   "end": 17.036
+  },
+  {
+   "text": "?",
+   "start": 17.036,
+   "end": 17.136
+  },
+  {
+   "text": "Une",
+   "start": 17.263,
+   "end": 17.379
+  },
+  {
+   "text": "question",
+   "start": 17.434,
+   "end": 17.679
+  },
+  {
+   "text": "nette,",
+   "start": 17.679,
+   "end": 18.419
+  },
+  {
+   "text": "une",
+   "start": 18.539,
+   "end": 18.659
+  },
+  {
+   "text": "date,",
+   "start": 18.659,
+   "end": 18.959
+  },
+  {
+   "text": "et",
+   "start": 19.419,
+   "end": 19.479
+  },
+  {
+   "text": "elle",
+   "start": 19.61,
+   "end": 19.67
+  },
+  {
+   "text": "n'a",
+   "start": 19.61,
+   "end": 19.67
+  },
+  {
+   "text": "qu'à",
+   "start": 19.61,
+   "end": 19.67
+  },
+  {
+   "text": "dire",
+   "start": 19.739,
+   "end": 19.799
+  },
+  {
+   "text": "oui",
+   "start": 19.799,
+   "end": 19.979
+  },
+  {
+   "text": "!",
+   "start": 20.143,
+   "end": 20.203
+  },
+  {
+   "text": "Relance",
+   "start": 20.196,
+   "end": 20.536
+  },
+  {
+   "text": "automatique",
+   "start": 20.536,
+   "end": 21.056
+  },
+  {
+   "text": "à",
+   "start": 21.156,
+   "end": 21.256
+  },
+  {
+   "text": "deux",
+   "start": 21.256,
+   "end": 21.556
+  },
+  {
+   "text": "jours",
+   "start": 21.556,
+   "end": 21.776
+  },
+  {
+   "text": "après",
+   "start": 21.776,
+   "end": 22.016
+  },
+  {
+   "text": "le",
+   "start": 22.016,
+   "end": 22.136
+  },
+  {
+   "text": "devis,",
+   "start": 22.136,
+   "end": 22.456
+  },
+  {
+   "text": "puis",
+   "start": 22.576,
+   "end": 22.656
+  },
+  {
+   "text": "sept,",
+   "start": 22.656,
+   "end": 23.016
+  },
+  {
+   "text": "puis",
+   "start": 23.256,
+   "end": 23.376
+  },
+  {
+   "text": "quinze.",
+   "start": 23.439,
+   "end": 23.696
+  },
+  {
+   "text": "Commente",
+   "start": 23.914,
+   "end": 24.272
+  },
+  {
+   "text": "DEVIS,",
+   "start": 24.501,
+   "end": 24.912
+  },
+  {
+   "text": "et",
+   "start": 25.333,
+   "end": 25.393
+  },
+  {
+   "text": "je",
+   "start": 25.333,
+   "end": 25.393
+  },
+  {
+   "text": "t'envoie",
+   "start": 25.333,
+   "end": 25.447
+  },
+  {
+   "text": "mes",
+   "start": 25.728,
+   "end": 25.788
+  },
+  {
+   "text": "trois",
+   "start": 25.728,
+   "end": 25.952
+  },
+  {
+   "text": "relances.",
+   "start": 25.952,
+   "end": 26.212
+  }
+ ]
+}

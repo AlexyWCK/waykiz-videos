@@ -1,0 +1,26 @@
+== s1
+VOLT: Ne demande plus jamais à un client
+s'il a *réfléchi* à ton devis.
+== s2
+MARC: Bah… je lui dis *quoi* alors ?
+== s3
+VOLT: Pour ton client, cette question veut dire :
+il faut dire *non*.
+== s4
+MARC: Et c'est pour ça qu'il ne *répond* jamais !
+== s5
+VOLT: Exactement. Regarde la *différence*.
+== s6
+VOLT: Bonjour Madame Martin.
+Je reviens pour le devis du tableau *électrique*.
+== s7
+VOLT: On bloque une date en *janvier* ?
+== s8
+MARC: Une question nette, une date,
+et elle n'a qu'à dire *oui* !
+== s9
+VOLT: Relance automatique à deux jours après le devis,
+puis *sept*, puis quinze.
+== cta
+VOLT: Commente *DEVIS*,
+et je t'envoie mes trois *relances*.
