@@ -1,0 +1,461 @@
+{
+ "text": "Tes anciens clients vont signer chez un autre. Pourquoi ? Ils étaient très contents ! Parce qu'ils t'ont oublié. Un an après, personne y pense. Et tu veux que je les rappelle tous ? Un SMS automatique suffit. Un an pour votre tableau, on vérifie ? C'est simple et pas intrusif. Ou avant l'hiver pour le chauffage. Le client te connaît déjà, c'est beaucoup plus simple de signer. Et le système fait ça tout seul ? Tout est automatique, au bon moment. Commente ENTRETIEN, je t'envoie les trois messages à copier.",
+ "duration": 25.205,
+ "segments": [
+  {
+   "text": "Tes",
+   "start": 0.0,
+   "end": 0.227
+  },
+  {
+   "text": "anciens",
+   "start": 0.227,
+   "end": 0.453
+  },
+  {
+   "text": "clients",
+   "start": 0.68,
+   "end": 0.74
+  },
+  {
+   "text": "vont",
+   "start": 0.68,
+   "end": 2.82
+  },
+  {
+   "text": "signer",
+   "start": 2.891,
+   "end": 4.96
+  },
+  {
+   "text": "chez",
+   "start": 4.96,
+   "end": 7.1
+  },
+  {
+   "text": "un",
+   "start": 5.483,
+   "end": 5.68
+  },
+  {
+   "text": "autre.",
+   "start": 9.24,
+   "end": 9.833
+  },
+  {
+   "text": "Pourquoi",
+   "start": 11.045,
+   "end": 11.105
+  },
+  {
+   "text": "?",
+   "start": 12.091,
+   "end": 12.151
+  },
+  {
+   "text": "Ils",
+   "start": 14.469,
+   "end": 14.529
+  },
+  {
+   "text": "étaient",
+   "start": 14.469,
+   "end": 14.529
+  },
+  {
+   "text": "très",
+   "start": 14.517,
+   "end": 14.577
+  },
+  {
+   "text": "contents",
+   "start": 14.564,
+   "end": 14.624
+  },
+  {
+   "text": "!",
+   "start": 14.564,
+   "end": 14.624
+  },
+  {
+   "text": "Parce",
+   "start": 14.939,
+   "end": 14.999
+  },
+  {
+   "text": "qu'ils",
+   "start": 14.939,
+   "end": 14.999
+  },
+  {
+   "text": "t'ont",
+   "start": 14.939,
+   "end": 14.999
+  },
+  {
+   "text": "oublié.",
+   "start": 14.939,
+   "end": 14.999
+  },
+  {
+   "text": "Un",
+   "start": 14.939,
+   "end": 14.999
+  },
+  {
+   "text": "an",
+   "start": 14.939,
+   "end": 14.999
+  },
+  {
+   "text": "après,",
+   "start": 14.949,
+   "end": 15.009
+  },
+  {
+   "text": "personne",
+   "start": 14.949,
+   "end": 15.009
+  },
+  {
+   "text": "y",
+   "start": 14.949,
+   "end": 15.048
+  },
+  {
+   "text": "pense.",
+   "start": 15.048,
+   "end": 15.336
+  },
+  {
+   "text": "Et",
+   "start": 15.864,
+   "end": 15.924
+  },
+  {
+   "text": "tu",
+   "start": 15.92,
+   "end": 15.98
+  },
+  {
+   "text": "veux",
+   "start": 15.92,
+   "end": 15.98
+  },
+  {
+   "text": "que",
+   "start": 15.968,
+   "end": 16.028
+  },
+  {
+   "text": "je",
+   "start": 16.015,
+   "end": 16.075
+  },
+  {
+   "text": "les",
+   "start": 16.062,
+   "end": 16.122
+  },
+  {
+   "text": "rappelle",
+   "start": 16.109,
+   "end": 16.169
+  },
+  {
+   "text": "tous",
+   "start": 16.156,
+   "end": 16.216
+  },
+  {
+   "text": "?",
+   "start": 16.203,
+   "end": 16.263
+  },
+  {
+   "text": "Un",
+   "start": 16.249,
+   "end": 16.309
+  },
+  {
+   "text": "SMS",
+   "start": 16.296,
+   "end": 16.356
+  },
+  {
+   "text": "automatique",
+   "start": 16.343,
+   "end": 16.403
+  },
+  {
+   "text": "suffit.",
+   "start": 16.39,
+   "end": 16.45
+  },
+  {
+   "text": "Un",
+   "start": 16.437,
+   "end": 16.497
+  },
+  {
+   "text": "an",
+   "start": 16.484,
+   "end": 16.544
+  },
+  {
+   "text": "pour",
+   "start": 16.532,
+   "end": 16.592
+  },
+  {
+   "text": "votre",
+   "start": 16.579,
+   "end": 16.639
+  },
+  {
+   "text": "tableau,",
+   "start": 16.626,
+   "end": 16.686
+  },
+  {
+   "text": "on",
+   "start": 16.673,
+   "end": 16.733
+  },
+  {
+   "text": "vérifie",
+   "start": 16.72,
+   "end": 16.78
+  },
+  {
+   "text": "?",
+   "start": 16.72,
+   "end": 16.78
+  },
+  {
+   "text": "C'est",
+   "start": 16.825,
+   "end": 16.885
+  },
+  {
+   "text": "simple",
+   "start": 16.872,
+   "end": 16.932
+  },
+  {
+   "text": "et",
+   "start": 16.919,
+   "end": 16.979
+  },
+  {
+   "text": "pas",
+   "start": 16.967,
+   "end": 17.027
+  },
+  {
+   "text": "intrusif.",
+   "start": 17.014,
+   "end": 17.074
+  },
+  {
+   "text": "Ou",
+   "start": 17.066,
+   "end": 17.126
+  },
+  {
+   "text": "avant",
+   "start": 17.113,
+   "end": 17.173
+  },
+  {
+   "text": "l'hiver",
+   "start": 17.16,
+   "end": 17.22
+  },
+  {
+   "text": "pour",
+   "start": 17.207,
+   "end": 17.267
+  },
+  {
+   "text": "le",
+   "start": 17.207,
+   "end": 17.267
+  },
+  {
+   "text": "chauffage.",
+   "start": 17.207,
+   "end": 17.267
+  },
+  {
+   "text": "Le",
+   "start": 17.207,
+   "end": 17.267
+  },
+  {
+   "text": "client",
+   "start": 17.207,
+   "end": 17.267
+  },
+  {
+   "text": "te",
+   "start": 17.207,
+   "end": 17.267
+  },
+  {
+   "text": "connaît",
+   "start": 17.207,
+   "end": 17.267
+  },
+  {
+   "text": "déjà,",
+   "start": 17.207,
+   "end": 17.267
+  },
+  {
+   "text": "c'est",
+   "start": 17.207,
+   "end": 17.267
+  },
+  {
+   "text": "beaucoup",
+   "start": 17.207,
+   "end": 17.267
+  },
+  {
+   "text": "plus",
+   "start": 17.207,
+   "end": 17.267
+  },
+  {
+   "text": "simple",
+   "start": 17.207,
+   "end": 17.267
+  },
+  {
+   "text": "de",
+   "start": 17.207,
+   "end": 17.267
+  },
+  {
+   "text": "signer.",
+   "start": 17.207,
+   "end": 17.267
+  },
+  {
+   "text": "Et",
+   "start": 19.581,
+   "end": 19.641
+  },
+  {
+   "text": "le",
+   "start": 19.641,
+   "end": 19.741
+  },
+  {
+   "text": "système",
+   "start": 19.741,
+   "end": 20.001
+  },
+  {
+   "text": "fait",
+   "start": 20.001,
+   "end": 20.221
+  },
+  {
+   "text": "ça",
+   "start": 20.221,
+   "end": 20.341
+  },
+  {
+   "text": "tout",
+   "start": 20.341,
+   "end": 20.481
+  },
+  {
+   "text": "seul",
+   "start": 20.481,
+   "end": 20.601
+  },
+  {
+   "text": "?",
+   "start": 20.601,
+   "end": 20.801
+  },
+  {
+   "text": "Tout",
+   "start": 25.155,
+   "end": 25.215
+  },
+  {
+   "text": "est",
+   "start": 25.202,
+   "end": 25.262
+  },
+  {
+   "text": "automatique,",
+   "start": 25.249,
+   "end": 25.309
+  },
+  {
+   "text": "au",
+   "start": 25.296,
+   "end": 25.356
+  },
+  {
+   "text": "bon",
+   "start": 25.343,
+   "end": 25.403
+  },
+  {
+   "text": "moment.",
+   "start": 25.39,
+   "end": 25.45
+  },
+  {
+   "text": "Commente",
+   "start": 22.998,
+   "end": 23.158
+  },
+  {
+   "text": "ENTRETIEN,",
+   "start": 23.296,
+   "end": 23.758
+  },
+  {
+   "text": "je",
+   "start": 24.022,
+   "end": 24.082
+  },
+  {
+   "text": "t'envoie",
+   "start": 25.58,
+   "end": 25.64
+  },
+  {
+   "text": "les",
+   "start": 25.58,
+   "end": 25.64
+  },
+  {
+   "text": "trois",
+   "start": 25.58,
+   "end": 25.64
+  },
+  {
+   "text": "messages",
+   "start": 25.58,
+   "end": 25.64
+  },
+  {
+   "text": "à",
+   "start": 25.58,
+   "end": 25.64
+  },
+  {
+   "text": "copier.",
+   "start": 25.58,
+   "end": 25.64
+  }
+ ]
+}

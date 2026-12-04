@@ -1,0 +1,25 @@
+== s1
+VOLT: Tes anciens clients vont signer chez un *autre*.
+== s2
+MARC: Pourquoi ?
+Ils étaient très *contents* !
+== s3
+VOLT: Parce qu'ils t'ont *oublié*.
+Un an après, personne y *pense*.
+== s4
+MARC: Et tu veux que je les rappelle *tous* ?
+== s5
+VOLT: Un SMS automatique suffit.
+Un an pour votre tableau, on *vérifie* ?
+== s6
+MARC: C'est simple et pas *intrusif*.
+== s7
+VOLT: Ou avant l'hiver pour le *chauffage*.
+Le client te connaît déjà, c'est beaucoup plus simple de *signer*.
+== s8
+MARC: Et le système fait ça tout *seul* ?
+== s9
+VOLT: Tout est automatique, au bon *moment*.
+== cta
+VOLT: Commente *ENTRETIEN*,
+je t'envoie les trois messages à *copier*.
