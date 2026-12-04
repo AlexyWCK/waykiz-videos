@@ -1,32 +1,33 @@
 {
- "accroche": "Tes prochains chantiers dorment déjà dans ton téléphone. Vos anciens clients vous connaissent déjà, relancez-les 👇",
+ "accroche": "La dernière fois qu'un ancien client t'a rappelé, c'était quand ? Vos prochains chantiers sont déjà dans votre téléphone.",
  "corps": [
-  "Électricien : vos anciens clients vous connaissent déjà et vous font confiance. Ils n'ont pas besoin d'être convaincus, juste qu'on pense à eux au bon moment.",
-  "Message 1 (1 an après) : Bonjour, tout fonctionne toujours bien sur votre tableau ?",
-  "Message 2 (avant l'hiver) : Le chauffage repart, on passe vérifier que tout est en ordre ?",
-  "Message 3 (garage) : Vous pensez installer une borne de recharge ? Je peux vous faire un devis.",
-  "Notre système envoie ces trois relances automatiquement aux moments clés, sans y passer vos soirées."
+  "Électricien : vos anciens clients vous connaissent déjà. Ils n'ont pas besoin d'être convaincus, juste qu'on pense à eux au bon moment.",
+  "Trois messages clés permettent de déclencher de nouveaux chantiers :",
+  "1. Un an après : contrôle de routine du tableau.",
+  "2. Avant l'hiver : vérification des circuits et du chauffage.",
+  "3. Garage : proposition d'un devis pour une borne de recharge.",
+  "Pour chaque artisan, ces messages peuvent partir automatiquement sans y passer vos soirées."
  ],
- "cta": "👉 Commente APPEL et je t'envoie les 3 messages de relance.",
+ "cta": "👉 Commente APPEL et je t'envoie les trois messages.",
  "mot_cle": "APPEL",
  "mots_cles": [
-  "anciens clients",
   "électricien",
-  "artisan",
-  "relance client",
-  "chantiers"
+  "anciens clients",
+  "chantiers",
+  "messages",
+  "artisan"
  ],
  "hashtags": [
   "#electricien",
   "#artisan",
-  "#relanceclient"
+  "#batiment",
+  "#evorating"
  ],
- "alt": "Animation 2D : Volt montre à Marc l'électricien 3 messages automatiques à envoyer aux anciens clients pour réactiver son réseau.",
- "commentaire_epingle": "Commente APPEL ici 👇 et je t'envoie les 3 modèles de messages.",
- "linkedin": "Vos prochains chantiers dorment déjà dans votre téléphone.\n\nUn ancien client vous connaît déjà et vous fait confiance. Il n'a pas besoin d'être convaincu, juste qu'on pense à lui au bon moment.\n\nUn an après la pose du tableau, avant l'hiver pour vérifier le chauffage, ou pour proposer une borne de recharge... Les besoins existent, mais peu d'artisans prennent le temps de relancer leur répertoire.\n\nNotre système automatise l'envoi de ces relances ciblées aux moments clés, sans aucune gestion manuelle.\n\nEt vous, relancez-vous vos anciens clients après la fin d'un chantier ?\n\n#artisan #electricien #batiment",
- "valide_par_alexy": "2026-11-28 (style 2D validé ; publication à confirmer par Oui sur Telegram)",
+ "alt": "Animation 2D montrant Marc l'électricien sur chantier échangeant avec la mascotte Volt sur les 3 messages automatiques de relance pour réactiver d'anciens clients.",
+ "commentaire_epingle": "Commente APPEL ici 👇 et je t'envoie les 3 messages.",
+ "linkedin": "Beaucoup d'entreprises du bâtiment investissent du temps et du budget pour acquérir de nouveaux prospects, alors que leurs futurs chantiers dorment dans leur propre téléphone.\n\nUn client pour qui vous avez déjà travaillé a confiance en votre travail. Il n'a plus besoin d'être rassuré, il a simplement besoin qu'on reprenne contact avec lui au moment opportun.\n\nTrois opportunités concrètes d'échange :\n- Un an après l'intervention : proposer un point de contrôle.\n- À l'automne : vérifier les équipements avant l'hiver.\n- Selon les installations existantes : suggérer une amélioration comme une borne de recharge.\n\nEn automatisant la réactivation de vos anciens contacts au bon moment, vous remplissez votre planning sans surcharge administrative.\n\nComment entretenez-vous aujourd'hui la relation avec vos anciens clients ?\n\n#artisanat #batiment #gestiondentreprise",
  "viralite": {
-  "note": 84,
-  "pourquoi": "Hook efficace mais sous le seuil de 90/100 (viralité plafonnée à 84), le script est bien structuré et fluide."
+  "note": 91,
+  "pourquoi": "Excellente accroche en question souvenir et dialogue très fluide, mot-clé CTA à aligner avec B7."
  }
 }
