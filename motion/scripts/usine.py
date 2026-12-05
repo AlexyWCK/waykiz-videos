@@ -112,7 +112,7 @@ Apprentissages : {lire('brand/apprentissages.md')[:3000]}
 Veille : {lire('brand/veille.md')[:3000]}
 
 Propose une ligne pour chacune de ces dates : {', '.join(f'{d.isoformat()} ({JOURS[d.weekday()]})' for d in dates)}.
-Le format suit la grille du jour de la semaine de strategie-contenu.md : 4 films 3D et 3 vidéos 2D par semaine, jamais deux jours de suite dans le même style (format = « 3D … » ou « 2D … »). L'angle précise la structure. Accroche : la 1re phrase dite, style meilleurs créateurs, en « tu », 12 mots max,
+Le format suit la grille du jour de la semaine de strategie-contenu.md : QUE des films 3D, 7 par semaine (Alexy 05/12 : plus de 2D), format = « 3D … ». L'angle précise la structure. Accroche : la 1re phrase dite, style meilleurs créateurs, en « tu », 12 mots max,
 chiffrée seulement si le calcul (hypothèse) est montré, aucun chiffre absent de faits.md (pas de « 48 h », « 20 clients », « 50 avis »).
 VARIER (retour d'Alexy) : chaque accroche prend un modèle différent des 6 précédentes (situation vécue, question qui pique,
 contre-intuitif, erreur, ordre, POV, phrase de client, confidence) ; jamais deux accroches de suite qui commencent par le métier suivi de « : »
@@ -122,7 +122,7 @@ ALTERNER LARGE / NICHÉ (Alexy, 01/12) : un jour sur deux, un sujet LARGE qui pa
 (tableau, borne, dépannage, Consuel...). Jamais deux jours de suite du même type. L'angle commence par « large : » ou « niche : ».
 Dans les deux cas, l'accroche parle au public le plus large possible ; c'est la suite de la vidéo qui se resserre sur le métier.
 {lire('motion/docs/histoires.md').split('## Retours d' + chr(39) + 'Alexy du 24/11/2026 au soir')[-1]} Rien d'inventé (pas de statistique sans source, pas de faux client).
-Réponds en JSON : {{"lignes": [{{"date": "AAAA-MM-JJ", "jour": "...", "format": "3D conseil|3D scène vécue|3D provocation|3D plan|2D méthode|2D VS|2D POV client", "brique": "B1..B9", "mot": "MOTCLE", "metier": "electricien|plombier|chauffagiste|climaticien", "angle": "...", "accroche": "..."}}]}}"""
+Réponds en JSON : {{"lignes": [{{"date": "AAAA-MM-JJ", "jour": "...", "format": "3D conseil|3D scène vécue|3D provocation|3D plan", "brique": "B1..B9", "mot": "MOTCLE", "metier": "electricien|plombier|chauffagiste|climaticien", "angle": "...", "accroche": "..."}}]}}"""
     rep = demander(consigne, json_out=True, temperature=0.9)
     for l in rep.get("lignes", []):
         if l.get("date") in [d.isoformat() for d in dates] and not any(r["date"] == l["date"] for r in rows):
@@ -203,7 +203,9 @@ FORMAT_2D = ("FORMAT 2D « décors illustrés » (validé par Alexy le 28/11, ex
 
 
 def deux_d(ligne):
-    return str(ligne.get("format", "")).strip().upper().startswith("2D")
+    # Alexy, 05/12 : « t'as plus besoin de programmer des vidéos 2D pour moi » (la 2D est passée à un ami avec un kit à part).
+    # Une ligne « 2D » qui traînerait est fabriquée en 3D.
+    return False
 
 
 def consignes_ecriture(ligne):

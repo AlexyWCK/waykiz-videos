@@ -1,5 +1,7 @@
 # Stratégie de contenu : 7 vidéos par semaine, 4 en 3D et 3 en 2D (depuis le 28/11/2026)
 
+**Depuis le 05/12 : plus de vidéos 2D** (Alexy : « t'as plus besoin de programmer des vidéos 2D pour moi » ; la 2D est passée dans un kit à part). Les 7 vidéos de la semaine sont en 3D : les jours 2D de la grille se font en 3D (méthode → 3D conseil, VS et POV client → 3D scène vécue). Le reste de la grille ne change pas.
+
 Ce document complète `strategie.md` (cible, douleurs, briques, ton, règles). Ici, on trouve **quoi publier quel jour, dans quel style, et pourquoi**.
 - Le programme concret est dans `programme.csv` : une ligne par jour, `format` commence par `3D` ou `2D`.
 - Les scripts sont dans `scripts-alexy.md` (ceux d'Alexy) et `scripts-programme.md` (ceux écrits pour la grille, à valider par Alexy).
