@@ -1,601 +1,621 @@
 {
- "text": "Tu envoies encore tes factures en PDF ? C'est bientôt fini. La facture électronique, ça concerne pas les artisans ? Faux. Et la date est déjà fixée. Au premier septembre deux mille vingt-sept, tu devras émettre en électronique. C'est-à-dire ? Fini le simple PDF par mail. Il te faudra une vraie facture électronique, par une plateforme agréée. Et si j'attends la dernière minute ? Ceux qui s'y prennent à la dernière semaine vont galérer. Le bon moment pour t'y mettre, c'est quand tu as du temps. Donc maintenant. On te met ça en place, avec les relances d'impayés en plus. Bon, qu'est-ce que je fais de mes factures PDF ? Commente APPEL, je t'explique ce qui change pour toi.",
- "duration": 27.725,
+ "text": "Personne te le dit, mais envoyer des PDF sera bientôt interdit. C'est pas une blague, la facture PDF, c'est fini. Attends. Même pour un électricien à son compte ? Même pour toi. Au premier septembre deux mille vingt-sept, l'électronique devient obligatoire. Et un envoi par mail, ça suffit pas ? Non. Il faudra obligatoirement une plateforme agréée. Ceux qui attendent la dernière minute vont galérer. Mais j'ai pas le temps pour cette paperasse. Le bon moment pour s'y mettre, c'est maintenant. On te pose tout avec la relance d'impayés automatique. Fini de courir après mon argent le soir ? Fini les relances, et fini les factures PDF. Parfait. On sécurise mon cash tout de suite. Commente CASH, je t'explique tout pour ta boîte.",
+ "duration": 34.44,
  "segments": [
   {
-   "text": "Tu",
-   "start": 0.149,
-   "end": 0.273
+   "text": "Personne",
+   "start": 0.0,
+   "end": 0.46
   },
   {
-   "text": "envoies",
-   "start": 0.22,
-   "end": 0.48
-  },
-  {
-   "text": "encore",
-   "start": 0.587,
-   "end": 0.647
-  },
-  {
-   "text": "tes",
-   "start": 0.587,
-   "end": 0.88
-  },
-  {
-   "text": "factures",
-   "start": 0.88,
-   "end": 1.3
-  },
-  {
-   "text": "en",
-   "start": 1.3,
-   "end": 1.42
-  },
-  {
-   "text": "PDF",
-   "start": 1.579,
-   "end": 1.86
-  },
-  {
-   "text": "?",
-   "start": 1.86,
-   "end": 2.24
-  },
-  {
-   "text": "C'est",
-   "start": 2.325,
-   "end": 2.455
-  },
-  {
-   "text": "bientôt",
-   "start": 2.54,
-   "end": 2.74
-  },
-  {
-   "text": "fini.",
-   "start": 2.74,
-   "end": 2.92
-  },
-  {
-   "text": "La",
-   "start": 3.271,
-   "end": 3.331
-  },
-  {
-   "text": "facture",
-   "start": 3.273,
-   "end": 3.545
-  },
-  {
-   "text": "électronique,",
-   "start": 3.545,
-   "end": 3.818
-  },
-  {
-   "text": "ça",
-   "start": 3.818,
-   "end": 4.091
-  },
-  {
-   "text": "concerne",
-   "start": 4.103,
-   "end": 4.364
-  },
-  {
-   "text": "pas",
-   "start": 4.364,
-   "end": 4.636
-  },
-  {
-   "text": "les",
-   "start": 4.636,
-   "end": 4.909
-  },
-  {
-   "text": "artisans",
-   "start": 4.909,
-   "end": 5.182
-  },
-  {
-   "text": "?",
-   "start": 5.457,
-   "end": 5.517
-  },
-  {
-   "text": "Faux.",
-   "start": 5.94,
-   "end": 6.0
-  },
-  {
-   "text": "Et",
-   "start": 5.94,
-   "end": 6.04
-  },
-  {
-   "text": "la",
-   "start": 6.04,
-   "end": 6.14
-  },
-  {
-   "text": "date",
-   "start": 6.14,
-   "end": 6.26
-  },
-  {
-   "text": "est",
-   "start": 6.26,
-   "end": 6.38
-  },
-  {
-   "text": "déjà",
-   "start": 6.38,
-   "end": 6.54
-  },
-  {
-   "text": "fixée.",
-   "start": 6.54,
-   "end": 6.9
-  },
-  {
-   "text": "Au",
-   "start": 7.275,
-   "end": 7.335
-  },
-  {
-   "text": "premier",
-   "start": 7.275,
-   "end": 7.506
-  },
-  {
-   "text": "septembre",
-   "start": 7.506,
-   "end": 7.996
-  },
-  {
-   "text": "deux",
-   "start": 7.996,
-   "end": 8.142
-  },
-  {
-   "text": "mille",
-   "start": 8.142,
-   "end": 8.287
-  },
-  {
-   "text": "vingt-sept,",
-   "start": 8.287,
-   "end": 8.615
-  },
-  {
-   "text": "tu",
-   "start": 8.942,
-   "end": 9.051
-  },
-  {
-   "text": "devras",
-   "start": 9.051,
-   "end": 9.287
-  },
-  {
-   "text": "émettre",
-   "start": 9.376,
-   "end": 9.615
-  },
-  {
-   "text": "en",
-   "start": 9.615,
-   "end": 9.724
-  },
-  {
-   "text": "électronique.",
-   "start": 9.724,
-   "end": 10.287
-  },
-  {
-   "text": "C'est-à-dire",
-   "start": 10.781,
-   "end": 10.841
-  },
-  {
-   "text": "?",
-   "start": 10.835,
-   "end": 11.072
-  },
-  {
-   "text": "Fini",
-   "start": 11.086,
-   "end": 11.393
+   "text": "te",
+   "start": 0.46,
+   "end": 0.54
   },
   {
    "text": "le",
-   "start": 11.393,
-   "end": 11.493
+   "start": 0.54,
+   "end": 0.64
   },
   {
-   "text": "simple",
-   "start": 11.493,
-   "end": 11.753
+   "text": "dit,",
+   "start": 0.64,
+   "end": 0.84
+  },
+  {
+   "text": "mais",
+   "start": 1.14,
+   "end": 1.22
+  },
+  {
+   "text": "envoyer",
+   "start": 1.22,
+   "end": 1.64
+  },
+  {
+   "text": "des",
+   "start": 1.824,
+   "end": 1.884
   },
   {
    "text": "PDF",
-   "start": 11.907,
-   "end": 12.073
+   "start": 1.824,
+   "end": 2.12
   },
   {
-   "text": "par",
-   "start": 12.073,
-   "end": 12.373
+   "text": "sera",
+   "start": 2.12,
+   "end": 2.56
   },
   {
-   "text": "mail.",
-   "start": 12.373,
-   "end": 12.513
+   "text": "bientôt",
+   "start": 2.56,
+   "end": 2.98
   },
   {
-   "text": "Il",
-   "start": 12.719,
-   "end": 12.792
+   "text": "interdit.",
+   "start": 2.98,
+   "end": 3.52
   },
   {
-   "text": "te",
-   "start": 12.792,
-   "end": 12.883
+   "text": "C'est",
+   "start": 3.824,
+   "end": 3.884
   },
   {
-   "text": "faudra",
-   "start": 12.883,
-   "end": 13.137
+   "text": "pas",
+   "start": 3.824,
+   "end": 3.884
   },
   {
    "text": "une",
-   "start": 13.137,
-   "end": 13.283
+   "start": 3.88,
+   "end": 4.02
   },
   {
-   "text": "vraie",
-   "start": 13.283,
-   "end": 13.592
+   "text": "blague,",
+   "start": 4.02,
+   "end": 4.3
+  },
+  {
+   "text": "la",
+   "start": 4.52,
+   "end": 4.6
   },
   {
    "text": "facture",
-   "start": 13.592,
-   "end": 13.901
+   "start": 4.6,
+   "end": 4.9
   },
   {
-   "text": "électronique,",
-   "start": 13.901,
-   "end": 14.41
-  },
-  {
-   "text": "par",
-   "start": 14.585,
-   "end": 14.645
-  },
-  {
-   "text": "une",
-   "start": 14.809,
-   "end": 14.869
-  },
-  {
-   "text": "plateforme",
-   "start": 14.809,
-   "end": 15.101
-  },
-  {
-   "text": "agréée.",
-   "start": 15.101,
-   "end": 15.465
-  },
-  {
-   "text": "Et",
-   "start": 15.609,
-   "end": 15.706
-  },
-  {
-   "text": "si",
-   "start": 15.706,
-   "end": 15.886
-  },
-  {
-   "text": "j'attends",
-   "start": 15.857,
-   "end": 15.984
-  },
-  {
-   "text": "la",
-   "start": 16.146,
-   "end": 16.206
-  },
-  {
-   "text": "dernière",
-   "start": 16.206,
-   "end": 16.346
-  },
-  {
-   "text": "minute",
-   "start": 16.346,
-   "end": 16.566
-  },
-  {
-   "text": "?",
-   "start": 16.566,
-   "end": 16.746
-  },
-  {
-   "text": "Ceux",
-   "start": 16.877,
-   "end": 17.102
-  },
-  {
-   "text": "qui",
-   "start": 17.102,
-   "end": 17.162
-  },
-  {
-   "text": "s'y",
-   "start": 17.148,
-   "end": 17.221
-  },
-  {
-   "text": "prennent",
-   "start": 17.302,
-   "end": 17.562
-  },
-  {
-   "text": "à",
-   "start": 17.562,
-   "end": 17.622
-  },
-  {
-   "text": "la",
-   "start": 17.562,
-   "end": 17.642
-  },
-  {
-   "text": "dernière",
-   "start": 17.642,
-   "end": 17.802
-  },
-  {
-   "text": "semaine",
-   "start": 17.802,
-   "end": 18.162
-  },
-  {
-   "text": "vont",
-   "start": 18.162,
-   "end": 18.362
-  },
-  {
-   "text": "galérer.",
-   "start": 18.362,
-   "end": 18.682
-  },
-  {
-   "text": "Le",
-   "start": 18.908,
-   "end": 19.026
-  },
-  {
-   "text": "bon",
-   "start": 19.026,
-   "end": 19.226
-  },
-  {
-   "text": "moment",
-   "start": 19.226,
-   "end": 19.386
-  },
-  {
-   "text": "pour",
-   "start": 19.386,
-   "end": 19.566
-  },
-  {
-   "text": "t'y",
-   "start": 19.593,
-   "end": 19.653
-  },
-  {
-   "text": "mettre,",
-   "start": 19.706,
-   "end": 19.866
+   "text": "PDF,",
+   "start": 4.933,
+   "end": 5.18
   },
   {
    "text": "c'est",
-   "start": 20.114,
-   "end": 20.174
+   "start": 5.196,
+   "end": 5.451
   },
   {
-   "text": "quand",
-   "start": 20.266,
-   "end": 20.326
+   "text": "fini.",
+   "start": 5.72,
+   "end": 5.98
   },
   {
-   "text": "tu",
-   "start": 20.326,
-   "end": 20.446
+   "text": "Attends.",
+   "start": 6.229,
+   "end": 6.447
   },
   {
-   "text": "as",
-   "start": 20.446,
-   "end": 20.506
-  },
-  {
-   "text": "du",
-   "start": 20.615,
-   "end": 20.675
-  },
-  {
-   "text": "temps.",
-   "start": 20.615,
-   "end": 20.706
-  },
-  {
-   "text": "Donc",
-   "start": 20.962,
-   "end": 21.102
-  },
-  {
-   "text": "maintenant.",
-   "start": 21.102,
-   "end": 21.282
-  },
-  {
-   "text": "On",
-   "start": 21.565,
-   "end": 21.681
-  },
-  {
-   "text": "te",
-   "start": 21.681,
-   "end": 21.741
-  },
-  {
-   "text": "met",
-   "start": 21.701,
-   "end": 21.821
-  },
-  {
-   "text": "ça",
-   "start": 21.821,
-   "end": 21.941
-  },
-  {
-   "text": "en",
-   "start": 21.941,
-   "end": 22.001
-  },
-  {
-   "text": "place,",
-   "start": 21.981,
-   "end": 22.221
-  },
-  {
-   "text": "avec",
-   "start": 22.441,
-   "end": 22.581
-  },
-  {
-   "text": "les",
-   "start": 22.581,
-   "end": 22.761
-  },
-  {
-   "text": "relances",
-   "start": 22.761,
-   "end": 23.001
-  },
-  {
-   "text": "d'impayés",
-   "start": 22.973,
-   "end": 23.155
-  },
-  {
-   "text": "en",
-   "start": 23.485,
-   "end": 23.545
-  },
-  {
-   "text": "plus.",
-   "start": 23.485,
-   "end": 23.545
-  },
-  {
-   "text": "Bon,",
-   "start": 23.87,
-   "end": 23.997
-  },
-  {
-   "text": "qu'est-ce",
-   "start": 24.094,
-   "end": 24.171
-  },
-  {
-   "text": "que",
-   "start": 24.397,
-   "end": 24.457
-  },
-  {
-   "text": "je",
-   "start": 24.457,
-   "end": 24.517
-  },
-  {
-   "text": "fais",
-   "start": 24.477,
-   "end": 24.597
-  },
-  {
-   "text": "de",
-   "start": 24.597,
-   "end": 24.657
-  },
-  {
-   "text": "mes",
-   "start": 24.637,
-   "end": 24.737
-  },
-  {
-   "text": "factures",
-   "start": 24.737,
-   "end": 24.977
-  },
-  {
-   "text": "PDF",
-   "start": 24.977,
-   "end": 25.117
-  },
-  {
-   "text": "?",
-   "start": 25.278,
-   "end": 25.397
-  },
-  {
-   "text": "Commente",
-   "start": 25.528,
-   "end": 25.844
-  },
-  {
-   "text": "APPEL,",
-   "start": 26.04,
-   "end": 26.364
-  },
-  {
-   "text": "je",
-   "start": 26.564,
-   "end": 26.664
-  },
-  {
-   "text": "t'explique",
-   "start": 26.682,
-   "end": 26.855
-  },
-  {
-   "text": "ce",
-   "start": 27.044,
-   "end": 27.104
-  },
-  {
-   "text": "qui",
-   "start": 27.084,
-   "end": 27.184
-  },
-  {
-   "text": "change",
-   "start": 27.184,
-   "end": 27.344
+   "text": "Même",
+   "start": 6.72,
+   "end": 6.829
   },
   {
    "text": "pour",
-   "start": 27.344,
-   "end": 27.504
+   "start": 6.921,
+   "end": 7.047
+  },
+  {
+   "text": "un",
+   "start": 7.047,
+   "end": 7.175
+  },
+  {
+   "text": "électricien",
+   "start": 7.175,
+   "end": 7.666
+  },
+  {
+   "text": "à",
+   "start": 7.666,
+   "end": 7.775
+  },
+  {
+   "text": "son",
+   "start": 7.775,
+   "end": 7.884
+  },
+  {
+   "text": "compte",
+   "start": 7.945,
+   "end": 8.138
+  },
+  {
+   "text": "?",
+   "start": 8.138,
+   "end": 8.393
+  },
+  {
+   "text": "Même",
+   "start": 8.404,
+   "end": 8.513
+  },
+  {
+   "text": "pour",
+   "start": 8.584,
+   "end": 8.713
   },
   {
    "text": "toi.",
-   "start": 27.504,
-   "end": 27.644
+   "start": 8.755,
+   "end": 8.895
+  },
+  {
+   "text": "Au",
+   "start": 8.755,
+   "end": 8.949
+  },
+  {
+   "text": "premier",
+   "start": 9.117,
+   "end": 9.509
+  },
+  {
+   "text": "septembre",
+   "start": 9.509,
+   "end": 9.989
+  },
+  {
+   "text": "deux",
+   "start": 9.968,
+   "end": 10.113
+  },
+  {
+   "text": "mille",
+   "start": 10.113,
+   "end": 10.24
+  },
+  {
+   "text": "vingt-sept,",
+   "start": 10.24,
+   "end": 10.622
+  },
+  {
+   "text": "l'électronique",
+   "start": 10.824,
+   "end": 11.004
+  },
+  {
+   "text": "devient",
+   "start": 11.409,
+   "end": 11.629
+  },
+  {
+   "text": "obligatoire.",
+   "start": 11.763,
+   "end": 12.209
+  },
+  {
+   "text": "Et",
+   "start": 12.572,
+   "end": 12.707
+  },
+  {
+   "text": "un",
+   "start": 12.707,
+   "end": 12.887
+  },
+  {
+   "text": "envoi",
+   "start": 12.887,
+   "end": 13.127
+  },
+  {
+   "text": "par",
+   "start": 13.127,
+   "end": 13.267
+  },
+  {
+   "text": "mail,",
+   "start": 13.267,
+   "end": 13.447
+  },
+  {
+   "text": "ça",
+   "start": 13.627,
+   "end": 13.747
+  },
+  {
+   "text": "suffit",
+   "start": 13.747,
+   "end": 14.047
+  },
+  {
+   "text": "pas",
+   "start": 14.047,
+   "end": 14.127
+  },
+  {
+   "text": "?",
+   "start": 14.127,
+   "end": 14.247
+  },
+  {
+   "text": "Non.",
+   "start": 14.362,
+   "end": 14.499
+  },
+  {
+   "text": "Il",
+   "start": 14.719,
+   "end": 14.799
+  },
+  {
+   "text": "faudra",
+   "start": 14.799,
+   "end": 15.099
+  },
+  {
+   "text": "obligatoirement",
+   "start": 15.204,
+   "end": 15.839
+  },
+  {
+   "text": "une",
+   "start": 15.962,
+   "end": 16.079
+  },
+  {
+   "text": "plateforme",
+   "start": 16.143,
+   "end": 16.559
+  },
+  {
+   "text": "agréée.",
+   "start": 16.666,
+   "end": 17.139
+  },
+  {
+   "text": "Ceux",
+   "start": 17.244,
+   "end": 17.49
+  },
+  {
+   "text": "qui",
+   "start": 17.49,
+   "end": 17.55
+  },
+  {
+   "text": "attendent",
+   "start": 17.682,
+   "end": 17.83
+  },
+  {
+   "text": "la",
+   "start": 17.83,
+   "end": 17.909
+  },
+  {
+   "text": "dernière",
+   "start": 17.909,
+   "end": 18.11
+  },
+  {
+   "text": "minute",
+   "start": 18.11,
+   "end": 18.45
+  },
+  {
+   "text": "vont",
+   "start": 18.471,
+   "end": 18.89
+  },
+  {
+   "text": "galérer.",
+   "start": 18.89,
+   "end": 19.41
+  },
+  {
+   "text": "Mais",
+   "start": 19.627,
+   "end": 19.743
+  },
+  {
+   "text": "j'ai",
+   "start": 19.904,
+   "end": 19.964
+  },
+  {
+   "text": "pas",
+   "start": 19.904,
+   "end": 19.983
+  },
+  {
+   "text": "le",
+   "start": 20.182,
+   "end": 20.242
+  },
+  {
+   "text": "temps",
+   "start": 20.182,
+   "end": 20.303
+  },
+  {
+   "text": "pour",
+   "start": 20.395,
+   "end": 20.503
+  },
+  {
+   "text": "cette",
+   "start": 20.503,
+   "end": 20.663
+  },
+  {
+   "text": "paperasse.",
+   "start": 20.715,
+   "end": 21.103
+  },
+  {
+   "text": "Le",
+   "start": 21.364,
+   "end": 21.48
+  },
+  {
+   "text": "bon",
+   "start": 21.48,
+   "end": 21.64
+  },
+  {
+   "text": "moment",
+   "start": 21.64,
+   "end": 21.84
+  },
+  {
+   "text": "pour",
+   "start": 21.84,
+   "end": 22.02
+  },
+  {
+   "text": "s'y",
+   "start": 22.045,
+   "end": 22.109
+  },
+  {
+   "text": "mettre,",
+   "start": 22.324,
+   "end": 22.384
+  },
+  {
+   "text": "c'est",
+   "start": 22.612,
+   "end": 22.672
+  },
+  {
+   "text": "maintenant.",
+   "start": 22.964,
+   "end": 23.024
+  },
+  {
+   "text": "On",
+   "start": 23.241,
+   "end": 23.308
+  },
+  {
+   "text": "te",
+   "start": 23.38,
+   "end": 23.448
+  },
+  {
+   "text": "pose",
+   "start": 23.508,
+   "end": 23.648
+  },
+  {
+   "text": "tout",
+   "start": 23.764,
+   "end": 23.908
+  },
+  {
+   "text": "avec",
+   "start": 24.127,
+   "end": 24.248
+  },
+  {
+   "text": "la",
+   "start": 24.248,
+   "end": 24.448
+  },
+  {
+   "text": "relance",
+   "start": 24.448,
+   "end": 24.828
+  },
+  {
+   "text": "d'impayés",
+   "start": 24.806,
+   "end": 25.034
+  },
+  {
+   "text": "automatique.",
+   "start": 25.321,
+   "end": 25.688
+  },
+  {
+   "text": "Fini",
+   "start": 26.135,
+   "end": 26.455
+  },
+  {
+   "text": "de",
+   "start": 26.654,
+   "end": 26.714
+  },
+  {
+   "text": "courir",
+   "start": 26.654,
+   "end": 26.935
+  },
+  {
+   "text": "après",
+   "start": 26.935,
+   "end": 27.095
+  },
+  {
+   "text": "mon",
+   "start": 27.095,
+   "end": 27.235
+  },
+  {
+   "text": "argent",
+   "start": 27.235,
+   "end": 27.475
+  },
+  {
+   "text": "le",
+   "start": 27.475,
+   "end": 27.615
+  },
+  {
+   "text": "soir",
+   "start": 27.615,
+   "end": 27.775
+  },
+  {
+   "text": "?",
+   "start": 27.775,
+   "end": 27.915
+  },
+  {
+   "text": "Fini",
+   "start": 28.044,
+   "end": 28.337
+  },
+  {
+   "text": "les",
+   "start": 28.337,
+   "end": 28.397
+  },
+  {
+   "text": "relances,",
+   "start": 28.377,
+   "end": 28.797
+  },
+  {
+   "text": "et",
+   "start": 29.037,
+   "end": 29.097
+  },
+  {
+   "text": "fini",
+   "start": 29.057,
+   "end": 29.377
+  },
+  {
+   "text": "les",
+   "start": 29.377,
+   "end": 29.537
+  },
+  {
+   "text": "factures",
+   "start": 29.687,
+   "end": 29.857
+  },
+  {
+   "text": "PDF.",
+   "start": 29.9,
+   "end": 30.017
+  },
+  {
+   "text": "Parfait.",
+   "start": 30.429,
+   "end": 30.744
+  },
+  {
+   "text": "On",
+   "start": 30.884,
+   "end": 30.964
+  },
+  {
+   "text": "sécurise",
+   "start": 30.964,
+   "end": 31.324
+  },
+  {
+   "text": "mon",
+   "start": 31.474,
+   "end": 31.534
+  },
+  {
+   "text": "cash",
+   "start": 31.474,
+   "end": 31.584
+  },
+  {
+   "text": "tout",
+   "start": 31.73,
+   "end": 31.864
+  },
+  {
+   "text": "de",
+   "start": 31.864,
+   "end": 31.924
+  },
+  {
+   "text": "suite.",
+   "start": 31.864,
+   "end": 32.044
+  },
+  {
+   "text": "Commente",
+   "start": 32.3,
+   "end": 32.594
+  },
+  {
+   "text": "CASH,",
+   "start": 32.79,
+   "end": 33.014
+  },
+  {
+   "text": "je",
+   "start": 33.234,
+   "end": 33.334
+  },
+  {
+   "text": "t'explique",
+   "start": 33.341,
+   "end": 33.514
+  },
+  {
+   "text": "tout",
+   "start": 33.75,
+   "end": 33.874
+  },
+  {
+   "text": "pour",
+   "start": 33.932,
+   "end": 34.034
+  },
+  {
+   "text": "ta",
+   "start": 34.034,
+   "end": 34.134
+  },
+  {
+   "text": "boîte.",
+   "start": 34.134,
+   "end": 34.414
   }
  ]
 }

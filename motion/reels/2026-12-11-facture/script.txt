@@ -1,28 +1,29 @@
 == s1
-MARC: Tu envoies encore tes factures en PDF ? C'est bientôt *fini*.
+MARC: Personne te le dit, mais envoyer des PDF sera bientôt *interdit*.
 == s2
-MARC: La facture électronique, ça concerne pas les *artisans* ?
+VOLT: C'est pas une blague, la facture PDF, c'est *fini*.
 == s3
-VOLT: *Faux*. Et la date est déjà fixée.
+MARC: Attends. Même pour un électricien à son *compte* ?
 == s4
-VOLT: Au premier septembre deux mille vingt-sept, tu devras émettre en *électronique*.
+VOLT: Même pour *toi*.
+Au premier septembre deux mille vingt-sept, l'électronique devient *obligatoire*.
 == s5
-MARC: C'est-à-dire ?
+MARC: Et un envoi par mail, ça suffit *pas* ?
 == s6
-VOLT: Fini le simple PDF par *mail*.
+VOLT: Non. Il faudra obligatoirement une plateforme *agréée*.
 == s7
-VOLT: Il te faudra une vraie facture électronique, par une plateforme *agréée*.
+VOLT: Ceux qui attendent la dernière minute vont *galérer*.
 == s8
-MARC: Et si j'attends la dernière *minute* ?
+MARC: Mais j'ai pas le temps pour cette *paperasse*.
 == s9
-VOLT: Ceux qui s'y prennent à la dernière semaine vont *galérer*.
+VOLT: Le bon moment pour s'y mettre, c'est *maintenant*.
 == s10
-VOLT: Le bon moment pour t'y mettre, c'est quand tu as du *temps*.
+VOLT: On te pose tout avec la relance d'impayés *automatique*.
 == s11
-VOLT: Donc *maintenant*.
+MARC: Fini de courir après mon *argent* le soir ?
 == s12
-VOLT: On te met ça en place, avec les relances d'impayés en *plus*.
+VOLT: Fini les relances, et fini les factures *PDF*.
 == s13
-MARC: Bon, qu'est-ce que je fais de mes factures *PDF* ?
+MARC: Parfait. On sécurise mon *cash* tout de suite.
 == cta
-VOLT: Commente *APPEL*, je t'explique ce qui change pour *toi*.
+VOLT: Commente *CASH*, je t'explique tout pour ta *boîte*.

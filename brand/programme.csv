@@ -22,7 +22,7 @@ date,jour,format,brique,mot,metier,angle,accroche,statut,slug,essais
 2026-12-08,mardi,2D méthode,B7,APPEL,electricien,script:anciens-clients-3-messages,"La dernière fois qu'un ancien client t'a rappelé, c'était quand ?",programme,2026-12-08-appel-2d,3
 2026-12-09,mercredi,3D scène vécue,B1,APPEL,electricien,script:samedi-8h,"Samedi matin huit heures, ton téléphone sonne en numéro inconnu.",programme,2026-12-09-samedi-8h,1
 2026-12-10,jeudi,2D VS,B3,APPEL,electricien,script:relance-devis-vs,T'as déjà envoyé un devis puis plus aucune nouvelle pendant trois semaines ?,programme,2026-12-10-relance-devis-vs-2d,1
-2026-12-11,vendredi,3D provocation,B4,APPEL,electricien,script:facture-electronique,"Personne te le dit, mais envoyer des PDF sera bientôt interdit.",a_revoir,2026-12-11-facture,2
+2026-12-11,vendredi,3D provocation,B4,APPEL,electricien,script:facture-electronique,"Personne te le dit, mais envoyer des PDF sera bientôt interdit.",a_revoir,2026-12-11-facture,3
 2026-12-12,samedi,2D POV client,B1,APPEL,plombier,script:pov-client-sms,POV : t'as une fuite. T'appelles un plombier.,a_faire,,0
 2026-12-13,dimanche,3D plan,B2,APPEL,plombier,script:si-jetais-plombier,Si j'étais plombier à mon compte aujourd'hui…,a_faire,,0
 2026-12-14,lundi,3D conseil,B5,CLIENTS,electricien,large : le piège de la dépendance exclusive au bouche-à-oreille,Qu'est-ce que tu fais quand ton bouche-à-oreille s'arrête net ?,a_faire,,

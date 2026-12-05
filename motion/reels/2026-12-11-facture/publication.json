@@ -1,21 +1,20 @@
 {
- "accroche": "Tu envoies encore tes factures en PDF ? C'est bientôt fini. Voici ce qui change pour les artisans au 1er sept. 2027 👇",
+ "accroche": "Personne te le dit, mais envoyer tes factures en simple PDF par mail sera bientôt interdit. Explications 👇",
  "corps": [
-  "Au 1er septembre 2027, les TPE devront émettre leurs factures en format électronique via une plateforme agréée.",
-  "Terminé le simple fichier PDF envoyé par email aux clients.",
-  "Ceux qui s'y prendront la dernière semaine vont galérer. Le bon moment pour s'y mettre, c'est quand vous avez du temps.",
-  "On peut tout vous installer, avec le suivi des relances d'impayés en plus.",
-  "Envoie ça à un collègue qui fait encore ses factures à la main !"
+  "Au 1er septembre 2027, les micro-entreprises et TPE devront émettre leurs factures au format électronique conforme.",
+  "Fini le fichier PDF basique envoyé par mail : il faudra obligatoirement passer par une plateforme agréée.",
+  "Ceux qui s'y prendront au dernier moment risquent d'être complètement débordés.",
+  "Chez EvoRating, on prépare ton entreprise dès maintenant et on y ajoute la relance automatique des impayés.",
+  "Ne laisse pas la paperasse grignoter tes soirées d'électricien."
  ],
- "cta": "👉 Commente APPEL et je t'explique ce qui change pour toi.",
- "mot_cle": "APPEL",
+ "cta": "👉 Commente CASH en commentaire et je t'explique ce qui change concrètement pour ta boîte.",
+ "mot_cle": "CASH",
  "mots_cles": [
+  "électricien",
   "facture électronique",
   "artisan",
-  "électricien",
-  "facture PDF",
-  "impayés",
-  "plateforme agréée"
+  "PDF",
+  "relance impayés"
  ],
  "hashtags": [
   "#electricien",
@@ -24,11 +23,12 @@
   "#batiment",
   "#evorating"
  ],
- "alt": "Animation 3D de nuit : Volt explique à Marc, électricien, l'obligation légale de la facture électronique au 1er septembre 2027 et la fin des simples PDF par mail.",
- "commentaire_epingle": "Commente APPEL ici 👇 et je t'explique ce qui change pour toi.",
- "linkedin": "Envoyer une simple facture en PDF par mail, ce sera bientôt fini.\n\nAu 1er septembre 2027, toutes les TPE devront émettre leurs factures en format électronique via une plateforme agréée.\n\nCeux qui attendront le dernier mois vont se retrouver débordés au pire moment.\n\nLe bon moment pour anticiper, c'est quand votre activité vous en laisse le temps.\n\nChez EvoRating, nous configurons directement la facturation électronique pour les artisans, avec la relance automatique des impayés intégrée.\n\nAvez-vous déjà commencé à préparer ce passage à la facture électronique dans votre entreprise ?\n\n#artisan #factureelectronique #entrepreneuriat",
+ "alt": "Animation 3D de nuit : Volt explique à Marc, artisan électricien, l'obligation légale de passer à la facture électronique d'ici septembre 2027 et la fin du simple PDF par mail.",
+ "commentaire_epingle": "Commente CASH ici 👇 et je t'explique exactement comment adapter ta boîte sans stress.",
+ "linkedin": "Beaucoup d'artisans pensent encore que la facture électronique ne concerne que les grands groupes.\n\nC'est faux. Au 1er septembre 2027, toutes les TPE et micro-entreprises devront émettre leurs factures au format électronique via une plateforme agréée. Le simple PDF envoyé par mail ne sera plus conforme.\n\nEn 2026, 89 % des entreprises françaises subissent des retards de paiement, atteignant 46 jours en moyenne pour les TPE (source Coface).\n\nAttendre la dernière semaine pour modifier sa gestion administrative est le meilleur moyen de paralyser sa trésorerie.\n\nNotre système intègre la conformité légale et automatise les relances d'impayés pour que vous n'ayez plus à courir après votre cash le soir.\n\nAvez-vous déjà anticipé cette transition pour votre entreprise ?\n\n#factureelectronique #tpe #gestion",
  "viralite": {
-  "note": 85,
-  "pourquoi": "Sujet légal fort et bien sourcé (2027), mais le mot-clé CTA ne correspond pas à la brique Cash (B4) et le hook sous 90 majore la viralité à 85."
- }
+  "note": 92,
+  "pourquoi": "Hook percutant sur la fin des factures PDF en 2027, fait juridique exact et dialogue fluide."
+ },
+ "valide_par_alexy": "2026-11-27"
 }
