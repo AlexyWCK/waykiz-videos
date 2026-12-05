@@ -1,0 +1,591 @@
+{
+ "text": "Tu décroches avec les mains mouillées ou tu perds le chantier ? Si je décroche pas, le client appelle un autre plombier. Mets-toi à sa place. Il a une fuite sous son évier. Ça sonne dans le vide. Mais dans la minute, son téléphone vibre. Bonjour, je suis sur un chantier. Je vous rappelle avant midi. Et le client attend vraiment ? Il souffle. Quelqu'un l'a enfin entendu. Il répond direct : fuite d'eau, c'est très urgent. Donc quand je rappelle, je sais déjà tout ? Tu as le problème et cette urgence. Et souvent, il attend ton rappel. Ce SMS part tout seul. Et tes mains restent au sec. Commente APPEL, et je t'envoie la démo.",
+ "duration": 33.175,
+ "segments": [
+  {
+   "text": "Tu",
+   "start": 23.94,
+   "end": 24.04
+  },
+  {
+   "text": "décroches",
+   "start": 23.94,
+   "end": 24.0
+  },
+  {
+   "text": "avec",
+   "start": 23.94,
+   "end": 24.0
+  },
+  {
+   "text": "les",
+   "start": 23.94,
+   "end": 24.0
+  },
+  {
+   "text": "mains",
+   "start": 23.94,
+   "end": 24.0
+  },
+  {
+   "text": "mouillées",
+   "start": 23.94,
+   "end": 24.0
+  },
+  {
+   "text": "ou",
+   "start": 23.94,
+   "end": 24.0
+  },
+  {
+   "text": "tu",
+   "start": 23.94,
+   "end": 24.0
+  },
+  {
+   "text": "perds",
+   "start": 23.94,
+   "end": 24.0
+  },
+  {
+   "text": "le",
+   "start": 24.267,
+   "end": 24.327
+  },
+  {
+   "text": "chantier",
+   "start": 24.267,
+   "end": 24.327
+  },
+  {
+   "text": "?",
+   "start": 24.267,
+   "end": 24.327
+  },
+  {
+   "text": "Si",
+   "start": 26.7,
+   "end": 26.76
+  },
+  {
+   "text": "je",
+   "start": 26.7,
+   "end": 26.76
+  },
+  {
+   "text": "décroche",
+   "start": 26.7,
+   "end": 26.76
+  },
+  {
+   "text": "pas,",
+   "start": 26.7,
+   "end": 26.76
+  },
+  {
+   "text": "le",
+   "start": 26.757,
+   "end": 26.817
+  },
+  {
+   "text": "client",
+   "start": 26.757,
+   "end": 26.817
+  },
+  {
+   "text": "appelle",
+   "start": 26.757,
+   "end": 26.817
+  },
+  {
+   "text": "un",
+   "start": 26.804,
+   "end": 26.864
+  },
+  {
+   "text": "autre",
+   "start": 26.851,
+   "end": 26.911
+  },
+  {
+   "text": "plombier.",
+   "start": 26.898,
+   "end": 26.958
+  },
+  {
+   "text": "Mets-toi",
+   "start": 26.947,
+   "end": 27.007
+  },
+  {
+   "text": "à",
+   "start": 26.994,
+   "end": 27.054
+  },
+  {
+   "text": "sa",
+   "start": 27.239,
+   "end": 27.299
+  },
+  {
+   "text": "place.",
+   "start": 27.239,
+   "end": 27.299
+  },
+  {
+   "text": "Il",
+   "start": 27.239,
+   "end": 27.299
+  },
+  {
+   "text": "a",
+   "start": 27.239,
+   "end": 27.299
+  },
+  {
+   "text": "une",
+   "start": 27.239,
+   "end": 27.299
+  },
+  {
+   "text": "fuite",
+   "start": 27.239,
+   "end": 27.299
+  },
+  {
+   "text": "sous",
+   "start": 27.239,
+   "end": 27.299
+  },
+  {
+   "text": "son",
+   "start": 27.239,
+   "end": 27.299
+  },
+  {
+   "text": "évier.",
+   "start": 27.287,
+   "end": 27.347
+  },
+  {
+   "text": "Ça",
+   "start": 27.341,
+   "end": 27.401
+  },
+  {
+   "text": "sonne",
+   "start": 27.378,
+   "end": 27.438
+  },
+  {
+   "text": "dans",
+   "start": 27.426,
+   "end": 27.486
+  },
+  {
+   "text": "le",
+   "start": 27.473,
+   "end": 27.533
+  },
+  {
+   "text": "vide.",
+   "start": 27.52,
+   "end": 27.58
+  },
+  {
+   "text": "Mais",
+   "start": 27.567,
+   "end": 27.627
+  },
+  {
+   "text": "dans",
+   "start": 27.614,
+   "end": 27.674
+  },
+  {
+   "text": "la",
+   "start": 27.614,
+   "end": 27.674
+  },
+  {
+   "text": "minute,",
+   "start": 27.614,
+   "end": 27.674
+  },
+  {
+   "text": "son",
+   "start": 27.614,
+   "end": 27.674
+  },
+  {
+   "text": "téléphone",
+   "start": 27.662,
+   "end": 27.722
+  },
+  {
+   "text": "vibre.",
+   "start": 27.709,
+   "end": 27.769
+  },
+  {
+   "text": "Bonjour,",
+   "start": 27.765,
+   "end": 27.825
+  },
+  {
+   "text": "je",
+   "start": 27.812,
+   "end": 27.872
+  },
+  {
+   "text": "suis",
+   "start": 27.859,
+   "end": 27.919
+  },
+  {
+   "text": "sur",
+   "start": 27.906,
+   "end": 27.966
+  },
+  {
+   "text": "un",
+   "start": 27.954,
+   "end": 28.014
+  },
+  {
+   "text": "chantier.",
+   "start": 28.001,
+   "end": 28.061
+  },
+  {
+   "text": "Je",
+   "start": 28.048,
+   "end": 28.108
+  },
+  {
+   "text": "vous",
+   "start": 28.095,
+   "end": 28.155
+  },
+  {
+   "text": "rappelle",
+   "start": 28.142,
+   "end": 28.202
+  },
+  {
+   "text": "avant",
+   "start": 28.189,
+   "end": 28.249
+  },
+  {
+   "text": "midi.",
+   "start": 28.237,
+   "end": 28.297
+  },
+  {
+   "text": "Et",
+   "start": 28.291,
+   "end": 28.351
+  },
+  {
+   "text": "le",
+   "start": 28.338,
+   "end": 28.398
+  },
+  {
+   "text": "client",
+   "start": 28.385,
+   "end": 28.445
+  },
+  {
+   "text": "attend",
+   "start": 28.432,
+   "end": 28.492
+  },
+  {
+   "text": "vraiment",
+   "start": 28.479,
+   "end": 28.539
+  },
+  {
+   "text": "?",
+   "start": 28.527,
+   "end": 28.587
+  },
+  {
+   "text": "Il",
+   "start": 28.212,
+   "end": 28.272
+  },
+  {
+   "text": "souffle.",
+   "start": 28.212,
+   "end": 28.272
+  },
+  {
+   "text": "Quelqu'un",
+   "start": 28.259,
+   "end": 28.319
+  },
+  {
+   "text": "l'a",
+   "start": 28.306,
+   "end": 28.366
+  },
+  {
+   "text": "enfin",
+   "start": 28.353,
+   "end": 28.413
+  },
+  {
+   "text": "entendu.",
+   "start": 28.4,
+   "end": 28.46
+  },
+  {
+   "text": "Il",
+   "start": 29.008,
+   "end": 29.068
+  },
+  {
+   "text": "répond",
+   "start": 29.008,
+   "end": 29.068
+  },
+  {
+   "text": "direct",
+   "start": 29.008,
+   "end": 29.068
+  },
+  {
+   "text": ":",
+   "start": 29.008,
+   "end": 29.068
+  },
+  {
+   "text": "fuite",
+   "start": 29.008,
+   "end": 29.068
+  },
+  {
+   "text": "d'eau,",
+   "start": 29.008,
+   "end": 29.068
+  },
+  {
+   "text": "c'est",
+   "start": 29.008,
+   "end": 29.068
+  },
+  {
+   "text": "très",
+   "start": 29.008,
+   "end": 29.068
+  },
+  {
+   "text": "urgent.",
+   "start": 29.008,
+   "end": 29.068
+  },
+  {
+   "text": "Donc",
+   "start": 29.494,
+   "end": 29.554
+  },
+  {
+   "text": "quand",
+   "start": 29.494,
+   "end": 29.554
+  },
+  {
+   "text": "je",
+   "start": 29.494,
+   "end": 29.554
+  },
+  {
+   "text": "rappelle,",
+   "start": 29.494,
+   "end": 29.554
+  },
+  {
+   "text": "je",
+   "start": 29.494,
+   "end": 29.554
+  },
+  {
+   "text": "sais",
+   "start": 29.494,
+   "end": 29.554
+  },
+  {
+   "text": "déjà",
+   "start": 29.494,
+   "end": 29.554
+  },
+  {
+   "text": "tout",
+   "start": 29.494,
+   "end": 29.554
+  },
+  {
+   "text": "?",
+   "start": 29.494,
+   "end": 29.554
+  },
+  {
+   "text": "Tu",
+   "start": 29.636,
+   "end": 29.696
+  },
+  {
+   "text": "as",
+   "start": 29.636,
+   "end": 29.696
+  },
+  {
+   "text": "le",
+   "start": 29.636,
+   "end": 29.696
+  },
+  {
+   "text": "problème",
+   "start": 29.636,
+   "end": 29.696
+  },
+  {
+   "text": "et",
+   "start": 29.636,
+   "end": 29.732
+  },
+  {
+   "text": "cette",
+   "start": 29.636,
+   "end": 29.696
+  },
+  {
+   "text": "urgence.",
+   "start": 29.636,
+   "end": 29.696
+  },
+  {
+   "text": "Et",
+   "start": 29.64,
+   "end": 29.7
+  },
+  {
+   "text": "souvent,",
+   "start": 29.688,
+   "end": 29.748
+  },
+  {
+   "text": "il",
+   "start": 29.735,
+   "end": 29.795
+  },
+  {
+   "text": "attend",
+   "start": 29.782,
+   "end": 29.842
+  },
+  {
+   "text": "ton",
+   "start": 29.829,
+   "end": 29.889
+  },
+  {
+   "text": "rappel.",
+   "start": 29.876,
+   "end": 29.936
+  },
+  {
+   "text": "Ce",
+   "start": 29.922,
+   "end": 29.982
+  },
+  {
+   "text": "SMS",
+   "start": 30.262,
+   "end": 30.322
+  },
+  {
+   "text": "part",
+   "start": 30.262,
+   "end": 30.322
+  },
+  {
+   "text": "tout",
+   "start": 30.262,
+   "end": 30.322
+  },
+  {
+   "text": "seul.",
+   "start": 30.262,
+   "end": 30.322
+  },
+  {
+   "text": "Et",
+   "start": 30.262,
+   "end": 30.322
+  },
+  {
+   "text": "tes",
+   "start": 30.262,
+   "end": 30.322
+  },
+  {
+   "text": "mains",
+   "start": 30.262,
+   "end": 30.322
+  },
+  {
+   "text": "restent",
+   "start": 30.262,
+   "end": 30.602
+  },
+  {
+   "text": "au",
+   "start": 30.602,
+   "end": 30.662
+  },
+  {
+   "text": "sec.",
+   "start": 30.658,
+   "end": 30.79
+  },
+  {
+   "text": "Commente",
+   "start": 31.077,
+   "end": 31.43
+  },
+  {
+   "text": "APPEL,",
+   "start": 31.674,
+   "end": 32.03
+  },
+  {
+   "text": "et",
+   "start": 32.33,
+   "end": 32.39
+  },
+  {
+   "text": "je",
+   "start": 32.37,
+   "end": 32.51
+  },
+  {
+   "text": "t'envoie",
+   "start": 32.57,
+   "end": 32.659
+  },
+  {
+   "text": "la",
+   "start": 32.83,
+   "end": 32.89
+  },
+  {
+   "text": "démo.",
+   "start": 32.89,
+   "end": 33.09
+  }
+ ]
+}

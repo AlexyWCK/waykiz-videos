@@ -1,0 +1,35 @@
+== s1
+VOLT: Tu décroches avec les mains mouillées
+ou tu perds le *chantier* ?
+== s2
+MARC: Si je décroche pas,
+le client appelle un *autre* plombier.
+== s3
+VOLT: Mets-toi à sa place.
+Il a une fuite sous son *évier*.
+== s4
+VOLT: Ça sonne dans le vide.
+Mais dans la minute, son téléphone *vibre*.
+== s5
+VOLT: Bonjour, je suis sur un chantier.
+Je vous rappelle avant *midi*.
+== s6
+MARC: Et le client attend *vraiment* ?
+== s7
+VOLT: Il souffle.
+Quelqu'un l'a enfin *entendu*.
+== s8
+VOLT: Il répond direct :
+fuite d'eau, c'est très *urgent*.
+== s9
+MARC: Donc quand je rappelle,
+je sais *déjà* tout ?
+== s10
+VOLT: Tu as le problème et cette *urgence*.
+Et souvent, il attend ton *rappel*.
+== s11
+VOLT: Ce SMS part tout seul.
+Et tes mains restent au *sec*.
+== cta
+VOLT: Commente *APPEL*,
+et je t'envoie la *démo*.
