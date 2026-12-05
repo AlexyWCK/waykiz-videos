@@ -1,0 +1,34 @@
+{
+ "accroche": "Tu envoies encore tes factures en PDF ? C'est bientôt fini. Voici ce qui change pour les artisans au 1er sept. 2027 👇",
+ "corps": [
+  "Au 1er septembre 2027, les TPE devront émettre leurs factures en format électronique via une plateforme agréée.",
+  "Terminé le simple fichier PDF envoyé par email aux clients.",
+  "Ceux qui s'y prendront la dernière semaine vont galérer. Le bon moment pour s'y mettre, c'est quand vous avez du temps.",
+  "On peut tout vous installer, avec le suivi des relances d'impayés en plus.",
+  "Envoie ça à un collègue qui fait encore ses factures à la main !"
+ ],
+ "cta": "👉 Commente APPEL et je t'explique ce qui change pour toi.",
+ "mot_cle": "APPEL",
+ "mots_cles": [
+  "facture électronique",
+  "artisan",
+  "électricien",
+  "facture PDF",
+  "impayés",
+  "plateforme agréée"
+ ],
+ "hashtags": [
+  "#electricien",
+  "#artisan",
+  "#factureelectronique",
+  "#batiment",
+  "#evorating"
+ ],
+ "alt": "Animation 3D de nuit : Volt explique à Marc, électricien, l'obligation légale de la facture électronique au 1er septembre 2027 et la fin des simples PDF par mail.",
+ "commentaire_epingle": "Commente APPEL ici 👇 et je t'explique ce qui change pour toi.",
+ "linkedin": "Envoyer une simple facture en PDF par mail, ce sera bientôt fini.\n\nAu 1er septembre 2027, toutes les TPE devront émettre leurs factures en format électronique via une plateforme agréée.\n\nCeux qui attendront le dernier mois vont se retrouver débordés au pire moment.\n\nLe bon moment pour anticiper, c'est quand votre activité vous en laisse le temps.\n\nChez EvoRating, nous configurons directement la facturation électronique pour les artisans, avec la relance automatique des impayés intégrée.\n\nAvez-vous déjà commencé à préparer ce passage à la facture électronique dans votre entreprise ?\n\n#artisan #factureelectronique #entrepreneuriat",
+ "viralite": {
+  "note": 85,
+  "pourquoi": "Sujet légal fort et bien sourcé (2027), mais le mot-clé CTA ne correspond pas à la brique Cash (B4) et le hook sous 90 majore la viralité à 85."
+ }
+}

@@ -1,0 +1,28 @@
+== s1
+MARC: Tu envoies encore tes factures en PDF ? C'est bientôt *fini*.
+== s2
+MARC: La facture électronique, ça concerne pas les *artisans* ?
+== s3
+VOLT: *Faux*. Et la date est déjà fixée.
+== s4
+VOLT: Au premier septembre deux mille vingt-sept, tu devras émettre en *électronique*.
+== s5
+MARC: C'est-à-dire ?
+== s6
+VOLT: Fini le simple PDF par *mail*.
+== s7
+VOLT: Il te faudra une vraie facture électronique, par une plateforme *agréée*.
+== s8
+MARC: Et si j'attends la dernière *minute* ?
+== s9
+VOLT: Ceux qui s'y prennent à la dernière semaine vont *galérer*.
+== s10
+VOLT: Le bon moment pour t'y mettre, c'est quand tu as du *temps*.
+== s11
+VOLT: Donc *maintenant*.
+== s12
+VOLT: On te met ça en place, avec les relances d'impayés en *plus*.
+== s13
+MARC: Bon, qu'est-ce que je fais de mes factures *PDF* ?
+== cta
+VOLT: Commente *APPEL*, je t'explique ce qui change pour *toi*.
