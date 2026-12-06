@@ -57,6 +57,8 @@ import r_2026_12_11_facture_words from "./2026-12-11-facture/words.json";
 import r_2026_12_11_facture_config from "./2026-12-11-facture/reel.json";
 import r_2026_12_12_appel_2d_words from "./2026-12-12-appel-2d/words.json";
 import r_2026_12_12_appel_2d_config from "./2026-12-12-appel-2d/reel.json";
+import r_2026_12_13_si_jetais_plombier_words from "./2026-12-13-si-jetais-plombier/words.json";
+import r_2026_12_13_si_jetais_plombier_config from "./2026-12-13-si-jetais-plombier/reel.json";
 import r_2d_appel_3_raisons_words from "./2d-appel-3-raisons/words.json";
 import r_2d_appel_3_raisons_config from "./2d-appel-3-raisons/reel.json";
 import r_2d_reponse_avis_words from "./2d-reponse-avis/words.json";
@@ -108,6 +110,7 @@ export const reels: Record<string, Reel> = {
   "2026-12-10-relance-devis-vs-2d": { scenes: {}, words: r_2026_12_10_relance_devis_vs_2d_words as WordsData, config: r_2026_12_10_relance_devis_vs_2d_config as ReelConfig },
   "2026-12-11-facture": { scenes: {}, words: r_2026_12_11_facture_words as WordsData, config: r_2026_12_11_facture_config as ReelConfig },
   "2026-12-12-appel-2d": { scenes: {}, words: r_2026_12_12_appel_2d_words as WordsData, config: r_2026_12_12_appel_2d_config as ReelConfig },
+  "2026-12-13-si-jetais-plombier": { scenes: {}, words: r_2026_12_13_si_jetais_plombier_words as WordsData, config: r_2026_12_13_si_jetais_plombier_config as ReelConfig },
   "2d-appel-3-raisons": { scenes: {}, words: r_2d_appel_3_raisons_words as WordsData, config: r_2d_appel_3_raisons_config as ReelConfig },
   "2d-reponse-avis": { scenes: {}, words: r_2d_reponse_avis_words as WordsData, config: r_2d_reponse_avis_config as ReelConfig },
   "avis-concurrent": { scenes: {}, words: r_avis_concurrent_words as WordsData, config: r_avis_concurrent_config as ReelConfig },

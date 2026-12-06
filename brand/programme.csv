@@ -24,9 +24,10 @@ date,jour,format,brique,mot,metier,angle,accroche,statut,slug,essais
 2026-12-10,jeudi,2D VS,B3,APPEL,electricien,script:relance-devis-vs,T'as déjà envoyé un devis puis plus aucune nouvelle pendant trois semaines ?,programme,2026-12-10-relance-devis-vs-2d,1
 2026-12-11,vendredi,3D provocation,B4,APPEL,electricien,script:facture-electronique,"Personne te le dit, mais envoyer des PDF sera bientôt interdit.",a_revoir,2026-12-11-facture,3
 2026-12-12,samedi,2D POV client,B1,APPEL,plombier,script:pov-client-sms,Tu décroches avec les mains mouillées ou tu perds le chantier ?,programme,2026-12-12-appel-2d,2
-2026-12-13,dimanche,3D plan,B2,APPEL,plombier,script:si-jetais-plombier,Si j'étais plombier à mon compte aujourd'hui…,a_faire,,0
+2026-12-13,dimanche,3D plan,B2,APPEL,plombier,script:si-jetais-plombier,"Avant de chercher de nouveaux chantiers, arrête de dépenser en pub.",programme,2026-12-13-si-jetais-plombier,1
 2026-12-14,lundi,3D conseil,B5,CLIENTS,electricien,large : le piège de la dépendance exclusive au bouche-à-oreille,Qu'est-ce que tu fais quand ton bouche-à-oreille s'arrête net ?,a_faire,,
 2026-12-15,mardi,2D méthode,B7,ENTRETIEN,chauffagiste,niche : les 4 étapes pour automatiser les rappels d'entretien annuel,Arrête de chercher de nouveaux chantiers quand tes entretiens dorment.,a_faire,,
 2026-12-16,mercredi,3D scène vécue,B3,DEVIS,electricien,large : structure La fausse bonne idée au bureau de nuit sur la relance manuelle,T'as déjà envoyé un devis sans jamais recevoir la moindre réponse ?,a_faire,,
 2026-12-17,jeudi,2D VS,B1,APPEL,plombier,niche : l'écran VS entre le répondeur saturé et le SMS immédiat sur une fuite,"Un ballon d'eau chaude qui fuit, le client n'attendra jamais ton rappel.",a_faire,,
 2026-12-18,vendredi,3D provocation,B2,AVIS,electricien,large : la provocation sur les avis clients oubliés qui ne profitent pas à la réputation,Avoir des clients contents sert à rien si personne le sait.,a_faire,,
+2026-12-19,samedi,3D scène vécue,B6,RDV,electricien,niche : structure Deux artisans au camion sur le rendez-vous oublié pour un tableau électrique,Tu viens pour changer un tableau et personne t'ouvre le portail.,a_faire,,
