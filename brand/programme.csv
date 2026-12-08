@@ -19,7 +19,7 @@ date,jour,format,brique,mot,metier,angle,accroche,statut,slug,essais
 2026-12-05,samedi,2D POV client,B5,APPEL,electricien,script:bon-artisan-pub,On dit souvent qu'un bon artisan n'a pas besoin de pub.,programme,2026-12-05-pub-2d,1
 2026-12-06,dimanche,3D plan,B3,APPEL,electricien,script:devis-qui-dorment,Tu laisses peut-être dix mille euros dormir dans ta boîte mail.,a_revoir,2026-12-06-devis-dormant,3
 2026-12-07,lundi,3D conseil,B6,APPEL,electricien,script:rdv-lapin,T'as déjà fait quarante minutes de route pour trouver une porte fermée ?,programme,2026-12-07-rdv-lapin,2
-2026-12-08,mardi,3D conseil,B7,APPEL,electricien,script:anciens-clients-3-messages,"La dernière fois qu'un ancien client t'a rappelé, c'était quand ?",a_revoir,2026-12-08-anciens-clients,2
+2026-12-08,mardi,3D conseil,B7,APPEL,electricien,script:anciens-clients-3-messages,"La dernière fois qu'un ancien client t'a rappelé, c'était quand ?",a_revoir,2026-12-08-anciens-clients,3
 2026-12-09,mercredi,3D scène vécue,B1,APPEL,electricien,script:samedi-8h,"Samedi matin huit heures, ton téléphone sonne en numéro inconnu.",programme,2026-12-09-samedi-8h,1
 2026-12-10,jeudi,3D scène vécue,B3,APPEL,electricien,script:relance-devis-vs,T'as déjà envoyé un devis puis plus aucune nouvelle pendant trois semaines ?,a_faire,,0
 2026-12-11,vendredi,3D provocation,B4,APPEL,electricien,script:facture-electronique,"Personne te le dit, mais envoyer des PDF sera bientôt interdit.",a_revoir,2026-12-11-facture,0
