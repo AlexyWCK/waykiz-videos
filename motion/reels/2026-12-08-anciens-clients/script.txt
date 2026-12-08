@@ -1,0 +1,35 @@
+== s1
+VOLT: La dernière fois qu'un ancien client t'a *rappelé*, c'était quand ?
+== s2
+MARC: Franchement ? Je m'en *souviens* plus.
+== s3
+VOLT: Pourtant, tes prochains chantiers dorment dans ton *téléphone*.
+== s4
+VOLT: Dans la liste de tes anciens *clients*.
+== s5
+MARC: Tu leur envoies *quoi* ?
+== s6
+VOLT: Message un, un an après :
+Bonjour, on vérifie votre *tableau* électrique ?
+== s7
+MARC: Et le *deuxième* ?
+== s8
+VOLT: Avant l'hiver :
+Le *chauffage* repart. On vérifie tout ?
+== s9
+MARC: Et avec un *garage* ?
+== s10
+VOLT: Vous pensez à une *borne* ?
+Je vous prépare un devis.
+== s11
+MARC: Ils vont pas trouver ça *lourd* ?
+== s12
+VOLT: Ils te connaissent *déjà*.
+Il faut juste penser à eux.
+== s13
+VOLT: Le système envoie tout *automatiquement*.
+== s14
+MARC: Et c'est eux qui me *rappellent*.
+== cta
+VOLT: Commente *APPEL*,
+je t'envoie les trois messages.
