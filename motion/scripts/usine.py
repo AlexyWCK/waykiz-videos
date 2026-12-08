@@ -25,6 +25,7 @@ JOURNAL = PROJET / "journal.csv"
 PY = sys.executable
 COLS = ["date", "jour", "format", "brique", "mot", "metier", "angle", "accroche", "statut", "slug", "essais"]
 CIBLE = 6          # jours d’avance dans le stock du serveur (aujourd’hui compris), chaque jour pouvant avoir 2 vidéos
+PROG_DEBUT = None   # le programme au début du passage (voir prog_fusionner)
 ESSAIS_MAX = 3     # passages par ligne avant de l’abandonner
 BUDGET_S = 3.5 * 3600  # on ne commence plus de vidéo après 3h30 de passage (GitHub coupe à 5 h)
 PROG_ROWS = []
@@ -67,9 +68,55 @@ def aujourdhui():
         return dt.date.today()
 
 
+SANS_2D = {"2D méthode": "3D conseil", "2D VS": "3D scène vécue", "2D POV client": "3D scène vécue"}
+
+
+def plus_de_2d(rows):
+    """Alexy, 05/12 puis 08/12 : que des films 3D. Une ligne « 2D » à venir (vieux programme, passage en retard) repasse
+    en 3D ; une ligne 2D passée et pas faite est abandonnée (on ne rattrape pas une 2D)."""
+    jour0 = aujourdhui().isoformat()
+    for r in rows:
+        if not r.get("format", "").startswith("2D"):
+            continue
+        if r["date"] >= jour0:
+            r["format"] = SANS_2D.get(r["format"], "3D conseil")
+            if r.get("statut") != "publie":
+                r.update(statut="a_faire", slug="", essais="0")
+        elif r.get("statut") in ("a_faire", "a_revoir", "erreur", "erreur_depot"):
+            r["statut"] = "abandonne"
+    return rows
+
+
+def cles(rows):
+    """clé d'une ligne : la date, et son rang ce jour-là (les anciens jours ont deux lignes, 3D + 2D)"""
+    vu = {}
+    for r in rows:
+        vu[r["date"]] = vu.get(r["date"], -1) + 1
+        yield f"{r['date']}#{vu[r['date']]}", r
+
+
 def prog_lire():
     with PROG.open(encoding="utf-8-sig", newline="") as f:
-        return list(csv.DictReader(f))
+        return plus_de_2d(list(csv.DictReader(f)))
+
+
+def prog_fusionner():
+    """Le programme a pu changer sur GitHub pendant ce passage (Alexy, un autre passage) : on garde la version de GitHub
+    et on n'y remet que les lignes que CE passage a changées. Sans ça, un passage lancé avant une correction l'écrase
+    (05/12 : les jours repassés en 3D étaient revenus en 2D)."""
+    r = subprocess.run(["git", "show", "origin/main:brand/programme.csv"], cwd=PROJET, capture_output=True, text=True, encoding="utf-8")
+    if r.returncode != 0 or PROG_DEBUT is None:
+        return
+    leur = dict(cles(list(csv.DictReader(r.stdout.lstrip("﻿").splitlines()))))
+    a_moi = dict(cles(PROG_ROWS))
+    fusion = []
+    for d in sorted(set(leur) | set(a_moi)):
+        mien = a_moi.get(d)
+        if mien and (d not in leur or {c: mien.get(c, "") for c in COLS} != PROG_DEBUT.get(d)):
+            fusion.append(mien)
+        else:
+            fusion.append(leur[d])
+    prog_ecrire(plus_de_2d(fusion))
 
 
 def prog_ecrire(rows):
@@ -713,7 +760,12 @@ def sauver(message):
     if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=PROJET).returncode != 0:
         subprocess.run(["git", "commit", "-q", "-m", message], cwd=PROJET)
         for _ in range(3):
-            subprocess.run(["git", "pull", "-q", "--rebase", "-X", "ours"], cwd=PROJET)
+            subprocess.run(["git", "fetch", "-q", "origin", "main"], cwd=PROJET)
+            subprocess.run(["git", "rebase", "-q", "-X", "theirs", "origin/main"], cwd=PROJET)
+            prog_fusionner()  # le programme de GitHub gagne, sauf les lignes que ce passage a touchées
+            subprocess.run(["git", "add", "brand/programme.csv"], cwd=PROJET)
+            if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=PROJET).returncode != 0:
+                subprocess.run(["git", "commit", "-q", "-m", message + " (fusion du programme)"], cwd=PROJET)
             if subprocess.run(["git", "push", "-q"], cwd=PROJET).returncode == 0:
                 break
 
@@ -723,8 +775,9 @@ def main():
     ap.add_argument("--besoin", action="store_true", help="affiche seulement le nombre de vidéos à fabriquer (pour GitHub)")
     a = ap.parse_args()
     jour0 = aujourdhui()
-    global PROG_ROWS
+    global PROG_ROWS, PROG_DEBUT
     rows = PROG_ROWS = prog_lire()
+    PROG_DEBUT = {k: {c: r.get(c, "") for c in COLS} for k, r in cles(rows)}
     besoin = max(0, CIBLE - stock(rows, jour0))
     if a.besoin:
         print(besoin)
