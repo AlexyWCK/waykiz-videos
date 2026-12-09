@@ -53,6 +53,8 @@ import r_2026_12_08_appel_2d_words from "./2026-12-08-appel-2d/words.json";
 import r_2026_12_08_appel_2d_config from "./2026-12-08-appel-2d/reel.json";
 import r_2026_12_09_samedi_8h_words from "./2026-12-09-samedi-8h/words.json";
 import r_2026_12_09_samedi_8h_config from "./2026-12-09-samedi-8h/reel.json";
+import r_2026_12_10_relance_devis_words from "./2026-12-10-relance-devis/words.json";
+import r_2026_12_10_relance_devis_config from "./2026-12-10-relance-devis/reel.json";
 import r_2026_12_10_relance_devis_vs_2d_words from "./2026-12-10-relance-devis-vs-2d/words.json";
 import r_2026_12_10_relance_devis_vs_2d_config from "./2026-12-10-relance-devis-vs-2d/reel.json";
 import r_2026_12_11_facture_words from "./2026-12-11-facture/words.json";
@@ -110,6 +112,7 @@ export const reels: Record<string, Reel> = {
   "2026-12-08-anciens-clients-2d": { scenes: {}, words: r_2026_12_08_anciens_clients_2d_words as WordsData, config: r_2026_12_08_anciens_clients_2d_config as ReelConfig },
   "2026-12-08-appel-2d": { scenes: {}, words: r_2026_12_08_appel_2d_words as WordsData, config: r_2026_12_08_appel_2d_config as ReelConfig },
   "2026-12-09-samedi-8h": { scenes: {}, words: r_2026_12_09_samedi_8h_words as WordsData, config: r_2026_12_09_samedi_8h_config as ReelConfig },
+  "2026-12-10-relance-devis": { scenes: {}, words: r_2026_12_10_relance_devis_words as WordsData, config: r_2026_12_10_relance_devis_config as ReelConfig },
   "2026-12-10-relance-devis-vs-2d": { scenes: {}, words: r_2026_12_10_relance_devis_vs_2d_words as WordsData, config: r_2026_12_10_relance_devis_vs_2d_config as ReelConfig },
   "2026-12-11-facture": { scenes: {}, words: r_2026_12_11_facture_words as WordsData, config: r_2026_12_11_facture_config as ReelConfig },
   "2026-12-12-appel-2d": { scenes: {}, words: r_2026_12_12_appel_2d_words as WordsData, config: r_2026_12_12_appel_2d_config as ReelConfig },

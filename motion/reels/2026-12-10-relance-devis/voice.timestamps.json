@@ -1,0 +1,541 @@
+{
+ "text": "Ton devis reste sans réponse ? C'est la faute de ta relance. N'importe quoi. Je demande s'ils ont réfléchi. Alors vous avez réfléchi, c'est la pire phrase possible. Pourquoi ? Ça veut dire qu'il doit dire non. Alors il ne répond pas. Tu écris quoi à la place ? Bonjour, pour le devis du tableau, on bloque une date en janvier ? C'est tout ? Une date précise, il a juste à valider. Et tu l'envoies quand ? Deux jours après le devis, puis sept, puis quinze. C'est envoyé tout seul ? Oui. Plus aucun devis ne part aux oubliettes. Commente DEVIS, je t'envoie mes trois relances.",
+ "duration": 26.537,
+ "segments": [
+  {
+   "text": "Ton",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "text": "devis",
+   "start": 0.12,
+   "end": 0.5
+  },
+  {
+   "text": "reste",
+   "start": 0.5,
+   "end": 0.74
+  },
+  {
+   "text": "sans",
+   "start": 0.74,
+   "end": 0.98
+  },
+  {
+   "text": "réponse",
+   "start": 0.98,
+   "end": 1.42
+  },
+  {
+   "text": "?",
+   "start": 1.675,
+   "end": 1.735
+  },
+  {
+   "text": "C'est",
+   "start": 3.275,
+   "end": 3.335
+  },
+  {
+   "text": "la",
+   "start": 3.275,
+   "end": 3.335
+  },
+  {
+   "text": "faute",
+   "start": 3.275,
+   "end": 3.335
+  },
+  {
+   "text": "de",
+   "start": 3.275,
+   "end": 3.335
+  },
+  {
+   "text": "ta",
+   "start": 3.275,
+   "end": 3.335
+  },
+  {
+   "text": "relance.",
+   "start": 3.275,
+   "end": 3.335
+  },
+  {
+   "text": "N'importe",
+   "start": 3.5,
+   "end": 3.56
+  },
+  {
+   "text": "quoi.",
+   "start": 3.799,
+   "end": 4.0
+  },
+  {
+   "text": "Je",
+   "start": 4.524,
+   "end": 4.6
+  },
+  {
+   "text": "demande",
+   "start": 4.6,
+   "end": 4.84
+  },
+  {
+   "text": "s'ils",
+   "start": 4.86,
+   "end": 4.97
+  },
+  {
+   "text": "ont",
+   "start": 5.1,
+   "end": 5.24
+  },
+  {
+   "text": "réfléchi.",
+   "start": 5.24,
+   "end": 5.62
+  },
+  {
+   "text": "Alors",
+   "start": 5.895,
+   "end": 6.04
+  },
+  {
+   "text": "vous",
+   "start": 6.288,
+   "end": 6.495
+  },
+  {
+   "text": "avez",
+   "start": 6.495,
+   "end": 6.731
+  },
+  {
+   "text": "réfléchi,",
+   "start": 6.731,
+   "end": 7.24
+  },
+  {
+   "text": "c'est",
+   "start": 7.472,
+   "end": 7.532
+  },
+  {
+   "text": "la",
+   "start": 7.888,
+   "end": 7.948
+  },
+  {
+   "text": "pire",
+   "start": 7.888,
+   "end": 8.058
+  },
+  {
+   "text": "phrase",
+   "start": 8.058,
+   "end": 8.331
+  },
+  {
+   "text": "possible.",
+   "start": 8.432,
+   "end": 8.695
+  },
+  {
+   "text": "Pourquoi",
+   "start": 8.868,
+   "end": 9.044
+  },
+  {
+   "text": "?",
+   "start": 9.316,
+   "end": 9.376
+  },
+  {
+   "text": "Ça",
+   "start": 9.646,
+   "end": 9.789
+  },
+  {
+   "text": "veut",
+   "start": 9.789,
+   "end": 9.889
+  },
+  {
+   "text": "dire",
+   "start": 9.889,
+   "end": 10.029
+  },
+  {
+   "text": "qu'il",
+   "start": 10.062,
+   "end": 10.122
+  },
+  {
+   "text": "doit",
+   "start": 10.189,
+   "end": 10.309
+  },
+  {
+   "text": "dire",
+   "start": 10.309,
+   "end": 10.509
+  },
+  {
+   "text": "non.",
+   "start": 10.509,
+   "end": 10.749
+  },
+  {
+   "text": "Alors",
+   "start": 11.029,
+   "end": 11.169
+  },
+  {
+   "text": "il",
+   "start": 11.169,
+   "end": 11.349
+  },
+  {
+   "text": "ne",
+   "start": 11.349,
+   "end": 11.409
+  },
+  {
+   "text": "répond",
+   "start": 11.556,
+   "end": 11.616
+  },
+  {
+   "text": "pas.",
+   "start": 11.609,
+   "end": 11.749
+  },
+  {
+   "text": "Tu",
+   "start": 11.966,
+   "end": 12.039
+  },
+  {
+   "text": "écris",
+   "start": 12.032,
+   "end": 12.212
+  },
+  {
+   "text": "quoi",
+   "start": 12.212,
+   "end": 12.352
+  },
+  {
+   "text": "à",
+   "start": 12.352,
+   "end": 12.452
+  },
+  {
+   "text": "la",
+   "start": 12.452,
+   "end": 12.512
+  },
+  {
+   "text": "place",
+   "start": 12.472,
+   "end": 12.612
+  },
+  {
+   "text": "?",
+   "start": 12.612,
+   "end": 12.832
+  },
+  {
+   "text": "Bonjour,",
+   "start": 12.95,
+   "end": 13.132
+  },
+  {
+   "text": "pour",
+   "start": 13.532,
+   "end": 13.623
+  },
+  {
+   "text": "le",
+   "start": 13.675,
+   "end": 14.015
+  },
+  {
+   "text": "devis",
+   "start": 13.75,
+   "end": 14.005
+  },
+  {
+   "text": "du",
+   "start": 14.005,
+   "end": 14.114
+  },
+  {
+   "text": "tableau,",
+   "start": 14.114,
+   "end": 14.459
+  },
+  {
+   "text": "on",
+   "start": 14.695,
+   "end": 14.768
+  },
+  {
+   "text": "bloque",
+   "start": 14.768,
+   "end": 14.95
+  },
+  {
+   "text": "une",
+   "start": 14.965,
+   "end": 15.132
+  },
+  {
+   "text": "date",
+   "start": 15.132,
+   "end": 15.295
+  },
+  {
+   "text": "en",
+   "start": 15.327,
+   "end": 15.441
+  },
+  {
+   "text": "janvier",
+   "start": 15.441,
+   "end": 15.695
+  },
+  {
+   "text": "?",
+   "start": 15.935,
+   "end": 15.995
+  },
+  {
+   "text": "C'est",
+   "start": 16.099,
+   "end": 16.159
+  },
+  {
+   "text": "tout",
+   "start": 16.099,
+   "end": 16.159
+  },
+  {
+   "text": "?",
+   "start": 16.154,
+   "end": 16.354
+  },
+  {
+   "text": "Une",
+   "start": 16.341,
+   "end": 16.458
+  },
+  {
+   "text": "date",
+   "start": 16.458,
+   "end": 16.618
+  },
+  {
+   "text": "précise,",
+   "start": 16.618,
+   "end": 17.138
+  },
+  {
+   "text": "il",
+   "start": 17.318,
+   "end": 17.398
+  },
+  {
+   "text": "a",
+   "start": 17.398,
+   "end": 17.518
+  },
+  {
+   "text": "juste",
+   "start": 17.518,
+   "end": 17.698
+  },
+  {
+   "text": "à",
+   "start": 17.698,
+   "end": 17.878
+  },
+  {
+   "text": "valider.",
+   "start": 17.878,
+   "end": 18.178
+  },
+  {
+   "text": "Et",
+   "start": 18.39,
+   "end": 18.454
+  },
+  {
+   "text": "tu",
+   "start": 18.454,
+   "end": 18.534
+  },
+  {
+   "text": "l'envoies",
+   "start": 18.549,
+   "end": 18.649
+  },
+  {
+   "text": "quand",
+   "start": 18.814,
+   "end": 18.874
+  },
+  {
+   "text": "?",
+   "start": 18.834,
+   "end": 18.994
+  },
+  {
+   "text": "Deux",
+   "start": 19.09,
+   "end": 19.41
+  },
+  {
+   "text": "jours",
+   "start": 19.41,
+   "end": 19.49
+  },
+  {
+   "text": "après",
+   "start": 19.49,
+   "end": 19.67
+  },
+  {
+   "text": "le",
+   "start": 19.67,
+   "end": 19.79
+  },
+  {
+   "text": "devis,",
+   "start": 19.79,
+   "end": 20.09
+  },
+  {
+   "text": "puis",
+   "start": 20.21,
+   "end": 20.35
+  },
+  {
+   "text": "sept,",
+   "start": 20.35,
+   "end": 20.61
+  },
+  {
+   "text": "puis",
+   "start": 21.031,
+   "end": 21.091
+  },
+  {
+   "text": "quinze.",
+   "start": 21.031,
+   "end": 21.33
+  },
+  {
+   "text": "C'est",
+   "start": 21.649,
+   "end": 21.709
+  },
+  {
+   "text": "envoyé",
+   "start": 21.704,
+   "end": 21.977
+  },
+  {
+   "text": "tout",
+   "start": 21.977,
+   "end": 22.068
+  },
+  {
+   "text": "seul",
+   "start": 22.068,
+   "end": 22.195
+  },
+  {
+   "text": "?",
+   "start": 22.195,
+   "end": 22.431
+  },
+  {
+   "text": "Oui.",
+   "start": 22.766,
+   "end": 22.826
+  },
+  {
+   "text": "Plus",
+   "start": 22.775,
+   "end": 22.902
+  },
+  {
+   "text": "aucun",
+   "start": 23.001,
+   "end": 23.229
+  },
+  {
+   "text": "devis",
+   "start": 23.229,
+   "end": 23.484
+  },
+  {
+   "text": "ne",
+   "start": 23.484,
+   "end": 23.575
+  },
+  {
+   "text": "part",
+   "start": 23.575,
+   "end": 23.702
+  },
+  {
+   "text": "aux",
+   "start": 23.702,
+   "end": 23.829
+  },
+  {
+   "text": "oubliettes.",
+   "start": 23.829,
+   "end": 24.247
+  },
+  {
+   "text": "Commente",
+   "start": 24.413,
+   "end": 24.729
+  },
+  {
+   "text": "DEVIS,",
+   "start": 24.819,
+   "end": 25.189
+  },
+  {
+   "text": "je",
+   "start": 25.565,
+   "end": 25.625
+  },
+  {
+   "text": "t'envoie",
+   "start": 25.565,
+   "end": 25.649
+  },
+  {
+   "text": "mes",
+   "start": 25.829,
+   "end": 25.889
+  },
+  {
+   "text": "trois",
+   "start": 25.889,
+   "end": 26.149
+  },
+  {
+   "text": "relances.",
+   "start": 26.323,
+   "end": 26.389
+  }
+ ]
+}

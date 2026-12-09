@@ -1,0 +1,37 @@
+== s1
+VOLT: Ton devis reste sans réponse ?
+C'est la faute de ta *relance*.
+== s2
+MARC: N'importe quoi.
+Je demande s'ils ont *réfléchi*.
+== s3
+VOLT: Alors vous avez réfléchi,
+c'est la pire phrase *possible*.
+== s4
+MARC: Pourquoi ?
+== s5
+VOLT: Ça veut dire qu'il doit dire *non*.
+Alors il ne répond pas.
+== s6
+MARC: Tu écris quoi à la *place* ?
+== s7
+VOLT: Bonjour, pour le devis du *tableau*,
+on bloque une date en janvier ?
+== s8
+MARC: C'est *tout* ?
+== s9
+VOLT: Une date précise,
+il a juste à *valider*.
+== s10
+MARC: Et tu l'envoies *quand* ?
+== s11
+VOLT: Deux jours après le devis,
+puis sept, puis *quinze*.
+== s12
+MARC: C'est envoyé tout *seul* ?
+== s13
+VOLT: Oui.
+Plus aucun devis ne part aux *oubliettes*.
+== cta
+VOLT: Commente *DEVIS*,
+je t'envoie mes trois relances.

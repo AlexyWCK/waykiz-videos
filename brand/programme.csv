@@ -21,7 +21,7 @@ date,jour,format,brique,mot,metier,angle,accroche,statut,slug,essais
 2026-12-07,lundi,3D conseil,B6,APPEL,electricien,script:rdv-lapin,T'as déjà fait quarante minutes de route pour trouver une porte fermée ?,programme,2026-12-07-rdv-lapin,2
 2026-12-08,mardi,3D conseil,B7,APPEL,electricien,script:anciens-clients-3-messages,"La dernière fois qu'un ancien client t'a rappelé, c'était quand ?",a_revoir,2026-12-08-anciens-clients,3
 2026-12-09,mercredi,3D scène vécue,B1,APPEL,electricien,script:samedi-8h,"Samedi matin huit heures, ton téléphone sonne en numéro inconnu.",programme,2026-12-09-samedi-8h,1
-2026-12-10,jeudi,3D scène vécue,B3,APPEL,electricien,script:relance-devis-vs,T'as déjà envoyé un devis puis plus aucune nouvelle pendant trois semaines ?,a_faire,,0
+2026-12-10,jeudi,3D scène vécue,B3,APPEL,electricien,script:relance-devis-vs,Ton devis reste sans réponse ? C'est la faute de ta relance.,programme,2026-12-10-relance-devis,1
 2026-12-11,vendredi,3D provocation,B4,APPEL,electricien,script:facture-electronique,"Personne te le dit, mais envoyer des PDF sera bientôt interdit.",a_revoir,2026-12-11-facture,0
 2026-12-12,samedi,3D scène vécue,B1,APPEL,plombier,script:pov-client-sms,Tu décroches avec les mains mouillées ou tu perds le chantier ?,a_faire,,0
 2026-12-13,dimanche,3D plan,B2,APPEL,plombier,script:si-jetais-plombier,"Avant de chercher de nouveaux chantiers, arrête de dépenser en pub.",programme,2026-12-13-si-jetais-plombier,1
@@ -33,3 +33,4 @@ date,jour,format,brique,mot,metier,angle,accroche,statut,slug,essais
 2026-12-19,samedi,3D scène vécue,B6,RDV,electricien,niche : structure Deux artisans au camion sur le rendez-vous oublié pour un tableau électrique,Tu viens pour changer un tableau et personne t'ouvre le portail.,a_faire,,
 2026-12-20,dimanche,3D plan,B4,CASH,electricien,large : le calcul posé sur le coût réel des retards de paiement,"Si t'as deux factures en retard ce mois-ci, regarde ce calcul.",a_faire,,
 2026-12-21,lundi,3D conseil,B1,APPEL,climaticien,niche : le conseil de Volt pour ne pas rater les urgences de chauffage,POV : ton client n'a plus de chauffage en plein décembre.,a_faire,,
+2026-12-22,mardi,3D conseil,B2,AVIS,plombier,large : structure Le pas-à-pas avec hologrammes pour automatiser les demandes d'avis,Envoie ce SMS dès que tu ranges tes outils du chantier.,a_faire,,
