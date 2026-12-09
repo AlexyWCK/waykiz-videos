@@ -23,3 +23,12 @@ motion/voices/
 motion/.use-local-browser
 .claude/settings.local.json
 *.pyc
+
+# privé : documents internes qui ne doivent jamais être publics (dépôt public, 09/12/2026)
+brand/prospection-linkedin.md
+brand/stories/
+brand/*.pdf
+brand/telegram.md
+brand/evorating-api-reels.md
+*.log
+out.txt
