@@ -412,7 +412,7 @@
       "cam": {
         "on": "marc",
         "cadre": "gros_plan",
-        "angle": -15,
+        "angle": -20,
         "move": "fixe"
       },
       "textes": [
