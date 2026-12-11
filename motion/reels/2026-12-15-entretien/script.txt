@@ -1,0 +1,31 @@
+== s1
+VOLT: La dernière fois qu'un entretien annuel a été *zappé*, c'était quand ?
+== s2
+MARC: Franchement Volt ? La semaine *dernière*.
+== s3
+VOLT: Normal. T'es sur tes chantiers, pas sur ton *fichier*.
+== s4
+MARC: Et pourtant, c'est du chiffre qui dort chez mes *clients*.
+== s5
+VOLT: Alors règle ça en quatre étapes simples, sans y passer tes *soirées*.
+== s6
+MARC: Tu fais *comment* ?
+== s7
+VOLT: Étape une : tu notes la date de pose de la *chaudière*.
+== s8
+MARC: Facile, c'est déjà sur la *facture*.
+== s9
+VOLT: Étape deux : quand vient la date, un *SMS* part tout seul.
+== s10
+MARC: Sans que j'aie besoin d'y *penser* ?
+== s11
+VOLT: Exactement. Étape trois : le client choisit son créneau en deux *clics*.
+== s12
+MARC: Et s'il ne répond *pas* ?
+== s13
+VOLT: Étape quatre : une relance part automatiquement. Ton planning se *remplit*.
+== s14
+MARC: Fini les entretiens qui passent à la *trappe*.
+== cta
+VOLT: Écris *ENTRETIEN* en commentaire,
+je te montre comment réactiver ton carnet.

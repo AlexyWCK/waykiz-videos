@@ -1,0 +1,696 @@
+{
+ "text": "La dernière fois qu'un entretien annuel a été zappé, c'était quand ? Franchement Volt ? La semaine dernière. Normal. T'es sur tes chantiers, pas sur ton fichier. Et pourtant, c'est du chiffre qui dort chez mes clients. Alors règle ça en quatre étapes simples, sans y passer tes soirées. Tu fais comment ? Étape une : tu notes la date de pose de la chaudière. Facile, c'est déjà sur la facture. Étape deux : quand vient la date, un SMS part tout seul. Sans que j'aie besoin d'y penser ? Exactement. Étape trois : le client choisit son créneau en deux clics. Et s'il ne répond pas ? Étape quatre : une relance part automatiquement. Ton planning se remplit. Fini les entretiens qui passent à la trappe. Écris ENTRETIEN en commentaire, je te montre comment réactiver ton carnet.",
+ "duration": 34.16,
+ "segments": [
+  {
+   "text": "La",
+   "start": 0.043,
+   "end": 0.22
+  },
+  {
+   "text": "dernière",
+   "start": 0.22,
+   "end": 0.44
+  },
+  {
+   "text": "fois",
+   "start": 0.44,
+   "end": 0.76
+  },
+  {
+   "text": "qu'un",
+   "start": 0.875,
+   "end": 0.935
+  },
+  {
+   "text": "entretien",
+   "start": 1.0,
+   "end": 1.46
+  },
+  {
+   "text": "annuel",
+   "start": 1.46,
+   "end": 1.76
+  },
+  {
+   "text": "a",
+   "start": 1.76,
+   "end": 1.88
+  },
+  {
+   "text": "été",
+   "start": 1.88,
+   "end": 2.02
+  },
+  {
+   "text": "zappé,",
+   "start": 2.02,
+   "end": 2.44
+  },
+  {
+   "text": "c'était",
+   "start": 2.795,
+   "end": 2.855
+  },
+  {
+   "text": "quand",
+   "start": 3.179,
+   "end": 3.28
+  },
+  {
+   "text": "?",
+   "start": 3.28,
+   "end": 3.48
+  },
+  {
+   "text": "Franchement",
+   "start": 3.6,
+   "end": 3.98
+  },
+  {
+   "text": "Volt",
+   "start": 3.98,
+   "end": 4.2
+  },
+  {
+   "text": "?",
+   "start": 4.251,
+   "end": 4.42
+  },
+  {
+   "text": "La",
+   "start": 4.571,
+   "end": 4.66
+  },
+  {
+   "text": "semaine",
+   "start": 4.66,
+   "end": 4.82
+  },
+  {
+   "text": "dernière.",
+   "start": 4.82,
+   "end": 5.04
+  },
+  {
+   "text": "Normal.",
+   "start": 5.4,
+   "end": 5.72
+  },
+  {
+   "text": "T'es",
+   "start": 5.655,
+   "end": 5.9
+  },
+  {
+   "text": "sur",
+   "start": 6.16,
+   "end": 6.28
+  },
+  {
+   "text": "tes",
+   "start": 6.28,
+   "end": 6.42
+  },
+  {
+   "text": "chantiers,",
+   "start": 6.42,
+   "end": 6.72
+  },
+  {
+   "text": "pas",
+   "start": 6.979,
+   "end": 7.06
+  },
+  {
+   "text": "sur",
+   "start": 7.06,
+   "end": 7.22
+  },
+  {
+   "text": "ton",
+   "start": 7.22,
+   "end": 7.36
+  },
+  {
+   "text": "fichier.",
+   "start": 7.36,
+   "end": 7.64
+  },
+  {
+   "text": "Et",
+   "start": 7.814,
+   "end": 7.954
+  },
+  {
+   "text": "pourtant,",
+   "start": 8.006,
+   "end": 8.194
+  },
+  {
+   "text": "c'est",
+   "start": 8.214,
+   "end": 8.305
+  },
+  {
+   "text": "du",
+   "start": 8.414,
+   "end": 8.494
+  },
+  {
+   "text": "chiffre",
+   "start": 8.494,
+   "end": 8.774
+  },
+  {
+   "text": "qui",
+   "start": 8.774,
+   "end": 8.894
+  },
+  {
+   "text": "dort",
+   "start": 8.894,
+   "end": 9.014
+  },
+  {
+   "text": "chez",
+   "start": 9.014,
+   "end": 9.194
+  },
+  {
+   "text": "mes",
+   "start": 9.194,
+   "end": 9.274
+  },
+  {
+   "text": "clients.",
+   "start": 9.274,
+   "end": 9.454
+  },
+  {
+   "text": "Alors",
+   "start": 9.746,
+   "end": 9.928
+  },
+  {
+   "text": "règle",
+   "start": 9.928,
+   "end": 10.255
+  },
+  {
+   "text": "ça",
+   "start": 10.255,
+   "end": 10.509
+  },
+  {
+   "text": "en",
+   "start": 10.619,
+   "end": 10.728
+  },
+  {
+   "text": "quatre",
+   "start": 10.822,
+   "end": 11.0
+  },
+  {
+   "text": "étapes",
+   "start": 11.163,
+   "end": 11.346
+  },
+  {
+   "text": "simples,",
+   "start": 11.346,
+   "end": 11.637
+  },
+  {
+   "text": "sans",
+   "start": 12.0,
+   "end": 12.182
+  },
+  {
+   "text": "y",
+   "start": 12.182,
+   "end": 12.309
+  },
+  {
+   "text": "passer",
+   "start": 12.309,
+   "end": 12.418
+  },
+  {
+   "text": "tes",
+   "start": 12.418,
+   "end": 12.582
+  },
+  {
+   "text": "soirées.",
+   "start": 12.582,
+   "end": 12.837
+  },
+  {
+   "text": "Tu",
+   "start": 12.975,
+   "end": 13.095
+  },
+  {
+   "text": "fais",
+   "start": 13.095,
+   "end": 13.175
+  },
+  {
+   "text": "comment",
+   "start": 13.175,
+   "end": 13.335
+  },
+  {
+   "text": "?",
+   "start": 13.562,
+   "end": 13.622
+  },
+  {
+   "text": "Étape",
+   "start": 13.601,
+   "end": 13.841
+  },
+  {
+   "text": "une",
+   "start": 13.878,
+   "end": 14.041
+  },
+  {
+   "text": ":",
+   "start": 14.305,
+   "end": 14.365
+  },
+  {
+   "text": "tu",
+   "start": 14.305,
+   "end": 14.421
+  },
+  {
+   "text": "notes",
+   "start": 14.421,
+   "end": 14.601
+  },
+  {
+   "text": "la",
+   "start": 14.646,
+   "end": 14.801
+  },
+  {
+   "text": "date",
+   "start": 14.801,
+   "end": 14.921
+  },
+  {
+   "text": "de",
+   "start": 14.921,
+   "end": 15.061
+  },
+  {
+   "text": "pose",
+   "start": 15.061,
+   "end": 15.241
+  },
+  {
+   "text": "de",
+   "start": 15.241,
+   "end": 15.381
+  },
+  {
+   "text": "la",
+   "start": 15.381,
+   "end": 15.461
+  },
+  {
+   "text": "chaudière.",
+   "start": 15.461,
+   "end": 15.781
+  },
+  {
+   "text": "Facile,",
+   "start": 15.988,
+   "end": 16.303
+  },
+  {
+   "text": "c'est",
+   "start": 16.511,
+   "end": 16.571
+  },
+  {
+   "text": "déjà",
+   "start": 16.603,
+   "end": 16.763
+  },
+  {
+   "text": "sur",
+   "start": 16.763,
+   "end": 16.883
+  },
+  {
+   "text": "la",
+   "start": 16.883,
+   "end": 16.963
+  },
+  {
+   "text": "facture.",
+   "start": 16.963,
+   "end": 17.243
+  },
+  {
+   "text": "Étape",
+   "start": 17.478,
+   "end": 17.797
+  },
+  {
+   "text": "deux",
+   "start": 17.797,
+   "end": 17.937
+  },
+  {
+   "text": ":",
+   "start": 18.161,
+   "end": 18.221
+  },
+  {
+   "text": "quand",
+   "start": 18.161,
+   "end": 18.257
+  },
+  {
+   "text": "vient",
+   "start": 18.257,
+   "end": 18.457
+  },
+  {
+   "text": "la",
+   "start": 18.457,
+   "end": 18.597
+  },
+  {
+   "text": "date,",
+   "start": 18.597,
+   "end": 18.797
+  },
+  {
+   "text": "un",
+   "start": 19.057,
+   "end": 19.177
+  },
+  {
+   "text": "SMS",
+   "start": 19.177,
+   "end": 19.457
+  },
+  {
+   "text": "part",
+   "start": 19.457,
+   "end": 19.817
+  },
+  {
+   "text": "tout",
+   "start": 19.953,
+   "end": 20.057
+  },
+  {
+   "text": "seul.",
+   "start": 20.057,
+   "end": 20.197
+  },
+  {
+   "text": "Sans",
+   "start": 20.475,
+   "end": 20.628
+  },
+  {
+   "text": "que",
+   "start": 20.628,
+   "end": 20.708
+  },
+  {
+   "text": "j'aie",
+   "start": 20.696,
+   "end": 20.756
+  },
+  {
+   "text": "besoin",
+   "start": 20.808,
+   "end": 20.888
+  },
+  {
+   "text": "d'y",
+   "start": 20.877,
+   "end": 20.937
+  },
+  {
+   "text": "penser",
+   "start": 20.988,
+   "end": 21.148
+  },
+  {
+   "text": "?",
+   "start": 21.148,
+   "end": 21.348
+  },
+  {
+   "text": "Exactement.",
+   "start": 21.429,
+   "end": 22.026
+  },
+  {
+   "text": "Étape",
+   "start": 22.176,
+   "end": 22.466
+  },
+  {
+   "text": "trois",
+   "start": 22.466,
+   "end": 22.806
+  },
+  {
+   "text": ":",
+   "start": 22.88,
+   "end": 22.94
+  },
+  {
+   "text": "le",
+   "start": 22.946,
+   "end": 23.006
+  },
+  {
+   "text": "client",
+   "start": 23.006,
+   "end": 23.286
+  },
+  {
+   "text": "choisit",
+   "start": 23.286,
+   "end": 23.666
+  },
+  {
+   "text": "son",
+   "start": 23.666,
+   "end": 23.726
+  },
+  {
+   "text": "créneau",
+   "start": 23.732,
+   "end": 24.023
+  },
+  {
+   "text": "en",
+   "start": 24.128,
+   "end": 24.226
+  },
+  {
+   "text": "deux",
+   "start": 24.226,
+   "end": 24.406
+  },
+  {
+   "text": "clics.",
+   "start": 24.448,
+   "end": 24.566
+  },
+  {
+   "text": "Et",
+   "start": 24.882,
+   "end": 24.995
+  },
+  {
+   "text": "s'il",
+   "start": 24.995,
+   "end": 25.113
+  },
+  {
+   "text": "ne",
+   "start": 25.214,
+   "end": 25.314
+  },
+  {
+   "text": "répond",
+   "start": 25.314,
+   "end": 25.494
+  },
+  {
+   "text": "pas",
+   "start": 25.494,
+   "end": 25.654
+  },
+  {
+   "text": "?",
+   "start": 25.654,
+   "end": 25.814
+  },
+  {
+   "text": "Étape",
+   "start": 25.884,
+   "end": 26.164
+  },
+  {
+   "text": "quatre",
+   "start": 26.164,
+   "end": 26.344
+  },
+  {
+   "text": ":",
+   "start": 26.385,
+   "end": 26.465
+  },
+  {
+   "text": "une",
+   "start": 26.604,
+   "end": 26.724
+  },
+  {
+   "text": "relance",
+   "start": 26.724,
+   "end": 27.064
+  },
+  {
+   "text": "part",
+   "start": 27.142,
+   "end": 27.244
+  },
+  {
+   "text": "automatiquement.",
+   "start": 27.441,
+   "end": 27.924
+  },
+  {
+   "text": "Ton",
+   "start": 28.124,
+   "end": 28.224
+  },
+  {
+   "text": "planning",
+   "start": 28.224,
+   "end": 28.424
+  },
+  {
+   "text": "se",
+   "start": 28.424,
+   "end": 28.624
+  },
+  {
+   "text": "remplit.",
+   "start": 28.624,
+   "end": 28.884
+  },
+  {
+   "text": "Fini",
+   "start": 29.306,
+   "end": 29.506
+  },
+  {
+   "text": "les",
+   "start": 29.506,
+   "end": 29.606
+  },
+  {
+   "text": "entretiens",
+   "start": 29.606,
+   "end": 30.006
+  },
+  {
+   "text": "qui",
+   "start": 30.006,
+   "end": 30.106
+  },
+  {
+   "text": "passent",
+   "start": 30.106,
+   "end": 30.326
+  },
+  {
+   "text": "à",
+   "start": 30.326,
+   "end": 30.386
+  },
+  {
+   "text": "la",
+   "start": 30.346,
+   "end": 30.406
+  },
+  {
+   "text": "trappe.",
+   "start": 30.406,
+   "end": 30.626
+  },
+  {
+   "text": "Écris",
+   "start": 30.866,
+   "end": 31.142
+  },
+  {
+   "text": "ENTRETIEN",
+   "start": 31.314,
+   "end": 31.762
+  },
+  {
+   "text": "en",
+   "start": 31.9,
+   "end": 31.982
+  },
+  {
+   "text": "commentaire,",
+   "start": 31.982,
+   "end": 32.462
+  },
+  {
+   "text": "je",
+   "start": 32.662,
+   "end": 32.722
+  },
+  {
+   "text": "te",
+   "start": 32.722,
+   "end": 32.782
+  },
+  {
+   "text": "montre",
+   "start": 32.782,
+   "end": 32.982
+  },
+  {
+   "text": "comment",
+   "start": 32.982,
+   "end": 33.222
+  },
+  {
+   "text": "réactiver",
+   "start": 33.222,
+   "end": 33.742
+  },
+  {
+   "text": "ton",
+   "start": 33.742,
+   "end": 33.842
+  },
+  {
+   "text": "carnet.",
+   "start": 33.842,
+   "end": 34.082
+  }
+ ]
+}
