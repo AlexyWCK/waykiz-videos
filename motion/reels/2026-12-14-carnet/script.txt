@@ -1,0 +1,30 @@
+== s1
+VOLT: Regarde ton carnet.
+Si personne t'appelle demain, tu tiens combien de *temps* ?
+== s2
+MARC: Deux semaines. Mais j'ai le *bouche-à-oreille*.
+== s3
+VOLT: Le bouche-à-oreille, c'est super. Quand ça *tombe*.
+== s4
+MARC: Bah oui. Ça a toujours *marché*.
+== s5
+VOLT: Sauf que tu ne contrôles *rien*.
+== s6
+MARC: Comment ça, je contrôle *rien* ?
+== s7
+VOLT: Si un mois est calme, tu attends sans rien *faire* ?
+== s8
+MARC: Je vais pas prospecter dans la *rue*.
+== s9
+VOLT: Pas besoin. Une page ciblée sur tes dépannages et tes rénovations de *tableau*.
+== s10
+VOLT: Des demandes locales qui tombent, avec un rappel en moins de cinq *minutes*.
+== s11
+MARC: Et si je suis sur une *échelle* ?
+== s12
+VOLT: Le système qualifie le chantier et planifie ton *rappel*.
+== s13
+MARC: Donc mon carnet ne dépend plus du *hasard*.
+== cta
+VOLT: Commente *CLIENTS*,
+je te montre comment stabiliser tes *demandes*.

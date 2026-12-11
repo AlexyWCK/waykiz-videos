@@ -25,7 +25,7 @@ date,jour,format,brique,mot,metier,angle,accroche,statut,slug,essais
 2026-12-11,vendredi,3D provocation,B4,APPEL,electricien,script:facture-electronique,"Personne te le dit, mais envoyer des PDF sera bientôt interdit.",a_revoir,2026-12-11-facture,3
 2026-12-12,samedi,3D scène vécue,B1,APPEL,plombier,script:pov-client-sms,Ton répondeur est en train d'offrir tes chantiers aux concurrents.,programme,2026-12-12-repondeur-concurrents,1
 2026-12-13,dimanche,3D plan,B2,APPEL,plombier,script:si-jetais-plombier,"Avant de chercher de nouveaux chantiers, arrête de dépenser en pub.",programme,2026-12-13-si-jetais-plombier,1
-2026-12-14,lundi,3D conseil,B5,CLIENTS,electricien,large : le piège de la dépendance exclusive au bouche-à-oreille,Qu'est-ce que tu fais quand ton bouche-à-oreille s'arrête net ?,a_faire,,0
+2026-12-14,lundi,3D conseil,B5,CLIENTS,electricien,large : le piège de la dépendance exclusive au bouche-à-oreille,"Regarde ton carnet : si demain personne t'appelle, tu tiens combien de temps ?",programme,2026-12-14-carnet,1
 2026-12-15,mardi,3D conseil,B7,ENTRETIEN,chauffagiste,niche : les 4 étapes pour automatiser les rappels d'entretien annuel,Arrête de chercher de nouveaux chantiers quand tes entretiens dorment.,a_faire,,0
 2026-12-16,mercredi,3D scène vécue,B3,DEVIS,electricien,large : structure La fausse bonne idée au bureau de nuit sur la relance manuelle,T'as déjà envoyé un devis sans jamais recevoir la moindre réponse ?,a_faire,,
 2026-12-17,jeudi,3D scène vécue,B1,APPEL,plombier,niche : l'écran VS entre le répondeur saturé et le SMS immédiat sur une fuite,"Un ballon d'eau chaude qui fuit, le client n'attendra jamais ton rappel.",a_faire,,0

@@ -1,0 +1,616 @@
+{
+ "text": "Regarde ton carnet. Si personne t'appelle demain, tu tiens combien de temps ? Deux semaines. Mais j'ai le bouche-à-oreille. Le bouche-à-oreille, c'est super. Quand ça tombe. Bah oui. Ça a toujours marché. Sauf que tu ne contrôles rien. Comment ça, je contrôle rien ? Si un mois est calme, tu attends sans rien faire ? Je vais pas prospecter dans la rue. Pas besoin. Une page ciblée sur tes dépannages et tes rénovations de tableau. Des demandes locales qui tombent, avec un rappel en moins de cinq minutes. Et si je suis sur une échelle ? Le système qualifie le chantier et planifie ton rappel. Donc mon carnet ne dépend plus du hasard. Commente CLIENTS, je te montre comment stabiliser tes demandes.",
+ "duration": 33.039,
+ "segments": [
+  {
+   "text": "Regarde",
+   "start": 0.043,
+   "end": 0.42
+  },
+  {
+   "text": "ton",
+   "start": 0.42,
+   "end": 0.56
+  },
+  {
+   "text": "carnet.",
+   "start": 0.56,
+   "end": 0.88
+  },
+  {
+   "text": "Si",
+   "start": 1.397,
+   "end": 1.54
+  },
+  {
+   "text": "personne",
+   "start": 1.653,
+   "end": 1.92
+  },
+  {
+   "text": "t'appelle",
+   "start": 1.96,
+   "end": 2.14
+  },
+  {
+   "text": "demain,",
+   "start": 2.32,
+   "end": 2.7
+  },
+  {
+   "text": "tu",
+   "start": 3.051,
+   "end": 3.14
+  },
+  {
+   "text": "tiens",
+   "start": 3.14,
+   "end": 3.34
+  },
+  {
+   "text": "combien",
+   "start": 3.392,
+   "end": 3.52
+  },
+  {
+   "text": "de",
+   "start": 3.52,
+   "end": 3.68
+  },
+  {
+   "text": "temps",
+   "start": 3.723,
+   "end": 3.82
+  },
+  {
+   "text": "?",
+   "start": 3.82,
+   "end": 4.02
+  },
+  {
+   "text": "Deux",
+   "start": 4.06,
+   "end": 4.54
+  },
+  {
+   "text": "semaines.",
+   "start": 4.54,
+   "end": 4.7
+  },
+  {
+   "text": "Mais",
+   "start": 5.04,
+   "end": 5.18
+  },
+  {
+   "text": "j'ai",
+   "start": 5.151,
+   "end": 5.26
+  },
+  {
+   "text": "le",
+   "start": 5.4,
+   "end": 5.46
+  },
+  {
+   "text": "bouche-à-oreille.",
+   "start": 5.442,
+   "end": 5.769
+  },
+  {
+   "text": "Le",
+   "start": 6.161,
+   "end": 6.314
+  },
+  {
+   "text": "bouche-à-oreille,",
+   "start": 6.327,
+   "end": 6.533
+  },
+  {
+   "text": "c'est",
+   "start": 6.533,
+   "end": 6.739
+  },
+  {
+   "text": "super.",
+   "start": 7.11,
+   "end": 7.17
+  },
+  {
+   "text": "Quand",
+   "start": 7.474,
+   "end": 7.594
+  },
+  {
+   "text": "ça",
+   "start": 7.594,
+   "end": 7.734
+  },
+  {
+   "text": "tombe.",
+   "start": 7.803,
+   "end": 8.014
+  },
+  {
+   "text": "Bah",
+   "start": 8.214,
+   "end": 8.414
+  },
+  {
+   "text": "oui.",
+   "start": 8.414,
+   "end": 8.65
+  },
+  {
+   "text": "Ça",
+   "start": 8.941,
+   "end": 9.032
+  },
+  {
+   "text": "a",
+   "start": 9.205,
+   "end": 9.265
+  },
+  {
+   "text": "toujours",
+   "start": 9.205,
+   "end": 9.414
+  },
+  {
+   "text": "marché.",
+   "start": 9.414,
+   "end": 9.705
+  },
+  {
+   "text": "Sauf",
+   "start": 10.008,
+   "end": 10.212
+  },
+  {
+   "text": "que",
+   "start": 10.212,
+   "end": 10.332
+  },
+  {
+   "text": "tu",
+   "start": 10.332,
+   "end": 10.412
+  },
+  {
+   "text": "ne",
+   "start": 10.412,
+   "end": 10.472
+  },
+  {
+   "text": "contrôles",
+   "start": 10.472,
+   "end": 10.792
+  },
+  {
+   "text": "rien.",
+   "start": 10.792,
+   "end": 10.972
+  },
+  {
+   "text": "Comment",
+   "start": 11.244,
+   "end": 11.4
+  },
+  {
+   "text": "ça,",
+   "start": 11.4,
+   "end": 11.6
+  },
+  {
+   "text": "je",
+   "start": 11.64,
+   "end": 11.7
+  },
+  {
+   "text": "contrôle",
+   "start": 11.66,
+   "end": 11.86
+  },
+  {
+   "text": "rien",
+   "start": 11.86,
+   "end": 12.12
+  },
+  {
+   "text": "?",
+   "start": 12.12,
+   "end": 12.24
+  },
+  {
+   "text": "Si",
+   "start": 12.349,
+   "end": 12.567
+  },
+  {
+   "text": "un",
+   "start": 12.567,
+   "end": 12.667
+  },
+  {
+   "text": "mois",
+   "start": 12.667,
+   "end": 12.807
+  },
+  {
+   "text": "est",
+   "start": 12.947,
+   "end": 13.007
+  },
+  {
+   "text": "calme,",
+   "start": 12.947,
+   "end": 13.287
+  },
+  {
+   "text": "tu",
+   "start": 13.507,
+   "end": 13.587
+  },
+  {
+   "text": "attends",
+   "start": 13.587,
+   "end": 13.727
+  },
+  {
+   "text": "sans",
+   "start": 13.727,
+   "end": 13.927
+  },
+  {
+   "text": "rien",
+   "start": 13.927,
+   "end": 14.067
+  },
+  {
+   "text": "faire",
+   "start": 14.067,
+   "end": 14.247
+  },
+  {
+   "text": "?",
+   "start": 14.247,
+   "end": 14.387
+  },
+  {
+   "text": "Je",
+   "start": 14.468,
+   "end": 14.606
+  },
+  {
+   "text": "vais",
+   "start": 14.606,
+   "end": 14.706
+  },
+  {
+   "text": "pas",
+   "start": 14.706,
+   "end": 14.826
+  },
+  {
+   "text": "prospecter",
+   "start": 14.826,
+   "end": 15.286
+  },
+  {
+   "text": "dans",
+   "start": 15.286,
+   "end": 15.366
+  },
+  {
+   "text": "la",
+   "start": 15.366,
+   "end": 15.466
+  },
+  {
+   "text": "rue.",
+   "start": 15.466,
+   "end": 15.626
+  },
+  {
+   "text": "Pas",
+   "start": 15.821,
+   "end": 15.918
+  },
+  {
+   "text": "besoin.",
+   "start": 15.918,
+   "end": 16.218
+  },
+  {
+   "text": "Une",
+   "start": 16.498,
+   "end": 16.618
+  },
+  {
+   "text": "page",
+   "start": 16.695,
+   "end": 16.838
+  },
+  {
+   "text": "ciblée",
+   "start": 16.838,
+   "end": 17.278
+  },
+  {
+   "text": "sur",
+   "start": 17.278,
+   "end": 17.378
+  },
+  {
+   "text": "tes",
+   "start": 17.378,
+   "end": 17.558
+  },
+  {
+   "text": "dépannages",
+   "start": 17.558,
+   "end": 18.158
+  },
+  {
+   "text": "et",
+   "start": 18.274,
+   "end": 18.378
+  },
+  {
+   "text": "tes",
+   "start": 18.391,
+   "end": 18.478
+  },
+  {
+   "text": "rénovations",
+   "start": 18.478,
+   "end": 18.978
+  },
+  {
+   "text": "de",
+   "start": 18.978,
+   "end": 19.098
+  },
+  {
+   "text": "tableau.",
+   "start": 19.098,
+   "end": 19.358
+  },
+  {
+   "text": "Des",
+   "start": 19.557,
+   "end": 19.697
+  },
+  {
+   "text": "demandes",
+   "start": 19.697,
+   "end": 20.037
+  },
+  {
+   "text": "locales",
+   "start": 20.176,
+   "end": 20.417
+  },
+  {
+   "text": "qui",
+   "start": 20.56,
+   "end": 20.62
+  },
+  {
+   "text": "tombent,",
+   "start": 20.56,
+   "end": 20.997
+  },
+  {
+   "text": "avec",
+   "start": 21.05,
+   "end": 21.197
+  },
+  {
+   "text": "un",
+   "start": 21.197,
+   "end": 21.357
+  },
+  {
+   "text": "rappel",
+   "start": 21.357,
+   "end": 21.677
+  },
+  {
+   "text": "en",
+   "start": 21.677,
+   "end": 21.797
+  },
+  {
+   "text": "moins",
+   "start": 21.797,
+   "end": 22.097
+  },
+  {
+   "text": "de",
+   "start": 22.097,
+   "end": 22.317
+  },
+  {
+   "text": "cinq",
+   "start": 22.317,
+   "end": 22.537
+  },
+  {
+   "text": "minutes.",
+   "start": 22.537,
+   "end": 22.777
+  },
+  {
+   "text": "Et",
+   "start": 23.322,
+   "end": 23.55
+  },
+  {
+   "text": "si",
+   "start": 23.55,
+   "end": 23.71
+  },
+  {
+   "text": "je",
+   "start": 23.71,
+   "end": 23.81
+  },
+  {
+   "text": "suis",
+   "start": 23.81,
+   "end": 23.89
+  },
+  {
+   "text": "sur",
+   "start": 23.89,
+   "end": 24.05
+  },
+  {
+   "text": "une",
+   "start": 24.05,
+   "end": 24.15
+  },
+  {
+   "text": "échelle",
+   "start": 24.15,
+   "end": 24.41
+  },
+  {
+   "text": "?",
+   "start": 24.41,
+   "end": 24.63
+  },
+  {
+   "text": "Le",
+   "start": 24.661,
+   "end": 24.801
+  },
+  {
+   "text": "système",
+   "start": 24.801,
+   "end": 25.101
+  },
+  {
+   "text": "qualifie",
+   "start": 25.28,
+   "end": 25.601
+  },
+  {
+   "text": "le",
+   "start": 25.601,
+   "end": 25.721
+  },
+  {
+   "text": "chantier",
+   "start": 25.721,
+   "end": 26.141
+  },
+  {
+   "text": "et",
+   "start": 26.41,
+   "end": 26.481
+  },
+  {
+   "text": "planifie",
+   "start": 26.602,
+   "end": 27.021
+  },
+  {
+   "text": "ton",
+   "start": 27.072,
+   "end": 27.201
+  },
+  {
+   "text": "rappel.",
+   "start": 27.37,
+   "end": 27.541
+  },
+  {
+   "text": "Donc",
+   "start": 27.772,
+   "end": 28.006
+  },
+  {
+   "text": "mon",
+   "start": 28.092,
+   "end": 28.266
+  },
+  {
+   "text": "carnet",
+   "start": 28.266,
+   "end": 28.626
+  },
+  {
+   "text": "ne",
+   "start": 28.626,
+   "end": 28.746
+  },
+  {
+   "text": "dépend",
+   "start": 28.746,
+   "end": 29.026
+  },
+  {
+   "text": "plus",
+   "start": 29.201,
+   "end": 29.346
+  },
+  {
+   "text": "du",
+   "start": 29.346,
+   "end": 29.466
+  },
+  {
+   "text": "hasard.",
+   "start": 29.466,
+   "end": 29.806
+  },
+  {
+   "text": "Commente",
+   "start": 30.042,
+   "end": 30.456
+  },
+  {
+   "text": "CLIENTS,",
+   "start": 30.703,
+   "end": 31.056
+  },
+  {
+   "text": "je",
+   "start": 31.364,
+   "end": 31.424
+  },
+  {
+   "text": "te",
+   "start": 31.364,
+   "end": 31.436
+  },
+  {
+   "text": "montre",
+   "start": 31.436,
+   "end": 31.616
+  },
+  {
+   "text": "comment",
+   "start": 31.616,
+   "end": 31.876
+  },
+  {
+   "text": "stabiliser",
+   "start": 31.876,
+   "end": 32.476
+  },
+  {
+   "text": "tes",
+   "start": 32.476,
+   "end": 32.556
+  },
+  {
+   "text": "demandes.",
+   "start": 32.556,
+   "end": 32.996
+  }
+ ]
+}
