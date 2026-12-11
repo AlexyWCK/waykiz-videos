@@ -23,7 +23,7 @@ date,jour,format,brique,mot,metier,angle,accroche,statut,slug,essais
 2026-12-09,mercredi,3D scène vécue,B1,APPEL,electricien,script:samedi-8h,"Samedi matin huit heures, ton téléphone sonne en numéro inconnu.",programme,2026-12-09-samedi-8h,1
 2026-12-10,jeudi,3D scène vécue,B3,APPEL,electricien,script:relance-devis-vs,Ton devis reste sans réponse ? C'est la faute de ta relance.,programme,2026-12-10-relance-devis,1
 2026-12-11,vendredi,3D provocation,B4,APPEL,electricien,script:facture-electronique,"Personne te le dit, mais envoyer des PDF sera bientôt interdit.",a_revoir,2026-12-11-facture,3
-2026-12-12,samedi,3D scène vécue,B1,APPEL,plombier,script:pov-client-sms,Tu décroches avec les mains mouillées ou tu perds le chantier ?,a_faire,,0
+2026-12-12,samedi,3D scène vécue,B1,APPEL,plombier,script:pov-client-sms,Ton répondeur est en train d'offrir tes chantiers aux concurrents.,programme,2026-12-12-repondeur-concurrents,1
 2026-12-13,dimanche,3D plan,B2,APPEL,plombier,script:si-jetais-plombier,"Avant de chercher de nouveaux chantiers, arrête de dépenser en pub.",programme,2026-12-13-si-jetais-plombier,1
 2026-12-14,lundi,3D conseil,B5,CLIENTS,electricien,large : le piège de la dépendance exclusive au bouche-à-oreille,Qu'est-ce que tu fais quand ton bouche-à-oreille s'arrête net ?,a_faire,,0
 2026-12-15,mardi,3D conseil,B7,ENTRETIEN,chauffagiste,niche : les 4 étapes pour automatiser les rappels d'entretien annuel,Arrête de chercher de nouveaux chantiers quand tes entretiens dorment.,a_faire,,0
@@ -35,3 +35,4 @@ date,jour,format,brique,mot,metier,angle,accroche,statut,slug,essais
 2026-12-21,lundi,3D conseil,B1,APPEL,climaticien,niche : le conseil de Volt pour ne pas rater les urgences de chauffage,POV : ton client n'a plus de chauffage en plein décembre.,a_faire,,
 2026-12-22,mardi,3D conseil,B2,AVIS,plombier,large : structure Le pas-à-pas avec hologrammes pour automatiser les demandes d'avis,Envoie ce SMS dès que tu ranges tes outils du chantier.,a_faire,,
 2026-12-23,mercredi,3D scène vécue,B3,DEVIS,electricien,niche : structure Pris sur le fait sur l'installation d'une borne de recharge,Tu attends encore qu'il signe ton devis pour la borne électrique ?,a_faire,,
+2026-12-24,jeudi,3D scène vécue,B8,ADMIN,chauffagiste,large : structure Avant / après au bureau de nuit sur la gestion des emails,Personne te dit que tu passeras tes soirées sur les mails.,a_faire,,

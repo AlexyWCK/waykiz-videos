@@ -1,0 +1,37 @@
+== s1
+VOLT: Ton répondeur est en train d'offrir tes *chantiers* aux concurrents.
+== s2
+MARC: N'importe *quoi*. Je rappelle toujours le soir.
+== s3
+VOLT: Mets-toi à la place du *client*.
+== s4
+VOLT: Fuite d'eau, il t'appelle.
+Ça sonne dans le *vide*.
+== s5
+MARC: Il laisse un *message* ?
+== s6
+VOLT: Jamais. Il appelle le plombier *suivant*.
+== s7
+VOLT: Sauf si dans la minute, son téléphone *vibre*.
+== s8
+VOLT: Bonjour, je suis sur un chantier.
+C'est pour quels *travaux* ?
+== s9
+MARC: Le client est *rassuré* ?
+== s10
+VOLT: Il souffle. Quelqu'un l'a enfin *entendu*.
+== s11
+VOLT: Il répond : fuite sous l'évier, c'est *urgent*.
+== s12
+MARC: Et moi quand je le *rappelle* ?
+== s13
+VOLT: Tu connais le problème et son *urgence*.
+Et souvent, il t'attend au lieu d'appeler *ailleurs*.
+== s14
+MARC: Ce SMS part tout *seul* ?
+== s15
+VOLT: Dès qu'un appel n'est pas décroché.
+Fini d'offrir tes *chantiers*.
+== cta
+VOLT: Commente *APPEL*,
+je te montre la *démo*.
