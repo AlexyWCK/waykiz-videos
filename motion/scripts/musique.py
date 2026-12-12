@@ -78,8 +78,17 @@ def main():
     dur = words["duration"] + 1.0
     dst = ROOT / "public" / a.slug / "music.wav"
     if cfg.get("fichier"):
-        import subprocess
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(ROOT / cfg["fichier"]), "-t", f"{dur:.2f}", "-af", f"afade=t=out:st={dur - 1.5:.2f}:d=1.5",
+        import subprocess, urllib.request
+        src = ROOT / cfg["fichier"]
+        if not src.exists():  # morceau du catalogue pas encore téléchargé ici (GitHub) : on le prend à sa source
+            cat = json.loads((ROOT / "music" / "musiques.json").read_text(encoding="utf-8"))["morceaux"]
+            url = next(m["url"] for m in cat if m["fichier"] == cfg["fichier"])
+            src.parent.mkdir(exist_ok=True)
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            src.write_bytes(urllib.request.urlopen(req, timeout=120).read())
+        # vrai morceau (music/musiques.json) : en boucle s'il est trop court, entrée douce, sortie en fondu
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-ss", str(cfg.get("debut", 0)), "-i", str(src), "-t", f"{dur:.2f}",
+                        "-af", f"loudnorm=I=-11:TP=-1.5,afade=t=in:st=0:d=0.4,afade=t=out:st={dur - 1.5:.2f}:d=1.5",
                         "-ar", str(SR), "-ac", "2", str(dst)], check=True)
         print(dst); return
     H = HUMEURS[a.humeur or cfg.get("humeur", "calme")]

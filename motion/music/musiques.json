@@ -1,0 +1,89 @@
+{
+ "_licence": "Pixabay Content License (pixabay.com/service/license-summary) : usage commercial gratuit, sans crédit obligatoire. Choisies SANS le badge « Content ID Registered » (sinon Instagram peut signaler la vidéo). Ajouter un morceau : le poser ici et l'ajouter à cette liste avec son humeur. Les MP3 ne sont PAS dans le dépôt (public : la licence interdit de les redistribuer tels quels) : musique.py les télécharge depuis \"url\" la 1re fois.",
+ "morceaux": [
+  {
+   "fichier": "music/lofi-1.mp3",
+   "humeur": "lofi",
+   "titre": "LoFi - LoFi Music",
+   "page": "https://pixabay.com/music/lofi-lofi-lofi-music-587176/",
+   "url": "https://cdn.pixabay.com/audio/2026/08/17/audio_8beddb787c.mp3"
+  },
+  {
+   "fichier": "music/lofi-2.mp3",
+   "humeur": "lofi",
+   "titre": "Lofi Background",
+   "page": "https://pixabay.com/music/lofi-lofi-background-643152/",
+   "url": "https://cdn.pixabay.com/audio/2026/11/27/audio_57b61092d5.mp3"
+  },
+  {
+   "fichier": "music/piano-1.mp3",
+   "humeur": "piano",
+   "titre": "Emotional Piano (AtlasAudio)",
+   "page": "https://pixabay.com/music/solo-piano-emotional-piano-621564/",
+   "url": "https://cdn.pixabay.com/audio/2026/10/16/audio_ed9d4f5462.mp3"
+  },
+  {
+   "fichier": "music/piano-2.mp3",
+   "humeur": "piano",
+   "titre": "Sad Piano Emotional Rain Story (alex-morgan)",
+   "page": "https://pixabay.com/music/modern-classical-sad-piano-emotional-rain-story-575883/",
+   "url": "https://cdn.pixabay.com/audio/2026/07/28/audio_d4cb72c217.mp3"
+  },
+  {
+   "fichier": "music/motivant-1.mp3",
+   "humeur": "motivant",
+   "titre": "Corporate Motivational Explainer Video (alex-morgan)",
+   "page": "https://pixabay.com/music/corporate-corporate-motivational-explainer-video-563573/",
+   "url": "https://cdn.pixabay.com/audio/2026/07/13/audio_ee6b15682d.mp3"
+  },
+  {
+   "fichier": "music/motivant-2.mp3",
+   "humeur": "motivant",
+   "titre": "Motivational (AtlasAudio)",
+   "page": "https://pixabay.com/music/orchestral-motivational-631935/",
+   "url": "https://cdn.pixabay.com/audio/2026/11/04/audio_86e9b590fe.mp3"
+  },
+  {
+   "fichier": "music/suspense-1.mp3",
+   "humeur": "suspense",
+   "titre": "Suspense Tension Building (DELOSound)",
+   "page": "https://pixabay.com/music/suspense-suspense-tension-building-398328/",
+   "url": "https://cdn.pixabay.com/audio/2025/09/02/audio_6f84d0c769.mp3"
+  },
+  {
+   "fichier": "music/entrainant-1.mp3",
+   "humeur": "entrainant",
+   "titre": "Upbeat - Upbeat Music (The_Mountain)",
+   "page": "https://pixabay.com/music/old-school-hip-hop-upbeat-upbeat-music-567445/",
+   "url": "https://cdn.pixabay.com/audio/2026/07/14/audio_6253773ef2.mp3"
+  },
+  {
+   "fichier": "music/entrainant-2.mp3",
+   "humeur": "entrainant",
+   "titre": "Inspiring (prettyjohn1)",
+   "page": "https://pixabay.com/music/beats-inspiring-600066/",
+   "url": "https://cdn.pixabay.com/audio/2026/09/09/audio_db80355f8a.mp3"
+  },
+  {
+   "fichier": "music/chill-1.mp3",
+   "humeur": "chill",
+   "titre": "Chill - Chill Music (prettyjohn1)",
+   "page": "https://pixabay.com/music/beats-chill-chill-music-527079/",
+   "url": "https://cdn.pixabay.com/audio/2026/05/09/audio_8e47487a2e.mp3"
+  },
+  {
+   "fichier": "music/chill-2.mp3",
+   "humeur": "chill",
+   "titre": "Chill Version 2 (BombinSound)",
+   "page": "https://pixabay.com/music/beats-chill-version-2-537779/",
+   "url": "https://cdn.pixabay.com/audio/2026/06/04/audio_0193dd7f1d.mp3"
+  },
+  {
+   "fichier": "music/chill-3.mp3",
+   "humeur": "chill",
+   "titre": "Chill (prettyjohn1)",
+   "page": "https://pixabay.com/music/beats-chill-525638/",
+   "url": "https://cdn.pixabay.com/audio/2026/04/27/audio_72cb6ac3a7.mp3"
+  }
+ ]
+}

@@ -72,7 +72,11 @@ Règles : jamais deux plans de suite avec le même `move` ; champ / contrechamp 
 
 ### Musique (`musique`)
 `{"humeur": "nuit" | "calme" | "positif" | "tension", "volume": 0.22}` : musique douce composée par le code (aucun droit), qui baisse quand on parle.
-Une musique libre de droits à toi : la mettre dans `motion/music/` et écrire `{"fichier": "music/titre.mp3", "volume": 0.2}`.
+**Depuis le 12/12 (Alexy : « il faut des musiques, et pas tout le temps la même »), l'usine pose un VRAI morceau** de
+`music/musiques.json` (Pixabay, sans badge Content ID ; humeurs lofi, chill, piano, motivant, entrainant, suspense) :
+humeur selon le format, jamais un des 6 derniers films (`usine.py > choisir_musique`), volume égalisé, boucle si trop court.
+Les MP3 ne sont pas dans le dépôt public : `musique.py` les télécharge depuis leur `url` la 1re fois.
+Ajouter un morceau : l'ajouter à `musiques.json` (`fichier`, `humeur`, `url`, `page`).
 
 ### Prononciation
 `scripts/prononciation.json` (pour tous) et `reel.json > "prononciation"` (pour un reel) : ce que la voix doit DIRE à la place d'un mot écrit

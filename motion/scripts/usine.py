@@ -626,8 +626,39 @@ def modele_2d(rep):
     return rep
 
 
-def poser(slug, rep):
+HUMEURS_DU_FORMAT = {"3D provocation": ["suspense", "entrainant", "motivant"], "3D scène vécue": ["chill", "lofi", "piano"],
+                     "3D conseil": ["lofi", "motivant", "chill"], "3D plan": ["motivant", "entrainant", "piano"]}
+
+
+def choisir_musique(slug, format_=""):
+    """Alexy 12/12 : « il faut des musiques, et pas tout le temps la même ». Un vrai morceau de music/musiques.json,
+    dans une humeur qui va avec le format, jamais un des 6 derniers films."""
+    try:
+        morceaux = json.loads((ROOT / "music" / "musiques.json").read_text(encoding="utf-8"))["morceaux"]
+    except Exception:
+        return {"humeur": "nuit", "volume": 0.1}
+    recents = []
+    for d in sorted((ROOT / "reels").glob("20*"), reverse=True):
+        if d.name == slug or d.name.endswith("-2d"):
+            continue
+        try:
+            f = (json.loads((d / "reel.json").read_text(encoding="utf-8")).get("musique") or {}).get("fichier")
+        except Exception:
+            continue
+        if f:
+            recents.append(f)
+        if len(recents) >= 6:
+            break
+    libres = [m for m in morceaux if m["fichier"] not in recents] or morceaux
+    voulues = HUMEURS_DU_FORMAT.get(format_, [])
+    choix = [m for m in libres if m["humeur"] in voulues] or libres
+    m = choix[sum(map(ord, slug)) % len(choix)]
+    return {"fichier": m["fichier"], "humeur": m["humeur"], "volume": 0.13}
+
+
+def poser(slug, rep, format_=""):
     rep = modele_2d(rep) if rep.pop("_2d", False) else modele_video(rep)
+    rep["reel"]["musique"] = choisir_musique(slug, format_)
     d = ROOT / "reels" / slug
     d.mkdir(parents=True, exist_ok=True)
     (d / "script.txt").write_text(rep["script_txt"].strip() + "\n", encoding="utf-8")
@@ -742,7 +773,7 @@ def faire(ligne, deposer=True):
         slug = f"{ligne['date']}-{mot}" + ("-2d" if deux_d(ligne) else "")  # deux vidéos le même jour (3D + 2D) : jamais le même slug
         while (ROOT / "reels" / slug).exists() and slug != ligne.get("slug"):  # un nouvel essai de la même ligne réutilise son dossier
             slug += "-b"
-        poser(slug, rep)
+        poser(slug, rep, ligne.get("format", ""))
         ligne["slug"] = slug
         prog_ecrire(PROG_ROWS)
     pub = fabriquer(slug)
