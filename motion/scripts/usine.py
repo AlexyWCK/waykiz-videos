@@ -301,7 +301,15 @@ conversation (chacune répond à la précédente), une idée par réplique, mots
 
 ACCROCHE IMPOSÉE (atelier d'accroche, brand/accroches.md) : la 1re réplique du film est « {ligne['accroche']} » (presque mot pour mot),
 dite face au spectateur. Le plan s1 contient "accroche": {{"texte": "{ligne.get('titre_accroche', '')}"}} : le titre énorme à l'écran dès la 1re image
-(6 à 9 mots, `|` = retour à la ligne, *mot fort*). Dès la 1re image on VOIT l'enjeu (l'objet du problème), en plan serré qui bouge.
+(4 à 7 mots, `|` = retour à la ligne, *mot fort*). Pendant le plan s1 le titre est SEUL à l'écran (pas de sous-titre, Alexy 12/12) :
+s1 ne contient QUE la phrase d'accroche (12 mots max, moins de 3 secondes), puis on coupe sur la réaction.
+Dès la 1re image on VOIT l'enjeu (l'objet du problème), en plan serré qui bouge.
+SCRIPT DE QUALITÉ (Alexy 12/12 : « bon hook, bon script, vidéo propre ») : chaque réplique répond à la précédente ET ouvre
+la suivante (une question, un « mais », un chiffre qui intrigue) ; pas une phrase générique (« c'est important », « gagner du temps ») :
+du concret du métier (le client, l'heure, l'objet, la somme) ; la réponse promise par l'accroche arrive au dernier tiers, pas avant ;
+la chute se dit en 8 mots max et donne envie de l'envoyer à un collègue.
+AMBIANCES (catalogue.md > Ambiances) : sans rien préciser, le film passe de la nuit à l'heure bleue puis à l'aube ; ajoute
+"ambiance" à un plan seulement pour marquer un tournant (lampe pour un aveu, neon pour la révélation), 3 ambiances max.
 Juste après, la tension : l'artisan conteste ou réagit, et la réponse n'arrive qu'à la fin (boucle ouverte).
 LARGE PUIS NICHÉ (Alexy, 01/12) : l'accroche et les premiers plans parlent à tout artisan ou indépendant ; plus la vidéo avance,
 plus elle se resserre sur le métier ({ligne['metier']}) : ses chantiers, ses mots, sa ville, et l'appel de la fin pour lui.
@@ -409,6 +417,9 @@ def relire(rep, ligne):
 Tu n'as pas accès aux fichiers : les voici. Réponds en JSON :
 {{"note": <sur 10>, "viralite": <sur 100>, "note_accroche": <sur 100 : réplique + titre à l'écran + 1re image, grille de accroches.md>, "pourquoi": "1 ligne pour Telegram", "correctifs": ["…", "…"]}}
 
+CONTRÔLE DU DÉBUT (Alexy 12/12) : le plan s1 ne contient que la phrase d'accroche (12 mots max) et un titre de 4 à 7 mots qui se
+comprend SANS le son (pas de sous-titre pendant le titre) ; sinon note_accroche 80 max et un correctif précis.
+Une réplique générique ou qui ne répond pas à la précédente = un correctif.
 === accroches.md (la grille du hook : sois dur, c'est elle qui fait les vues) ===
 {lire('brand/accroches.md').split('## Atelier du', 1)[0]}
 === histoires.md ===
@@ -452,7 +463,7 @@ def atelier_accroche(ligne):
     """Alexy, 30/11 : « on veut le million de vues, travaille le hook, analyse constamment ». 10 accroches de modèles
     différents, notées sur la grille de brand/accroches.md ; on garde la meilleure si elle fait 90 ou plus (2 essais)."""
     alexy = script_alexy(ligne)
-    retour, meilleure = "", None
+    retour, meilleure, finalistes = "", None, []
     for essai in range(2):
         r = demander(f"""Tu es le meilleur auteur de hooks de vidéos courtes en France (Reels, TikTok), pour des artisans.
 {lire('brand/accroches.md').split('## Atelier du', 1)[0]}
@@ -469,16 +480,43 @@ le modèle, la note sur 100 avec la grille (sois dur : 90+ seulement si un élec
 Réponds en JSON : {{"accroches": [{{"accroche": "...", "titre_ecran": "...", "modele": "...", "note": 0, "pourquoi": "..."}}]}}""",
                      json_out=True, temperature=0.9)
         cands = sorted(r.get("accroches") or [], key=lambda c: -int(c.get("note", 0) or 0))
+        finalistes = (finalistes + cands[:4])[-6:]
         if cands and (not meilleure or int(cands[0].get("note", 0) or 0) > int(meilleure.get("note", 0) or 0)):
             meilleure = cands[0]
         if meilleure and int(meilleure.get("note", 0) or 0) >= 90:
             break
         retour = "Aucune n'atteint 90 : écris 10 nouvelles accroches plus fortes (plus d'enjeu, plus de tension, une boucle ouverte)."
+    meilleure = jury_accroche(ligne, finalistes) or meilleure
     if meilleure:
         print(f"  accroche ({meilleure.get('note')}/100, {meilleure.get('modele')}) : {meilleure.get('accroche')}")
         ligne["accroche"] = meilleure["accroche"]
         ligne["titre_accroche"] = meilleure.get("titre_ecran") or ""
     return meilleure
+
+
+def jury_accroche(ligne, finalistes):
+    """Alexy 12/12 : de meilleurs hooks. L'auteur se note lui-même (trop gentil) : un 2e regard, celui d'un artisan qui scrolle
+    à 21 h, départage les meilleures accroches. On garde son choix s'il fait 90 ou plus."""
+    if len(finalistes) < 2:
+        return None
+    liste = "\n".join(f"{i + 1}. {c.get('accroche')} | titre : {c.get('titre_ecran')}" for i, c in enumerate(finalistes))
+    try:
+        r = demander(f"""Tu es {ligne['metier']} à ton compte, 45 ans, il est 21 h, tu scrolles Instagram sur ton canapé après ta journée.
+Tu vois défiler ces débuts de vidéos (la phrase dite + le gros titre à l'écran, SANS sous-titre) :
+{liste}
+Pour chacune : t'arrêtes-tu de scroller (oui/non) et pourquoi en 6 mots ? Le titre se comprend-il en 1 seconde sans le son ?
+Puis choisis LA meilleure et note-la sur 100 (90+ = tu t'arrêtes à coup sûr). Tu peux raccourcir son titre (4 à 7 mots, | et *mot fort*).
+Réponds en JSON : {{"choix": <numéro>, "note": 0, "titre_ecran": "...", "pourquoi": "..."}}""", json_out=True, temperature=0.4)
+        c = dict(finalistes[int(r.get("choix", 0)) - 1])
+    except Exception as e:
+        print("  jury d'accroche indisponible :", str(e)[:120])
+        return None
+    if int(r.get("note", 0) or 0) < 90:
+        return None
+    c["note"], c["pourquoi"] = r.get("note"), "jury : " + str(r.get("pourquoi", ""))
+    if r.get("titre_ecran"):
+        c["titre_ecran"] = r["titre_ecran"]
+    return c
 
 
 def ecrire(ligne):

@@ -18,7 +18,7 @@ export const CAST_GLB: Record<string, string> = {
 };
 // par défaut : les personnages ronds à facettes (person.tsx). Un modèle 3D Quaternius seulement si "modele" est donné.
 export const glbOf = (m: { who: string; modele?: string }) => (m.who === "volt" ? undefined : m.modele);
-import { SETS, SET_LOOK, type SetId } from "./sets";
+import { AMBIANCES, SETS, SET_LOOK, ambianceDuPlan, type SetId } from "./sets";
 import { Card, HoloCtx, type CardSpec } from "../ui/Cards";
 import { FinPlein, SmsPlein } from "../ui/Plein";
 import { BRAND } from "../theme";
@@ -44,6 +44,7 @@ export type Transition = "coupe" | "flash" | "fouet" | "zoom" | "noir" | "rembob
 export type ShotSpec = {
   set: SetId; cast?: CastMember[]; cam?: Cam; card?: CardSpec; flou?: number;
   objets?: Objet[]; textes?: Texte[]; transition?: Transition;
+  ambiance?: string; // nuit | heure_bleue | aube | neon | lampe (décor nuit_modele) ; sinon suit l'histoire
 };
 
 const hash = (s: string) => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 997, 7);
@@ -89,7 +90,8 @@ export const Shot: React.FC<{ spec: ShotSpec }> = ({ spec: spec0 }) => {
   const { width, height, fps } = useVideoConfig();
   const t = frame / fps;
   const cast = spec.cast ?? [];
-  const look = SET_LOOK[spec.set];
+  const A = spec.set === "nuit_modele" ? AMBIANCES[ambianceDuPlan(spec.ambiance, index, reel.words.scenes.length)] : undefined;
+  const look = A ? { bg: A.bg, fog: A.fog } : SET_LOOK[spec.set];
   const SetC = SETS[spec.set];
   const safeCue = (w?: string) => { if (!w) return -1; try { return cue(w); } catch { return -1; } };
 
@@ -253,10 +255,10 @@ export const Shot: React.FC<{ spec: ShotSpec }> = ({ spec: spec0 }) => {
           <color attach="background" args={[look.bg]} />
           <fog attach="fog" args={fogArgs} />
           <CameraRig cam={camObj} />
-          <SetC f={frame} />
-          <directionalLight position={[tgt.x - Math.sin(yaw) * 3, tgt.y + 2.5, tgt.z - Math.cos(yaw) * 3]} intensity={0.9} color="#9DB4FF" />
+          <SetC f={frame} amb={A ? ambianceDuPlan(spec.ambiance, index, reel.words.scenes.length) : undefined} />
+          <directionalLight position={[tgt.x - Math.sin(yaw) * 3, tgt.y + 2.5, tgt.z - Math.cos(yaw) * 3]} intensity={A ? A.rim[0] : 0.9} color={A ? A.rim[1] : "#9DB4FF"} />
           {/* lumière de face (key) qui suit la caméra : les visages sont toujours lisibles */}
-          <directionalLight position={[camObj.position.x + Math.cos(yaw) * 1.2, camObj.position.y + 1.2, camObj.position.z - Math.sin(yaw) * 1.2]} intensity={spec.set === "nuit_modele" ? 1.1 : 1.6} color={spec.set === "nuit_modele" ? "#FFC890" : "#FFE8D2"} />
+          <directionalLight position={[camObj.position.x + Math.cos(yaw) * 1.2, camObj.position.y + 1.2, camObj.position.z - Math.sin(yaw) * 1.2]} intensity={A ? A.key[0] : 1.6} color={A ? A.key[1] : "#FFE8D2"} />
           <pointLight position={[camObj.position.x, camObj.position.y, camObj.position.z]} intensity={spec.set === "nuit_modele" ? 0.35 : 1.2} distance={6} color="#FFFFFF" />
           {(spec.objets ?? []).map((o, k) => {
             if (o.type === "telephone") {
@@ -327,7 +329,8 @@ export const Shot: React.FC<{ spec: ShotSpec }> = ({ spec: spec0 }) => {
           })}
         </ThreeCanvas>
       </div>
-      {/* étalonnage : vignette + grain */}
+      {/* étalonnage : halo de l'ambiance (lumière douce venue du haut), vignette, grain */}
+      {A && <div style={{ position: "absolute", inset: 0, mixBlendMode: "screen", background: `radial-gradient(ellipse 90% 55% at 70% 8%, ${A.halo}, transparent 70%)` }} />}
       <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse at 50% 42%, transparent 42%, rgba(0,0,0,0.6) 100%)" }} />
       <svg style={{ position: "absolute", inset: 0, width: "100%", height: "100%", opacity: 0.07, mixBlendMode: "overlay" }}>
         <filter id={`grain${frame}`}><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={frame % 97} /></filter>

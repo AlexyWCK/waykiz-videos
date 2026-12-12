@@ -7,8 +7,10 @@ le hook. Après publication, `reel-bilan` compare la rétention à 3 s au hook c
 
 ## Les 3 couches du hook (les 3 doivent dire la même chose dès la 1re image)
 1. **La phrase dite** (1re réplique) : 12 mots max, en « tu », face caméra, pas d'intro.
-2. **Le titre à l'écran** (`"accroche": {"texte": "…"}` sur le plan 1) : 6 à 9 mots, énorme, le mot fort en jaune (`*mot*`).
-   Ce n'est pas le sous-titre : c'est l'idée choc en plus court, lisible sans le son.
+2. **Le titre à l'écran** (`"accroche": {"texte": "…"}` sur le plan 1) : 4 à 7 mots, énorme, le mot fort en jaune (`*mot*`).
+   Ce n'est pas le sous-titre : c'est l'idée choc en plus court, lisible sans le son. Il est SEUL à l'écran pendant le plan 1
+   (pas de sous-titre en même temps, Alexy 12/12) ; le plan 1 = la seule phrase d'accroche, moins de 3 s, puis on coupe.
+   Un 2e regard (« jury » : un artisan qui scrolle à 21 h) départage les meilleures accroches dans l'usine.
 3. **L'image** : dès la 1re image on voit l'enjeu (la mauvaise photo, le devis, le téléphone), en plan serré qui bouge.
    Jamais un plan large sombre où rien ne se passe.
 

@@ -113,11 +113,20 @@ node render.mjs <slug>
 ..\.venv\Scripts\python scripts\finish.py out\<slug>.mp4
 ```
 
-### Titre d'accroche (obligatoire au plan 1, 3D et 2D ; Alexy 30/11)
-`"accroche": { "texte": "Cette photo fait | *fuir tes clients*", "top": 290 }` dans le plan s1 : un énorme texte blanc contour noir,
+### Titre d'accroche (obligatoire au plan 1, 3D et 2D ; Alexy 30/11 et 12/12)
+`"accroche": { "texte": "Plus personne | *ne t'appelle* ?" }` dans le plan s1 : un énorme texte blanc contour noir,
 le `*mot fort*` en jaune, `|` = retour à la ligne, là dès la 1re image (petit coup de zoom), effacé à la fin du plan.
-6 à 9 mots : l'idée choc de la 1re réplique, en plus court. En 2D, pas d'écran VS au plan 1 (il se chevaucherait) : le VS
-arrive au plan suivant. Code : `src/ui/Accroche.tsx`. Grille et modèles : `brand/accroches.md`.
+**Pendant ce plan, le titre est SEUL à l'écran** : pas de sous-titre (Alexy 12/12 : les deux ensemble « font un truc bizarre »).
+Donc : le titre doit se comprendre sans le son ; **4 à 7 mots**, lignes de 13 signes max (le moteur recoupe, mais un titre
+court est énorme) ; le plan s1 = UNE réplique courte (la phrase d'accroche, 12 mots max, 3 s max) puis on coupe.
+En 2D, pas d'écran VS au plan 1. Code : `src/ui/Accroche.tsx`. Grille et modèles : `brand/accroches.md`.
+
+### Ambiances (décor nuit_modele ; Alexy 12/12 : « améliorer le fond, quelques changements d'ambiance proprement »)
+Sans rien préciser, le film suit son histoire : **nuit** (1er tiers, le problème), **heure_bleue** (le milieu, on comprend),
+**aube** (la fin, la solution et le CTA) : ciel en dégradé, ville, contre-jour et halo changent avec.
+Un plan peut forcer la sienne : `"ambiance": "nuit" | "heure_bleue" | "aube" | "neon" | "lampe"` (lampe = intime, gros plan
+sur un aveu ; neon = la révélation, le chiffre qui choque). 3 ambiances max par film, on change à un tournant de l'histoire,
+jamais à chaque plan. Code : `src/three/sets.tsx > AMBIANCES`.
 
 ### Bandeau et compteur (la clarté en 2 s, voir histoires.md)
 Dans un plan, hérités par les plans suivants tant qu'on ne les change pas ; cachés sur la carte `fin`.

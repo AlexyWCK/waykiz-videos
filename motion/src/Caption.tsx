@@ -112,6 +112,8 @@ export const Caption: React.FC = () => {
   const t = useCurrentFrame() / fps;
   const sc = [...reel.words.scenes].reverse().find((x) => x.from <= t);
   if (sc && reel.config.shots?.[sc.id]?.card?.type === "fin") return null;
+  // Alexy 12/12 : pendant le plan du titre d'accroche, le titre est seul à l'écran (pas de sous-titre par-dessus)
+  if (sc && (reel.config.shots?.[sc.id] as any)?.accroche && !String(reel.config.shots?.[sc.id]?.set ?? "").startsWith("sk_")) return null;
   if (theme.caption.style === "aucun") return null; // le plan affiche lui-même sa phrase (style explicatif)
   if (theme.caption.style === "boite") return <BoiteCaption />;
   if ((theme.caption.style as string) === "pop") return <PopCaption />;

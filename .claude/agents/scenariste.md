@@ -18,7 +18,7 @@ Lis une seule fois, et rien d'autre :
 Pour chaque pitch ou script reçu :
 1. **`script.txt`** : une conversation à deux, MARC et VOLT, avec 12 à 15 scènes + `cta` et 95 à 125 mots.
    - **Contenu** :
-     - **Le hook d'abord** (Alexy 30/11, `brand/accroches.md`) : écris 10 accroches de modèles différents, note-les sur la grille, garde la meilleure (90 minimum) comme 1re réplique, et mets son titre court dans le plan s1 : `"accroche": {"texte": "Ligne 1 | *mot fort*"}`. Dès la 1re image, l'enjeu se voit (plan serré, objet du problème).
+     - **Le hook d'abord** (Alexy 30/11, `brand/accroches.md`) : écris 10 accroches de modèles différents, note-les sur la grille, garde la meilleure (90 minimum) comme 1re réplique, et mets son titre court dans le plan s1 : `"accroche": {"texte": "Ligne 1 | *mot fort*"}` (4 à 7 mots ; il est seul à l'écran, sans sous-titre, pendant s1 : s1 = la seule phrase d'accroche, moins de 3 s ; Alexy 12/12). Dès la 1re image, l'enjeu se voit (plan serré, objet du problème).
      - Si c'est un script d'Alexy (`brand/scripts-alexy.md`), garde ses phrases clés, son ordre et son CTA presque mot pour mot, réparti en dialogue. Son hook est une des 10 candidates : s'il ne gagne pas, il passe en 2e ou 3e réplique.
      - Marc dit le hook quand c'est sa situation, pose les questions du spectateur et relance (« Pourquoi ? », « C'est tout ? », « Et … alors ? »).
      - Volt répond court et net.

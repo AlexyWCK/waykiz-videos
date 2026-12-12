@@ -1,6 +1,7 @@
 // Les décors 3D de la niche (chantier, cuisine, bureau de nuit, rue + camion, atelier) et leur lumière.
 // Chaque décor a un "sol" à y=0 ; les personnages se placent dessus en x/z (mètres). La caméra regarde vers -z.
 import React from "react";
+import * as THREE from "three";
 import { Box, CityWindows, Flakes, Gem, Laptop, Mat, rng } from "./kit";
 
 export type SetId = "bureau_nuit" | "chantier" | "cuisine" | "rue" | "atelier" | "salon" | "appart_nuit" | "nuit_modele";
@@ -14,6 +15,47 @@ export const SET_LOOK: Record<SetId, { bg: string; fog: [string, number, number]
   rue: { bg: "#8EC5F0", fog: ["#BFDDF3", 12, 40] },
   atelier: { bg: "#2A2220", fog: ["#2A2220", 6, 16] },
   salon: { bg: "#4A4070", fog: ["#4A4070", 7, 18] },
+};
+
+// Les AMBIANCES du décor de nuit (Alexy 12/12 : « améliorer le fond, quelques changements d'ambiance, proprement »).
+// Un plan peut choisir la sienne ("ambiance" dans reel.json) ; sinon le film suit l'histoire : nuit (le problème),
+// heure bleue (on comprend), aube (la solution et le CTA). Voir motion/docs/catalogue.md > Ambiances.
+export type Ambiance = "nuit" | "heure_bleue" | "aube" | "neon" | "lampe";
+export type AmbianceLook = {
+  bg: string; fog: [string, number, number];
+  ciel: [string, string, string];          // haut, milieu, horizon
+  amb: [number, string];                    // lumière d'ambiance
+  rim: [number, string];                    // contre-jour (détache les persos du fond)
+  key: [number, string];                    // lumière de face
+  fenetres: [string, string];               // fenêtres de la ville
+  lampe: number;                            // force de la lampe de table
+  halo: string;                             // halo de lumière posé sur l'image (étalonnage)
+};
+export const AMBIANCES: Record<Ambiance, AmbianceLook> = {
+  nuit:        { bg: "#03050F", fog: ["#050A1E", 8, 24], ciel: ["#02040E", "#071234", "#16245C"], amb: [0.22, "#3346B8"], rim: [1.6, "#6E8DFF"], key: [1.2, "#FFC890"], fenetres: ["#F0B868", "#8FC1FF"], lampe: 3.2, halo: "rgba(80,120,255,0.18)" },
+  heure_bleue: { bg: "#0A1436", fog: ["#13214F", 9, 26], ciel: ["#0B1640", "#2A3F8F", "#7D86C9"], amb: [0.38, "#5A6FE0"], rim: [1.9, "#9FB8FF"], key: [1.3, "#FFD6A8"], fenetres: ["#FFD08A", "#BFD8FF"], lampe: 2.6, halo: "rgba(140,160,255,0.22)" },
+  aube:        { bg: "#1A0F1C", fog: ["#3A2234", 9, 26], ciel: ["#1C1838", "#7A3E5C", "#FF9A5A"], amb: [0.42, "#C98A9A"], rim: [2.2, "#FFB070"], key: [1.4, "#FFE0B8"], fenetres: ["#FFDDA0", "#FFC6A0"], lampe: 1.8, halo: "rgba(255,150,80,0.22)" },
+  neon:        { bg: "#0A0418", fog: ["#1A0B33", 8, 22], ciel: ["#07031A", "#2A0F5A", "#5A1E8F"], amb: [0.3, "#7A3DFF"], rim: [2.2, "#3DE0FF"], key: [1.15, "#FFB8E0"], fenetres: ["#FF6AD5", "#4DE3FF"], lampe: 2.4, halo: "rgba(180,80,255,0.2)" },
+  lampe:       { bg: "#050304", fog: ["#0C0806", 6, 16], ciel: ["#030205", "#0A0A1C", "#1A1830"], amb: [0.12, "#6A4A3A"], rim: [1.2, "#FFB060"], key: [1.0, "#FFB878"], fenetres: ["#C99050", "#6A88C0"], lampe: 4.2, halo: "rgba(255,170,90,0.16)" },
+};
+export const ambianceDuPlan = (choisie: string | undefined, index: number, total: number): Ambiance => {
+  if (choisie && choisie in AMBIANCES) return choisie as Ambiance;
+  const p = total > 1 ? index / (total - 1) : 0;
+  return p < 0.34 ? "nuit" : p < 0.7 ? "heure_bleue" : "aube";
+};
+
+/** ciel en dégradé (texture faite une fois par ambiance) */
+const cielCache: Record<string, THREE.CanvasTexture> = {};
+const CielDegrade: React.FC<{ c: [string, string, string] }> = ({ c }) => {
+  const k = c.join();
+  if (!cielCache[k]) {
+    const cv = document.createElement("canvas"); cv.width = 4; cv.height = 256;
+    const g = cv.getContext("2d")!; const gr = g.createLinearGradient(0, 0, 0, 256);
+    gr.addColorStop(0, c[0]); gr.addColorStop(0.55, c[1]); gr.addColorStop(1, c[2]);
+    g.fillStyle = gr; g.fillRect(0, 0, 4, 256);
+    cielCache[k] = new THREE.CanvasTexture(cv); cielCache[k].colorSpace = THREE.SRGBColorSpace;
+  }
+  return <mesh position={[0, 2, -4.2]}><planeGeometry args={[14, 6]} /><meshBasicMaterial map={cielCache[k]} fog={false} /></mesh>;
 };
 
 const Room: React.FC<{ wall: string; floor: string; w?: number; d?: number; h?: number; side?: string }> = ({ wall, floor, w = 8, d = 6, h = 3, side }) => (
@@ -213,18 +255,20 @@ const Rain: React.FC<{ f: number; n?: number; area: [number, number, number, num
 // appartement de nuit (le décor des références) : baie vitrée sur la ville sous la pluie, table ronde et sa lampe chaude,
 // un fauteuil. Places : patron assis au fauteuil (-0.75, -1.25) rot 35, pose "assis" ; Volt posé sur la table (0.25, -1.05) y 0.72
 // ou par terre à droite (0.9, -0.9) ; projecteur d'hologramme au centre de la table (0, 0.74, -1.1).
-export const AppartNuit: React.FC<{ f: number; sobre?: boolean }> = ({ f, sobre }) => (
+export const AppartNuit: React.FC<{ f: number; sobre?: boolean; amb?: Ambiance }> = ({ f, sobre, amb }) => {
+  const A = amb ? AMBIANCES[amb] : undefined;
+  return (
   <group>
-    <ambientLight intensity={sobre ? 0.16 : 0.35} color={sobre ? "#2A3A9A" : "#4F64FF"} />
+    <ambientLight intensity={A ? A.amb[0] : sobre ? 0.16 : 0.35} color={A ? A.amb[1] : sobre ? "#2A3A9A" : "#4F64FF"} />
     {sobre && <pointLight position={[0.1, 1.45, -0.55]} intensity={2.2} distance={2.6} color="#FFB060" />}
     <directionalLight position={[1.5, 3.5, -4]} intensity={sobre ? 0.55 : 1.1} color="#7C95FF" castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0008} shadow-normalBias={0.02} />
-    <pointLight position={[0.35, 1.25, -1.05]} intensity={3.2} distance={3.6} color="#FFB35C" castShadow />
+    <pointLight position={[0.35, 1.25, -1.05]} intensity={A ? A.lampe : 3.2} distance={3.6} color="#FFB35C" castShadow />
     <pointLight position={[-1.6, 2.2, 0.8]} intensity={0.6} distance={5} color="#9AA8FF" />
     <Room wall="#0E1430" floor="#121731" side="#10162E" d={9.4} />
     {/* baie vitrée : la ville, ses fenêtres allumées et la pluie */}
     <mesh position={[0, 1.45, -2.96]}><boxGeometry args={[6.2, 2.6, 0.02]} /><meshStandardMaterial color="#0B1848" transparent opacity={0.22} roughness={0.1} /></mesh>
     {/* ciel de nuit derrière la ville */}
-    <mesh position={[0, 2, -4.2]}><planeGeometry args={[14, 6]} /><meshBasicMaterial color={sobre ? "#040A26" : "#0A1A5C"} /></mesh>
+    {A ? <CielDegrade c={A.ciel} /> : <mesh position={[0, 2, -4.2]}><planeGeometry args={[14, 6]} /><meshBasicMaterial color={sobre ? "#040A26" : "#0A1A5C"} /></mesh>}
     {[-3, -1.5, 0, 1.5, 3].map((x) => <Box key={x} s={[0.07, 2.7, 0.09]} p={[x, 1.45, -2.9]} c="#06080F" />)}
     <Box s={[6.3, 0.09, 0.1]} p={[0, 2.78, -2.9]} c="#06080F" />
     <Box s={[6.3, 0.09, 0.1]} p={[0, 0.14, -2.9]} c="#06080F" />
@@ -235,8 +279,8 @@ export const AppartNuit: React.FC<{ f: number; sobre?: boolean }> = ({ f, sobre 
     {[-3.6, -2.7, -1.9, -1.0, -0.2, 0.7, 1.5, 2.4, 3.3].map((x, i) => (
       <Box key={`b${x}`} s={[0.7, 2.2 + (i * 37 % 5) * 0.35, 0.2]} p={[x, 0.6 + (i * 37 % 5) * 0.17, -4.0]} c="#0B1230" shadow={false} />
     ))}
-    <CityWindows seed={7} n={sobre ? 700 : 420} area={[-3.6, 0.3, 3.6, 1.75]} z={-3.88} color={sobre ? "#E7B56A" : "#D99A45"} size={sobre ? 0.13 : 0.22} />
-    <CityWindows seed={9} n={sobre ? 260 : 120} area={[-3.6, 0.4, 3.6, 1.7]} z={-3.89} color="#8FC1FF" size={sobre ? 0.12 : 0.22} />
+    <CityWindows seed={7} n={sobre ? 700 : 420} area={[-3.6, 0.3, 3.6, 1.75]} z={-3.88} color={A ? A.fenetres[0] : sobre ? "#E7B56A" : "#D99A45"} size={sobre ? 0.13 : 0.22} />
+    <CityWindows seed={9} n={sobre ? 260 : 120} area={[-3.6, 0.4, 3.6, 1.7]} z={-3.89} color={A ? A.fenetres[1] : "#8FC1FF"} size={sobre ? 0.12 : 0.22} />
     <CityWindows seed={13} n={sobre ? 120 : 200} area={[-3.2, 0.3, 3.2, 1.6]} z={-3.41} color="#E0A85A" size={sobre ? 0.16 : 0.28} />
     {!sobre && <Rain f={f} area={[-3, 0.2, 3, 2.8]} z={-3.1} />}
     {/* pile de dossiers sur la table (vidéos modèles) */}
@@ -286,8 +330,9 @@ export const AppartNuit: React.FC<{ f: number; sobre?: boolean }> = ({ f, sobre 
     <Box s={[0.9, 1.6, 0.3]} p={[-2.6, 0.8, -2.5]} c="#15192C" />
     {[0.45, 0.9, 1.35].map((y) => <Box key={y} s={[0.8, 0.03, 0.28]} p={[-2.6, y, -2.4]} c="#20253A" />)}
   </group>
-);
+  );
+};
 
-export const SETS: Record<SetId, React.FC<{ f: number }>> = {
-  appart_nuit: AppartNuit, nuit_modele: ({ f }) => <AppartNuit f={f} sobre />, bureau_nuit: BureauNuit, chantier: Chantier, cuisine: Cuisine, rue: Rue, atelier: Atelier, salon: Salon,
+export const SETS: Record<SetId, React.FC<{ f: number; amb?: Ambiance }>> = {
+  appart_nuit: AppartNuit, nuit_modele: ({ f, amb }) => <AppartNuit f={f} sobre amb={amb} />, bureau_nuit: BureauNuit, chantier: Chantier, cuisine: Cuisine, rue: Rue, atelier: Atelier, salon: Salon,
 };
