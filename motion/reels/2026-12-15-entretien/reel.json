@@ -27,8 +27,9 @@
     }
   },
   "musique": {
-    "humeur": "nuit",
-    "volume": 0.1
+    "fichier": "music/lofi-1.mp3",
+    "humeur": "lofi",
+    "volume": 0.13
   },
   "shots": {
     "s1": {

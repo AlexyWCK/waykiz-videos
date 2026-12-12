@@ -88,7 +88,7 @@
    "block": 2,
    "spk": "volt",
    "start": 3.08,
-   "end": 3.3
+   "end": 3.28
   },
   {
    "w": "Franchement",
@@ -137,7 +137,7 @@
    "block": 5,
    "spk": "volt",
    "start": 5.48,
-   "end": 5.66
+   "end": 5.68
   },
   {
    "w": "T'es",
@@ -226,7 +226,7 @@
    "block": 9,
    "spk": "marc",
    "start": 8.2,
-   "end": 8.42
+   "end": 8.4
   },
   {
    "w": "du",
@@ -387,8 +387,8 @@
    "scene": 5,
    "block": 14,
    "spk": "marc",
-   "start": 12.975,
-   "end": 13.095
+   "start": 13.06,
+   "end": 13.11
   },
   {
    "w": "fais",
@@ -559,7 +559,7 @@
    "block": 20,
    "spk": "volt",
    "start": 17.797,
-   "end": 18.161
+   "end": 17.937
   },
   {
    "w": "quand",
@@ -704,8 +704,8 @@
    "scene": 10,
    "block": 26,
    "spk": "volt",
-   "start": 22.466,
-   "end": 22.946
+   "start": 22.46,
+   "end": 22.66
   },
   {
    "w": "le",
@@ -827,7 +827,7 @@
    "block": 30,
    "spk": "volt",
    "start": 26.164,
-   "end": 26.604
+   "end": 26.344
   },
   {
    "w": "une",
@@ -965,7 +965,7 @@
    "block": 36,
    "spk": "volt",
    "start": 30.626,
-   "end": 31.12
+   "end": 31.1
   },
   {
    "w": "ENTRETIEN",
@@ -973,7 +973,7 @@
    "block": 36,
    "spk": "volt",
    "key": true,
-   "start": 31.12,
+   "start": 31.1,
    "end": 31.78
   },
   {
@@ -1331,12 +1331,12 @@
    "id": "s5",
    "firstWord": 35,
    "from": 9.666,
-   "to": 12.895
+   "to": 12.98
   },
   {
    "id": "s6",
    "firstWord": 47,
-   "from": 12.895,
+   "from": 12.98,
    "to": 13.521
   },
   {
@@ -1395,8 +1395,8 @@
   }
  ],
  "synchro": {
-  "mots_cales": 118,
+  "mots_cales": 121,
   "mots": 129,
-  "taux": 0.915
+  "taux": 0.938
  }
 }

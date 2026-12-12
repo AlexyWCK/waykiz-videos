@@ -32,3 +32,6 @@ brand/telegram.md
 brand/evorating-api-reels.md
 *.log
 out.txt
+
+# musique de chaque film : morceaux Pixabay, pas de redistribution dans le dépôt public (refaite à chaque fabrication)
+motion/public/*/music.wav

@@ -27,8 +27,9 @@
     }
   },
   "musique": {
-    "humeur": "nuit",
-    "volume": 0.1
+    "fichier": "music/chill-2.mp3",
+    "humeur": "chill",
+    "volume": 0.13
   },
   "shots": {
     "s1": {
