@@ -1,0 +1,601 @@
+{
+ "text": "Appelle ton propre numéro maintenant, et imagine que ta cuisine déborde. Je sais ce qui se passe. Ça sonne dans le vide, puis mon répondeur. Exactement. Et le client trempé, il fait quoi ? Il laisse un message bien paniqué ? Jamais. Il raccroche et appelle le premier plombier qui répond. Mais sous un évier, je ne peux pas décrocher ! C'est pas toi qui réponds. C'est ton téléphone. Un message en direct ? Un SMS part dans la minute avec ton lien de rappel. Et le client avec sa fuite ? Il clique sur ton lien, et il arrête d'appeler ailleurs. Attends. Je teste sur mon propre numéro. Commente APPEL, j'installe ce système sur ton téléphone de plombier.",
+ "duration": 30.259,
+ "segments": [
+  {
+   "text": "Appelle",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "text": "ton",
+   "start": 0.427,
+   "end": 0.54
+  },
+  {
+   "text": "propre",
+   "start": 0.619,
+   "end": 0.8
+  },
+  {
+   "text": "numéro",
+   "start": 0.811,
+   "end": 1.16
+  },
+  {
+   "text": "maintenant,",
+   "start": 1.16,
+   "end": 1.58
+  },
+  {
+   "text": "et",
+   "start": 2.091,
+   "end": 2.151
+  },
+  {
+   "text": "imagine",
+   "start": 2.091,
+   "end": 2.44
+  },
+  {
+   "text": "que",
+   "start": 2.44,
+   "end": 2.66
+  },
+  {
+   "text": "ta",
+   "start": 2.66,
+   "end": 2.8
+  },
+  {
+   "text": "cuisine",
+   "start": 2.88,
+   "end": 3.12
+  },
+  {
+   "text": "déborde.",
+   "start": 3.12,
+   "end": 3.76
+  },
+  {
+   "text": "Je",
+   "start": 4.065,
+   "end": 4.26
+  },
+  {
+   "text": "sais",
+   "start": 4.26,
+   "end": 4.52
+  },
+  {
+   "text": "ce",
+   "start": 4.52,
+   "end": 4.62
+  },
+  {
+   "text": "qui",
+   "start": 4.62,
+   "end": 4.74
+  },
+  {
+   "text": "se",
+   "start": 4.844,
+   "end": 4.904
+  },
+  {
+   "text": "passe.",
+   "start": 4.844,
+   "end": 5.04
+  },
+  {
+   "text": "Ça",
+   "start": 5.285,
+   "end": 5.546
+  },
+  {
+   "text": "sonne",
+   "start": 5.546,
+   "end": 5.885
+  },
+  {
+   "text": "dans",
+   "start": 5.885,
+   "end": 5.986
+  },
+  {
+   "text": "le",
+   "start": 5.986,
+   "end": 6.066
+  },
+  {
+   "text": "vide,",
+   "start": 6.066,
+   "end": 6.246
+  },
+  {
+   "text": "puis",
+   "start": 6.523,
+   "end": 6.606
+  },
+  {
+   "text": "mon",
+   "start": 6.606,
+   "end": 6.706
+  },
+  {
+   "text": "répondeur.",
+   "start": 6.706,
+   "end": 7.146
+  },
+  {
+   "text": "Exactement.",
+   "start": 7.558,
+   "end": 8.078
+  },
+  {
+   "text": "Et",
+   "start": 8.158,
+   "end": 8.278
+  },
+  {
+   "text": "le",
+   "start": 8.278,
+   "end": 8.398
+  },
+  {
+   "text": "client",
+   "start": 8.398,
+   "end": 8.598
+  },
+  {
+   "text": "trempé,",
+   "start": 8.598,
+   "end": 9.018
+  },
+  {
+   "text": "il",
+   "start": 9.278,
+   "end": 9.358
+  },
+  {
+   "text": "fait",
+   "start": 9.358,
+   "end": 9.478
+  },
+  {
+   "text": "quoi",
+   "start": 9.478,
+   "end": 9.618
+  },
+  {
+   "text": "?",
+   "start": 9.618,
+   "end": 9.838
+  },
+  {
+   "text": "Il",
+   "start": 9.916,
+   "end": 10.142
+  },
+  {
+   "text": "laisse",
+   "start": 10.142,
+   "end": 10.422
+  },
+  {
+   "text": "un",
+   "start": 10.422,
+   "end": 10.542
+  },
+  {
+   "text": "message",
+   "start": 10.542,
+   "end": 10.822
+  },
+  {
+   "text": "bien",
+   "start": 10.822,
+   "end": 10.982
+  },
+  {
+   "text": "paniqué",
+   "start": 10.982,
+   "end": 11.302
+  },
+  {
+   "text": "?",
+   "start": 11.302,
+   "end": 11.482
+  },
+  {
+   "text": "Jamais.",
+   "start": 11.607,
+   "end": 12.087
+  },
+  {
+   "text": "Il",
+   "start": 12.267,
+   "end": 12.347
+  },
+  {
+   "text": "raccroche",
+   "start": 12.347,
+   "end": 12.807
+  },
+  {
+   "text": "et",
+   "start": 12.887,
+   "end": 12.967
+  },
+  {
+   "text": "appelle",
+   "start": 13.1,
+   "end": 13.167
+  },
+  {
+   "text": "le",
+   "start": 13.167,
+   "end": 13.327
+  },
+  {
+   "text": "premier",
+   "start": 13.327,
+   "end": 13.547
+  },
+  {
+   "text": "plombier",
+   "start": 13.547,
+   "end": 13.867
+  },
+  {
+   "text": "qui",
+   "start": 13.867,
+   "end": 13.947
+  },
+  {
+   "text": "répond.",
+   "start": 13.947,
+   "end": 14.167
+  },
+  {
+   "text": "Mais",
+   "start": 14.444,
+   "end": 14.681
+  },
+  {
+   "text": "sous",
+   "start": 14.681,
+   "end": 14.981
+  },
+  {
+   "text": "un",
+   "start": 14.981,
+   "end": 15.161
+  },
+  {
+   "text": "évier,",
+   "start": 15.161,
+   "end": 15.501
+  },
+  {
+   "text": "je",
+   "start": 15.601,
+   "end": 15.701
+  },
+  {
+   "text": "ne",
+   "start": 15.701,
+   "end": 15.761
+  },
+  {
+   "text": "peux",
+   "start": 15.761,
+   "end": 15.861
+  },
+  {
+   "text": "pas",
+   "start": 15.861,
+   "end": 15.961
+  },
+  {
+   "text": "décrocher",
+   "start": 15.961,
+   "end": 16.301
+  },
+  {
+   "text": "!",
+   "start": 16.513,
+   "end": 16.573
+  },
+  {
+   "text": "C'est",
+   "start": 16.619,
+   "end": 16.679
+  },
+  {
+   "text": "pas",
+   "start": 16.832,
+   "end": 16.892
+  },
+  {
+   "text": "toi",
+   "start": 16.832,
+   "end": 16.939
+  },
+  {
+   "text": "qui",
+   "start": 17.035,
+   "end": 17.099
+  },
+  {
+   "text": "réponds.",
+   "start": 17.099,
+   "end": 17.399
+  },
+  {
+   "text": "C'est",
+   "start": 17.59,
+   "end": 17.65
+  },
+  {
+   "text": "ton",
+   "start": 17.856,
+   "end": 17.916
+  },
+  {
+   "text": "téléphone.",
+   "start": 17.856,
+   "end": 18.179
+  },
+  {
+   "text": "Un",
+   "start": 18.517,
+   "end": 18.693
+  },
+  {
+   "text": "message",
+   "start": 18.693,
+   "end": 18.933
+  },
+  {
+   "text": "en",
+   "start": 18.933,
+   "end": 19.053
+  },
+  {
+   "text": "direct",
+   "start": 19.053,
+   "end": 19.253
+  },
+  {
+   "text": "?",
+   "start": 19.583,
+   "end": 19.643
+  },
+  {
+   "text": "Un",
+   "start": 20.167,
+   "end": 20.227
+  },
+  {
+   "text": "SMS",
+   "start": 20.167,
+   "end": 20.227
+  },
+  {
+   "text": "part",
+   "start": 20.167,
+   "end": 20.291
+  },
+  {
+   "text": "dans",
+   "start": 20.291,
+   "end": 20.411
+  },
+  {
+   "text": "la",
+   "start": 20.411,
+   "end": 20.511
+  },
+  {
+   "text": "minute",
+   "start": 20.511,
+   "end": 20.731
+  },
+  {
+   "text": "avec",
+   "start": 20.775,
+   "end": 21.071
+  },
+  {
+   "text": "ton",
+   "start": 21.159,
+   "end": 21.271
+  },
+  {
+   "text": "lien",
+   "start": 21.271,
+   "end": 21.371
+  },
+  {
+   "text": "de",
+   "start": 21.371,
+   "end": 21.471
+  },
+  {
+   "text": "rappel.",
+   "start": 21.586,
+   "end": 21.731
+  },
+  {
+   "text": "Et",
+   "start": 21.944,
+   "end": 22.08
+  },
+  {
+   "text": "le",
+   "start": 22.08,
+   "end": 22.26
+  },
+  {
+   "text": "client",
+   "start": 22.26,
+   "end": 22.52
+  },
+  {
+   "text": "avec",
+   "start": 22.52,
+   "end": 22.72
+  },
+  {
+   "text": "sa",
+   "start": 22.72,
+   "end": 22.86
+  },
+  {
+   "text": "fuite",
+   "start": 22.86,
+   "end": 23.12
+  },
+  {
+   "text": "?",
+   "start": 23.12,
+   "end": 23.2
+  },
+  {
+   "text": "Il",
+   "start": 23.329,
+   "end": 23.456
+  },
+  {
+   "text": "clique",
+   "start": 23.531,
+   "end": 23.656
+  },
+  {
+   "text": "sur",
+   "start": 23.656,
+   "end": 23.838
+  },
+  {
+   "text": "ton",
+   "start": 23.915,
+   "end": 23.975
+  },
+  {
+   "text": "lien,",
+   "start": 23.947,
+   "end": 24.166
+  },
+  {
+   "text": "et",
+   "start": 24.456,
+   "end": 24.516
+  },
+  {
+   "text": "il",
+   "start": 24.511,
+   "end": 24.602
+  },
+  {
+   "text": "arrête",
+   "start": 24.602,
+   "end": 24.766
+  },
+  {
+   "text": "d'appeler",
+   "start": 24.766,
+   "end": 24.884
+  },
+  {
+   "text": "ailleurs.",
+   "start": 25.002,
+   "end": 25.256
+  },
+  {
+   "text": "Attends.",
+   "start": 25.477,
+   "end": 25.733
+  },
+  {
+   "text": "Je",
+   "start": 25.913,
+   "end": 26.093
+  },
+  {
+   "text": "teste",
+   "start": 26.181,
+   "end": 26.353
+  },
+  {
+   "text": "sur",
+   "start": 26.353,
+   "end": 26.633
+  },
+  {
+   "text": "mon",
+   "start": 26.633,
+   "end": 26.733
+  },
+  {
+   "text": "propre",
+   "start": 26.733,
+   "end": 26.873
+  },
+  {
+   "text": "numéro.",
+   "start": 26.873,
+   "end": 27.033
+  },
+  {
+   "text": "Commente",
+   "start": 27.063,
+   "end": 27.803
+  },
+  {
+   "text": "APPEL,",
+   "start": 27.885,
+   "end": 28.223
+  },
+  {
+   "text": "j'installe",
+   "start": 28.407,
+   "end": 28.509
+  },
+  {
+   "text": "ce",
+   "start": 28.803,
+   "end": 28.903
+  },
+  {
+   "text": "système",
+   "start": 28.903,
+   "end": 29.183
+  },
+  {
+   "text": "sur",
+   "start": 29.183,
+   "end": 29.343
+  },
+  {
+   "text": "ton",
+   "start": 29.343,
+   "end": 29.463
+  },
+  {
+   "text": "téléphone",
+   "start": 29.463,
+   "end": 29.763
+  },
+  {
+   "text": "de",
+   "start": 29.763,
+   "end": 29.863
+  },
+  {
+   "text": "plombier.",
+   "start": 29.863,
+   "end": 30.163
+  }
+ ]
+}

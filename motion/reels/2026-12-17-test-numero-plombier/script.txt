@@ -1,0 +1,38 @@
+== s1
+VOLT: Appelle ton propre numéro *maintenant*,
+et imagine que ta cuisine déborde.
+== s2
+MARC: Je sais ce qui se *passe*.
+== s3
+MARC: Ça sonne dans le vide,
+puis mon *répondeur*.
+== s4
+VOLT: Exactement. Et le client trempé,
+il fait *quoi* ?
+== s5
+MARC: Il laisse un message bien *paniqué* ?
+== s6
+VOLT: Jamais.
+Il raccroche et appelle le premier plombier qui *répond*.
+== s7
+MARC: Mais sous un évier,
+je ne peux pas *décrocher* !
+== s8
+VOLT: C'est pas toi qui réponds.
+C'est ton *téléphone*.
+== s9
+MARC: Un message en *direct* ?
+== s10
+VOLT: Un SMS part dans la minute
+avec ton lien de *rappel*.
+== s11
+MARC: Et le client avec sa *fuite* ?
+== s12
+VOLT: Il clique sur ton lien,
+et il arrête d'appeler *ailleurs*.
+== s13
+MARC: Attends.
+Je teste sur mon propre *numéro*.
+== cta
+VOLT: Commente *APPEL*,
+j'installe ce système sur ton téléphone de *plombier*.
