@@ -1,0 +1,29 @@
+== s1
+MARC: Vingt et une heures. Quatre devis dehors, et zéro *réponse*.
+== s2
+VOLT: Si ton client répond plus, c'est ta façon de *relancer*.
+== s3
+MARC: Bah quoi ? Je rappelle quand j'ai le *temps*.
+== s4
+VOLT: Et c'est pour ça qu'il signe *ailleurs*.
+== s5
+MARC: Tu ferais quoi sur un gros *chantier* ?
+== s6
+VOLT: Un SMS court deux jours après l'envoi du *devis*.
+== s7
+MARC: Et s'il donne aucune *nouvelle* ?
+== s8
+VOLT: Relances automatiques à sept et quinze *jours*.
+== s9
+MARC: Et quand le client *répond* ?
+== s10
+VOLT: Une alerte sur ton portable pour caler le *chantier*.
+== s11
+MARC: C'est *tout* ?
+== s12
+VOLT: C'est tout. Zéro relance manuelle, zéro soirée *perdue*.
+== s13
+MARC: Fini les quatre devis sans réponse à vingt et une *heures*.
+== cta
+VOLT: Commente *DEVIS*,
+je t'envoie la séquence exacte pour tes *chantiers*.

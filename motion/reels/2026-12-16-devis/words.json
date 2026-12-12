@@ -1,0 +1,1192 @@
+{
+ "duration": 27.593,
+ "words": [
+  {
+   "w": "Vingt",
+   "scene": 0,
+   "block": 0,
+   "spk": "marc",
+   "start": 0.043,
+   "end": 0.38
+  },
+  {
+   "w": "et",
+   "scene": 0,
+   "block": 0,
+   "spk": "marc",
+   "start": 0.38,
+   "end": 0.5
+  },
+  {
+   "w": "une",
+   "scene": 0,
+   "block": 0,
+   "spk": "marc",
+   "start": 0.5,
+   "end": 0.62
+  },
+  {
+   "w": "heures.",
+   "scene": 0,
+   "block": 0,
+   "spk": "marc",
+   "start": 0.62,
+   "end": 1.301
+  },
+  {
+   "w": "Quatre",
+   "scene": 0,
+   "block": 1,
+   "spk": "marc",
+   "start": 1.301,
+   "end": 1.62
+  },
+  {
+   "w": "devis",
+   "scene": 0,
+   "block": 1,
+   "spk": "marc",
+   "start": 1.62,
+   "end": 1.94
+  },
+  {
+   "w": "dehors,",
+   "scene": 0,
+   "block": 1,
+   "spk": "marc",
+   "start": 1.94,
+   "end": 2.32
+  },
+  {
+   "w": "et",
+   "scene": 0,
+   "block": 2,
+   "spk": "marc",
+   "start": 2.6,
+   "end": 2.66
+  },
+  {
+   "w": "zéro",
+   "scene": 0,
+   "block": 2,
+   "spk": "marc",
+   "start": 2.66,
+   "end": 3.32
+  },
+  {
+   "w": "réponse.",
+   "scene": 0,
+   "block": 2,
+   "spk": "marc",
+   "key": true,
+   "start": 3.32,
+   "end": 3.76
+  },
+  {
+   "w": "Si",
+   "scene": 1,
+   "block": 3,
+   "spk": "volt",
+   "start": 4.213,
+   "end": 4.4
+  },
+  {
+   "w": "ton",
+   "scene": 1,
+   "block": 3,
+   "spk": "volt",
+   "start": 4.4,
+   "end": 4.52
+  },
+  {
+   "w": "client",
+   "scene": 1,
+   "block": 3,
+   "spk": "volt",
+   "start": 4.52,
+   "end": 4.72
+  },
+  {
+   "w": "répond",
+   "scene": 1,
+   "block": 3,
+   "spk": "volt",
+   "start": 4.72,
+   "end": 5.04
+  },
+  {
+   "w": "plus,",
+   "scene": 1,
+   "block": 4,
+   "spk": "volt",
+   "start": 5.04,
+   "end": 5.32
+  },
+  {
+   "w": "c'est",
+   "scene": 1,
+   "block": 4,
+   "spk": "volt",
+   "start": 5.54,
+   "end": 5.76
+  },
+  {
+   "w": "ta",
+   "scene": 1,
+   "block": 4,
+   "spk": "volt",
+   "start": 5.76,
+   "end": 5.86
+  },
+  {
+   "w": "façon",
+   "scene": 1,
+   "block": 4,
+   "spk": "volt",
+   "start": 5.86,
+   "end": 6.06
+  },
+  {
+   "w": "de",
+   "scene": 1,
+   "block": 5,
+   "spk": "volt",
+   "start": 6.06,
+   "end": 6.22
+  },
+  {
+   "w": "relancer.",
+   "scene": 1,
+   "block": 5,
+   "spk": "volt",
+   "key": true,
+   "start": 6.22,
+   "end": 6.5
+  },
+  {
+   "w": "Bah",
+   "scene": 2,
+   "block": 6,
+   "spk": "marc",
+   "start": 6.89,
+   "end": 7.16
+  },
+  {
+   "w": "quoi ?",
+   "scene": 2,
+   "block": 6,
+   "spk": "marc",
+   "start": 7.16,
+   "end": 7.3
+  },
+  {
+   "w": "Je",
+   "scene": 2,
+   "block": 7,
+   "spk": "marc",
+   "start": 7.62,
+   "end": 7.68
+  },
+  {
+   "w": "rappelle",
+   "scene": 2,
+   "block": 7,
+   "spk": "marc",
+   "start": 7.68,
+   "end": 7.84
+  },
+  {
+   "w": "quand",
+   "scene": 2,
+   "block": 7,
+   "spk": "marc",
+   "start": 7.84,
+   "end": 8.0
+  },
+  {
+   "w": "j'ai",
+   "scene": 2,
+   "block": 7,
+   "spk": "marc",
+   "start": 8.0,
+   "end": 8.05
+  },
+  {
+   "w": "le",
+   "scene": 2,
+   "block": 8,
+   "spk": "marc",
+   "start": 8.14,
+   "end": 8.2
+  },
+  {
+   "w": "temps.",
+   "scene": 2,
+   "block": 8,
+   "spk": "marc",
+   "key": true,
+   "start": 8.2,
+   "end": 8.25
+  },
+  {
+   "w": "Et",
+   "scene": 3,
+   "block": 9,
+   "spk": "volt",
+   "start": 8.455,
+   "end": 8.532
+  },
+  {
+   "w": "c'est",
+   "scene": 3,
+   "block": 9,
+   "spk": "volt",
+   "start": 8.54,
+   "end": 8.68
+  },
+  {
+   "w": "pour",
+   "scene": 3,
+   "block": 9,
+   "spk": "volt",
+   "start": 8.75,
+   "end": 8.8
+  },
+  {
+   "w": "ça",
+   "scene": 3,
+   "block": 9,
+   "spk": "volt",
+   "start": 8.792,
+   "end": 8.952
+  },
+  {
+   "w": "qu'il",
+   "scene": 3,
+   "block": 10,
+   "spk": "volt",
+   "start": 9.01,
+   "end": 9.07
+  },
+  {
+   "w": "signe",
+   "scene": 3,
+   "block": 10,
+   "spk": "volt",
+   "start": 9.132,
+   "end": 9.392
+  },
+  {
+   "w": "ailleurs.",
+   "scene": 3,
+   "block": 10,
+   "spk": "volt",
+   "key": true,
+   "start": 9.392,
+   "end": 9.592
+  },
+  {
+   "w": "Tu",
+   "scene": 4,
+   "block": 11,
+   "spk": "marc",
+   "start": 9.852,
+   "end": 9.928
+  },
+  {
+   "w": "ferais",
+   "scene": 4,
+   "block": 11,
+   "spk": "marc",
+   "start": 9.928,
+   "end": 10.108
+  },
+  {
+   "w": "quoi",
+   "scene": 4,
+   "block": 11,
+   "spk": "marc",
+   "start": 10.108,
+   "end": 10.208
+  },
+  {
+   "w": "sur",
+   "scene": 4,
+   "block": 11,
+   "spk": "marc",
+   "start": 10.208,
+   "end": 10.368
+  },
+  {
+   "w": "un",
+   "scene": 4,
+   "block": 12,
+   "spk": "marc",
+   "start": 10.368,
+   "end": 10.508
+  },
+  {
+   "w": "gros",
+   "scene": 4,
+   "block": 12,
+   "spk": "marc",
+   "start": 10.508,
+   "end": 10.588
+  },
+  {
+   "w": "chantier ?",
+   "scene": 4,
+   "block": 12,
+   "spk": "marc",
+   "key": true,
+   "start": 10.588,
+   "end": 10.868
+  },
+  {
+   "w": "Un",
+   "scene": 5,
+   "block": 13,
+   "spk": "volt",
+   "start": 11.088,
+   "end": 11.205
+  },
+  {
+   "w": "SMS",
+   "scene": 5,
+   "block": 13,
+   "spk": "volt",
+   "start": 11.205,
+   "end": 11.485
+  },
+  {
+   "w": "court",
+   "scene": 5,
+   "block": 13,
+   "spk": "volt",
+   "start": 11.485,
+   "end": 11.905
+  },
+  {
+   "w": "deux",
+   "scene": 5,
+   "block": 13,
+   "spk": "volt",
+   "start": 11.92,
+   "end": 12.42
+  },
+  {
+   "w": "jours",
+   "scene": 5,
+   "block": 14,
+   "spk": "volt",
+   "start": 12.425,
+   "end": 12.565
+  },
+  {
+   "w": "après",
+   "scene": 5,
+   "block": 14,
+   "spk": "volt",
+   "start": 12.565,
+   "end": 12.765
+  },
+  {
+   "w": "l'envoi",
+   "scene": 5,
+   "block": 14,
+   "spk": "volt",
+   "start": 12.76,
+   "end": 13.04
+  },
+  {
+   "w": "du",
+   "scene": 5,
+   "block": 14,
+   "spk": "volt",
+   "start": 13.065,
+   "end": 13.125
+  },
+  {
+   "w": "devis.",
+   "scene": 5,
+   "block": 15,
+   "spk": "volt",
+   "key": true,
+   "start": 13.125,
+   "end": 13.345
+  },
+  {
+   "w": "Et",
+   "scene": 6,
+   "block": 16,
+   "spk": "marc",
+   "start": 13.345,
+   "end": 13.53
+  },
+  {
+   "w": "s'il",
+   "scene": 6,
+   "block": 16,
+   "spk": "marc",
+   "start": 13.53,
+   "end": 13.603
+  },
+  {
+   "w": "donne",
+   "scene": 6,
+   "block": 16,
+   "spk": "marc",
+   "start": 13.676,
+   "end": 13.821
+  },
+  {
+   "w": "aucune",
+   "scene": 6,
+   "block": 16,
+   "spk": "marc",
+   "start": 13.918,
+   "end": 14.13
+  },
+  {
+   "w": "nouvelle ?",
+   "scene": 6,
+   "block": 17,
+   "spk": "marc",
+   "key": true,
+   "start": 14.13,
+   "end": 14.367
+  },
+  {
+   "w": "Relances",
+   "scene": 7,
+   "block": 18,
+   "spk": "volt",
+   "start": 14.367,
+   "end": 15.024
+  },
+  {
+   "w": "automatiques",
+   "scene": 7,
+   "block": 18,
+   "spk": "volt",
+   "start": 15.024,
+   "end": 15.68
+  },
+  {
+   "w": "à",
+   "scene": 7,
+   "block": 19,
+   "spk": "volt",
+   "start": 15.68,
+   "end": 16.02
+  },
+  {
+   "w": "sept",
+   "scene": 7,
+   "block": 19,
+   "spk": "volt",
+   "start": 16.068,
+   "end": 16.308
+  },
+  {
+   "w": "et",
+   "scene": 7,
+   "block": 19,
+   "spk": "volt",
+   "start": 16.333,
+   "end": 16.688
+  },
+  {
+   "w": "quinze",
+   "scene": 7,
+   "block": 19,
+   "spk": "volt",
+   "start": 16.688,
+   "end": 16.928
+  },
+  {
+   "w": "jours.",
+   "scene": 7,
+   "block": 19,
+   "spk": "volt",
+   "key": true,
+   "start": 16.928,
+   "end": 17.048
+  },
+  {
+   "w": "Et",
+   "scene": 8,
+   "block": 20,
+   "spk": "marc",
+   "start": 17.211,
+   "end": 17.287
+  },
+  {
+   "w": "quand",
+   "scene": 8,
+   "block": 20,
+   "spk": "marc",
+   "start": 17.287,
+   "end": 17.387
+  },
+  {
+   "w": "le",
+   "scene": 8,
+   "block": 20,
+   "spk": "marc",
+   "start": 17.387,
+   "end": 17.487
+  },
+  {
+   "w": "client",
+   "scene": 8,
+   "block": 20,
+   "spk": "marc",
+   "start": 17.487,
+   "end": 17.567
+  },
+  {
+   "w": "répond ?",
+   "scene": 8,
+   "block": 20,
+   "spk": "marc",
+   "key": true,
+   "start": 17.567,
+   "end": 17.747
+  },
+  {
+   "w": "Une",
+   "scene": 9,
+   "block": 21,
+   "spk": "volt",
+   "start": 18.045,
+   "end": 18.118
+  },
+  {
+   "w": "alerte",
+   "scene": 9,
+   "block": 21,
+   "spk": "volt",
+   "start": 18.118,
+   "end": 18.39
+  },
+  {
+   "w": "sur",
+   "scene": 9,
+   "block": 21,
+   "spk": "volt",
+   "start": 18.42,
+   "end": 18.5
+  },
+  {
+   "w": "ton",
+   "scene": 9,
+   "block": 21,
+   "spk": "volt",
+   "start": 18.5,
+   "end": 18.62
+  },
+  {
+   "w": "portable",
+   "scene": 9,
+   "block": 22,
+   "spk": "volt",
+   "start": 18.645,
+   "end": 18.899
+  },
+  {
+   "w": "pour",
+   "scene": 9,
+   "block": 22,
+   "spk": "volt",
+   "start": 18.92,
+   "end": 19.34
+  },
+  {
+   "w": "caler",
+   "scene": 9,
+   "block": 22,
+   "spk": "volt",
+   "start": 19.377,
+   "end": 19.518
+  },
+  {
+   "w": "le",
+   "scene": 9,
+   "block": 22,
+   "spk": "volt",
+   "start": 19.518,
+   "end": 19.59
+  },
+  {
+   "w": "chantier.",
+   "scene": 9,
+   "block": 23,
+   "spk": "volt",
+   "key": true,
+   "start": 19.62,
+   "end": 19.86
+  },
+  {
+   "w": "C'est",
+   "scene": 10,
+   "block": 24,
+   "spk": "marc",
+   "start": 20.04,
+   "end": 20.14
+  },
+  {
+   "w": "tout ?",
+   "scene": 10,
+   "block": 24,
+   "spk": "marc",
+   "key": true,
+   "start": 20.14,
+   "end": 20.44
+  },
+  {
+   "w": "C'est",
+   "scene": 11,
+   "block": 25,
+   "spk": "volt",
+   "start": 20.44,
+   "end": 20.56
+  },
+  {
+   "w": "tout.",
+   "scene": 11,
+   "block": 25,
+   "spk": "volt",
+   "start": 20.56,
+   "end": 20.992
+  },
+  {
+   "w": "Zéro",
+   "scene": 11,
+   "block": 26,
+   "spk": "volt",
+   "start": 20.992,
+   "end": 21.132
+  },
+  {
+   "w": "relance",
+   "scene": 11,
+   "block": 26,
+   "spk": "volt",
+   "start": 21.132,
+   "end": 21.392
+  },
+  {
+   "w": "manuelle,",
+   "scene": 11,
+   "block": 26,
+   "spk": "volt",
+   "start": 21.392,
+   "end": 21.752
+  },
+  {
+   "w": "zéro",
+   "scene": 11,
+   "block": 27,
+   "spk": "volt",
+   "start": 22.012,
+   "end": 22.252
+  },
+  {
+   "w": "soirée",
+   "scene": 11,
+   "block": 27,
+   "spk": "volt",
+   "start": 22.252,
+   "end": 22.492
+  },
+  {
+   "w": "perdue.",
+   "scene": 11,
+   "block": 27,
+   "spk": "volt",
+   "key": true,
+   "start": 22.492,
+   "end": 22.752
+  },
+  {
+   "w": "Fini",
+   "scene": 12,
+   "block": 28,
+   "spk": "marc",
+   "start": 22.814,
+   "end": 23.214
+  },
+  {
+   "w": "les",
+   "scene": 12,
+   "block": 28,
+   "spk": "marc",
+   "start": 23.22,
+   "end": 23.32
+  },
+  {
+   "w": "quatre",
+   "scene": 12,
+   "block": 28,
+   "spk": "marc",
+   "start": 23.32,
+   "end": 23.54
+  },
+  {
+   "w": "devis",
+   "scene": 12,
+   "block": 28,
+   "spk": "marc",
+   "start": 23.554,
+   "end": 23.914
+  },
+  {
+   "w": "sans",
+   "scene": 12,
+   "block": 29,
+   "spk": "marc",
+   "start": 23.914,
+   "end": 23.994
+  },
+  {
+   "w": "réponse",
+   "scene": 12,
+   "block": 29,
+   "spk": "marc",
+   "start": 23.994,
+   "end": 24.234
+  },
+  {
+   "w": "à",
+   "scene": 12,
+   "block": 29,
+   "spk": "marc",
+   "start": 24.234,
+   "end": 24.374
+  },
+  {
+   "w": "vingt",
+   "scene": 12,
+   "block": 29,
+   "spk": "marc",
+   "start": 24.374,
+   "end": 24.494
+  },
+  {
+   "w": "et",
+   "scene": 12,
+   "block": 30,
+   "spk": "marc",
+   "start": 24.494,
+   "end": 24.554
+  },
+  {
+   "w": "une",
+   "scene": 12,
+   "block": 30,
+   "spk": "marc",
+   "start": 24.554,
+   "end": 24.674
+  },
+  {
+   "w": "heures.",
+   "scene": 12,
+   "block": 30,
+   "spk": "marc",
+   "key": true,
+   "start": 24.674,
+   "end": 25.048
+  },
+  {
+   "w": "Commente",
+   "scene": 13,
+   "block": 31,
+   "spk": "volt",
+   "start": 25.048,
+   "end": 25.316
+  },
+  {
+   "w": "DEVIS,",
+   "scene": 13,
+   "block": 31,
+   "spk": "volt",
+   "key": true,
+   "start": 25.316,
+   "end": 25.644
+  },
+  {
+   "w": "je",
+   "scene": 13,
+   "block": 32,
+   "spk": "volt",
+   "start": 25.844,
+   "end": 25.916
+  },
+  {
+   "w": "t'envoie",
+   "scene": 13,
+   "block": 32,
+   "spk": "volt",
+   "start": 25.92,
+   "end": 26.16
+  },
+  {
+   "w": "la",
+   "scene": 13,
+   "block": 32,
+   "spk": "volt",
+   "start": 26.171,
+   "end": 26.231
+  },
+  {
+   "w": "séquence",
+   "scene": 13,
+   "block": 33,
+   "spk": "volt",
+   "start": 26.231,
+   "end": 26.571
+  },
+  {
+   "w": "exacte",
+   "scene": 13,
+   "block": 33,
+   "spk": "volt",
+   "start": 26.627,
+   "end": 27.08
+  },
+  {
+   "w": "pour",
+   "scene": 13,
+   "block": 33,
+   "spk": "volt",
+   "start": 27.118,
+   "end": 27.189
+  },
+  {
+   "w": "tes",
+   "scene": 13,
+   "block": 34,
+   "spk": "volt",
+   "start": 27.189,
+   "end": 27.298
+  },
+  {
+   "w": "chantiers.",
+   "scene": 13,
+   "block": 34,
+   "spk": "volt",
+   "key": true,
+   "start": 27.298,
+   "end": 27.553
+  }
+ ],
+ "blocks": [
+  [
+   0,
+   1,
+   2,
+   3
+  ],
+  [
+   4,
+   5,
+   6
+  ],
+  [
+   7,
+   8,
+   9
+  ],
+  [
+   10,
+   11,
+   12,
+   13
+  ],
+  [
+   14,
+   15,
+   16,
+   17
+  ],
+  [
+   18,
+   19
+  ],
+  [
+   20,
+   21
+  ],
+  [
+   22,
+   23,
+   24,
+   25
+  ],
+  [
+   26,
+   27
+  ],
+  [
+   28,
+   29,
+   30,
+   31
+  ],
+  [
+   32,
+   33,
+   34
+  ],
+  [
+   35,
+   36,
+   37,
+   38
+  ],
+  [
+   39,
+   40,
+   41
+  ],
+  [
+   42,
+   43,
+   44,
+   45
+  ],
+  [
+   46,
+   47,
+   48,
+   49
+  ],
+  [
+   50
+  ],
+  [
+   51,
+   52,
+   53,
+   54
+  ],
+  [
+   55
+  ],
+  [
+   56,
+   57
+  ],
+  [
+   58,
+   59,
+   60,
+   61,
+   62
+  ],
+  [
+   63,
+   64,
+   65,
+   66,
+   67
+  ],
+  [
+   68,
+   69,
+   70,
+   71
+  ],
+  [
+   72,
+   73,
+   74,
+   75
+  ],
+  [
+   76
+  ],
+  [
+   77,
+   78
+  ],
+  [
+   79,
+   80
+  ],
+  [
+   81,
+   82,
+   83
+  ],
+  [
+   84,
+   85,
+   86
+  ],
+  [
+   87,
+   88,
+   89,
+   90
+  ],
+  [
+   91,
+   92,
+   93,
+   94
+  ],
+  [
+   95,
+   96,
+   97
+  ],
+  [
+   98,
+   99
+  ],
+  [
+   100,
+   101,
+   102
+  ],
+  [
+   103,
+   104,
+   105
+  ],
+  [
+   106,
+   107
+  ]
+ ],
+ "slots": [
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "firstWord": 0,
+   "from": 0.0,
+   "to": 4.133
+  },
+  {
+   "id": "s2",
+   "firstWord": 10,
+   "from": 4.133,
+   "to": 6.81
+  },
+  {
+   "id": "s3",
+   "firstWord": 20,
+   "from": 6.81,
+   "to": 8.375
+  },
+  {
+   "id": "s4",
+   "firstWord": 28,
+   "from": 8.375,
+   "to": 9.772
+  },
+  {
+   "id": "s5",
+   "firstWord": 35,
+   "from": 9.772,
+   "to": 11.008
+  },
+  {
+   "id": "s6",
+   "firstWord": 42,
+   "from": 11.008,
+   "to": 13.265
+  },
+  {
+   "id": "s7",
+   "firstWord": 51,
+   "from": 13.265,
+   "to": 14.287
+  },
+  {
+   "id": "s8",
+   "firstWord": 56,
+   "from": 14.287,
+   "to": 17.131
+  },
+  {
+   "id": "s9",
+   "firstWord": 63,
+   "from": 17.131,
+   "to": 17.965
+  },
+  {
+   "id": "s10",
+   "firstWord": 68,
+   "from": 17.965,
+   "to": 19.96
+  },
+  {
+   "id": "s11",
+   "firstWord": 77,
+   "from": 19.96,
+   "to": 20.36
+  },
+  {
+   "id": "s12",
+   "firstWord": 79,
+   "from": 20.36,
+   "to": 22.734
+  },
+  {
+   "id": "s13",
+   "firstWord": 87,
+   "from": 22.734,
+   "to": 24.968
+  },
+  {
+   "id": "cta",
+   "firstWord": 98,
+   "from": 24.968,
+   "to": 27.853
+  }
+ ],
+ "synchro": {
+  "mots_cales": 101,
+  "mots": 108,
+  "taux": 0.935
+ }
+}
