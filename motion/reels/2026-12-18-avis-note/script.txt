@@ -1,0 +1,29 @@
+== s1
+MARC: Je vous note en rentrant. Tu attends toujours, pas *vrai* ?
+== s2
+VOLT: *Jamais*.
+Dès le portail fermé, il a déjà *oublié*.
+== s3
+MARC: Pourtant il était ravi de son nouveau *tableau*.
+== s4
+VOLT: Être content ne suffit *pas*.
+Le soir, il pense à autre *chose*.
+== s5
+MARC: Alors tu fais *comment* ?
+== s6
+VOLT: Dès que le chantier est validé, un SMS part *aussitôt*.
+== s7
+MARC: Et s'il ne clique *pas* ?
+== s8
+VOLT: Une relance unique trois jours plus *tard*.
+Pas *plus*.
+== s9
+MARC: Et ça suffit pour un *électricien* ?
+== s10
+VOLT: Des avis récents sur *Google*,
+ça prouve que ta boîte *tourne*.
+== s11
+MARC: Au moins, c'est pas moi qui *réclame*.
+== cta
+VOLT: Écris *AVIS* en commentaire,
+je te montre comment installer *ça*.
