@@ -148,7 +148,7 @@
       "cam": {
         "on": "marc",
         "cadre": "plan_taille",
-        "angle": -18,
+        "angle": 0,
         "move": "avance"
       },
       "textes": []
@@ -324,10 +324,10 @@
           "marc",
           "volt"
         ],
-        "cadre": "large",
-        "angle": -10,
+        "cadre": "deux",
+        "angle": -6,
         "move": "recule",
-        "visee": 0.85
+        "visee": 0.75
       },
       "flou": 0.2,
       "textes": []
@@ -335,6 +335,7 @@
     "s8": {
       "set": "nuit_modele",
       "transition": "coupe",
+      "curseur": false,
       "cast": [
         {
           "id": "marc",
@@ -378,6 +379,7 @@
         "type": "liste",
         "titre": "Demande d'avis",
         "sous": "Protocole sans relance abusive",
+        "curseur": false,
         "lignes": [
           {
             "gauche": "💬",
