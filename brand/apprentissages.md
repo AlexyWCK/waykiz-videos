@@ -1,28 +1,41 @@
-# Apprentissages (bilan du 01/12/2026 : 9 Reels Instagram du 22/11 au 30/11, stats EvoRating)
-Source : evorating.com/admin/reseaux-sociaux/instagram/statistiques (relevé chaque nuit). Compte @alexywiciak : 12 abonnés,
-donc chaque Reel est un test devant ~150 inconnus. La seule question : est-ce qu'Instagram le pousse plus loin ?
+# Apprentissages (bilan du 14/12/2026 : 18 Reels Instagram du 22/11 au 13/12, stats EvoRating)
+Source : evorating.com/admin/reseaux-sociaux/instagram/statistiques. Compte @alexywiciak : 16 abonnés, donc chaque Reel
+est un test devant des inconnus. 30 derniers jours : 3 426 vues, 2 948 comptes touchés, 95 interactions, 0 clic profil.
+
+## Le classement (vues · enregistrements · durée moyenne regardée, sur des films de 25 à 35 s)
+| Vues | Date | Sujet | Enreg. | Vu |
+|---|---|---|---|---|
+| **661** | 06/12 | 40 minutes de route pour trouver une porte fermée (rendez-vous lapin) | 1 | 9,7 s |
+| **419** | 30/11 | La dernière fois que ton téléphone a sonné sur le chantier… | 2 | 8,4 s |
+| **338** | 02/12 | Ton client prend toujours le moins cher ? | **4** | 10,9 s |
+| 197 | 05/12 | Ta fiche Google bouge plus ? | 2 | 9,4 s |
+| 185 | 12/12 | Si demain plus personne ne t'appelle, ton carnet… | 0 | 9,1 s |
+| 178 | 27/11 | Je réfléchis et je vous redis | 0 | 8,2 s |
+| 120-169 | | plan 4 semaines (×2), photo qui fait fuir, avis Google (×2), appels manqués, concurrent mieux noté | | |
+| 108-117 | 09/12, 13/12 | relance de devis (encore), entretien annuel | 0 | 5-6 s |
+| 30-36 | 24/11, 26/11 | motion design explicatif | 0 | |
 
 ## Ce qui marche
-- **30/11, 368 vues (2,5× la moyenne), 9 j'aime, 2 enregistrements** : « La dernière fois que ton téléphone a sonné sur le
-  chantier… qu'est-ce que t'en as fait ? ». Une question qui fait revivre un moment que TOUT artisan a vécu, sans chiffre,
-  sans jargon, qui oblige à répondre dans sa tête. Seule vidéo poussée au-delà du premier test.
-- Les dialogues 3D Marc / Volt tiennent tous entre 140 et 180 vues : le format est sain, il ne décroche pas.
-- « Je réfléchis et je vous redis » (phrase de client, 177 vues) : 2e meilleure portée.
+1. **Un sujet neuf, un moment précis.** Le rendez-vous lapin (661) était le premier film sur ce sujet : une scène que tout
+   artisan a vécue (la route, le portail fermé), avec un détail concret (40 minutes). Le « moins cher » (338) touche une
+   objection que tout le monde entend, et c'est le plus enregistré.
+2. **La question souvenir** (« La dernière fois que… ») a marché UNE fois (419). Répétée ensuite (entretien annuel, 117),
+   elle ne marche plus : le modèle s'use vite.
+3. Les films qui tiennent le mieux sont regardés 10-11 s : ceux qui posent un dilemme (moins cher, plan en 4 semaines).
 
-## Ce qui ne marche pas
-- **Le motion design explicatif (24/11 et 26/11) : 29 et 35 vues**, 5 fois moins que tout le reste. Instagram l'a coupé tout
-  de suite. Ne jamais revenir à une voix off sur cartes (la 2D « saynète » actuelle est un autre format : à surveiller).
-- Les hooks chiffrés (« te coûte 3 000 € par mois », 150 vues) ne font pas mieux que la moyenne.
-- **Presque aucun partage (2 en tout) ni enregistrement (3)** : nos vidéos ne donnent pas de raison de les envoyer à un collègue.
-  Or les envois en message privé sont, d'après les guides 2026, le signal qui fait sortir une vidéo vers les inconnus.
-- 0 clic sur le profil, 0 demande : le profil s'appelle « Alexy Wiciak | Expert en IA », rien ne parle aux artisans.
+## Ce qui ne marche plus
+- **Les sujets déjà vus baissent à chaque retour** : appel manqué (5 films), devis sans réponse (4), avis Google (5).
+  La 4e relance de devis fait 108 vues, deux fois moins que la 1re.
+- Les accroches qui se ressemblent (« La dernière fois que… c'était quand ? » ×4) et le même décor de nuit.
+- On décroche vers 8 s sur 30 s : le milieu du film explique trop, il ne raconte plus.
+- Presque aucun partage (2) : rien ne donne envie d'envoyer la vidéo à un collègue.
 
-## 3 consignes pour les prochaines vidéos
-1. **Hook = question souvenir ou phrase vécue**, à la 2e personne, qui fait répondre dans sa tête (« La dernière fois que… »,
-   « T'as déjà eu un client qui… ? ») : c'est le seul modèle qui a été poussé. Le tester sur 3 sujets différents cette semaine.
-2. **Une raison de l'envoyer** : chaque vidéo contient un moment qu'on a envie de montrer à un collègue (la phrase de client
-   que tout le monde connaît, le piège que personne voit) et le CTA alterne avec « Envoie ça à un collègue qui… ».
-3. **Fin qui reboucle** : la dernière réplique renvoie à la première (même objet, même phrase), pour que le Reel se revoie.
+## Consignes pour les prochaines vidéos
+1. **Partir d'un moment de la vie d'artisan** (`brand/sujets.md`), pas d'une brique. Un sujet ne revient pas avant
+   30 jours ; une brique au plus une fois par semaine. La solution EvoRating arrive au dernier tiers, ou pas du tout.
+2. **Un détail concret qui fait « c'est moi »** dès la 1re phrase : le portail, l'échelle, le canapé à 21 h, la feuille Word.
+3. **Un retournement au milieu** (vers 8-10 s) : Marc a une bonne idée, Volt se trompe, le client a raison, une chute drôle.
+   Le film raconte une histoire, il ne déroule pas une explication.
+4. **Une phrase à envoyer à un collègue** (la phrase de client que tout le monde connaît) et une fin qui reboucle sur le début.
 
-Données manquantes : rétention à 3 s et durée moyenne de visionnage (pas encore relevées par EvoRating), stats LinkedIn des
-vidéos (n8n publie sans les relever), mots-clés CTA dans les commentaires. Ne pas conclure plus loin avant 5 Reels de plus.
+Données manquantes : rétention à 3 s, stats LinkedIn, mots-clés APPEL en commentaire (5 commentaires en tout, 0 demande).

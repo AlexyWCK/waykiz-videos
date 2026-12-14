@@ -23,7 +23,7 @@ PROJET = ROOT.parent
 PROG = PROJET / "brand" / "programme.csv"
 JOURNAL = PROJET / "journal.csv"
 PY = sys.executable
-COLS = ["date", "jour", "format", "brique", "mot", "metier", "angle", "accroche", "statut", "slug", "essais"]
+COLS = ["date", "jour", "format", "brique", "mot", "metier", "angle", "accroche", "statut", "slug", "essais", "sujet"]
 CIBLE = 6          # jours d’avance dans le stock du serveur (aujourd’hui compris), chaque jour pouvant avoir 2 vidéos
 PROG_DEBUT = None   # le programme au début du passage (voir prog_fusionner)
 ESSAIS_MAX = 3     # passages par ligne avant de l’abandonner
@@ -135,45 +135,112 @@ def norm(s):
 
 
 # ---------------------------------------------------------------- 1. le programme
-def completer_programme(rows, jour0):
-    futurs = [r for r in rows if r["date"] >= jour0.isoformat()]
-    manque = 14 - len(futurs)
-    if manque <= 0:
-        return rows
-    derniere = max([dt.date.fromisoformat(r["date"]) for r in rows] + [jour0 - dt.timedelta(days=1)])
-    dates = [derniere + dt.timedelta(days=i + 1) for i in range(manque)]
-    consigne = f"""Tu planifies des Reels Instagram + LinkedIn pour EvoRating (agence qui automatise les artisans).
-Stratégie (à suivre strictement) :
-{lire('brand/strategie-contenu.md')}
+def sujets():
+    """brand/sujets.md : id -> {famille, brique, moment} (Alexy 14/12 : « c'est toujours les mêmes thèmes »)"""
+    out = {}
+    for m in re.finditer(r"^- `([a-z0-9-]+)` \(([^,]+), ([^)]+)\) : (.+)$", lire("brand/sujets.md"), re.M):
+        out[m[1]] = {"famille": m[2].strip(), "brique": m[3].strip(), "moment": m[4].strip()}
+    return out
 
-Douleurs, briques, mots-clés CTA, règles :
+
+def debut_accroche(a):
+    return " ".join(norm(a)[:3])
+
+
+def diversite(lignes, rows, banque):
+    """ce qui ne va pas dans une proposition de programme : sujet inconnu ou vu il y a moins de 30 jours, même famille
+    deux jours de suite, même brique deux fois en 7 jours, accroche qui commence comme une des 12 dernières"""
+    pb, tout = [], sorted([r for r in rows if r.get("statut") != "abandonne"] + lignes, key=lambda r: r["date"])
+    for l in lignes:
+        d = dt.date.fromisoformat(l["date"])
+        autour = lambda n: [r for r in tout if r is not l and abs((dt.date.fromisoformat(r["date"]) - d).days) < n]
+        s = l.get("sujet", "")
+        if s not in banque:
+            pb.append(f"{l['date']} : sujet « {s} » absent de la banque")
+            continue
+        if any(r.get("sujet") == s for r in autour(30)):
+            pb.append(f"{l['date']} : le sujet {s} a déjà servi il y a moins de 30 jours")
+        if any(r.get("sujet") in banque and banque[r["sujet"]]["famille"] == banque[s]["famille"] for r in autour(2)):
+            pb.append(f"{l['date']} : même famille ({banque[s]['famille']}) que la veille ou le lendemain")
+        if any(r.get("format") == l.get("format") for r in autour(2)):
+            pb.append(f"{l['date']} : même format ({l.get('format')}) que la veille ou le lendemain")
+        b = l.get("brique", "")
+        if b and b != "aucune" and any(r.get("brique") == b for r in autour(7)):
+            pb.append(f"{l['date']} : la brique {b} revient à moins de 7 jours")
+        if b == "aucune" and sum(r.get("brique") == "aucune" for r in autour(4)) >= 2:
+            pb.append(f"{l['date']} : trop de jours sans brique autour (3 sur 7 au plus : il faut aussi vendre)")
+        avant = [r["accroche"] for r in tout if r["date"] < l["date"] and r.get("accroche")][-12:]
+        if debut_accroche(l.get("accroche", "")) in {debut_accroche(a) for a in avant}:
+            pb.append(f"{l['date']} : l'accroche commence comme une accroche récente ({' '.join(l['accroche'].split()[:3])}…)")
+    return pb
+
+
+def completer_programme(rows, jour0):
+    # les 14 prochains jours, trous compris (une ligne retirée à la main laisse un trou qu'on rebouche)
+    pris = {r["date"] for r in rows if r.get("statut") != "abandonne"}
+    dates = [jour0 + dt.timedelta(days=i) for i in range(14) if (jour0 + dt.timedelta(days=i)).isoformat() not in pris]
+    if not dates:
+        return rows
+    banque = sujets()
+    recents = [r for r in rows if r["date"] >= (jour0 - dt.timedelta(days=30)).isoformat() and r.get("statut") != "abandonne"]
+    deja = "\n".join(f"- {r['date']} · {r.get('sujet') or '(avant la banque)'} · {r['brique']} · {r['angle'][:90]} · « {r['accroche']} »" for r in recents)
+    consigne = f"""Tu planifies des Reels Instagram + LinkedIn pour EvoRating (agence qui automatise les artisans).
+LE PROBLÈME À RÉGLER (Alexy, 14/12) : « mes vidéos c'est toujours les mêmes thèmes, c'est nul, sois inventif ».
+Jusqu'ici chaque vidéo partait d'une brique (appel manqué, devis, avis Google) : 20 fois la même histoire, et les vues baissent.
+Maintenant chaque jour part d'un MOMENT de la vie d'artisan, pris dans la banque de sujets ci-dessous.
+
+=== brand/sujets.md (la banque : choisis le champ "sujet" UNIQUEMENT parmi ces id) ===
+{lire('brand/sujets.md')}
+
+=== Ce qu'ont donné les vraies stats (prioritaire) ===
+{lire('brand/apprentissages.md')[:3500]}
+
+=== Les 30 derniers jours (sujets, briques et accroches à NE PAS reprendre) ===
+{deja}
+
+Stratégie, ton et règles :
+{lire('brand/strategie-contenu.md')[:4000]}
 {lire('brand/strategie.md')}
 
 Faits autorisés (l'accroche et l'angle n'affirment rien d'autre ; délais exacts des briques) :
 {lire('brand/faits.md')}
 
-Programme déjà fait ou prévu (ne répète pas un problème avec le même angle à moins de 14 jours) :
-{PROG.read_text(encoding='utf-8')}
-
-Apprentissages : {lire('brand/apprentissages.md')[:3000]}
-Veille : {lire('brand/veille.md')[:3000]}
+Veille : {lire('brand/veille.md')[:2500]}
 
 Propose une ligne pour chacune de ces dates : {', '.join(f'{d.isoformat()} ({JOURS[d.weekday()]})' for d in dates)}.
-Le format suit la grille du jour de la semaine de strategie-contenu.md : QUE des films 3D, 7 par semaine (Alexy 05/12 : plus de 2D), format = « 3D … ». L'angle précise la structure. Accroche : la 1re phrase dite, style meilleurs créateurs, en « tu », 12 mots max,
-chiffrée seulement si le calcul (hypothèse) est montré, aucun chiffre absent de faits.md (pas de « 48 h », « 20 clients », « 50 avis »).
-VARIER (retour d'Alexy) : chaque accroche prend un modèle différent des 6 précédentes (situation vécue, question qui pique,
-contre-intuitif, erreur, ordre, POV, phrase de client, confidence) ; jamais deux accroches de suite qui commencent par le métier suivi de « : »
-ni deux qui commencent par « Pourquoi » ou « Voilà ». Modèles d'accroche et structures : voir ci-dessous.
-ALTERNER LARGE / NICHÉ (Alexy, 01/12) : un jour sur deux, un sujet LARGE qui parle à tous les artisans et indépendants
-(prix, bouche-à-oreille, Google, avis, temps, clients qui disparaissent, devis), le lendemain un sujet NICHÉ du métier
-(tableau, borne, dépannage, Consuel...). Jamais deux jours de suite du même type. L'angle commence par « large : » ou « niche : ».
-Dans les deux cas, l'accroche parle au public le plus large possible ; c'est la suite de la vidéo qui se resserre sur le métier.
-{lire('motion/docs/histoires.md').split('## Retours d' + chr(39) + 'Alexy du 24/11/2026 au soir')[-1]} Rien d'inventé (pas de statistique sans source, pas de faux client).
-Réponds en JSON : {{"lignes": [{{"date": "AAAA-MM-JJ", "jour": "...", "format": "3D conseil|3D scène vécue|3D provocation|3D plan", "brique": "B1..B9", "mot": "MOTCLE", "metier": "electricien|plombier|chauffagiste|climaticien", "angle": "...", "accroche": "..."}}]}}"""
-    rep = demander(consigne, json_out=True, temperature=0.9)
-    for l in rep.get("lignes", []):
-        if l.get("date") in [d.isoformat() for d in dates] and not any(r["date"] == l["date"] for r in rows):
-            rows.append({**{c: str(l.get(c, "")) for c in COLS}, "statut": "a_faire", "slug": ""})
+RÈGLES (vérifiées par un programme, une ligne qui les casse est refusée) :
+- "sujet" = un id de la banque, jamais vu dans les 30 derniers jours ; jamais la même famille deux jours de suite.
+- "brique" = celle du sujet (ou une autre qui y répond vraiment, ou "aucune") ; une brique (B1..B9) au plus une fois sur 7 jours ;
+  4 à 5 jours sur 7 ont une brique (il faut aussi vendre), jamais deux jours « aucune » à moins de 4 jours d'écart.
+- l'accroche ne commence jamais par les 3 mêmes mots qu'une des 12 précédentes (fini « La dernière fois que… », « Ton devis… »).
+- QUE des films 3D, format = « 3D conseil », « 3D scène vécue », « 3D provocation » ou « 3D plan », jamais deux fois le même de suite.
+- métiers : électricien 3 à 4 jours sur 7, plombier, chauffagiste et climaticien au moins une fois chacun sur 14 jours.
+- "angle" : commence par « large : » ou « niche : » (en alternance), puis LE MOMENT précis à montrer (le lieu, l'heure, l'objet,
+  la phrase du client), puis le retournement du milieu (ce qui surprend), puis ce que l'artisan repart avec. 25 à 45 mots.
+- accroche : la 1re phrase dite, en « tu », 12 mots max, un détail concret qui fait « c'est moi » (le portail, l'échelle,
+  le canapé à 21 h), aucun chiffre absent de faits.md sauf une durée ou une distance vécue (« quarante minutes de route »).
+- mot-clé CTA : APPEL (seul mot-clé utilisé pour l'instant).
+Rien d'inventé (pas de statistique sans source, pas de faux client).
+Réponds en JSON : {{"lignes": [{{"date": "AAAA-MM-JJ", "jour": "...", "sujet": "id", "format": "3D …", "brique": "B1..B9 ou aucune", "mot": "APPEL", "metier": "electricien|plombier|chauffagiste|climaticien", "angle": "...", "accroche": "..."}}]}}"""
+    voulues, retenues, retours = {d.isoformat() for d in dates}, [], ""
+    for essai in range(3):
+        rep = demander(consigne + retours, json_out=True, temperature=0.95)
+        props = [{**{c: str(l.get(c, "")) for c in COLS}, "statut": "a_faire", "slug": "", "essais": "0"}
+                 for l in rep.get("lignes", []) if l.get("date") in voulues - {r["date"] for r in retenues}]
+        props = [l for l in props if not any(r["date"] == l["date"] and r.get("statut") != "abandonne" for r in rows)]
+        for l in props:  # jamais de guillemets dans les sous-titres (Alexy 28/11)
+            l["accroche"] = re.sub(r'\s*[«»"“”]\s*', " ", l["accroche"]).strip()
+        mauvais = diversite(retenues + props, rows, banque)
+        ok = [l for l in props if not any(m.startswith(l["date"]) for m in mauvais)]
+        retenues += ok
+        print(f"programme, essai {essai + 1} : {len(ok)} lignes gardées, {len(mauvais)} refus")
+        if len(retenues) == len(voulues) or not mauvais:
+            break
+        retours = ("\n\nTA PROPOSITION PRÉCÉDENTE A ÉTÉ REFUSÉE pour ces raisons :\n- " + "\n- ".join(mauvais)
+                   + f"\nDéjà acceptées (garde-les telles quelles, ne les renvoie pas) : "
+                   + "; ".join(f"{r['date']} {r['sujet']} {r['brique']}" for r in retenues)
+                   + f"\nRenvoie seulement les dates : {', '.join(sorted(voulues - {r['date'] for r in retenues}))}.")
+    rows += retenues
     rows.sort(key=lambda r: r["date"])
     prog_ecrire(rows)
     print(f"programme : {len(rows)} lignes")
@@ -314,8 +381,17 @@ Juste après, la tension : l'artisan conteste ou réagit, et la réponse n'arriv
 LARGE PUIS NICHÉ (Alexy, 01/12) : l'accroche et les premiers plans parlent à tout artisan ou indépendant ; plus la vidéo avance,
 plus elle se resserre sur le métier ({ligne['metier']}) : ses chantiers, ses mots, sa ville, et l'appel de la fin pour lui.
 
+INVENTIF (Alexy 14/12 : « c'est toujours les mêmes thèmes, c'est nul ») : le film RACONTE un moment, il n'explique pas une brique.
+- On voit et on entend le moment précis (le lieu, l'heure, l'objet, la phrase exacte du client), pas un discours général.
+- Vers le milieu (7 à 10 s), un retournement : Marc a une bonne idée que Volt n'avait pas, ou Volt se trompe, ou le client
+  avait raison, ou une chute drôle. Interdit : Volt qui explique et Marc qui dit « ah oui » jusqu'au bout.
+- La solution EvoRating (la brique) arrive au dernier tiers, en une ou deux répliques ; si la brique est « aucune », pas de
+  système : un vrai conseil de métier (la phrase à dire au client, le geste à faire demain), puis le CTA.
+- Pas de réplique qui pourrait aller dans un autre film : si on peut l'échanger avec une autre vidéo, elle est trop générale.
+
 Le pitch :
 format : {ligne['format']} · brique : {ligne['brique']} · mot-clé CTA : {ligne['mot']} · métier : {ligne['metier']} · angle : {ligne['angle']}
+{('le moment à raconter (brand/sujets.md) : ' + sujets()[ligne['sujet']]['moment']) if ligne.get('sujet') in sujets() else ''}
 accroche proposée : {ligne['accroche']}""" + script_alexy(ligne)
 
 
@@ -464,6 +540,10 @@ def atelier_accroche(ligne):
     différents, notées sur la grille de brand/accroches.md ; on garde la meilleure si elle fait 90 ou plus (2 essais)."""
     alexy = script_alexy(ligne)
     retour, meilleure, finalistes = "", None, []
+    # Alexy 14/12 : « toujours les mêmes thèmes » ; une accroche ne commence pas comme une des 12 précédentes
+    avant = [r["accroche"] for r in sorted(PROG_ROWS, key=lambda r: r["date"]) if r["date"] < ligne["date"] and r.get("accroche")][-12:]
+    interdits = {debut_accroche(x) for x in avant}
+    moment = sujets().get(ligne.get("sujet", ""), {}).get("moment", "")
     for essai in range(2):
         r = demander(f"""Tu es le meilleur auteur de hooks de vidéos courtes en France (Reels, TikTok), pour des artisans.
 {lire('brand/accroches.md').split('## Atelier du', 1)[0]}
@@ -473,13 +553,17 @@ def atelier_accroche(ligne):
 {historique()}
 === la vidéo ===
 format : {ligne['format']} · métier : {ligne['metier']} · angle : {ligne['angle']} · accroche proposée : {ligne['accroche']}{alexy}
+{('le moment à raconter : ' + moment) if moment else ''}
+INTERDIT de commencer par ces débuts déjà utilisés : {', '.join(sorted(x for x in interdits if x)) or '(aucun)'}.
+L'accroche fait voir le moment (un lieu, une heure, un objet, une phrase de client), pas la solution.
 {retour}
 Écris 10 accroches de 10 modèles différents (dont l'accroche proposée et, s'il y en a un, le hook du script d'Alexy), en français parlé,
 12 mots max, sans guillemets. Pour chacune : le titre à l'écran (6 à 9 mots, `|` pour couper en 2 lignes, le mot fort entre *étoiles*),
 le modèle, la note sur 100 avec la grille (sois dur : 90+ seulement si un électricien s'arrête de scroller à coup sûr).
 Réponds en JSON : {{"accroches": [{{"accroche": "...", "titre_ecran": "...", "modele": "...", "note": 0, "pourquoi": "..."}}]}}""",
                      json_out=True, temperature=0.9)
-        cands = sorted(r.get("accroches") or [], key=lambda c: -int(c.get("note", 0) or 0))
+        cands = sorted([c for c in r.get("accroches") or [] if debut_accroche(c.get("accroche", "")) not in interdits],
+                       key=lambda c: -int(c.get("note", 0) or 0))
         finalistes = (finalistes + cands[:4])[-6:]
         if cands and (not meilleure or int(cands[0].get("note", 0) or 0) > int(meilleure.get("note", 0) or 0)):
             meilleure = cands[0]

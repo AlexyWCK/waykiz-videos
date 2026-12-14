@@ -44,7 +44,7 @@ Chaque dimanche, `reel-bilan` compare les vues, les enregistrements et les comme
 5. **Un seul CTA, le même partout pour l'instant : « Commente APPEL »**, choisi par Alexy. Il est suivi de ce qu'on reçoit (« je t'envoie le SMS type », « les trois relances », « je te dis par quoi commencer »).
 6. **Rien d'inventé** : un chiffre est une hypothèse dite comme telle (« si t'as cinq devis à deux mille euros… ») ou une source (`faits.md`). Les délais viennent de `faits.md` (SMS « dans la minute », relances « à deux, sept et quinze jours », rappels « la veille et deux heures avant »).
 7. **Les métiers tournent** : électricien 4 fois sur 7, plombier et chauffagiste au moins une fois chacun par semaine. Le métier est dit ou montré dans les 2 premières secondes.
-8. **Les briques tournent** : B1 appels, B2 avis et B3 devis en priorité, puis B6 RDV, B7 anciens clients et B4 factures une fois par semaine ou par quinzaine.
+8. **On part d'un moment, pas d'une brique (Alexy 14/12 : « toujours les mêmes thèmes »)** : chaque jour prend un sujet de `sujets.md` (pas revu avant 30 jours, jamais la même famille deux jours de suite). Une brique au plus une fois par semaine, et des jours sans brique (« aucune ») : un vrai conseil de métier. Le film raconte le moment, se retourne au milieu, et la solution n'arrive qu'au dernier tiers.
 
 ## Calendrier
 **Du 29/11 au 03/12 : deux vidéos par jour (Alexy, 28/11)**, le même script en 3D et en 2D. n8n envoie la première à 9h00 et la seconde à 9h06 (workflow `WAYKIZ_Reels_2e_video_du_jour`). Dans `programme.csv`, il y a deux lignes à la même date, une `3D …` et une `2D …`, et l'usine donne `-2d` au slug de la 2D. Le stock visé se compte en jours (6), et un jour ne compte que si toutes ses vidéos sont prêtes.

@@ -15,6 +15,8 @@ Lis une seule fois, et rien d'autre :
 
 **Jamais de guillemets** (Alexy 28/11) : ni « », ni "", ni “ ” dans script.txt (2D comme 3D) ; une phrase citée s'écrit sans guillemets.
 
+**Un moment, pas une brique** (Alexy 14/12 : « toujours les mêmes thèmes, sois inventif ») : pars d'un sujet de `brand/sujets.md` (lieu, heure, objet, phrase exacte du client), mets un retournement vers 7-10 s (Marc a la bonne idée, Volt se trompe, le client avait raison, une chute drôle), et ne donne la solution qu'au dernier tiers. Lis `brand/apprentissages.md` (vraies stats) avant d'écrire.
+
 Pour chaque pitch ou script reçu :
 1. **`script.txt`** : une conversation à deux, MARC et VOLT, avec 12 à 15 scènes + `cta` et 95 à 125 mots.
    - **Contenu** :
