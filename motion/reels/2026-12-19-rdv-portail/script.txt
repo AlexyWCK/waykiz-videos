@@ -1,0 +1,29 @@
+== s1
+MARC: Un portail fermé ce matin, c'est deux cents euros *jetés*.
+== s2
+VOLT: Le client n'était pas *là* ?
+== s3
+MARC: Personne. Quarante minutes de route pour un tableau *électrique*.
+== s4
+VOLT: Et deux heures de planning de *bloquées*.
+== s5
+MARC: Pourquoi ils ne préviennent *jamais* ?
+== s6
+VOLT: Parce que personne ne leur rappelle leur *rendez-vous*.
+== s7
+MARC: Je n'ai pas le temps d'envoyer des *messages*.
+== s8
+VOLT: C'est le système qui s'en charge tout *seul*.
+== s9
+MARC: Comment *ça* ?
+== s10
+VOLT: Un rappel la veille et un autre deux heures *avant*.
+== s11
+MARC: Et s'il a un *empêchement* ?
+== s12
+VOLT: Le client décale son passage en un seul *clic*.
+== s13
+MARC: De quoi m'éviter de perdre deux cents euros devant un *portail*.
+== cta
+VOLT: Écris *RDV* en commentaire,
+et je t'installe les rappels *automatiques*.
