@@ -1,561 +1,561 @@
 {
  "text": "Un portail fermé ce matin, c'est deux cents euros jetés. Le client n'était pas là ? Personne. Quarante minutes de route pour un tableau électrique. Et deux heures de planning de bloquées. Pourquoi ils ne préviennent jamais ? Parce que personne ne leur rappelle leur rendez-vous. Je n'ai pas le temps d'envoyer des messages. C'est le système qui s'en charge tout seul. Comment ça ? Un rappel la veille et un autre deux heures avant. Et s'il a un empêchement ? Le client décale son passage en un seul clic. De quoi m'éviter de perdre deux cents euros devant un portail. Écris RDV en commentaire, et je t'installe les rappels automatiques.",
- "duration": 28.22,
+ "duration": 27.452,
  "segments": [
   {
    "text": "Un",
-   "start": 0.053,
-   "end": 0.62
+   "start": 0.043,
+   "end": 0.16
   },
   {
    "text": "portail",
-   "start": 0.62,
-   "end": 0.98
+   "start": 0.277,
+   "end": 0.68
   },
   {
    "text": "fermé",
-   "start": 0.98,
-   "end": 1.38
+   "start": 0.68,
+   "end": 1.12
   },
   {
    "text": "ce",
-   "start": 1.38,
-   "end": 1.44
+   "start": 1.12,
+   "end": 1.24
   },
   {
    "text": "matin,",
-   "start": 1.42,
-   "end": 1.74
+   "start": 1.24,
+   "end": 1.52
   },
   {
    "text": "c'est",
-   "start": 1.573,
-   "end": 1.887
+   "start": 1.24,
+   "end": 1.418
   },
   {
    "text": "deux",
-   "start": 2.14,
-   "end": 2.5
+   "start": 1.8,
+   "end": 1.98
   },
   {
    "text": "cents",
-   "start": 2.5,
-   "end": 2.76
+   "start": 1.98,
+   "end": 2.16
   },
   {
    "text": "euros",
-   "start": 2.76,
-   "end": 2.96
+   "start": 2.16,
+   "end": 2.42
   },
   {
    "text": "jetés.",
-   "start": 2.96,
-   "end": 3.3
+   "start": 2.42,
+   "end": 2.52
   },
   {
    "text": "Le",
-   "start": 3.784,
-   "end": 3.98
+   "start": 2.604,
+   "end": 3.12
   },
   {
    "text": "client",
-   "start": 4.061,
-   "end": 4.26
+   "start": 3.265,
+   "end": 3.44
   },
   {
    "text": "n'était",
-   "start": 4.26,
-   "end": 4.37
+   "start": 3.4,
+   "end": 3.53
   },
   {
    "text": "pas",
-   "start": 4.5,
-   "end": 4.66
+   "start": 3.66,
+   "end": 3.84
   },
   {
    "text": "là",
-   "start": 4.66,
-   "end": 4.74
+   "start": 3.84,
+   "end": 3.92
   },
   {
    "text": "?",
-   "start": 4.74,
-   "end": 4.88
+   "start": 3.92,
+   "end": 4.1
   },
   {
    "text": "Personne.",
-   "start": 4.964,
-   "end": 5.7
+   "start": 4.225,
+   "end": 4.96
   },
   {
    "text": "Quarante",
-   "start": 5.86,
-   "end": 6.3
+   "start": 5.12,
+   "end": 5.56
   },
   {
    "text": "minutes",
-   "start": 6.3,
-   "end": 6.52
+   "start": 5.612,
+   "end": 5.8
   },
   {
    "text": "de",
-   "start": 6.52,
-   "end": 6.74
+   "start": 5.8,
+   "end": 6.02
   },
   {
    "text": "route",
-   "start": 6.74,
-   "end": 6.88
+   "start": 6.241,
+   "end": 6.301
   },
   {
    "text": "pour",
-   "start": 6.948,
-   "end": 7.04
+   "start": 6.241,
+   "end": 6.34
   },
   {
    "text": "un",
-   "start": 7.204,
-   "end": 7.264
+   "start": 6.497,
+   "end": 6.557
   },
   {
    "text": "tableau",
-   "start": 7.204,
-   "end": 7.44
+   "start": 6.497,
+   "end": 6.74
   },
   {
    "text": "électrique.",
-   "start": 7.44,
-   "end": 7.8
+   "start": 6.892,
+   "end": 7.14
   },
   {
    "text": "Et",
-   "start": 8.026,
-   "end": 8.186
+   "start": 7.387,
+   "end": 7.507
   },
   {
    "text": "deux",
-   "start": 8.186,
-   "end": 8.466
+   "start": 7.507,
+   "end": 7.787
   },
   {
    "text": "heures",
-   "start": 8.466,
-   "end": 8.626
+   "start": 7.787,
+   "end": 8.007
   },
   {
    "text": "de",
-   "start": 8.626,
-   "end": 8.726
+   "start": 8.176,
+   "end": 8.236
   },
   {
    "text": "planning",
-   "start": 8.726,
-   "end": 8.926
+   "start": 8.176,
+   "end": 8.347
   },
   {
    "text": "de",
-   "start": 8.926,
-   "end": 9.106
+   "start": 8.347,
+   "end": 8.527
   },
   {
    "text": "bloquées.",
-   "start": 9.106,
-   "end": 9.406
+   "start": 8.527,
+   "end": 8.827
   },
   {
    "text": "Pourquoi",
-   "start": 9.711,
-   "end": 10.071
+   "start": 8.993,
+   "end": 9.149
   },
   {
    "text": "ils",
-   "start": 10.071,
-   "end": 10.251
+   "start": 9.149,
+   "end": 9.249
   },
   {
    "text": "ne",
-   "start": 10.308,
-   "end": 10.368
+   "start": 9.249,
+   "end": 9.309
   },
   {
    "text": "préviennent",
-   "start": 10.331,
-   "end": 10.711
+   "start": 9.309,
+   "end": 9.549
   },
   {
    "text": "jamais",
-   "start": 10.711,
-   "end": 10.931
+   "start": 9.549,
+   "end": 9.729
   },
   {
    "text": "?",
-   "start": 10.931,
-   "end": 11.211
+   "start": 9.729,
+   "end": 9.989
   },
   {
    "text": "Parce",
-   "start": 11.344,
-   "end": 11.507
+   "start": 10.065,
+   "end": 10.229
   },
   {
    "text": "que",
-   "start": 11.507,
-   "end": 11.689
+   "start": 10.229,
+   "end": 10.375
   },
   {
    "text": "personne",
-   "start": 11.769,
-   "end": 12.016
+   "start": 10.438,
+   "end": 10.72
   },
   {
    "text": "ne",
-   "start": 12.016,
-   "end": 12.289
+   "start": 10.72,
+   "end": 10.993
   },
   {
    "text": "leur",
-   "start": 12.289,
-   "end": 12.398
+   "start": 10.993,
+   "end": 11.084
   },
   {
    "text": "rappelle",
-   "start": 12.398,
-   "end": 12.689
+   "start": 11.084,
+   "end": 11.375
   },
   {
    "text": "leur",
-   "start": 12.689,
-   "end": 12.889
+   "start": 11.375,
+   "end": 11.556
   },
   {
    "text": "rendez-vous.",
-   "start": 12.889,
-   "end": 13.162
+   "start": 11.556,
+   "end": 11.829
   },
   {
    "text": "Je",
-   "start": 13.465,
-   "end": 13.6
+   "start": 12.104,
+   "end": 12.221
   },
   {
    "text": "n'ai",
-   "start": 13.721,
-   "end": 13.781
+   "start": 12.264,
+   "end": 12.324
   },
   {
    "text": "pas",
-   "start": 13.721,
-   "end": 13.82
+   "start": 12.424,
+   "end": 12.501
   },
   {
    "text": "le",
-   "start": 13.913,
-   "end": 13.973
+   "start": 12.637,
+   "end": 12.697
   },
   {
    "text": "temps",
-   "start": 13.913,
-   "end": 14.02
+   "start": 12.637,
+   "end": 12.721
   },
   {
    "text": "d'envoyer",
-   "start": 13.998,
-   "end": 14.161
+   "start": 12.697,
+   "end": 12.861
   },
   {
    "text": "des",
-   "start": 14.36,
-   "end": 14.44
+   "start": 13.061,
+   "end": 13.141
   },
   {
    "text": "messages.",
-   "start": 14.44,
-   "end": 14.74
+   "start": 13.141,
+   "end": 13.501
   },
   {
    "text": "C'est",
-   "start": 15.162,
-   "end": 15.222
+   "start": 13.857,
+   "end": 13.917
   },
   {
    "text": "le",
-   "start": 15.262,
-   "end": 15.322
+   "start": 13.957,
+   "end": 14.017
   },
   {
    "text": "système",
-   "start": 15.302,
-   "end": 15.602
+   "start": 13.977,
+   "end": 14.317
   },
   {
    "text": "qui",
-   "start": 15.602,
-   "end": 15.782
+   "start": 14.317,
+   "end": 14.497
   },
   {
    "text": "s'en",
-   "start": 15.78,
-   "end": 15.853
+   "start": 14.494,
+   "end": 14.566
   },
   {
    "text": "charge",
-   "start": 15.942,
-   "end": 16.122
+   "start": 14.657,
+   "end": 14.817
   },
   {
    "text": "tout",
-   "start": 16.186,
-   "end": 16.302
+   "start": 14.892,
+   "end": 14.977
   },
   {
    "text": "seul.",
-   "start": 16.302,
-   "end": 16.422
+   "start": 14.977,
+   "end": 15.097
   },
   {
    "text": "Comment",
-   "start": 16.629,
-   "end": 16.765
+   "start": 15.371,
+   "end": 15.527
   },
   {
    "text": "ça",
-   "start": 16.765,
-   "end": 16.925
+   "start": 15.527,
+   "end": 15.687
   },
   {
    "text": "?",
-   "start": 16.925,
-   "end": 17.045
+   "start": 15.687,
+   "end": 15.807
   },
   {
    "text": "Un",
-   "start": 17.16,
-   "end": 17.254
+   "start": 15.91,
+   "end": 16.046
   },
   {
    "text": "rappel",
-   "start": 17.254,
-   "end": 17.534
+   "start": 16.187,
+   "end": 16.326
   },
   {
    "text": "la",
-   "start": 17.534,
-   "end": 17.634
+   "start": 16.326,
+   "end": 16.446
   },
   {
    "text": "veille",
-   "start": 17.634,
-   "end": 17.914
+   "start": 16.446,
+   "end": 16.706
   },
   {
    "text": "et",
-   "start": 18.162,
-   "end": 18.254
+   "start": 16.891,
+   "end": 16.986
   },
   {
    "text": "un",
-   "start": 18.254,
-   "end": 18.374
+   "start": 16.986,
+   "end": 17.106
   },
   {
    "text": "autre",
-   "start": 18.374,
-   "end": 18.554
+   "start": 17.106,
+   "end": 17.286
   },
   {
    "text": "deux",
-   "start": 18.589,
-   "end": 18.774
+   "start": 17.361,
+   "end": 17.506
   },
   {
    "text": "heures",
-   "start": 18.774,
-   "end": 18.934
+   "start": 17.506,
+   "end": 17.666
   },
   {
    "text": "avant.",
-   "start": 18.934,
-   "end": 19.094
+   "start": 17.666,
+   "end": 17.806
   },
   {
    "text": "Et",
-   "start": 19.285,
-   "end": 19.444
+   "start": 18.192,
+   "end": 18.252
   },
   {
    "text": "s'il",
-   "start": 19.444,
-   "end": 19.504
+   "start": 18.192,
+   "end": 18.261
   },
   {
    "text": "a",
-   "start": 19.569,
-   "end": 19.649
+   "start": 18.399,
+   "end": 18.499
   },
   {
    "text": "un",
-   "start": 19.649,
-   "end": 19.709
+   "start": 18.499,
+   "end": 18.579
   },
   {
    "text": "empêchement",
-   "start": 19.689,
-   "end": 20.089
+   "start": 18.579,
+   "end": 18.939
   },
   {
    "text": "?",
-   "start": 20.089,
-   "end": 20.209
+   "start": 18.939,
+   "end": 19.099
   },
   {
    "text": "Le",
-   "start": 20.327,
-   "end": 20.465
+   "start": 19.178,
+   "end": 19.298
   },
   {
    "text": "client",
-   "start": 20.519,
-   "end": 20.725
+   "start": 19.37,
+   "end": 19.618
   },
   {
    "text": "décale",
-   "start": 20.725,
-   "end": 21.085
+   "start": 19.618,
+   "end": 20.038
   },
   {
    "text": "son",
-   "start": 21.085,
-   "end": 21.225
+   "start": 20.038,
+   "end": 20.178
   },
   {
    "text": "passage",
-   "start": 21.225,
-   "end": 21.545
+   "start": 20.178,
+   "end": 20.458
   },
   {
    "text": "en",
-   "start": 21.545,
-   "end": 21.725
+   "start": 20.458,
+   "end": 20.658
   },
   {
    "text": "un",
-   "start": 21.725,
-   "end": 21.865
+   "start": 20.658,
+   "end": 20.818
   },
   {
    "text": "seul",
-   "start": 21.865,
-   "end": 22.005
+   "start": 20.818,
+   "end": 20.998
   },
   {
    "text": "clic.",
-   "start": 22.077,
-   "end": 22.225
+   "start": 21.098,
+   "end": 21.218
   },
   {
    "text": "De",
-   "start": 22.737,
-   "end": 23.017
+   "start": 21.737,
+   "end": 21.936
   },
   {
    "text": "quoi",
-   "start": 23.057,
-   "end": 23.137
+   "start": 22.015,
+   "end": 22.116
   },
   {
    "text": "m'éviter",
-   "start": 23.137,
-   "end": 23.283
+   "start": 22.098,
+   "end": 22.289
   },
   {
    "text": "de",
-   "start": 23.612,
-   "end": 23.672
+   "start": 22.655,
+   "end": 22.715
   },
   {
    "text": "perdre",
-   "start": 23.612,
-   "end": 23.717
+   "start": 22.655,
+   "end": 22.776
   },
   {
    "text": "deux",
-   "start": 23.717,
-   "end": 23.977
+   "start": 22.953,
+   "end": 23.076
   },
   {
    "text": "cents",
-   "start": 23.977,
-   "end": 24.197
+   "start": 23.076,
+   "end": 23.296
   },
   {
    "text": "euros",
-   "start": 24.197,
-   "end": 24.397
+   "start": 23.296,
+   "end": 23.556
   },
   {
    "text": "devant",
-   "start": 24.397,
-   "end": 24.557
+   "start": 23.556,
+   "end": 23.676
   },
   {
    "text": "un",
-   "start": 24.557,
-   "end": 24.717
+   "start": 23.676,
+   "end": 23.816
   },
   {
    "text": "portail.",
-   "start": 24.717,
-   "end": 25.097
+   "start": 23.816,
+   "end": 24.156
   },
   {
    "text": "Écris",
-   "start": 25.355,
-   "end": 25.671
+   "start": 24.34,
+   "end": 24.65
   },
   {
    "text": "RDV",
-   "start": 25.671,
-   "end": 26.191
+   "start": 24.745,
+   "end": 24.977
   },
   {
    "text": "en",
-   "start": 26.39,
-   "end": 26.451
+   "start": 25.502,
+   "end": 25.562
   },
   {
    "text": "commentaire,",
-   "start": 26.451,
-   "end": 26.911
+   "start": 25.559,
+   "end": 25.995
   },
   {
    "text": "et",
-   "start": 27.031,
-   "end": 27.091
+   "start": 26.122,
+   "end": 26.213
   },
   {
    "text": "je",
-   "start": 27.051,
-   "end": 27.131
+   "start": 26.291,
+   "end": 26.351
   },
   {
    "text": "t'installe",
-   "start": 27.109,
-   "end": 27.236
+   "start": 26.291,
+   "end": 26.422
   },
   {
    "text": "les",
-   "start": 27.411,
-   "end": 27.511
+   "start": 26.559,
+   "end": 26.686
   },
   {
    "text": "rappels",
-   "start": 27.511,
-   "end": 27.731
+   "start": 26.686,
+   "end": 26.886
   },
   {
    "text": "automatiques.",
-   "start": 27.731,
-   "end": 28.191
+   "start": 26.886,
+   "end": 27.322
   }
  ]
 }
