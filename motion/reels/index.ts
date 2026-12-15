@@ -71,6 +71,8 @@ import r_2026_12_15_entretien_words from "./2026-12-15-entretien/words.json";
 import r_2026_12_15_entretien_config from "./2026-12-15-entretien/reel.json";
 import r_2026_12_16_devis_words from "./2026-12-16-devis/words.json";
 import r_2026_12_16_devis_config from "./2026-12-16-devis/reel.json";
+import r_2026_12_17_consuel_words from "./2026-12-17-consuel/words.json";
+import r_2026_12_17_consuel_config from "./2026-12-17-consuel/reel.json";
 import r_2026_12_17_test_numero_plombier_words from "./2026-12-17-test-numero-plombier/words.json";
 import r_2026_12_17_test_numero_plombier_config from "./2026-12-17-test-numero-plombier/reel.json";
 import r_2026_12_18_avis_note_words from "./2026-12-18-avis-note/words.json";
@@ -135,6 +137,7 @@ export const reels: Record<string, Reel> = {
   "2026-12-14-carnet": { scenes: {}, words: r_2026_12_14_carnet_words as WordsData, config: r_2026_12_14_carnet_config as ReelConfig },
   "2026-12-15-entretien": { scenes: {}, words: r_2026_12_15_entretien_words as WordsData, config: r_2026_12_15_entretien_config as ReelConfig },
   "2026-12-16-devis": { scenes: {}, words: r_2026_12_16_devis_words as WordsData, config: r_2026_12_16_devis_config as ReelConfig },
+  "2026-12-17-consuel": { scenes: {}, words: r_2026_12_17_consuel_words as WordsData, config: r_2026_12_17_consuel_config as ReelConfig },
   "2026-12-17-test-numero-plombier": { scenes: {}, words: r_2026_12_17_test_numero_plombier_words as WordsData, config: r_2026_12_17_test_numero_plombier_config as ReelConfig },
   "2026-12-18-avis-note": { scenes: {}, words: r_2026_12_18_avis_note_words as WordsData, config: r_2026_12_18_avis_note_config as ReelConfig },
   "2026-12-19-rdv-portail": { scenes: {}, words: r_2026_12_19_rdv_portail_words as WordsData, config: r_2026_12_19_rdv_portail_config as ReelConfig },

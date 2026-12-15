@@ -1,0 +1,27 @@
+== s1
+MARC: Une simple feuille non signée va *geler* ton paiement final dès demain.
+== s2
+VOLT: Tu parles du *Consuel* chez ton client ?
+== s3
+MARC: Dix-sept heures sur le *chantier*, et il découvre la démarche.
+== s4
+VOLT: Résultat, ton solde de trois mille *euros* reste bloqué.
+== s5
+MARC: Forcément. Pas de mise en service, pas de *chèque*.
+== s6
+VOLT: Pourtant le client avait *raison*. Tu lui as dit quand ?
+== s7
+MARC: Au devis. Il a forcément *oublié*.
+== s8
+VOLT: Personne ne lit dix pages de *devis*.
+== s9
+MARC: Alors je fais *comment* ?
+== s10
+VOLT: Dès la signature, tu envoies une fiche d'accueil en *trois* points.
+== s11
+MARC: Attestation, dossier technique et date de *passage* ?
+== s12
+VOLT: Exact. Tout est signé d'avance, et zéro *surprise*.
+== cta
+VOLT: Commente *APPEL*,
+je t'envoie la méthode pour tes *chantiers*.

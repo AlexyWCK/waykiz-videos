@@ -1,0 +1,571 @@
+{
+ "text": "Une simple feuille non signée va geler ton paiement final dès demain. Tu parles du Consuel chez ton client ? Dix-sept heures sur le chantier, et il découvre la démarche. Résultat, ton solde de trois mille euros reste bloqué. Forcément. Pas de mise en service, pas de chèque. Pourtant le client avait raison. Tu lui as dit quand ? Au devis. Il a forcément oublié. Personne ne lit dix pages de devis. Alors je fais comment ? Dès la signature, tu envoies une fiche d'accueil en trois points. Attestation, dossier technique et date de passage ? Exact. Tout est signé d'avance, et zéro surprise. Commente APPEL, je t'envoie la méthode pour tes chantiers.",
+ "duration": 31.096,
+ "segments": [
+  {
+   "text": "Une",
+   "start": 0.053,
+   "end": 0.78
+  },
+  {
+   "text": "simple",
+   "start": 0.78,
+   "end": 1.18
+  },
+  {
+   "text": "feuille",
+   "start": 1.18,
+   "end": 1.64
+  },
+  {
+   "text": "non",
+   "start": 1.64,
+   "end": 1.86
+  },
+  {
+   "text": "signée",
+   "start": 1.86,
+   "end": 2.44
+  },
+  {
+   "text": "va",
+   "start": 2.581,
+   "end": 2.66
+  },
+  {
+   "text": "geler",
+   "start": 2.66,
+   "end": 3.08
+  },
+  {
+   "text": "ton",
+   "start": 3.104,
+   "end": 3.22
+  },
+  {
+   "text": "paiement",
+   "start": 3.264,
+   "end": 3.46
+  },
+  {
+   "text": "final",
+   "start": 3.46,
+   "end": 3.76
+  },
+  {
+   "text": "dès",
+   "start": 3.76,
+   "end": 4.04
+  },
+  {
+   "text": "demain.",
+   "start": 4.04,
+   "end": 4.28
+  },
+  {
+   "text": "Tu",
+   "start": 4.596,
+   "end": 4.68
+  },
+  {
+   "text": "parles",
+   "start": 4.767,
+   "end": 5.0
+  },
+  {
+   "text": "du",
+   "start": 5.0,
+   "end": 5.08
+  },
+  {
+   "text": "Consuel",
+   "start": 5.08,
+   "end": 5.54
+  },
+  {
+   "text": "chez",
+   "start": 5.801,
+   "end": 5.88
+  },
+  {
+   "text": "ton",
+   "start": 5.929,
+   "end": 6.02
+  },
+  {
+   "text": "client",
+   "start": 6.057,
+   "end": 6.2
+  },
+  {
+   "text": "?",
+   "start": 6.463,
+   "end": 6.58
+  },
+  {
+   "text": "Dix-sept",
+   "start": 7.089,
+   "end": 7.149
+  },
+  {
+   "text": "heures",
+   "start": 7.089,
+   "end": 7.248
+  },
+  {
+   "text": "sur",
+   "start": 7.248,
+   "end": 7.393
+  },
+  {
+   "text": "le",
+   "start": 7.393,
+   "end": 7.502
+  },
+  {
+   "text": "chantier,",
+   "start": 7.502,
+   "end": 7.939
+  },
+  {
+   "text": "et",
+   "start": 8.139,
+   "end": 8.199
+  },
+  {
+   "text": "il",
+   "start": 8.337,
+   "end": 8.397
+  },
+  {
+   "text": "découvre",
+   "start": 8.508,
+   "end": 8.775
+  },
+  {
+   "text": "la",
+   "start": 8.873,
+   "end": 8.933
+  },
+  {
+   "text": "démarche.",
+   "start": 8.884,
+   "end": 9.339
+  },
+  {
+   "text": "Résultat,",
+   "start": 9.536,
+   "end": 10.016
+  },
+  {
+   "text": "ton",
+   "start": 10.197,
+   "end": 10.336
+  },
+  {
+   "text": "solde",
+   "start": 10.336,
+   "end": 10.716
+  },
+  {
+   "text": "de",
+   "start": 10.858,
+   "end": 10.918
+  },
+  {
+   "text": "trois",
+   "start": 10.858,
+   "end": 11.116
+  },
+  {
+   "text": "mille",
+   "start": 11.116,
+   "end": 11.256
+  },
+  {
+   "text": "euros",
+   "start": 11.256,
+   "end": 11.436
+  },
+  {
+   "text": "reste",
+   "start": 11.562,
+   "end": 11.736
+  },
+  {
+   "text": "bloqué.",
+   "start": 11.797,
+   "end": 12.136
+  },
+  {
+   "text": "Forcément.",
+   "start": 12.417,
+   "end": 12.817
+  },
+  {
+   "text": "Pas",
+   "start": 13.022,
+   "end": 13.102
+  },
+  {
+   "text": "de",
+   "start": 13.102,
+   "end": 13.202
+  },
+  {
+   "text": "mise",
+   "start": 13.202,
+   "end": 13.302
+  },
+  {
+   "text": "en",
+   "start": 13.302,
+   "end": 13.402
+  },
+  {
+   "text": "service,",
+   "start": 13.402,
+   "end": 13.722
+  },
+  {
+   "text": "pas",
+   "start": 13.856,
+   "end": 13.942
+  },
+  {
+   "text": "de",
+   "start": 13.942,
+   "end": 14.042
+  },
+  {
+   "text": "chèque.",
+   "start": 14.218,
+   "end": 14.278
+  },
+  {
+   "text": "Pourtant",
+   "start": 14.468,
+   "end": 14.824
+  },
+  {
+   "text": "le",
+   "start": 14.824,
+   "end": 15.144
+  },
+  {
+   "text": "client",
+   "start": 15.144,
+   "end": 15.384
+  },
+  {
+   "text": "avait",
+   "start": 15.384,
+   "end": 15.524
+  },
+  {
+   "text": "raison.",
+   "start": 15.524,
+   "end": 15.764
+  },
+  {
+   "text": "Tu",
+   "start": 16.004,
+   "end": 16.064
+  },
+  {
+   "text": "lui",
+   "start": 16.064,
+   "end": 16.184
+  },
+  {
+   "text": "as",
+   "start": 16.184,
+   "end": 16.264
+  },
+  {
+   "text": "dit",
+   "start": 16.409,
+   "end": 16.469
+  },
+  {
+   "text": "quand",
+   "start": 16.409,
+   "end": 16.504
+  },
+  {
+   "text": "?",
+   "start": 16.504,
+   "end": 16.664
+  },
+  {
+   "text": "Au",
+   "start": 16.745,
+   "end": 16.942
+  },
+  {
+   "text": "devis.",
+   "start": 16.942,
+   "end": 17.422
+  },
+  {
+   "text": "Il",
+   "start": 17.502,
+   "end": 17.582
+  },
+  {
+   "text": "a",
+   "start": 17.582,
+   "end": 17.702
+  },
+  {
+   "text": "forcément",
+   "start": 17.702,
+   "end": 17.922
+  },
+  {
+   "text": "oublié.",
+   "start": 17.922,
+   "end": 18.322
+  },
+  {
+   "text": "Personne",
+   "start": 18.536,
+   "end": 18.932
+  },
+  {
+   "text": "ne",
+   "start": 18.932,
+   "end": 18.992
+  },
+  {
+   "text": "lit",
+   "start": 18.992,
+   "end": 19.112
+  },
+  {
+   "text": "dix",
+   "start": 19.112,
+   "end": 19.312
+  },
+  {
+   "text": "pages",
+   "start": 19.312,
+   "end": 19.452
+  },
+  {
+   "text": "de",
+   "start": 19.452,
+   "end": 19.612
+  },
+  {
+   "text": "devis.",
+   "start": 19.612,
+   "end": 19.872
+  },
+  {
+   "text": "Alors",
+   "start": 19.997,
+   "end": 20.133
+  },
+  {
+   "text": "je",
+   "start": 20.133,
+   "end": 20.273
+  },
+  {
+   "text": "fais",
+   "start": 20.381,
+   "end": 20.441
+  },
+  {
+   "text": "comment",
+   "start": 20.381,
+   "end": 20.533
+  },
+  {
+   "text": "?",
+   "start": 20.533,
+   "end": 20.733
+  },
+  {
+   "text": "Dès",
+   "start": 20.785,
+   "end": 20.945
+  },
+  {
+   "text": "la",
+   "start": 20.945,
+   "end": 21.045
+  },
+  {
+   "text": "signature,",
+   "start": 21.045,
+   "end": 21.425
+  },
+  {
+   "text": "tu",
+   "start": 21.425,
+   "end": 21.845
+  },
+  {
+   "text": "envoies",
+   "start": 21.845,
+   "end": 22.085
+  },
+  {
+   "text": "une",
+   "start": 22.085,
+   "end": 22.165
+  },
+  {
+   "text": "fiche",
+   "start": 22.165,
+   "end": 22.405
+  },
+  {
+   "text": "d'accueil",
+   "start": 22.349,
+   "end": 22.54
+  },
+  {
+   "text": "en",
+   "start": 22.791,
+   "end": 22.865
+  },
+  {
+   "text": "trois",
+   "start": 22.865,
+   "end": 23.105
+  },
+  {
+   "text": "points.",
+   "start": 23.105,
+   "end": 23.225
+  },
+  {
+   "text": "Attestation,",
+   "start": 23.638,
+   "end": 24.138
+  },
+  {
+   "text": "dossier",
+   "start": 24.358,
+   "end": 24.618
+  },
+  {
+   "text": "technique",
+   "start": 24.618,
+   "end": 25.058
+  },
+  {
+   "text": "et",
+   "start": 25.058,
+   "end": 25.178
+  },
+  {
+   "text": "date",
+   "start": 25.178,
+   "end": 25.378
+  },
+  {
+   "text": "de",
+   "start": 25.378,
+   "end": 25.518
+  },
+  {
+   "text": "passage",
+   "start": 25.518,
+   "end": 25.738
+  },
+  {
+   "text": "?",
+   "start": 25.738,
+   "end": 25.918
+  },
+  {
+   "text": "Exact.",
+   "start": 26.061,
+   "end": 26.297
+  },
+  {
+   "text": "Tout",
+   "start": 26.617,
+   "end": 26.697
+  },
+  {
+   "text": "est",
+   "start": 26.697,
+   "end": 26.857
+  },
+  {
+   "text": "signé",
+   "start": 26.857,
+   "end": 27.117
+  },
+  {
+   "text": "d'avance,",
+   "start": 27.07,
+   "end": 27.215
+  },
+  {
+   "text": "et",
+   "start": 27.677,
+   "end": 27.737
+  },
+  {
+   "text": "zéro",
+   "start": 27.737,
+   "end": 28.057
+  },
+  {
+   "text": "surprise.",
+   "start": 28.258,
+   "end": 28.318
+  },
+  {
+   "text": "Commente",
+   "start": 28.634,
+   "end": 28.97
+  },
+  {
+   "text": "APPEL,",
+   "start": 29.136,
+   "end": 29.49
+  },
+  {
+   "text": "je",
+   "start": 29.75,
+   "end": 29.85
+  },
+  {
+   "text": "t'envoie",
+   "start": 29.843,
+   "end": 29.989
+  },
+  {
+   "text": "la",
+   "start": 30.13,
+   "end": 30.19
+  },
+  {
+   "text": "méthode",
+   "start": 30.362,
+   "end": 30.49
+  },
+  {
+   "text": "pour",
+   "start": 30.554,
+   "end": 30.614
+  },
+  {
+   "text": "tes",
+   "start": 30.661,
+   "end": 30.75
+  },
+  {
+   "text": "chantiers.",
+   "start": 30.906,
+   "end": 31.03
+  }
+ ]
+}
