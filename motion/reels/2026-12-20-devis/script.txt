@@ -1,0 +1,30 @@
+== s1
+MARC: La télé tourne, ta famille rigole, et toi tu chiffres un *devis*.
+== s2
+VOLT: Vingt-et-une heures. Tu *craques*.
+== s3
+MARC: Il doit partir ce *soir*.
+== s4
+VOLT: Ton client dort déjà devant sa *télé*.
+== s5
+MARC: Mais si j'attends demain, c'est trop *tard*.
+== s6
+VOLT: Un devis envoyé la nuit finit aux *oubliettes*.
+== s7
+MARC: Pourquoi ? Le prix reste le *même*.
+== s8
+VOLT: Il le lit au réveil, puis il *oublie*.
+== s9
+MARC: Et la règle, c'est quoi *alors* ?
+== s10
+VOLT: Envoie toujours tes devis avant dix-huit *heures*.
+== s11
+MARC: Mais je passe ma journée à *câbler*.
+== s12
+VOLT: Ton assistant trie tes mails et prépare les *réponses*.
+== s13
+MARC: Je valide en deux clics avant dix-huit *heures* ?
+== s14
+VOLT: Exactement. Et tes soirées sont *libres*.
+== cta
+VOLT: Commente *APPEL*, je te montre comment libérer tes *soirées*.

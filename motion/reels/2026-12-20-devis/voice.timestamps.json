@@ -1,0 +1,566 @@
+{
+ "text": "La télé tourne, ta famille rigole, et toi tu chiffres un devis. Vingt-et-une heures. Tu craques. Il doit partir ce soir. Ton client dort déjà devant sa télé. Mais si j'attends demain, c'est trop tard. Un devis envoyé la nuit finit aux oubliettes. Pourquoi ? Le prix reste le même. Il le lit au réveil, puis il oublie. Et la règle, c'est quoi alors ? Envoie toujours tes devis avant dix-huit heures. Mais je passe ma journée à câbler. Ton assistant trie tes mails et prépare les réponses. Je valide en deux clics avant dix-huit heures ? Exactement. Et tes soirées sont libres. Commente APPEL, je te montre comment libérer tes soirées.",
+ "duration": 29.107,
+ "segments": [
+  {
+   "text": "La",
+   "start": 0.085,
+   "end": 0.26
+  },
+  {
+   "text": "télé",
+   "start": 0.309,
+   "end": 0.46
+  },
+  {
+   "text": "tourne,",
+   "start": 0.576,
+   "end": 1.1
+  },
+  {
+   "text": "ta",
+   "start": 1.4,
+   "end": 1.5
+  },
+  {
+   "text": "famille",
+   "start": 1.5,
+   "end": 1.84
+  },
+  {
+   "text": "rigole,",
+   "start": 1.84,
+   "end": 2.44
+  },
+  {
+   "text": "et",
+   "start": 2.944,
+   "end": 3.04
+  },
+  {
+   "text": "toi",
+   "start": 3.189,
+   "end": 3.249
+  },
+  {
+   "text": "tu",
+   "start": 3.189,
+   "end": 3.3
+  },
+  {
+   "text": "chiffres",
+   "start": 3.3,
+   "end": 3.62
+  },
+  {
+   "text": "un",
+   "start": 3.62,
+   "end": 3.7
+  },
+  {
+   "text": "devis.",
+   "start": 3.7,
+   "end": 4.02
+  },
+  {
+   "text": "Vingt-et-une",
+   "start": 4.6,
+   "end": 4.66
+  },
+  {
+   "text": "heures.",
+   "start": 4.655,
+   "end": 4.891
+  },
+  {
+   "text": "Tu",
+   "start": 5.12,
+   "end": 5.18
+  },
+  {
+   "text": "craques.",
+   "start": 5.16,
+   "end": 5.5
+  },
+  {
+   "text": "Il",
+   "start": 5.696,
+   "end": 5.771
+  },
+  {
+   "text": "doit",
+   "start": 5.867,
+   "end": 5.951
+  },
+  {
+   "text": "partir",
+   "start": 6.016,
+   "end": 6.231
+  },
+  {
+   "text": "ce",
+   "start": 6.231,
+   "end": 6.411
+  },
+  {
+   "text": "soir.",
+   "start": 6.411,
+   "end": 6.591
+  },
+  {
+   "text": "Ton",
+   "start": 6.873,
+   "end": 6.933
+  },
+  {
+   "text": "client",
+   "start": 6.93,
+   "end": 7.19
+  },
+  {
+   "text": "dort",
+   "start": 7.19,
+   "end": 7.45
+  },
+  {
+   "text": "déjà",
+   "start": 7.45,
+   "end": 7.83
+  },
+  {
+   "text": "devant",
+   "start": 7.83,
+   "end": 8.03
+  },
+  {
+   "text": "sa",
+   "start": 8.03,
+   "end": 8.25
+  },
+  {
+   "text": "télé.",
+   "start": 8.25,
+   "end": 8.39
+  },
+  {
+   "text": "Mais",
+   "start": 8.623,
+   "end": 8.71
+  },
+  {
+   "text": "si",
+   "start": 8.71,
+   "end": 8.93
+  },
+  {
+   "text": "j'attends",
+   "start": 8.897,
+   "end": 9.051
+  },
+  {
+   "text": "demain,",
+   "start": 9.23,
+   "end": 9.37
+  },
+  {
+   "text": "c'est",
+   "start": 9.388,
+   "end": 9.47
+  },
+  {
+   "text": "trop",
+   "start": 9.57,
+   "end": 9.69
+  },
+  {
+   "text": "tard.",
+   "start": 9.69,
+   "end": 9.91
+  },
+  {
+   "text": "Un",
+   "start": 10.127,
+   "end": 10.225
+  },
+  {
+   "text": "devis",
+   "start": 10.225,
+   "end": 10.545
+  },
+  {
+   "text": "envoyé",
+   "start": 10.545,
+   "end": 10.845
+  },
+  {
+   "text": "la",
+   "start": 10.845,
+   "end": 10.925
+  },
+  {
+   "text": "nuit",
+   "start": 10.925,
+   "end": 11.105
+  },
+  {
+   "text": "finit",
+   "start": 11.386,
+   "end": 11.685
+  },
+  {
+   "text": "aux",
+   "start": 11.685,
+   "end": 11.785
+  },
+  {
+   "text": "oubliettes.",
+   "start": 11.785,
+   "end": 12.265
+  },
+  {
+   "text": "Pourquoi",
+   "start": 12.454,
+   "end": 12.67
+  },
+  {
+   "text": "?",
+   "start": 12.87,
+   "end": 12.93
+  },
+  {
+   "text": "Le",
+   "start": 12.87,
+   "end": 12.93
+  },
+  {
+   "text": "prix",
+   "start": 12.93,
+   "end": 13.07
+  },
+  {
+   "text": "reste",
+   "start": 13.07,
+   "end": 13.25
+  },
+  {
+   "text": "le",
+   "start": 13.25,
+   "end": 13.37
+  },
+  {
+   "text": "même.",
+   "start": 13.37,
+   "end": 13.47
+  },
+  {
+   "text": "Il",
+   "start": 13.729,
+   "end": 13.867
+  },
+  {
+   "text": "le",
+   "start": 13.867,
+   "end": 13.987
+  },
+  {
+   "text": "lit",
+   "start": 13.987,
+   "end": 14.147
+  },
+  {
+   "text": "au",
+   "start": 14.147,
+   "end": 14.227
+  },
+  {
+   "text": "réveil,",
+   "start": 14.227,
+   "end": 14.627
+  },
+  {
+   "text": "puis",
+   "start": 14.847,
+   "end": 14.967
+  },
+  {
+   "text": "il",
+   "start": 15.308,
+   "end": 15.387
+  },
+  {
+   "text": "oublie.",
+   "start": 15.387,
+   "end": 15.667
+  },
+  {
+   "text": "Et",
+   "start": 15.804,
+   "end": 15.895
+  },
+  {
+   "text": "la",
+   "start": 15.895,
+   "end": 16.04
+  },
+  {
+   "text": "règle,",
+   "start": 16.04,
+   "end": 16.24
+  },
+  {
+   "text": "c'est",
+   "start": 16.24,
+   "end": 16.349
+  },
+  {
+   "text": "quoi",
+   "start": 16.459,
+   "end": 16.568
+  },
+  {
+   "text": "alors",
+   "start": 16.568,
+   "end": 16.768
+  },
+  {
+   "text": "?",
+   "start": 16.768,
+   "end": 16.986
+  },
+  {
+   "text": "Envoie",
+   "start": 16.987,
+   "end": 17.304
+  },
+  {
+   "text": "toujours",
+   "start": 17.371,
+   "end": 17.644
+  },
+  {
+   "text": "tes",
+   "start": 17.644,
+   "end": 17.804
+  },
+  {
+   "text": "devis",
+   "start": 17.804,
+   "end": 18.084
+  },
+  {
+   "text": "avant",
+   "start": 18.224,
+   "end": 18.384
+  },
+  {
+   "text": "dix-huit",
+   "start": 18.38,
+   "end": 18.553
+  },
+  {
+   "text": "heures.",
+   "start": 18.744,
+   "end": 18.904
+  },
+  {
+   "text": "Mais",
+   "start": 19.14,
+   "end": 19.206
+  },
+  {
+   "text": "je",
+   "start": 19.225,
+   "end": 19.306
+  },
+  {
+   "text": "passe",
+   "start": 19.342,
+   "end": 19.426
+  },
+  {
+   "text": "ma",
+   "start": 19.426,
+   "end": 19.586
+  },
+  {
+   "text": "journée",
+   "start": 19.586,
+   "end": 19.766
+  },
+  {
+   "text": "à",
+   "start": 19.766,
+   "end": 19.926
+  },
+  {
+   "text": "câbler.",
+   "start": 19.961,
+   "end": 20.166
+  },
+  {
+   "text": "Ton",
+   "start": 20.383,
+   "end": 20.503
+  },
+  {
+   "text": "assistant",
+   "start": 20.503,
+   "end": 20.723
+  },
+  {
+   "text": "trie",
+   "start": 20.874,
+   "end": 21.223
+  },
+  {
+   "text": "tes",
+   "start": 21.223,
+   "end": 21.323
+  },
+  {
+   "text": "mails",
+   "start": 21.323,
+   "end": 21.583
+  },
+  {
+   "text": "et",
+   "start": 21.812,
+   "end": 21.872
+  },
+  {
+   "text": "prépare",
+   "start": 21.898,
+   "end": 22.183
+  },
+  {
+   "text": "les",
+   "start": 22.183,
+   "end": 22.283
+  },
+  {
+   "text": "réponses.",
+   "start": 22.41,
+   "end": 22.663
+  },
+  {
+   "text": "Je",
+   "start": 22.86,
+   "end": 23.016
+  },
+  {
+   "text": "valide",
+   "start": 23.016,
+   "end": 23.396
+  },
+  {
+   "text": "en",
+   "start": 23.396,
+   "end": 23.516
+  },
+  {
+   "text": "deux",
+   "start": 23.516,
+   "end": 23.716
+  },
+  {
+   "text": "clics",
+   "start": 23.756,
+   "end": 24.036
+  },
+  {
+   "text": "avant",
+   "start": 24.162,
+   "end": 24.276
+  },
+  {
+   "text": "dix-huit",
+   "start": 24.287,
+   "end": 24.433
+  },
+  {
+   "text": "heures",
+   "start": 24.616,
+   "end": 24.776
+  },
+  {
+   "text": "?",
+   "start": 24.776,
+   "end": 24.876
+  },
+  {
+   "text": "Exactement.",
+   "start": 25.006,
+   "end": 25.624
+  },
+  {
+   "text": "Et",
+   "start": 25.751,
+   "end": 25.842
+  },
+  {
+   "text": "tes",
+   "start": 25.842,
+   "end": 25.902
+  },
+  {
+   "text": "soirées",
+   "start": 25.897,
+   "end": 26.151
+  },
+  {
+   "text": "sont",
+   "start": 26.151,
+   "end": 26.297
+  },
+  {
+   "text": "libres.",
+   "start": 26.297,
+   "end": 26.533
+  },
+  {
+   "text": "Commente",
+   "start": 27.72,
+   "end": 27.78
+  },
+  {
+   "text": "APPEL,",
+   "start": 27.72,
+   "end": 27.78
+  },
+  {
+   "text": "je",
+   "start": 27.72,
+   "end": 27.815
+  },
+  {
+   "text": "te",
+   "start": 27.815,
+   "end": 27.875
+  },
+  {
+   "text": "montre",
+   "start": 27.855,
+   "end": 28.015
+  },
+  {
+   "text": "comment",
+   "start": 28.015,
+   "end": 28.255
+  },
+  {
+   "text": "libérer",
+   "start": 28.255,
+   "end": 28.695
+  },
+  {
+   "text": "tes",
+   "start": 28.744,
+   "end": 28.804
+  },
+  {
+   "text": "soirées.",
+   "start": 28.795,
+   "end": 29.075
+  }
+ ]
+}
