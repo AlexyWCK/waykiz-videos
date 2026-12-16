@@ -1,0 +1,29 @@
+== s1
+VOLT: Tu viens de brûler un demi-plein pour un simple coup *d'œil*.
+== s2
+MARC: Le client voulait juste que je passe *voir*.
+== s3
+VOLT: Bilan : quarante kilomètres, une heure de bouchon et zéro *euro*.
+== s4
+MARC: Je ne pouvais pas lui dire *non*.
+== s5
+VOLT: Alors tu travailles pour la gloire et ta *pompe* à essence ?
+== s6
+MARC: Non. Maintenant je facture le *déplacement*.
+== s7
+VOLT: Sans le faire fuir vers un *autre* ?
+== s8
+MARC: C'est simple. Je lui donne ma phrase *magique*.
+== s9
+MARC: Soixante euros la recherche de *fuite*, déduits du devis si on répare.
+== s10
+VOLT: S'il accepte, tu couvres tes *frais*.
+== s11
+MARC: Et s'il refuse, c'est que mon temps ne valait *rien*.
+== s12
+VOLT: Fini le demi-plein offert aux curieux du *dimanche*.
+== s13
+MARC: Mon gasoil reste dans le *réservoir*.
+== cta
+VOLT: Commente *APPEL*,
+je t'envoie la phrase exacte pour tes *prospects*.

@@ -1,0 +1,621 @@
+{
+ "text": "Tu viens de brûler un demi-plein pour un simple coup d'œil. Le client voulait juste que je passe voir. Bilan : quarante kilomètres, une heure de bouchon et zéro euro. Je ne pouvais pas lui dire non. Alors tu travailles pour la gloire et ta pompe à essence ? Non. Maintenant je facture le déplacement. Sans le faire fuir vers un autre ? C'est simple. Je lui donne ma phrase magique. Soixante euros la recherche de fuite, déduits du devis si on répare. S'il accepte, tu couvres tes frais. Et s'il refuse, c'est que mon temps ne valait rien. Fini le demi-plein offert aux curieux du dimanche. Mon gasoil reste dans le réservoir. Commente APPEL, je t'envoie la phrase exacte pour tes prospects.",
+ "duration": 31.388,
+ "segments": [
+  {
+   "text": "Tu",
+   "start": 0.043,
+   "end": 0.16
+  },
+  {
+   "text": "viens",
+   "start": 0.16,
+   "end": 0.36
+  },
+  {
+   "text": "de",
+   "start": 0.36,
+   "end": 0.52
+  },
+  {
+   "text": "brûler",
+   "start": 0.52,
+   "end": 0.94
+  },
+  {
+   "text": "un",
+   "start": 1.077,
+   "end": 1.22
+  },
+  {
+   "text": "demi-plein",
+   "start": 1.22,
+   "end": 1.56
+  },
+  {
+   "text": "pour",
+   "start": 1.984,
+   "end": 2.08
+  },
+  {
+   "text": "un",
+   "start": 2.08,
+   "end": 2.22
+  },
+  {
+   "text": "simple",
+   "start": 2.22,
+   "end": 2.54
+  },
+  {
+   "text": "coup",
+   "start": 2.54,
+   "end": 2.82
+  },
+  {
+   "text": "d'œil.",
+   "start": 2.82,
+   "end": 3.09
+  },
+  {
+   "text": "Le",
+   "start": 3.3,
+   "end": 3.42
+  },
+  {
+   "text": "client",
+   "start": 3.492,
+   "end": 3.72
+  },
+  {
+   "text": "voulait",
+   "start": 3.72,
+   "end": 4.02
+  },
+  {
+   "text": "juste",
+   "start": 4.02,
+   "end": 4.22
+  },
+  {
+   "text": "que",
+   "start": 4.22,
+   "end": 4.42
+  },
+  {
+   "text": "je",
+   "start": 4.516,
+   "end": 4.576
+  },
+  {
+   "text": "passe",
+   "start": 4.516,
+   "end": 4.6
+  },
+  {
+   "text": "voir.",
+   "start": 4.6,
+   "end": 4.8
+  },
+  {
+   "text": "Bilan",
+   "start": 5.185,
+   "end": 5.5
+  },
+  {
+   "text": ":",
+   "start": 5.74,
+   "end": 5.8
+  },
+  {
+   "text": "quarante",
+   "start": 5.74,
+   "end": 6.12
+  },
+  {
+   "text": "kilomètres,",
+   "start": 6.188,
+   "end": 6.7
+  },
+  {
+   "text": "une",
+   "start": 6.84,
+   "end": 7.06
+  },
+  {
+   "text": "heure",
+   "start": 7.06,
+   "end": 7.22
+  },
+  {
+   "text": "de",
+   "start": 7.22,
+   "end": 7.34
+  },
+  {
+   "text": "bouchon",
+   "start": 7.34,
+   "end": 7.76
+  },
+  {
+   "text": "et",
+   "start": 7.916,
+   "end": 8.02
+  },
+  {
+   "text": "zéro",
+   "start": 8.02,
+   "end": 8.44
+  },
+  {
+   "text": "euro.",
+   "start": 8.44,
+   "end": 8.6
+  },
+  {
+   "text": "Je",
+   "start": 8.898,
+   "end": 9.011
+  },
+  {
+   "text": "ne",
+   "start": 9.079,
+   "end": 9.139
+  },
+  {
+   "text": "pouvais",
+   "start": 9.079,
+   "end": 9.271
+  },
+  {
+   "text": "pas",
+   "start": 9.271,
+   "end": 9.351
+  },
+  {
+   "text": "lui",
+   "start": 9.351,
+   "end": 9.451
+  },
+  {
+   "text": "dire",
+   "start": 9.451,
+   "end": 9.611
+  },
+  {
+   "text": "non.",
+   "start": 9.611,
+   "end": 9.731
+  },
+  {
+   "text": "Alors",
+   "start": 10.007,
+   "end": 10.132
+  },
+  {
+   "text": "tu",
+   "start": 10.241,
+   "end": 10.312
+  },
+  {
+   "text": "travailles",
+   "start": 10.312,
+   "end": 10.612
+  },
+  {
+   "text": "pour",
+   "start": 10.668,
+   "end": 10.772
+  },
+  {
+   "text": "la",
+   "start": 10.772,
+   "end": 10.972
+  },
+  {
+   "text": "gloire",
+   "start": 10.972,
+   "end": 11.392
+  },
+  {
+   "text": "et",
+   "start": 11.553,
+   "end": 11.613
+  },
+  {
+   "text": "ta",
+   "start": 11.553,
+   "end": 11.632
+  },
+  {
+   "text": "pompe",
+   "start": 11.703,
+   "end": 11.852
+  },
+  {
+   "text": "à",
+   "start": 11.852,
+   "end": 11.912
+  },
+  {
+   "text": "essence",
+   "start": 11.912,
+   "end": 12.072
+  },
+  {
+   "text": "?",
+   "start": 12.072,
+   "end": 12.332
+  },
+  {
+   "text": "Non.",
+   "start": 12.474,
+   "end": 12.65
+  },
+  {
+   "text": "Maintenant",
+   "start": 12.95,
+   "end": 13.13
+  },
+  {
+   "text": "je",
+   "start": 13.13,
+   "end": 13.33
+  },
+  {
+   "text": "facture",
+   "start": 13.33,
+   "end": 13.79
+  },
+  {
+   "text": "le",
+   "start": 13.79,
+   "end": 13.89
+  },
+  {
+   "text": "déplacement.",
+   "start": 13.89,
+   "end": 14.31
+  },
+  {
+   "text": "Sans",
+   "start": 14.549,
+   "end": 14.733
+  },
+  {
+   "text": "le",
+   "start": 14.733,
+   "end": 14.853
+  },
+  {
+   "text": "faire",
+   "start": 14.853,
+   "end": 14.993
+  },
+  {
+   "text": "fuir",
+   "start": 14.993,
+   "end": 15.253
+  },
+  {
+   "text": "vers",
+   "start": 15.253,
+   "end": 15.353
+  },
+  {
+   "text": "un",
+   "start": 15.353,
+   "end": 15.513
+  },
+  {
+   "text": "autre",
+   "start": 15.616,
+   "end": 15.676
+  },
+  {
+   "text": "?",
+   "start": 15.861,
+   "end": 15.921
+  },
+  {
+   "text": "C'est",
+   "start": 15.962,
+   "end": 16.022
+  },
+  {
+   "text": "simple.",
+   "start": 16.022,
+   "end": 16.242
+  },
+  {
+   "text": "Je",
+   "start": 16.482,
+   "end": 16.582
+  },
+  {
+   "text": "lui",
+   "start": 16.582,
+   "end": 16.682
+  },
+  {
+   "text": "donne",
+   "start": 16.682,
+   "end": 16.842
+  },
+  {
+   "text": "ma",
+   "start": 16.842,
+   "end": 16.982
+  },
+  {
+   "text": "phrase",
+   "start": 16.982,
+   "end": 17.162
+  },
+  {
+   "text": "magique.",
+   "start": 17.162,
+   "end": 17.522
+  },
+  {
+   "text": "Soixante",
+   "start": 17.792,
+   "end": 18.137
+  },
+  {
+   "text": "euros",
+   "start": 18.137,
+   "end": 18.301
+  },
+  {
+   "text": "la",
+   "start": 18.397,
+   "end": 18.457
+  },
+  {
+   "text": "recherche",
+   "start": 18.41,
+   "end": 18.61
+  },
+  {
+   "text": "de",
+   "start": 18.61,
+   "end": 18.792
+  },
+  {
+   "text": "fuite,",
+   "start": 18.792,
+   "end": 19.046
+  },
+  {
+   "text": "déduits",
+   "start": 19.355,
+   "end": 19.592
+  },
+  {
+   "text": "du",
+   "start": 19.592,
+   "end": 19.719
+  },
+  {
+   "text": "devis",
+   "start": 19.719,
+   "end": 19.937
+  },
+  {
+   "text": "si",
+   "start": 19.937,
+   "end": 20.064
+  },
+  {
+   "text": "on",
+   "start": 20.064,
+   "end": 20.124
+  },
+  {
+   "text": "répare.",
+   "start": 20.119,
+   "end": 20.392
+  },
+  {
+   "text": "S'il",
+   "start": 20.751,
+   "end": 20.811
+  },
+  {
+   "text": "accepte,",
+   "start": 20.943,
+   "end": 21.371
+  },
+  {
+   "text": "tu",
+   "start": 21.465,
+   "end": 21.551
+  },
+  {
+   "text": "couvres",
+   "start": 21.604,
+   "end": 21.831
+  },
+  {
+   "text": "tes",
+   "start": 21.831,
+   "end": 21.931
+  },
+  {
+   "text": "frais.",
+   "start": 21.931,
+   "end": 22.171
+  },
+  {
+   "text": "Et",
+   "start": 22.301,
+   "end": 22.437
+  },
+  {
+   "text": "s'il",
+   "start": 22.437,
+   "end": 22.537
+  },
+  {
+   "text": "refuse,",
+   "start": 22.637,
+   "end": 23.017
+  },
+  {
+   "text": "c'est",
+   "start": 23.304,
+   "end": 23.364
+  },
+  {
+   "text": "que",
+   "start": 23.477,
+   "end": 23.557
+  },
+  {
+   "text": "mon",
+   "start": 23.557,
+   "end": 23.677
+  },
+  {
+   "text": "temps",
+   "start": 23.677,
+   "end": 23.797
+  },
+  {
+   "text": "ne",
+   "start": 23.797,
+   "end": 23.877
+  },
+  {
+   "text": "valait",
+   "start": 23.877,
+   "end": 24.097
+  },
+  {
+   "text": "rien.",
+   "start": 24.097,
+   "end": 24.217
+  },
+  {
+   "text": "Fini",
+   "start": 24.41,
+   "end": 24.83
+  },
+  {
+   "text": "le",
+   "start": 24.83,
+   "end": 24.91
+  },
+  {
+   "text": "demi-plein",
+   "start": 24.937,
+   "end": 25.191
+  },
+  {
+   "text": "offert",
+   "start": 25.45,
+   "end": 25.83
+  },
+  {
+   "text": "aux",
+   "start": 25.871,
+   "end": 25.931
+  },
+  {
+   "text": "curieux",
+   "start": 25.871,
+   "end": 26.15
+  },
+  {
+   "text": "du",
+   "start": 26.15,
+   "end": 26.27
+  },
+  {
+   "text": "dimanche.",
+   "start": 26.27,
+   "end": 26.53
+  },
+  {
+   "text": "Mon",
+   "start": 26.851,
+   "end": 26.952
+  },
+  {
+   "text": "gasoil",
+   "start": 26.952,
+   "end": 27.352
+  },
+  {
+   "text": "reste",
+   "start": 27.352,
+   "end": 27.512
+  },
+  {
+   "text": "dans",
+   "start": 27.512,
+   "end": 27.732
+  },
+  {
+   "text": "le",
+   "start": 27.732,
+   "end": 27.792
+  },
+  {
+   "text": "réservoir.",
+   "start": 27.752,
+   "end": 28.212
+  },
+  {
+   "text": "Commente",
+   "start": 28.465,
+   "end": 28.8
+  },
+  {
+   "text": "APPEL,",
+   "start": 29.041,
+   "end": 29.44
+  },
+  {
+   "text": "je",
+   "start": 29.873,
+   "end": 29.933
+  },
+  {
+   "text": "t'envoie",
+   "start": 29.873,
+   "end": 29.989
+  },
+  {
+   "text": "la",
+   "start": 30.16,
+   "end": 30.24
+  },
+  {
+   "text": "phrase",
+   "start": 30.24,
+   "end": 30.4
+  },
+  {
+   "text": "exacte",
+   "start": 30.4,
+   "end": 30.82
+  },
+  {
+   "text": "pour",
+   "start": 30.887,
+   "end": 30.947
+  },
+  {
+   "text": "tes",
+   "start": 31.047,
+   "end": 31.107
+  },
+  {
+   "text": "prospects.",
+   "start": 31.047,
+   "end": 31.22
+  }
+ ]
+}
