@@ -1,0 +1,25 @@
+== s1
+MARC: Votre site est illisible sur smartphone, du coup j'ai appelé un *confrère*.
+== s2
+VOLT: Le genre de message qui fait *mal* ?
+== s3
+MARC: Le grand classique quand ton site date de deux mille *douze*.
+== s4
+VOLT: Montre voir ce fameux *chef-d'œuvre*.
+== s5
+MARC: Texte minuscule, boutons collés, formulaire *introuvable*.
+== s6
+VOLT: Ton numéro de téléphone n'est même pas *cliquable*.
+== s7
+MARC: Un client en panne veut juste un gros bouton *appeler*.
+== s8
+VOLT: Exactement. Trois photos de tableau, ta ville, et un *clic*.
+== s9
+MARC: Regarde cette nouvelle maquette sur *mobile*.
+== s10
+VOLT: Net, rapide, et la demande de devis part en un *clic*.
+== s11
+MARC: Fini de laisser filer ce genre de *dépannage*.
+== cta
+VOLT: Commente *SITE*,
+on regarde ton site *actuel*.

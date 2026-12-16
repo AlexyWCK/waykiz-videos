@@ -1,0 +1,516 @@
+{
+ "text": "Votre site est illisible sur smartphone, du coup j'ai appelé un confrère. Le genre de message qui fait mal ? Le grand classique quand ton site date de deux mille douze. Montre voir ce fameux chef-d'œuvre. Texte minuscule, boutons collés, formulaire introuvable. Ton numéro de téléphone n'est même pas cliquable. Un client en panne veut juste un gros bouton appeler. Exactement. Trois photos de tableau, ta ville, et un clic. Regarde cette nouvelle maquette sur mobile. Net, rapide, et la demande de devis part en un clic. Fini de laisser filer ce genre de dépannage. Commente SITE, on regarde ton site actuel.",
+ "duration": 29.987,
+ "segments": [
+  {
+   "text": "Votre",
+   "start": 0.043,
+   "end": 0.4
+  },
+  {
+   "text": "site",
+   "start": 0.4,
+   "end": 0.68
+  },
+  {
+   "text": "est",
+   "start": 0.725,
+   "end": 1.0
+  },
+  {
+   "text": "illisible",
+   "start": 1.0,
+   "end": 1.7
+  },
+  {
+   "text": "sur",
+   "start": 1.7,
+   "end": 1.92
+  },
+  {
+   "text": "smartphone,",
+   "start": 1.92,
+   "end": 2.36
+  },
+  {
+   "text": "du",
+   "start": 2.72,
+   "end": 2.9
+  },
+  {
+   "text": "coup",
+   "start": 2.9,
+   "end": 3.08
+  },
+  {
+   "text": "j'ai",
+   "start": 3.08,
+   "end": 3.17
+  },
+  {
+   "text": "appelé",
+   "start": 3.371,
+   "end": 3.48
+  },
+  {
+   "text": "un",
+   "start": 3.48,
+   "end": 3.58
+  },
+  {
+   "text": "confrère.",
+   "start": 3.58,
+   "end": 3.94
+  },
+  {
+   "text": "Le",
+   "start": 4.203,
+   "end": 4.36
+  },
+  {
+   "text": "genre",
+   "start": 4.36,
+   "end": 4.62
+  },
+  {
+   "text": "de",
+   "start": 4.62,
+   "end": 4.76
+  },
+  {
+   "text": "message",
+   "start": 4.76,
+   "end": 5.04
+  },
+  {
+   "text": "qui",
+   "start": 5.04,
+   "end": 5.22
+  },
+  {
+   "text": "fait",
+   "start": 5.22,
+   "end": 5.36
+  },
+  {
+   "text": "mal",
+   "start": 5.36,
+   "end": 5.52
+  },
+  {
+   "text": "?",
+   "start": 5.52,
+   "end": 5.72
+  },
+  {
+   "text": "Le",
+   "start": 5.744,
+   "end": 5.964
+  },
+  {
+   "text": "grand",
+   "start": 5.964,
+   "end": 6.164
+  },
+  {
+   "text": "classique",
+   "start": 6.164,
+   "end": 6.624
+  },
+  {
+   "text": "quand",
+   "start": 6.725,
+   "end": 6.844
+  },
+  {
+   "text": "ton",
+   "start": 6.844,
+   "end": 6.964
+  },
+  {
+   "text": "site",
+   "start": 6.964,
+   "end": 7.164
+  },
+  {
+   "text": "date",
+   "start": 7.194,
+   "end": 7.464
+  },
+  {
+   "text": "de",
+   "start": 7.464,
+   "end": 7.604
+  },
+  {
+   "text": "deux",
+   "start": 7.604,
+   "end": 7.704
+  },
+  {
+   "text": "mille",
+   "start": 7.704,
+   "end": 7.864
+  },
+  {
+   "text": "douze.",
+   "start": 7.864,
+   "end": 8.064
+  },
+  {
+   "text": "Montre",
+   "start": 8.257,
+   "end": 8.533
+  },
+  {
+   "text": "voir",
+   "start": 8.533,
+   "end": 8.693
+  },
+  {
+   "text": "ce",
+   "start": 8.693,
+   "end": 8.973
+  },
+  {
+   "text": "fameux",
+   "start": 8.973,
+   "end": 9.433
+  },
+  {
+   "text": "chef-d'œuvre.",
+   "start": 9.393,
+   "end": 9.684
+  },
+  {
+   "text": "Texte",
+   "start": 9.98,
+   "end": 10.271
+  },
+  {
+   "text": "minuscule,",
+   "start": 10.271,
+   "end": 10.798
+  },
+  {
+   "text": "boutons",
+   "start": 11.071,
+   "end": 11.434
+  },
+  {
+   "text": "collés,",
+   "start": 11.504,
+   "end": 11.834
+  },
+  {
+   "text": "formulaire",
+   "start": 12.307,
+   "end": 12.671
+  },
+  {
+   "text": "introuvable.",
+   "start": 12.671,
+   "end": 13.071
+  },
+  {
+   "text": "Ton",
+   "start": 13.349,
+   "end": 13.447
+  },
+  {
+   "text": "numéro",
+   "start": 13.447,
+   "end": 13.747
+  },
+  {
+   "text": "de",
+   "start": 13.925,
+   "end": 13.985
+  },
+  {
+   "text": "téléphone",
+   "start": 13.925,
+   "end": 14.247
+  },
+  {
+   "text": "n'est",
+   "start": 14.27,
+   "end": 14.37
+  },
+  {
+   "text": "même",
+   "start": 14.487,
+   "end": 14.647
+  },
+  {
+   "text": "pas",
+   "start": 14.779,
+   "end": 14.867
+  },
+  {
+   "text": "cliquable.",
+   "start": 14.867,
+   "end": 15.287
+  },
+  {
+   "text": "Un",
+   "start": 15.553,
+   "end": 15.733
+  },
+  {
+   "text": "client",
+   "start": 15.745,
+   "end": 15.973
+  },
+  {
+   "text": "en",
+   "start": 15.973,
+   "end": 16.193
+  },
+  {
+   "text": "panne",
+   "start": 16.193,
+   "end": 16.473
+  },
+  {
+   "text": "veut",
+   "start": 16.473,
+   "end": 16.553
+  },
+  {
+   "text": "juste",
+   "start": 16.553,
+   "end": 16.733
+  },
+  {
+   "text": "un",
+   "start": 16.733,
+   "end": 16.913
+  },
+  {
+   "text": "gros",
+   "start": 16.913,
+   "end": 17.113
+  },
+  {
+   "text": "bouton",
+   "start": 17.113,
+   "end": 17.433
+  },
+  {
+   "text": "appeler.",
+   "start": 17.558,
+   "end": 17.693
+  },
+  {
+   "text": "Exactement.",
+   "start": 18.02,
+   "end": 18.439
+  },
+  {
+   "text": "Trois",
+   "start": 18.711,
+   "end": 18.875
+  },
+  {
+   "text": "photos",
+   "start": 19.033,
+   "end": 19.093
+  },
+  {
+   "text": "de",
+   "start": 19.246,
+   "end": 19.306
+  },
+  {
+   "text": "tableau,",
+   "start": 19.246,
+   "end": 19.602
+  },
+  {
+   "text": "ta",
+   "start": 19.907,
+   "end": 19.984
+  },
+  {
+   "text": "ville,",
+   "start": 19.984,
+   "end": 20.202
+  },
+  {
+   "text": "et",
+   "start": 20.643,
+   "end": 20.711
+  },
+  {
+   "text": "un",
+   "start": 20.711,
+   "end": 20.839
+  },
+  {
+   "text": "clic.",
+   "start": 20.839,
+   "end": 20.948
+  },
+  {
+   "text": "Regarde",
+   "start": 21.299,
+   "end": 21.522
+  },
+  {
+   "text": "cette",
+   "start": 21.522,
+   "end": 21.622
+  },
+  {
+   "text": "nouvelle",
+   "start": 21.622,
+   "end": 21.802
+  },
+  {
+   "text": "maquette",
+   "start": 21.802,
+   "end": 22.142
+  },
+  {
+   "text": "sur",
+   "start": 22.142,
+   "end": 22.302
+  },
+  {
+   "text": "mobile.",
+   "start": 22.302,
+   "end": 22.482
+  },
+  {
+   "text": "Net,",
+   "start": 22.835,
+   "end": 23.13
+  },
+  {
+   "text": "rapide,",
+   "start": 23.45,
+   "end": 23.99
+  },
+  {
+   "text": "et",
+   "start": 24.23,
+   "end": 24.29
+  },
+  {
+   "text": "la",
+   "start": 24.29,
+   "end": 24.41
+  },
+  {
+   "text": "demande",
+   "start": 24.41,
+   "end": 24.63
+  },
+  {
+   "text": "de",
+   "start": 24.63,
+   "end": 24.79
+  },
+  {
+   "text": "devis",
+   "start": 24.79,
+   "end": 25.07
+  },
+  {
+   "text": "part",
+   "start": 25.118,
+   "end": 25.25
+  },
+  {
+   "text": "en",
+   "start": 25.25,
+   "end": 25.41
+  },
+  {
+   "text": "un",
+   "start": 25.41,
+   "end": 25.55
+  },
+  {
+   "text": "clic.",
+   "start": 25.55,
+   "end": 25.63
+  },
+  {
+   "text": "Fini",
+   "start": 26.037,
+   "end": 26.317
+  },
+  {
+   "text": "de",
+   "start": 26.317,
+   "end": 26.377
+  },
+  {
+   "text": "laisser",
+   "start": 26.377,
+   "end": 26.537
+  },
+  {
+   "text": "filer",
+   "start": 26.537,
+   "end": 26.877
+  },
+  {
+   "text": "ce",
+   "start": 26.877,
+   "end": 26.977
+  },
+  {
+   "text": "genre",
+   "start": 26.977,
+   "end": 27.117
+  },
+  {
+   "text": "de",
+   "start": 27.117,
+   "end": 27.217
+  },
+  {
+   "text": "dépannage.",
+   "start": 27.217,
+   "end": 27.617
+  },
+  {
+   "text": "Commente",
+   "start": 27.842,
+   "end": 28.178
+  },
+  {
+   "text": "SITE,",
+   "start": 28.29,
+   "end": 28.618
+  },
+  {
+   "text": "on",
+   "start": 28.878,
+   "end": 28.958
+  },
+  {
+   "text": "regarde",
+   "start": 28.958,
+   "end": 29.198
+  },
+  {
+   "text": "ton",
+   "start": 29.293,
+   "end": 29.398
+  },
+  {
+   "text": "site",
+   "start": 29.398,
+   "end": 29.518
+  },
+  {
+   "text": "actuel.",
+   "start": 29.518,
+   "end": 29.858
+  }
+ ]
+}
