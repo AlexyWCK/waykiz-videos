@@ -1,0 +1,591 @@
+{
+ "text": "T'as déjà eu ce voisin qui te saute dessus devant le fourgon ? Celui qui lâche : tant que vous êtes là… Seize heures pile. Je rangeais mes manos de clim. Tu lui as dit d'envoyer un mail ? Non, j'ai vérifié sa pompe à chaleur tout de suite. Mauvaise idée. Trente minutes de bénévolat. Raté. Devis envoyé le soir. Et depuis, silence radio ? Exact. Il attend quoi, alors ? Que tu le relances. Un SMS part deux jours après. Sans que j'y passe ma soirée ? Zéro minute. Le système propose un créneau. Au moins, mes devis ne dorment plus dans le vide. Commente DEVIS. Je t'installe la relance automatique pour tes devis de clim.",
+ "duration": 29.481,
+ "segments": [
+  {
+   "text": "T'as",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "text": "déjà",
+   "start": 0.18,
+   "end": 0.48
+  },
+  {
+   "text": "eu",
+   "start": 0.48,
+   "end": 0.7
+  },
+  {
+   "text": "ce",
+   "start": 0.7,
+   "end": 0.84
+  },
+  {
+   "text": "voisin",
+   "start": 0.84,
+   "end": 1.46
+  },
+  {
+   "text": "qui",
+   "start": 1.493,
+   "end": 1.56
+  },
+  {
+   "text": "te",
+   "start": 1.632,
+   "end": 1.72
+  },
+  {
+   "text": "saute",
+   "start": 1.72,
+   "end": 1.96
+  },
+  {
+   "text": "dessus",
+   "start": 1.96,
+   "end": 2.4
+  },
+  {
+   "text": "devant",
+   "start": 2.4,
+   "end": 2.58
+  },
+  {
+   "text": "le",
+   "start": 2.58,
+   "end": 2.7
+  },
+  {
+   "text": "fourgon",
+   "start": 2.7,
+   "end": 3.02
+  },
+  {
+   "text": "?",
+   "start": 3.02,
+   "end": 3.14
+  },
+  {
+   "text": "Celui",
+   "start": 3.275,
+   "end": 3.62
+  },
+  {
+   "text": "qui",
+   "start": 3.637,
+   "end": 3.74
+  },
+  {
+   "text": "lâche",
+   "start": 3.74,
+   "end": 4.24
+  },
+  {
+   "text": ":",
+   "start": 4.416,
+   "end": 4.476
+  },
+  {
+   "text": "tant",
+   "start": 4.416,
+   "end": 4.52
+  },
+  {
+   "text": "que",
+   "start": 4.52,
+   "end": 4.66
+  },
+  {
+   "text": "vous",
+   "start": 4.66,
+   "end": 4.78
+  },
+  {
+   "text": "êtes",
+   "start": 4.78,
+   "end": 5.02
+  },
+  {
+   "text": "là…",
+   "start": 5.02,
+   "end": 5.52
+  },
+  {
+   "text": "Seize",
+   "start": 5.66,
+   "end": 5.96
+  },
+  {
+   "text": "heures",
+   "start": 5.96,
+   "end": 6.1
+  },
+  {
+   "text": "pile.",
+   "start": 6.193,
+   "end": 6.34
+  },
+  {
+   "text": "Je",
+   "start": 6.62,
+   "end": 6.68
+  },
+  {
+   "text": "rangeais",
+   "start": 6.68,
+   "end": 6.98
+  },
+  {
+   "text": "mes",
+   "start": 6.98,
+   "end": 7.08
+  },
+  {
+   "text": "manos",
+   "start": 7.08,
+   "end": 7.24
+  },
+  {
+   "text": "de",
+   "start": 7.24,
+   "end": 7.38
+  },
+  {
+   "text": "clim.",
+   "start": 7.409,
+   "end": 7.56
+  },
+  {
+   "text": "Tu",
+   "start": 7.916,
+   "end": 7.991
+  },
+  {
+   "text": "lui",
+   "start": 7.991,
+   "end": 8.131
+  },
+  {
+   "text": "as",
+   "start": 8.131,
+   "end": 8.191
+  },
+  {
+   "text": "dit",
+   "start": 8.191,
+   "end": 8.331
+  },
+  {
+   "text": "d'envoyer",
+   "start": 8.322,
+   "end": 8.522
+  },
+  {
+   "text": "un",
+   "start": 8.771,
+   "end": 8.831
+  },
+  {
+   "text": "mail",
+   "start": 8.811,
+   "end": 8.951
+  },
+  {
+   "text": "?",
+   "start": 8.951,
+   "end": 9.151
+  },
+  {
+   "text": "Non,",
+   "start": 9.225,
+   "end": 9.525
+  },
+  {
+   "text": "j'ai",
+   "start": 9.552,
+   "end": 9.725
+  },
+  {
+   "text": "vérifié",
+   "start": 9.925,
+   "end": 10.305
+  },
+  {
+   "text": "sa",
+   "start": 10.305,
+   "end": 10.405
+  },
+  {
+   "text": "pompe",
+   "start": 10.405,
+   "end": 10.685
+  },
+  {
+   "text": "à",
+   "start": 10.685,
+   "end": 10.745
+  },
+  {
+   "text": "chaleur",
+   "start": 10.745,
+   "end": 11.005
+  },
+  {
+   "text": "tout",
+   "start": 11.038,
+   "end": 11.205
+  },
+  {
+   "text": "de",
+   "start": 11.205,
+   "end": 11.265
+  },
+  {
+   "text": "suite.",
+   "start": 11.205,
+   "end": 11.365
+  },
+  {
+   "text": "Mauvaise",
+   "start": 11.652,
+   "end": 11.972
+  },
+  {
+   "text": "idée.",
+   "start": 11.972,
+   "end": 12.132
+  },
+  {
+   "text": "Trente",
+   "start": 12.352,
+   "end": 12.532
+  },
+  {
+   "text": "minutes",
+   "start": 12.57,
+   "end": 12.752
+  },
+  {
+   "text": "de",
+   "start": 12.752,
+   "end": 12.912
+  },
+  {
+   "text": "bénévolat.",
+   "start": 12.912,
+   "end": 13.352
+  },
+  {
+   "text": "Raté.",
+   "start": 13.543,
+   "end": 13.944
+  },
+  {
+   "text": "Devis",
+   "start": 14.124,
+   "end": 14.444
+  },
+  {
+   "text": "envoyé",
+   "start": 14.444,
+   "end": 14.764
+  },
+  {
+   "text": "le",
+   "start": 14.764,
+   "end": 14.824
+  },
+  {
+   "text": "soir.",
+   "start": 14.804,
+   "end": 14.984
+  },
+  {
+   "text": "Et",
+   "start": 15.304,
+   "end": 15.424
+  },
+  {
+   "text": "depuis,",
+   "start": 15.424,
+   "end": 15.624
+  },
+  {
+   "text": "silence",
+   "start": 16.051,
+   "end": 16.224
+  },
+  {
+   "text": "radio",
+   "start": 16.224,
+   "end": 16.484
+  },
+  {
+   "text": "?",
+   "start": 16.484,
+   "end": 16.624
+  },
+  {
+   "text": "Exact.",
+   "start": 16.743,
+   "end": 17.097
+  },
+  {
+   "text": "Il",
+   "start": 17.377,
+   "end": 17.517
+  },
+  {
+   "text": "attend",
+   "start": 17.617,
+   "end": 17.677
+  },
+  {
+   "text": "quoi,",
+   "start": 17.788,
+   "end": 17.957
+  },
+  {
+   "text": "alors",
+   "start": 18.057,
+   "end": 18.177
+  },
+  {
+   "text": "?",
+   "start": 18.177,
+   "end": 18.317
+  },
+  {
+   "text": "Que",
+   "start": 18.411,
+   "end": 18.484
+  },
+  {
+   "text": "tu",
+   "start": 18.484,
+   "end": 18.593
+  },
+  {
+   "text": "le",
+   "start": 18.593,
+   "end": 18.72
+  },
+  {
+   "text": "relances.",
+   "start": 18.72,
+   "end": 19.084
+  },
+  {
+   "text": "Un",
+   "start": 19.636,
+   "end": 19.775
+  },
+  {
+   "text": "SMS",
+   "start": 19.775,
+   "end": 19.993
+  },
+  {
+   "text": "part",
+   "start": 20.276,
+   "end": 20.393
+  },
+  {
+   "text": "deux",
+   "start": 20.393,
+   "end": 20.629
+  },
+  {
+   "text": "jours",
+   "start": 20.629,
+   "end": 20.756
+  },
+  {
+   "text": "après.",
+   "start": 20.756,
+   "end": 20.993
+  },
+  {
+   "text": "Sans",
+   "start": 21.253,
+   "end": 21.409
+  },
+  {
+   "text": "que",
+   "start": 21.409,
+   "end": 21.509
+  },
+  {
+   "text": "j'y",
+   "start": 21.516,
+   "end": 21.576
+  },
+  {
+   "text": "passe",
+   "start": 21.589,
+   "end": 21.709
+  },
+  {
+   "text": "ma",
+   "start": 21.709,
+   "end": 21.869
+  },
+  {
+   "text": "soirée",
+   "start": 21.869,
+   "end": 22.149
+  },
+  {
+   "text": "?",
+   "start": 22.32,
+   "end": 22.38
+  },
+  {
+   "text": "Zéro",
+   "start": 22.379,
+   "end": 22.619
+  },
+  {
+   "text": "minute.",
+   "start": 22.619,
+   "end": 22.839
+  },
+  {
+   "text": "Le",
+   "start": 23.179,
+   "end": 23.239
+  },
+  {
+   "text": "système",
+   "start": 23.239,
+   "end": 23.479
+  },
+  {
+   "text": "propose",
+   "start": 23.479,
+   "end": 23.839
+  },
+  {
+   "text": "un",
+   "start": 23.839,
+   "end": 23.939
+  },
+  {
+   "text": "créneau.",
+   "start": 23.939,
+   "end": 24.259
+  },
+  {
+   "text": "Au",
+   "start": 24.395,
+   "end": 24.499
+  },
+  {
+   "text": "moins,",
+   "start": 24.499,
+   "end": 24.779
+  },
+  {
+   "text": "mes",
+   "start": 25.019,
+   "end": 25.119
+  },
+  {
+   "text": "devis",
+   "start": 25.119,
+   "end": 25.439
+  },
+  {
+   "text": "ne",
+   "start": 25.439,
+   "end": 25.499
+  },
+  {
+   "text": "dorment",
+   "start": 25.439,
+   "end": 25.679
+  },
+  {
+   "text": "plus",
+   "start": 25.679,
+   "end": 25.799
+  },
+  {
+   "text": "dans",
+   "start": 25.799,
+   "end": 25.919
+  },
+  {
+   "text": "le",
+   "start": 25.919,
+   "end": 26.019
+  },
+  {
+   "text": "vide.",
+   "start": 26.019,
+   "end": 26.079
+  },
+  {
+   "text": "Commente",
+   "start": 26.106,
+   "end": 26.786
+  },
+  {
+   "text": "DEVIS.",
+   "start": 26.959,
+   "end": 27.306
+  },
+  {
+   "text": "Je",
+   "start": 27.663,
+   "end": 27.723
+  },
+  {
+   "text": "t'installe",
+   "start": 27.663,
+   "end": 27.788
+  },
+  {
+   "text": "la",
+   "start": 27.986,
+   "end": 28.066
+  },
+  {
+   "text": "relance",
+   "start": 28.066,
+   "end": 28.306
+  },
+  {
+   "text": "automatique",
+   "start": 28.306,
+   "end": 28.686
+  },
+  {
+   "text": "pour",
+   "start": 28.73,
+   "end": 28.826
+  },
+  {
+   "text": "tes",
+   "start": 28.869,
+   "end": 28.929
+  },
+  {
+   "text": "devis",
+   "start": 28.926,
+   "end": 29.166
+  },
+  {
+   "text": "de",
+   "start": 29.166,
+   "end": 29.226
+  },
+  {
+   "text": "clim.",
+   "start": 29.166,
+   "end": 29.306
+  }
+ ]
+}

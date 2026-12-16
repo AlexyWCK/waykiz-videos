@@ -1,0 +1,30 @@
+== s1
+MARC: T'as déjà eu ce voisin qui te saute dessus devant le *fourgon* ?
+== s2
+VOLT: Celui qui lâche : tant que vous êtes *là*…
+== s3
+MARC: Seize heures pile. Je rangeais mes manos de *clim*.
+== s4
+VOLT: Tu lui as dit d'envoyer un *mail* ?
+== s5
+MARC: Non, j'ai vérifié sa pompe à chaleur tout de *suite*.
+== s6
+VOLT: Mauvaise idée. Trente minutes de *bénévolat*.
+== s7
+MARC: Raté. Devis envoyé le *soir*.
+== s8
+VOLT: Et depuis, silence *radio* ?
+== s9
+MARC: Exact. Il attend quoi, *alors* ?
+== s10
+VOLT: Que tu le *relances*.
+Un SMS part deux jours *après*.
+== s11
+MARC: Sans que j'y passe ma *soirée* ?
+== s12
+VOLT: Zéro minute. Le système propose un *créneau*.
+== s13
+MARC: Au moins, mes devis ne dorment plus dans le *vide*.
+== cta
+VOLT: Commente *DEVIS*.
+Je t'installe la relance automatique pour tes devis de *clim*.
