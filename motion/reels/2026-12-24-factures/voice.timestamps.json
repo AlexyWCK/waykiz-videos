@@ -1,0 +1,581 @@
+{
+ "text": "Combien de factures traînent sous ton siège passager depuis octobre ? Une dizaine. Sans compter tes devis jamais relancés. Si je les relance en décembre, ils vont râler. C'est faux. En décembre, les comptables s'impatientent. Ils veulent payer avant le trente et un ? Oui. Ils cherchent des charges pour boucler le bilan. Et moi, je récupère mon cash sans insister ? Il suffit d'envoyer un SMS de clôture comptable. Et pour mes devis pas encore signés ? Une alerte de fin d'année pour bloquer leur tarif. Du coup, ça peut t'aider à débloquer les virements avant le réveillon. Mon carnet de trésorerie est enfin au vert. Commente CASH, je t'envoie le SMS de clôture.",
+ "duration": 29.011,
+ "segments": [
+  {
+   "text": "Combien",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "text": "de",
+   "start": 0.46,
+   "end": 0.56
+  },
+  {
+   "text": "factures",
+   "start": 0.56,
+   "end": 1.06
+  },
+  {
+   "text": "traînent",
+   "start": 1.163,
+   "end": 1.44
+  },
+  {
+   "text": "sous",
+   "start": 1.44,
+   "end": 1.58
+  },
+  {
+   "text": "ton",
+   "start": 1.621,
+   "end": 1.74
+  },
+  {
+   "text": "siège",
+   "start": 1.74,
+   "end": 2.02
+  },
+  {
+   "text": "passager",
+   "start": 2.069,
+   "end": 2.44
+  },
+  {
+   "text": "depuis",
+   "start": 2.571,
+   "end": 2.631
+  },
+  {
+   "text": "octobre",
+   "start": 2.58,
+   "end": 2.64
+  },
+  {
+   "text": "?",
+   "start": 2.58,
+   "end": 2.64
+  },
+  {
+   "text": "Une",
+   "start": 2.6,
+   "end": 3.44
+  },
+  {
+   "text": "dizaine.",
+   "start": 3.44,
+   "end": 4.04
+  },
+  {
+   "text": "Sans",
+   "start": 4.371,
+   "end": 4.54
+  },
+  {
+   "text": "compter",
+   "start": 4.54,
+   "end": 4.9
+  },
+  {
+   "text": "tes",
+   "start": 4.925,
+   "end": 5.0
+  },
+  {
+   "text": "devis",
+   "start": 5.0,
+   "end": 5.24
+  },
+  {
+   "text": "jamais",
+   "start": 5.69,
+   "end": 5.75
+  },
+  {
+   "text": "relancés.",
+   "start": 5.74,
+   "end": 5.8
+  },
+  {
+   "text": "Si",
+   "start": 5.26,
+   "end": 6.14
+  },
+  {
+   "text": "je",
+   "start": 6.14,
+   "end": 6.66
+  },
+  {
+   "text": "les",
+   "start": 6.66,
+   "end": 6.74
+  },
+  {
+   "text": "relance",
+   "start": 6.74,
+   "end": 7.02
+  },
+  {
+   "text": "en",
+   "start": 7.02,
+   "end": 7.12
+  },
+  {
+   "text": "décembre,",
+   "start": 7.12,
+   "end": 7.56
+  },
+  {
+   "text": "ils",
+   "start": 8.06,
+   "end": 8.12
+  },
+  {
+   "text": "vont",
+   "start": 8.1,
+   "end": 8.24
+  },
+  {
+   "text": "râler.",
+   "start": 8.24,
+   "end": 8.54
+  },
+  {
+   "text": "C'est",
+   "start": 8.834,
+   "end": 8.894
+  },
+  {
+   "text": "faux.",
+   "start": 9.325,
+   "end": 9.385
+  },
+  {
+   "text": "En",
+   "start": 9.334,
+   "end": 9.414
+  },
+  {
+   "text": "décembre,",
+   "start": 9.414,
+   "end": 9.774
+  },
+  {
+   "text": "les",
+   "start": 9.834,
+   "end": 9.914
+  },
+  {
+   "text": "comptables",
+   "start": 9.914,
+   "end": 10.214
+  },
+  {
+   "text": "s'impatientent.",
+   "start": 10.198,
+   "end": 10.525
+  },
+  {
+   "text": "Ils",
+   "start": 10.92,
+   "end": 10.992
+  },
+  {
+   "text": "veulent",
+   "start": 10.992,
+   "end": 11.132
+  },
+  {
+   "text": "payer",
+   "start": 11.219,
+   "end": 11.352
+  },
+  {
+   "text": "avant",
+   "start": 11.352,
+   "end": 11.572
+  },
+  {
+   "text": "le",
+   "start": 11.572,
+   "end": 11.672
+  },
+  {
+   "text": "trente",
+   "start": 11.672,
+   "end": 11.812
+  },
+  {
+   "text": "et",
+   "start": 11.812,
+   "end": 11.932
+  },
+  {
+   "text": "un",
+   "start": 11.932,
+   "end": 11.992
+  },
+  {
+   "text": "?",
+   "start": 11.952,
+   "end": 12.052
+  },
+  {
+   "text": "Oui.",
+   "start": 12.146,
+   "end": 12.346
+  },
+  {
+   "text": "Ils",
+   "start": 12.692,
+   "end": 12.764
+  },
+  {
+   "text": "cherchent",
+   "start": 12.764,
+   "end": 13.001
+  },
+  {
+   "text": "des",
+   "start": 13.001,
+   "end": 13.164
+  },
+  {
+   "text": "charges",
+   "start": 13.164,
+   "end": 13.364
+  },
+  {
+   "text": "pour",
+   "start": 13.457,
+   "end": 13.517
+  },
+  {
+   "text": "boucler",
+   "start": 13.51,
+   "end": 13.746
+  },
+  {
+   "text": "le",
+   "start": 13.746,
+   "end": 13.837
+  },
+  {
+   "text": "bilan.",
+   "start": 13.837,
+   "end": 14.037
+  },
+  {
+   "text": "Et",
+   "start": 14.267,
+   "end": 14.383
+  },
+  {
+   "text": "moi,",
+   "start": 14.383,
+   "end": 14.523
+  },
+  {
+   "text": "je",
+   "start": 14.683,
+   "end": 14.763
+  },
+  {
+   "text": "récupère",
+   "start": 14.886,
+   "end": 15.123
+  },
+  {
+   "text": "mon",
+   "start": 15.123,
+   "end": 15.243
+  },
+  {
+   "text": "cash",
+   "start": 15.334,
+   "end": 15.463
+  },
+  {
+   "text": "sans",
+   "start": 15.463,
+   "end": 15.643
+  },
+  {
+   "text": "insister",
+   "start": 15.643,
+   "end": 16.023
+  },
+  {
+   "text": "?",
+   "start": 16.023,
+   "end": 16.163
+  },
+  {
+   "text": "Il",
+   "start": 16.253,
+   "end": 16.393
+  },
+  {
+   "text": "suffit",
+   "start": 16.393,
+   "end": 16.693
+  },
+  {
+   "text": "d'envoyer",
+   "start": 16.635,
+   "end": 16.826
+  },
+  {
+   "text": "un",
+   "start": 17.073,
+   "end": 17.133
+  },
+  {
+   "text": "SMS",
+   "start": 17.133,
+   "end": 17.373
+  },
+  {
+   "text": "de",
+   "start": 17.373,
+   "end": 17.573
+  },
+  {
+   "text": "clôture",
+   "start": 17.573,
+   "end": 17.853
+  },
+  {
+   "text": "comptable.",
+   "start": 17.885,
+   "end": 18.193
+  },
+  {
+   "text": "Et",
+   "start": 18.444,
+   "end": 18.559
+  },
+  {
+   "text": "pour",
+   "start": 18.615,
+   "end": 18.699
+  },
+  {
+   "text": "mes",
+   "start": 18.699,
+   "end": 18.839
+  },
+  {
+   "text": "devis",
+   "start": 18.839,
+   "end": 19.099
+  },
+  {
+   "text": "pas",
+   "start": 19.148,
+   "end": 19.219
+  },
+  {
+   "text": "encore",
+   "start": 19.219,
+   "end": 19.419
+  },
+  {
+   "text": "signés",
+   "start": 19.419,
+   "end": 19.739
+  },
+  {
+   "text": "?",
+   "start": 19.739,
+   "end": 19.799
+  },
+  {
+   "text": "Une",
+   "start": 19.889,
+   "end": 20.116
+  },
+  {
+   "text": "alerte",
+   "start": 20.116,
+   "end": 20.425
+  },
+  {
+   "text": "de",
+   "start": 20.425,
+   "end": 20.534
+  },
+  {
+   "text": "fin",
+   "start": 20.534,
+   "end": 20.68
+  },
+  {
+   "text": "d'année",
+   "start": 20.68,
+   "end": 20.807
+  },
+  {
+   "text": "pour",
+   "start": 21.105,
+   "end": 21.243
+  },
+  {
+   "text": "bloquer",
+   "start": 21.243,
+   "end": 21.516
+  },
+  {
+   "text": "leur",
+   "start": 21.516,
+   "end": 21.643
+  },
+  {
+   "text": "tarif.",
+   "start": 21.643,
+   "end": 21.971
+  },
+  {
+   "text": "Du",
+   "start": 22.088,
+   "end": 22.268
+  },
+  {
+   "text": "coup,",
+   "start": 22.322,
+   "end": 22.508
+  },
+  {
+   "text": "ça",
+   "start": 22.808,
+   "end": 23.088
+  },
+  {
+   "text": "peut",
+   "start": 23.144,
+   "end": 23.228
+  },
+  {
+   "text": "t'aider",
+   "start": 23.282,
+   "end": 23.351
+  },
+  {
+   "text": "à",
+   "start": 23.448,
+   "end": 23.588
+  },
+  {
+   "text": "débloquer",
+   "start": 23.588,
+   "end": 23.948
+  },
+  {
+   "text": "les",
+   "start": 23.948,
+   "end": 24.068
+  },
+  {
+   "text": "virements",
+   "start": 24.068,
+   "end": 24.388
+  },
+  {
+   "text": "avant",
+   "start": 24.388,
+   "end": 24.528
+  },
+  {
+   "text": "le",
+   "start": 24.528,
+   "end": 24.628
+  },
+  {
+   "text": "réveillon.",
+   "start": 24.628,
+   "end": 24.888
+  },
+  {
+   "text": "Mon",
+   "start": 25.074,
+   "end": 25.21
+  },
+  {
+   "text": "carnet",
+   "start": 25.287,
+   "end": 25.57
+  },
+  {
+   "text": "de",
+   "start": 25.628,
+   "end": 25.688
+  },
+  {
+   "text": "trésorerie",
+   "start": 25.67,
+   "end": 26.05
+  },
+  {
+   "text": "est",
+   "start": 26.162,
+   "end": 26.222
+  },
+  {
+   "text": "enfin",
+   "start": 26.17,
+   "end": 26.39
+  },
+  {
+   "text": "au",
+   "start": 26.39,
+   "end": 26.59
+  },
+  {
+   "text": "vert.",
+   "start": 26.59,
+   "end": 26.75
+  },
+  {
+   "text": "Commente",
+   "start": 27.845,
+   "end": 27.905
+  },
+  {
+   "text": "CASH,",
+   "start": 27.845,
+   "end": 27.905
+  },
+  {
+   "text": "je",
+   "start": 27.845,
+   "end": 27.916
+  },
+  {
+   "text": "t'envoie",
+   "start": 27.896,
+   "end": 28.014
+  },
+  {
+   "text": "le",
+   "start": 28.156,
+   "end": 28.216
+  },
+  {
+   "text": "SMS",
+   "start": 28.176,
+   "end": 28.416
+  },
+  {
+   "text": "de",
+   "start": 28.416,
+   "end": 28.596
+  },
+  {
+   "text": "clôture.",
+   "start": 28.596,
+   "end": 28.896
+  }
+ ]
+}

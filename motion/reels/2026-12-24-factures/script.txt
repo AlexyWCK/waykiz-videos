@@ -1,0 +1,26 @@
+== s1
+MARC: Combien de *factures* traînent sous ton siège passager depuis octobre ?
+== s2
+VOLT: Une *dizaine*. Sans compter tes devis jamais relancés.
+== s3
+MARC: Si je les relance en décembre, ils vont *râler*.
+== s4
+VOLT: C'est faux. En décembre, les comptables *s'impatientent*.
+== s5
+MARC: Ils veulent *payer* avant le trente et un ?
+== s6
+VOLT: Oui. Ils cherchent des *charges* pour boucler le bilan.
+== s7
+MARC: Et moi, je récupère mon *cash* sans insister ?
+== s8
+VOLT: Il suffit d'envoyer un SMS de *clôture* comptable.
+== s9
+MARC: Et pour mes devis pas encore *signés* ?
+== s10
+VOLT: Une alerte de fin d'année pour bloquer leur *tarif*.
+== s11
+MARC: Du coup, ça peut t'aider à *débloquer* les virements avant le réveillon.
+== s12
+MARC: Mon *carnet* de trésorerie est enfin au vert.
+== cta
+VOLT: Commente *CASH*, je t'envoie le SMS de *clôture*.
