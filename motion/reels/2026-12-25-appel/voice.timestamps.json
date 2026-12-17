@@ -1,0 +1,566 @@
+{
+ "text": "Personne te dit qu'un mauvais client coûte plus cher qu'un trou. Dix-neuf heures, devant un vieux tableau triphasé. Le client me demande une grosse remise. Sinon il appelle un autre électricien. Et j'ai peur de n'avoir aucun chantier. Alors tu acceptes de travailler à perte ? C'est mieux que d'avoir zéro chantier. Faux. Un mauvais client te prend ton temps. Et te bloque pour les vrais prospects. Mais comment faire si mon téléphone ne sonne pas ? On lance ta page et tes annonces. Et tu rappelles chaque prospect en moins de cinq minutes. Savoir dire non m'évite de perdre de l'argent. Commente APPEL, je te montre le système pour tes chantiers.",
+ "duration": 30.932,
+ "segments": [
+  {
+   "text": "Personne",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "text": "te",
+   "start": 0.46,
+   "end": 0.52
+  },
+  {
+   "text": "dit",
+   "start": 0.5,
+   "end": 0.7
+  },
+  {
+   "text": "qu'un",
+   "start": 0.768,
+   "end": 0.828
+  },
+  {
+   "text": "mauvais",
+   "start": 0.9,
+   "end": 1.2
+  },
+  {
+   "text": "client",
+   "start": 1.301,
+   "end": 1.58
+  },
+  {
+   "text": "coûte",
+   "start": 1.749,
+   "end": 1.96
+  },
+  {
+   "text": "plus",
+   "start": 1.96,
+   "end": 2.1
+  },
+  {
+   "text": "cher",
+   "start": 2.1,
+   "end": 2.34
+  },
+  {
+   "text": "qu'un",
+   "start": 2.432,
+   "end": 2.492
+  },
+  {
+   "text": "trou.",
+   "start": 2.603,
+   "end": 2.8
+  },
+  {
+   "text": "Dix-neuf",
+   "start": 3.653,
+   "end": 3.713
+  },
+  {
+   "text": "heures,",
+   "start": 3.68,
+   "end": 3.88
+  },
+  {
+   "text": "devant",
+   "start": 4.069,
+   "end": 4.3
+  },
+  {
+   "text": "un",
+   "start": 4.3,
+   "end": 4.58
+  },
+  {
+   "text": "vieux",
+   "start": 4.58,
+   "end": 4.94
+  },
+  {
+   "text": "tableau",
+   "start": 4.987,
+   "end": 5.32
+  },
+  {
+   "text": "triphasé.",
+   "start": 5.392,
+   "end": 5.96
+  },
+  {
+   "text": "Le",
+   "start": 6.16,
+   "end": 6.28
+  },
+  {
+   "text": "client",
+   "start": 6.28,
+   "end": 6.56
+  },
+  {
+   "text": "me",
+   "start": 6.56,
+   "end": 6.74
+  },
+  {
+   "text": "demande",
+   "start": 6.74,
+   "end": 7.0
+  },
+  {
+   "text": "une",
+   "start": 7.0,
+   "end": 7.2
+  },
+  {
+   "text": "grosse",
+   "start": 7.2,
+   "end": 7.54
+  },
+  {
+   "text": "remise.",
+   "start": 7.54,
+   "end": 8.06
+  },
+  {
+   "text": "Sinon",
+   "start": 8.276,
+   "end": 8.676
+  },
+  {
+   "text": "il",
+   "start": 8.676,
+   "end": 8.816
+  },
+  {
+   "text": "appelle",
+   "start": 8.959,
+   "end": 9.019
+  },
+  {
+   "text": "un",
+   "start": 9.016,
+   "end": 9.196
+  },
+  {
+   "text": "autre",
+   "start": 9.196,
+   "end": 9.356
+  },
+  {
+   "text": "électricien.",
+   "start": 9.356,
+   "end": 9.876
+  },
+  {
+   "text": "Et",
+   "start": 10.1,
+   "end": 10.198
+  },
+  {
+   "text": "j'ai",
+   "start": 10.506,
+   "end": 10.566
+  },
+  {
+   "text": "peur",
+   "start": 10.506,
+   "end": 10.658
+  },
+  {
+   "text": "de",
+   "start": 10.658,
+   "end": 10.798
+  },
+  {
+   "text": "n'avoir",
+   "start": 10.803,
+   "end": 10.894
+  },
+  {
+   "text": "aucun",
+   "start": 11.231,
+   "end": 11.458
+  },
+  {
+   "text": "chantier.",
+   "start": 11.458,
+   "end": 11.898
+  },
+  {
+   "text": "Alors",
+   "start": 12.049,
+   "end": 12.229
+  },
+  {
+   "text": "tu",
+   "start": 12.507,
+   "end": 12.589
+  },
+  {
+   "text": "acceptes",
+   "start": 12.699,
+   "end": 12.969
+  },
+  {
+   "text": "de",
+   "start": 12.969,
+   "end": 13.069
+  },
+  {
+   "text": "travailler",
+   "start": 13.069,
+   "end": 13.469
+  },
+  {
+   "text": "à",
+   "start": 13.585,
+   "end": 13.645
+  },
+  {
+   "text": "perte",
+   "start": 13.585,
+   "end": 13.829
+  },
+  {
+   "text": "?",
+   "start": 13.873,
+   "end": 13.933
+  },
+  {
+   "text": "C'est",
+   "start": 14.065,
+   "end": 14.125
+  },
+  {
+   "text": "mieux",
+   "start": 14.125,
+   "end": 14.285
+  },
+  {
+   "text": "que",
+   "start": 14.285,
+   "end": 14.425
+  },
+  {
+   "text": "d'avoir",
+   "start": 14.393,
+   "end": 14.484
+  },
+  {
+   "text": "zéro",
+   "start": 14.605,
+   "end": 15.025
+  },
+  {
+   "text": "chantier.",
+   "start": 15.025,
+   "end": 15.385
+  },
+  {
+   "text": "Faux.",
+   "start": 15.657,
+   "end": 15.817
+  },
+  {
+   "text": "Un",
+   "start": 16.037,
+   "end": 16.117
+  },
+  {
+   "text": "mauvais",
+   "start": 16.117,
+   "end": 16.317
+  },
+  {
+   "text": "client",
+   "start": 16.478,
+   "end": 16.597
+  },
+  {
+   "text": "te",
+   "start": 16.745,
+   "end": 16.837
+  },
+  {
+   "text": "prend",
+   "start": 16.837,
+   "end": 16.997
+  },
+  {
+   "text": "ton",
+   "start": 17.065,
+   "end": 17.197
+  },
+  {
+   "text": "temps.",
+   "start": 17.257,
+   "end": 17.357
+  },
+  {
+   "text": "Et",
+   "start": 17.533,
+   "end": 17.67
+  },
+  {
+   "text": "te",
+   "start": 17.746,
+   "end": 17.81
+  },
+  {
+   "text": "bloque",
+   "start": 17.81,
+   "end": 18.09
+  },
+  {
+   "text": "pour",
+   "start": 18.279,
+   "end": 18.37
+  },
+  {
+   "text": "les",
+   "start": 18.37,
+   "end": 18.51
+  },
+  {
+   "text": "vrais",
+   "start": 18.51,
+   "end": 18.85
+  },
+  {
+   "text": "prospects.",
+   "start": 18.85,
+   "end": 19.09
+  },
+  {
+   "text": "Mais",
+   "start": 19.379,
+   "end": 19.516
+  },
+  {
+   "text": "comment",
+   "start": 19.635,
+   "end": 19.796
+  },
+  {
+   "text": "faire",
+   "start": 19.796,
+   "end": 20.136
+  },
+  {
+   "text": "si",
+   "start": 20.136,
+   "end": 20.296
+  },
+  {
+   "text": "mon",
+   "start": 20.296,
+   "end": 20.396
+  },
+  {
+   "text": "téléphone",
+   "start": 20.396,
+   "end": 20.736
+  },
+  {
+   "text": "ne",
+   "start": 20.736,
+   "end": 20.836
+  },
+  {
+   "text": "sonne",
+   "start": 20.836,
+   "end": 21.076
+  },
+  {
+   "text": "pas",
+   "start": 21.076,
+   "end": 21.196
+  },
+  {
+   "text": "?",
+   "start": 21.196,
+   "end": 21.336
+  },
+  {
+   "text": "On",
+   "start": 21.469,
+   "end": 21.585
+  },
+  {
+   "text": "lance",
+   "start": 21.585,
+   "end": 21.865
+  },
+  {
+   "text": "ta",
+   "start": 22.045,
+   "end": 22.105
+  },
+  {
+   "text": "page",
+   "start": 22.045,
+   "end": 22.265
+  },
+  {
+   "text": "et",
+   "start": 22.365,
+   "end": 22.465
+  },
+  {
+   "text": "tes",
+   "start": 22.465,
+   "end": 22.585
+  },
+  {
+   "text": "annonces.",
+   "start": 22.585,
+   "end": 22.965
+  },
+  {
+   "text": "Et",
+   "start": 23.195,
+   "end": 23.291
+  },
+  {
+   "text": "tu",
+   "start": 23.323,
+   "end": 23.411
+  },
+  {
+   "text": "rappelles",
+   "start": 23.411,
+   "end": 23.791
+  },
+  {
+   "text": "chaque",
+   "start": 23.791,
+   "end": 24.011
+  },
+  {
+   "text": "prospect",
+   "start": 24.166,
+   "end": 24.411
+  },
+  {
+   "text": "en",
+   "start": 24.582,
+   "end": 24.671
+  },
+  {
+   "text": "moins",
+   "start": 24.671,
+   "end": 24.851
+  },
+  {
+   "text": "de",
+   "start": 24.851,
+   "end": 24.991
+  },
+  {
+   "text": "cinq",
+   "start": 24.991,
+   "end": 25.271
+  },
+  {
+   "text": "minutes.",
+   "start": 25.271,
+   "end": 25.551
+  },
+  {
+   "text": "Savoir",
+   "start": 26.258,
+   "end": 26.605
+  },
+  {
+   "text": "dire",
+   "start": 26.605,
+   "end": 26.725
+  },
+  {
+   "text": "non",
+   "start": 26.725,
+   "end": 26.985
+  },
+  {
+   "text": "m'évite",
+   "start": 26.987,
+   "end": 27.196
+  },
+  {
+   "text": "de",
+   "start": 27.549,
+   "end": 27.609
+  },
+  {
+   "text": "perdre",
+   "start": 27.549,
+   "end": 27.665
+  },
+  {
+   "text": "de",
+   "start": 27.665,
+   "end": 27.825
+  },
+  {
+   "text": "l'argent.",
+   "start": 27.823,
+   "end": 28.041
+  },
+  {
+   "text": "Commente",
+   "start": 28.281,
+   "end": 28.597
+  },
+  {
+   "text": "APPEL,",
+   "start": 28.75,
+   "end": 29.097
+  },
+  {
+   "text": "je",
+   "start": 29.337,
+   "end": 29.457
+  },
+  {
+   "text": "te",
+   "start": 29.457,
+   "end": 29.537
+  },
+  {
+   "text": "montre",
+   "start": 29.537,
+   "end": 29.737
+  },
+  {
+   "text": "le",
+   "start": 29.737,
+   "end": 29.877
+  },
+  {
+   "text": "système",
+   "start": 29.877,
+   "end": 30.197
+  },
+  {
+   "text": "pour",
+   "start": 30.339,
+   "end": 30.417
+  },
+  {
+   "text": "tes",
+   "start": 30.417,
+   "end": 30.537
+  },
+  {
+   "text": "chantiers.",
+   "start": 30.537,
+   "end": 30.897
+  }
+ ]
+}

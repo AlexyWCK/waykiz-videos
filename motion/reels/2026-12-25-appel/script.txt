@@ -1,0 +1,28 @@
+== s1
+MARC: Personne te dit qu'un mauvais *client* coûte plus cher qu'un trou.
+== s2
+VOLT: Dix-neuf heures, devant un vieux tableau *triphasé*.
+== s3
+MARC: Le client me demande une grosse *remise*.
+== s4
+VOLT: Sinon il appelle un autre *électricien*.
+== s5
+MARC: Et j'ai *peur* de n'avoir aucun chantier.
+== s6
+VOLT: Alors tu acceptes de travailler à *perte* ?
+== s7
+MARC: C'est mieux que d'avoir zéro *chantier*.
+== s8
+VOLT: Faux. Un mauvais client te prend ton *temps*.
+== s9
+VOLT: Et te bloque pour les vrais *prospects*.
+== s10
+MARC: Mais comment faire si mon téléphone ne *sonne* pas ?
+== s11
+VOLT: On lance ta page et tes *annonces*.
+== s12
+VOLT: Et tu rappelles chaque prospect en moins de cinq *minutes*.
+== s13
+MARC: Savoir dire non m'évite de *perdre* de l'argent.
+== cta
+VOLT: Commente *APPEL*, je te montre le système pour tes *chantiers*.
