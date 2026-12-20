@@ -1,0 +1,27 @@
+== s1
+VOLT: Félicitations, t'as créé ta boîte pour devenir *secrétaire* non payé.
+== s2
+MARC: Je trie juste mes bons de *livraison*.
+== s3
+VOLT: Un samedi soir à vingt-deux *heures* ?
+== s4
+MARC: Mon comptable réclame les factures de *matériel*.
+== s5
+VOLT: Tu voulais être *libre*, pas esclave du papier.
+== s6
+MARC: Alors j'en fais quoi de ces *dossiers* ?
+== s7
+VOLT: Bloque une heure le vendredi à seize *heures*.
+== s8
+MARC: Une seule *heure* pour toute la plomberie ?
+== s9
+VOLT: Soixante minutes chrono. Après, tu fermes le *bureau*.
+== s10
+MARC: Et mes devis de chauffe-eau en *attente* ?
+== s11
+VOLT: Chiffrés dans cette heure-là, jamais le *week-end*.
+== s12
+MARC: Vendu. Je redeviens artisan et j'arrête d'être *secrétaire*.
+== cta
+VOLT: Écris *APPEL*,
+je te montre comment dégager tes *soirées*.

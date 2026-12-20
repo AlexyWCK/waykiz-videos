@@ -1,0 +1,521 @@
+{
+ "text": "Félicitations, t'as créé ta boîte pour devenir secrétaire non payé. Je trie juste mes bons de livraison. Un samedi soir à vingt-deux heures ? Mon comptable réclame les factures de matériel. Tu voulais être libre, pas esclave du papier. Alors j'en fais quoi de ces dossiers ? Bloque une heure le vendredi à seize heures. Une seule heure pour toute la plomberie ? Soixante minutes chrono. Après, tu fermes le bureau. Et mes devis de chauffe-eau en attente ? Chiffrés dans cette heure-là, jamais le week-end. Vendu. Je redeviens artisan et j'arrête d'être secrétaire. Écris APPEL, je te montre comment dégager tes soirées.",
+ "duration": 27.446,
+ "segments": [
+  {
+   "text": "Félicitations,",
+   "start": 0.085,
+   "end": 0.76
+  },
+  {
+   "text": "t'as",
+   "start": 1.131,
+   "end": 1.191
+  },
+  {
+   "text": "créé",
+   "start": 1.22,
+   "end": 1.52
+  },
+  {
+   "text": "ta",
+   "start": 1.52,
+   "end": 1.58
+  },
+  {
+   "text": "boîte",
+   "start": 1.58,
+   "end": 1.88
+  },
+  {
+   "text": "pour",
+   "start": 1.88,
+   "end": 1.98
+  },
+  {
+   "text": "devenir",
+   "start": 1.98,
+   "end": 2.24
+  },
+  {
+   "text": "secrétaire",
+   "start": 2.24,
+   "end": 2.82
+  },
+  {
+   "text": "non",
+   "start": 2.82,
+   "end": 2.92
+  },
+  {
+   "text": "payé.",
+   "start": 2.92,
+   "end": 3.22
+  },
+  {
+   "text": "Je",
+   "start": 3.453,
+   "end": 3.62
+  },
+  {
+   "text": "trie",
+   "start": 3.645,
+   "end": 3.86
+  },
+  {
+   "text": "juste",
+   "start": 3.86,
+   "end": 4.14
+  },
+  {
+   "text": "mes",
+   "start": 4.211,
+   "end": 4.42
+  },
+  {
+   "text": "bons",
+   "start": 4.42,
+   "end": 4.6
+  },
+  {
+   "text": "de",
+   "start": 4.6,
+   "end": 4.7
+  },
+  {
+   "text": "livraison.",
+   "start": 4.7,
+   "end": 5.08
+  },
+  {
+   "text": "Un",
+   "start": 5.476,
+   "end": 5.6
+  },
+  {
+   "text": "samedi",
+   "start": 5.6,
+   "end": 5.94
+  },
+  {
+   "text": "soir",
+   "start": 5.94,
+   "end": 6.14
+  },
+  {
+   "text": "à",
+   "start": 6.447,
+   "end": 6.52
+  },
+  {
+   "text": "vingt-deux",
+   "start": 6.525,
+   "end": 6.662
+  },
+  {
+   "text": "heures",
+   "start": 6.84,
+   "end": 6.96
+  },
+  {
+   "text": "?",
+   "start": 6.96,
+   "end": 7.14
+  },
+  {
+   "text": "Mon",
+   "start": 7.203,
+   "end": 7.3
+  },
+  {
+   "text": "comptable",
+   "start": 7.3,
+   "end": 7.7
+  },
+  {
+   "text": "réclame",
+   "start": 7.7,
+   "end": 8.06
+  },
+  {
+   "text": "les",
+   "start": 8.06,
+   "end": 8.14
+  },
+  {
+   "text": "factures",
+   "start": 8.291,
+   "end": 8.42
+  },
+  {
+   "text": "de",
+   "start": 8.42,
+   "end": 8.48
+  },
+  {
+   "text": "matériel.",
+   "start": 8.48,
+   "end": 8.92
+  },
+  {
+   "text": "Tu",
+   "start": 9.165,
+   "end": 9.259
+  },
+  {
+   "text": "voulais",
+   "start": 9.259,
+   "end": 9.459
+  },
+  {
+   "text": "être",
+   "start": 9.459,
+   "end": 9.579
+  },
+  {
+   "text": "libre,",
+   "start": 9.579,
+   "end": 9.819
+  },
+  {
+   "text": "pas",
+   "start": 10.079,
+   "end": 10.159
+  },
+  {
+   "text": "esclave",
+   "start": 10.159,
+   "end": 10.499
+  },
+  {
+   "text": "du",
+   "start": 10.499,
+   "end": 10.599
+  },
+  {
+   "text": "papier.",
+   "start": 10.599,
+   "end": 10.779
+  },
+  {
+   "text": "Alors",
+   "start": 11.088,
+   "end": 11.388
+  },
+  {
+   "text": "j'en",
+   "start": 11.379,
+   "end": 11.461
+  },
+  {
+   "text": "fais",
+   "start": 11.548,
+   "end": 11.648
+  },
+  {
+   "text": "quoi",
+   "start": 11.648,
+   "end": 11.788
+  },
+  {
+   "text": "de",
+   "start": 11.788,
+   "end": 11.848
+  },
+  {
+   "text": "ces",
+   "start": 11.848,
+   "end": 11.928
+  },
+  {
+   "text": "dossiers",
+   "start": 11.928,
+   "end": 12.228
+  },
+  {
+   "text": "?",
+   "start": 12.228,
+   "end": 12.348
+  },
+  {
+   "text": "Bloque",
+   "start": 12.484,
+   "end": 12.821
+  },
+  {
+   "text": "une",
+   "start": 12.889,
+   "end": 13.061
+  },
+  {
+   "text": "heure",
+   "start": 13.061,
+   "end": 13.241
+  },
+  {
+   "text": "le",
+   "start": 13.241,
+   "end": 13.381
+  },
+  {
+   "text": "vendredi",
+   "start": 13.381,
+   "end": 13.841
+  },
+  {
+   "text": "à",
+   "start": 13.913,
+   "end": 14.001
+  },
+  {
+   "text": "seize",
+   "start": 14.001,
+   "end": 14.161
+  },
+  {
+   "text": "heures.",
+   "start": 14.161,
+   "end": 14.381
+  },
+  {
+   "text": "Une",
+   "start": 14.933,
+   "end": 15.137
+  },
+  {
+   "text": "seule",
+   "start": 15.137,
+   "end": 15.397
+  },
+  {
+   "text": "heure",
+   "start": 15.397,
+   "end": 15.557
+  },
+  {
+   "text": "pour",
+   "start": 15.627,
+   "end": 15.717
+  },
+  {
+   "text": "toute",
+   "start": 15.71,
+   "end": 15.774
+  },
+  {
+   "text": "la",
+   "start": 16.021,
+   "end": 16.081
+  },
+  {
+   "text": "plomberie",
+   "start": 16.021,
+   "end": 16.297
+  },
+  {
+   "text": "?",
+   "start": 16.297,
+   "end": 16.377
+  },
+  {
+   "text": "Soixante",
+   "start": 16.502,
+   "end": 16.993
+  },
+  {
+   "text": "minutes",
+   "start": 17.045,
+   "end": 17.193
+  },
+  {
+   "text": "chrono.",
+   "start": 17.322,
+   "end": 17.611
+  },
+  {
+   "text": "Après,",
+   "start": 17.775,
+   "end": 17.957
+  },
+  {
+   "text": "tu",
+   "start": 18.229,
+   "end": 18.302
+  },
+  {
+   "text": "fermes",
+   "start": 18.302,
+   "end": 18.539
+  },
+  {
+   "text": "le",
+   "start": 18.539,
+   "end": 18.611
+  },
+  {
+   "text": "bureau.",
+   "start": 18.611,
+   "end": 18.739
+  },
+  {
+   "text": "Et",
+   "start": 19.017,
+   "end": 19.173
+  },
+  {
+   "text": "mes",
+   "start": 19.173,
+   "end": 19.293
+  },
+  {
+   "text": "devis",
+   "start": 19.293,
+   "end": 19.613
+  },
+  {
+   "text": "de",
+   "start": 19.613,
+   "end": 19.673
+  },
+  {
+   "text": "chauffe-eau",
+   "start": 19.644,
+   "end": 19.798
+  },
+  {
+   "text": "en",
+   "start": 19.973,
+   "end": 20.073
+  },
+  {
+   "text": "attente",
+   "start": 20.169,
+   "end": 20.333
+  },
+  {
+   "text": "?",
+   "start": 20.333,
+   "end": 20.453
+  },
+  {
+   "text": "Chiffrés",
+   "start": 20.622,
+   "end": 20.986
+  },
+  {
+   "text": "dans",
+   "start": 20.986,
+   "end": 21.186
+  },
+  {
+   "text": "cette",
+   "start": 21.186,
+   "end": 21.366
+  },
+  {
+   "text": "heure-là,",
+   "start": 21.362,
+   "end": 21.671
+  },
+  {
+   "text": "jamais",
+   "start": 21.926,
+   "end": 22.126
+  },
+  {
+   "text": "le",
+   "start": 22.126,
+   "end": 22.186
+  },
+  {
+   "text": "week-end.",
+   "start": 22.217,
+   "end": 22.426
+  },
+  {
+   "text": "Vendu.",
+   "start": 22.708,
+   "end": 23.01
+  },
+  {
+   "text": "Je",
+   "start": 23.29,
+   "end": 23.35
+  },
+  {
+   "text": "redeviens",
+   "start": 23.35,
+   "end": 23.71
+  },
+  {
+   "text": "artisan",
+   "start": 23.71,
+   "end": 23.99
+  },
+  {
+   "text": "et",
+   "start": 23.99,
+   "end": 24.13
+  },
+  {
+   "text": "j'arrête",
+   "start": 24.136,
+   "end": 24.257
+  },
+  {
+   "text": "d'être",
+   "start": 24.257,
+   "end": 24.378
+  },
+  {
+   "text": "secrétaire.",
+   "start": 24.53,
+   "end": 24.97
+  },
+  {
+   "text": "Écris",
+   "start": 25.163,
+   "end": 25.481
+  },
+  {
+   "text": "APPEL,",
+   "start": 25.611,
+   "end": 25.941
+  },
+  {
+   "text": "je",
+   "start": 26.23,
+   "end": 26.29
+  },
+  {
+   "text": "te",
+   "start": 26.23,
+   "end": 26.29
+  },
+  {
+   "text": "montre",
+   "start": 26.281,
+   "end": 26.481
+  },
+  {
+   "text": "comment",
+   "start": 26.481,
+   "end": 26.681
+  },
+  {
+   "text": "dégager",
+   "start": 26.681,
+   "end": 27.061
+  },
+  {
+   "text": "tes",
+   "start": 27.061,
+   "end": 27.161
+  },
+  {
+   "text": "soirées.",
+   "start": 27.161,
+   "end": 27.421
+  }
+ ]
+}
