@@ -147,8 +147,8 @@
       ],
       "cam": {
         "on": "marc",
-        "cadre": "plan_taille",
-        "angle": -10,
+        "cadre": "gros_plan",
+        "angle": -18,
         "move": "recule"
       },
       "textes": []
@@ -185,9 +185,12 @@
         }
       ],
       "cam": {
-        "on": "volt",
-        "cadre": "plan_taille",
-        "angle": 10,
+        "on": [
+          "marc",
+          "volt"
+        ],
+        "cadre": "deux",
+        "angle": -6,
         "move": "droite"
       },
       "textes": []
@@ -226,8 +229,8 @@
       ],
       "cam": {
         "on": "marc",
-        "cadre": "gros_plan",
-        "angle": -20,
+        "cadre": "plan_taille",
+        "angle": 15,
         "move": "avance",
         "punch": "perdant"
       },
@@ -267,7 +270,7 @@
       "cam": {
         "on": "volt",
         "cadre": "gros_plan",
-        "angle": 10,
+        "angle": -10,
         "move": "fixe"
       },
       "textes": []
@@ -309,8 +312,8 @@
           "volt"
         ],
         "cadre": "deux",
-        "angle": -6,
-        "move": "droite"
+        "angle": 6,
+        "move": "gauche"
       },
       "textes": []
     },
@@ -348,7 +351,7 @@
       "cam": {
         "on": "volt",
         "cadre": "gros_plan",
-        "angle": 10,
+        "angle": 15,
         "move": "avance"
       },
       "textes": []
@@ -406,7 +409,12 @@
           "pose": "assis",
           "mood": "neutre",
           "regarde": "volt",
-          "actions": []
+          "actions": [
+            {
+              "quand": "automatique",
+              "reaction": "hoche"
+            }
+          ]
         },
         {
           "id": "volt",
@@ -433,6 +441,7 @@
       "card": {
         "type": "sms",
         "titre": "ZÉRO APPEL PERDU",
+        "y": 650,
         "messages": [
           {
             "sens": "envoye",
@@ -486,14 +495,15 @@
           "volt"
         ],
         "cadre": "deux",
-        "angle": -6,
-        "move": "gauche",
+        "angle": 12,
+        "move": "recule",
         "visee": 0.75
       },
       "flou": 0.2,
       "card": {
         "type": "fenetre",
         "titre": "EvoRating · Demande reçue",
+        "y": 650,
         "lignes": [
           {
             "icone": "📸",
@@ -552,7 +562,7 @@
         ],
         "cadre": "deux",
         "angle": -6,
-        "move": "recule"
+        "move": "fixe"
       },
       "textes": []
     },
