@@ -1,0 +1,27 @@
+== s1
+MARC: Donner un prix de tableau au volant peut te coûter *mille* euros.
+== s2
+VOLT: Pourquoi lâcher un chiffre sans voir le *chantier* ?
+== s3
+MARC: Quatorze heures au camion, le gars *insiste*.
+== s4
+VOLT: Tu dis mille cinq cents, tu te *bloques*.
+== s5
+MARC: Et sur du vieux plomb sans terre, je suis *perdant*.
+== s6
+VOLT: S'il trouve ça trop cher, il file *ailleurs*.
+== s7
+MARC: Du coup, je lui demande une *photo*.
+== s8
+VOLT: Bien vu. Mais comment en plein *trajet* ?
+== s9
+MARC: C'est là que je *bloque*.
+== s10
+VOLT: Le système envoie un SMS automatique avec un *lien*.
+== s11
+VOLT: Le client dépose la photo de son *disjoncteur*.
+== s12
+MARC: Et je chiffre au calme sans perdre d'argent sur la *route*.
+== cta
+VOLT: Commente *APPEL*,
+je configure ton message pour tes chantiers.
