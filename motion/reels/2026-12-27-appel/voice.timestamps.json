@@ -1,561 +1,561 @@
 {
  "text": "Donner un prix de tableau au volant peut te coûter mille euros. Pourquoi lâcher un chiffre sans voir le chantier ? Quatorze heures au camion, le gars insiste. Tu dis mille cinq cents, tu te bloques. Et sur du vieux plomb sans terre, je suis perdant. S'il trouve ça trop cher, il file ailleurs. Du coup, je lui demande une photo. Bien vu. Mais comment en plein trajet ? C'est là que je bloque. Le système envoie un SMS automatique avec un lien. Le client dépose la photo de son disjoncteur. Et je chiffre au calme sans perdre d'argent sur la route. Commente APPEL, je configure ton message pour tes chantiers.",
- "duration": 25.719,
+ "duration": 25.152,
  "segments": [
   {
    "text": "Donner",
    "start": 0.043,
-   "end": 0.36
+   "end": 0.235
   },
   {
    "text": "un",
-   "start": 0.36,
-   "end": 0.44
+   "start": 3.26,
+   "end": 3.36
   },
   {
    "text": "prix",
-   "start": 0.44,
-   "end": 0.6
+   "start": 3.26,
+   "end": 3.32
   },
   {
    "text": "de",
-   "start": 0.715,
-   "end": 0.775
+   "start": 3.26,
+   "end": 3.32
   },
   {
    "text": "tableau",
-   "start": 0.715,
-   "end": 1.0
+   "start": 3.26,
+   "end": 3.32
   },
   {
    "text": "au",
-   "start": 1.0,
-   "end": 1.08
+   "start": 5.259,
+   "end": 5.319
   },
   {
    "text": "volant",
-   "start": 1.08,
-   "end": 1.36
+   "start": 5.259,
+   "end": 5.319
   },
   {
    "text": "peut",
-   "start": 1.408,
-   "end": 1.48
+   "start": 5.259,
+   "end": 5.319
   },
   {
    "text": "te",
-   "start": 1.6,
-   "end": 1.66
+   "start": 7.66,
+   "end": 7.72
   },
   {
    "text": "coûter",
-   "start": 1.728,
-   "end": 1.8
+   "start": 7.66,
+   "end": 7.72
   },
   {
    "text": "mille",
-   "start": 1.8,
-   "end": 2.02
+   "start": 7.66,
+   "end": 7.72
   },
   {
    "text": "euros.",
-   "start": 2.02,
-   "end": 2.12
+   "start": 7.66,
+   "end": 7.72
   },
   {
    "text": "Pourquoi",
-   "start": 2.411,
-   "end": 2.82
+   "start": 13.351,
+   "end": 13.411
   },
   {
    "text": "lâcher",
-   "start": 2.82,
-   "end": 3.18
+   "start": 13.351,
+   "end": 13.411
   },
   {
    "text": "un",
-   "start": 3.18,
-   "end": 3.3
+   "start": 16.835,
+   "end": 16.915
   },
   {
    "text": "chiffre",
-   "start": 3.3,
-   "end": 3.64
+   "start": 16.835,
+   "end": 16.895
   },
   {
    "text": "sans",
-   "start": 3.64,
-   "end": 3.76
+   "start": 16.835,
+   "end": 16.895
   },
   {
    "text": "voir",
-   "start": 3.76,
-   "end": 3.94
+   "start": 16.835,
+   "end": 16.895
   },
   {
    "text": "le",
-   "start": 3.94,
-   "end": 4.06
+   "start": 18.749,
+   "end": 18.809
   },
   {
    "text": "chantier",
-   "start": 4.06,
-   "end": 4.44
+   "start": 18.749,
+   "end": 18.809
   },
   {
    "text": "?",
-   "start": 4.725,
-   "end": 4.785
+   "start": 18.749,
+   "end": 18.809
   },
   {
    "text": "Quatorze",
-   "start": 5.021,
-   "end": 5.38
+   "start": 19.078,
+   "end": 19.138
   },
   {
    "text": "heures",
-   "start": 5.367,
-   "end": 5.427
+   "start": 19.078,
+   "end": 19.138
   },
   {
    "text": "au",
-   "start": 5.46,
-   "end": 5.58
+   "start": 21.104,
+   "end": 21.164
   },
   {
    "text": "camion,",
-   "start": 5.58,
-   "end": 5.82
+   "start": 21.104,
+   "end": 21.164
   },
   {
    "text": "le",
-   "start": 5.96,
-   "end": 6.06
+   "start": 21.104,
+   "end": 21.164
   },
   {
    "text": "gars",
-   "start": 6.06,
-   "end": 6.18
+   "start": 21.104,
+   "end": 21.164
   },
   {
    "text": "insiste.",
-   "start": 6.18,
-   "end": 6.54
+   "start": 21.104,
+   "end": 21.164
   },
   {
    "text": "Tu",
-   "start": 6.803,
-   "end": 6.888
+   "start": 23.056,
+   "end": 23.116
   },
   {
    "text": "dis",
-   "start": 6.888,
-   "end": 7.028
+   "start": 23.056,
+   "end": 23.116
   },
   {
    "text": "mille",
-   "start": 7.028,
-   "end": 7.248
+   "start": 23.056,
+   "end": 23.116
   },
   {
    "text": "cinq",
-   "start": 7.248,
-   "end": 7.368
+   "start": 23.056,
+   "end": 23.116
   },
   {
    "text": "cents,",
-   "start": 7.368,
-   "end": 7.548
+   "start": 23.056,
+   "end": 23.116
   },
   {
    "text": "tu",
-   "start": 7.628,
-   "end": 7.708
+   "start": 23.056,
+   "end": 23.116
   },
   {
    "text": "te",
-   "start": 7.708,
-   "end": 7.768
+   "start": 23.056,
+   "end": 23.116
   },
   {
    "text": "bloques.",
-   "start": 7.748,
-   "end": 8.028
+   "start": 23.056,
+   "end": 23.116
   },
   {
    "text": "Et",
-   "start": 8.234,
-   "end": 8.398
+   "start": 23.758,
+   "end": 23.818
   },
   {
    "text": "sur",
-   "start": 8.398,
-   "end": 8.562
+   "start": 23.758,
+   "end": 23.818
   },
   {
    "text": "du",
-   "start": 8.562,
-   "end": 8.707
+   "start": 23.758,
+   "end": 23.818
   },
   {
    "text": "vieux",
-   "start": 8.707,
-   "end": 8.871
+   "start": 23.758,
+   "end": 23.818
   },
   {
    "text": "plomb",
-   "start": 8.871,
-   "end": 9.053
+   "start": 23.758,
+   "end": 23.818
   },
   {
    "text": "sans",
-   "start": 9.053,
-   "end": 9.234
+   "start": 23.758,
+   "end": 23.818
   },
   {
    "text": "terre,",
-   "start": 9.289,
-   "end": 9.562
+   "start": 23.758,
+   "end": 23.818
   },
   {
    "text": "je",
-   "start": 9.653,
-   "end": 9.713
+   "start": 23.758,
+   "end": 23.837
   },
   {
    "text": "suis",
-   "start": 9.689,
-   "end": 9.762
+   "start": 23.758,
+   "end": 23.818
   },
   {
    "text": "perdant.",
-   "start": 9.762,
-   "end": 10.034
+   "start": 23.758,
+   "end": 23.818
   },
   {
    "text": "S'il",
-   "start": 10.354,
-   "end": 10.414
+   "start": 24.33,
+   "end": 24.39
   },
   {
    "text": "trouve",
-   "start": 10.414,
-   "end": 10.674
+   "start": 24.33,
+   "end": 24.39
   },
   {
    "text": "ça",
-   "start": 10.674,
-   "end": 10.754
+   "start": 24.33,
+   "end": 24.39
   },
   {
    "text": "trop",
-   "start": 10.754,
-   "end": 10.914
+   "start": 24.33,
+   "end": 24.39
   },
   {
    "text": "cher,",
-   "start": 10.914,
-   "end": 11.094
+   "start": 24.33,
+   "end": 24.39
   },
   {
    "text": "il",
-   "start": 11.414,
-   "end": 11.494
+   "start": 24.33,
+   "end": 24.39
   },
   {
    "text": "file",
-   "start": 11.494,
-   "end": 11.654
+   "start": 24.33,
+   "end": 24.39
   },
   {
    "text": "ailleurs.",
-   "start": 11.654,
-   "end": 11.914
+   "start": 24.33,
+   "end": 24.39
   },
   {
    "text": "Du",
-   "start": 12.165,
-   "end": 12.259
+   "start": 24.712,
+   "end": 24.772
   },
   {
    "text": "coup,",
-   "start": 12.357,
-   "end": 12.439
+   "start": 24.712,
+   "end": 24.772
   },
   {
    "text": "je",
-   "start": 12.519,
-   "end": 12.579
+   "start": 24.872,
+   "end": 24.932
   },
   {
    "text": "lui",
-   "start": 12.539,
-   "end": 12.599
+   "start": 24.872,
+   "end": 24.932
   },
   {
    "text": "demande",
-   "start": 12.599,
-   "end": 12.739
+   "start": 24.872,
+   "end": 24.932
   },
   {
    "text": "une",
-   "start": 12.739,
-   "end": 12.879
+   "start": 24.872,
+   "end": 24.932
   },
   {
    "text": "photo.",
-   "start": 12.879,
-   "end": 13.019
+   "start": 24.872,
+   "end": 24.932
   },
   {
    "text": "Bien",
-   "start": 13.307,
-   "end": 13.547
+   "start": 24.905,
+   "end": 24.965
   },
   {
    "text": "vu.",
-   "start": 13.547,
-   "end": 13.747
+   "start": 24.905,
+   "end": 24.965
   },
   {
    "text": "Mais",
-   "start": 13.947,
-   "end": 14.107
+   "start": 24.905,
+   "end": 24.965
   },
   {
    "text": "comment",
-   "start": 14.182,
-   "end": 14.367
+   "start": 24.905,
+   "end": 24.965
   },
   {
    "text": "en",
-   "start": 14.367,
-   "end": 14.567
+   "start": 24.905,
+   "end": 24.965
   },
   {
    "text": "plein",
-   "start": 14.587,
-   "end": 14.667
+   "start": 24.905,
+   "end": 24.965
   },
   {
    "text": "trajet",
-   "start": 14.667,
-   "end": 14.987
+   "start": 24.905,
+   "end": 24.965
   },
   {
    "text": "?",
-   "start": 15.227,
-   "end": 15.287
+   "start": 24.905,
+   "end": 24.965
   },
   {
    "text": "C'est",
-   "start": 15.324,
-   "end": 15.384
+   "start": 25.008,
+   "end": 25.068
   },
   {
    "text": "là",
-   "start": 15.424,
-   "end": 15.484
+   "start": 25.028,
+   "end": 25.088
   },
   {
    "text": "que",
-   "start": 15.484,
-   "end": 15.544
+   "start": 25.028,
+   "end": 25.088
   },
   {
    "text": "je",
-   "start": 15.544,
-   "end": 15.604
+   "start": 25.028,
+   "end": 25.088
   },
   {
    "text": "bloque.",
-   "start": 15.584,
-   "end": 15.744
+   "start": 25.028,
+   "end": 25.088
   },
   {
    "text": "Le",
-   "start": 16.102,
-   "end": 16.321
+   "start": 25.059,
+   "end": 25.119
   },
   {
    "text": "système",
-   "start": 16.321,
-   "end": 16.681
+   "start": 25.059,
+   "end": 25.119
   },
   {
    "text": "envoie",
-   "start": 16.849,
-   "end": 17.141
+   "start": 25.059,
+   "end": 25.119
   },
   {
    "text": "un",
-   "start": 17.339,
-   "end": 17.399
+   "start": 25.059,
+   "end": 25.119
   },
   {
    "text": "SMS",
-   "start": 17.339,
-   "end": 17.601
+   "start": 25.059,
+   "end": 25.119
   },
   {
    "text": "automatique",
-   "start": 17.601,
-   "end": 18.301
+   "start": 25.059,
+   "end": 25.119
   },
   {
    "text": "avec",
-   "start": 18.406,
-   "end": 18.521
+   "start": 25.059,
+   "end": 25.119
   },
   {
    "text": "un",
-   "start": 18.521,
-   "end": 18.721
+   "start": 25.059,
+   "end": 25.119
   },
   {
    "text": "lien.",
-   "start": 18.721,
-   "end": 18.861
+   "start": 25.059,
+   "end": 25.119
   },
   {
    "text": "Le",
-   "start": 19.062,
-   "end": 19.222
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "client",
-   "start": 19.276,
-   "end": 19.482
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "dépose",
-   "start": 19.482,
-   "end": 19.882
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "la",
-   "start": 19.882,
-   "end": 19.982
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "photo",
-   "start": 19.982,
-   "end": 20.182
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "de",
-   "start": 20.182,
-   "end": 20.282
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "son",
-   "start": 20.282,
-   "end": 20.382
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "disjoncteur.",
-   "start": 20.382,
-   "end": 20.842
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "Et",
-   "start": 21.05,
-   "end": 21.185
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "je",
-   "start": 21.185,
-   "end": 21.345
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "chiffre",
-   "start": 21.345,
-   "end": 21.665
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "au",
-   "start": 21.775,
-   "end": 21.835
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "calme",
-   "start": 21.775,
-   "end": 22.045
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "sans",
-   "start": 22.045,
-   "end": 22.185
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "perdre",
-   "start": 22.185,
-   "end": 22.345
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "d'argent",
-   "start": 22.328,
-   "end": 22.437
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "sur",
-   "start": 22.565,
-   "end": 22.705
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "la",
-   "start": 22.705,
-   "end": 22.845
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "route.",
-   "start": 22.949,
-   "end": 23.009
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "Commente",
-   "start": 23.205,
-   "end": 23.521
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "APPEL,",
-   "start": 23.642,
-   "end": 24.001
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "je",
-   "start": 24.241,
-   "end": 24.321
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "configure",
-   "start": 24.321,
-   "end": 24.661
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "ton",
-   "start": 24.661,
-   "end": 24.881
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "message",
-   "start": 24.881,
-   "end": 25.041
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "pour",
-   "start": 25.041,
-   "end": 25.241
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "tes",
-   "start": 25.241,
-   "end": 25.341
+   "start": 25.085,
+   "end": 25.145
   },
   {
    "text": "chantiers.",
-   "start": 25.341,
-   "end": 25.681
+   "start": 25.085,
+   "end": 25.145
   }
  ]
 }
