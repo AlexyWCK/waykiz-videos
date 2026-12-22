@@ -1,0 +1,30 @@
+== s1
+VOLT: Cette feuille Word sans image assassine tes *signatures*.
+== s2
+MARC: N'importe quoi. Tout est bien *chiffré*.
+== s3
+VOLT: Ton client ne comprend aucun terme *technique*.
+== s4
+MARC: Il voit le matériel *conforme* !
+== s5
+VOLT: Regarde ton confrère à *côté*.
+== s6
+MARC: Il a mis des photos du *résultat* ?
+== s7
+VOLT: Photos nettes, trois lignes d'explication *claires*.
+== s8
+MARC: Et mes trois heures de *chiffrage* ?
+== s9
+VOLT: On achète la clarté, pas tes *heures*.
+== s10
+MARC: Donc ma page blanche fait *douter*.
+== s11
+VOLT: Le visuel rassure avant le premier coup de *tournevis*.
+== s12
+MARC: Et s'il laisse traîner sans *répondre* ?
+== s13
+VOLT: Le système le relance à deux et sept *jours*.
+== s14
+MARC: Et moi je signe pendant que mon Word *dort*.
+== cta
+VOLT: Commente *APPEL*, reçois le bon *modèle*.
