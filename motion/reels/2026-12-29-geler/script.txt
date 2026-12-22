@@ -1,0 +1,30 @@
+== s1
+MARC: Quel client tu laisses geler quand trois chaudières lâchent ensemble ?
+== s2
+VOLT: Le premier qui décroche ?
+== s3
+MARC: Imagine ce matin par moins quatre degrés.
+== s4
+VOLT: Et la cliente fidèle alors ?
+== s5
+MARC: Elle attend derrière un inconnu.
+== s6
+VOLT: C'est ça le problème Marc.
+== s7
+VOLT: Tu subis l'urgence au lieu de la piloter.
+== s8
+MARC: On ne pilote pas une panne.
+== s9
+VOLT: Si. En automatisant tes relances d'entretien.
+== s10
+MARC: Je ne vais pas appeler tout le monde en été.
+== s11
+VOLT: Regarde. Le système envoie un message au bon moment.
+== s12
+MARC: Et mes relances partent toutes seules ?
+== s13
+VOLT: Exactement. Avant que le froid n'arrive.
+== s14
+MARC: Ça m'évitera de finir gelé.
+== cta
+VOLT: Commente APPEL, je t'explique comment anticiper ton prochain rush.
