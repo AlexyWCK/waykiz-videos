@@ -1,531 +1,531 @@
 {
  "text": "Quel client tu laisses geler quand trois chaudières lâchent ensemble ? Le premier qui décroche ? Imagine ce matin par moins quatre degrés. Et la cliente fidèle alors ? Elle attend derrière un inconnu. C'est ça le problème Marc. Tu subis l'urgence au lieu de la piloter. On ne pilote pas une panne. Si. En automatisant tes relances d'entretien. Je ne vais pas appeler tout le monde en été. Regarde. Le système envoie un message au bon moment. Et mes relances partent toutes seules ? Exactement. Avant que le froid n'arrive. Ça m'évitera de finir gelé. Commente APPEL, je t'explique comment anticiper ton prochain rush.",
- "duration": 29.053,
+ "duration": 27.66,
  "segments": [
   {
    "text": "Quel",
-   "start": 0.0,
-   "end": 0.295
+   "start": 0.043,
+   "end": 0.18
   },
   {
    "text": "client",
    "start": 0.341,
-   "end": 0.59
+   "end": 0.62
   },
   {
    "text": "tu",
-   "start": 0.59,
-   "end": 0.885
+   "start": 0.779,
+   "end": 0.92
   },
   {
    "text": "laisses",
-   "start": 0.885,
-   "end": 1.18
+   "start": 0.92,
+   "end": 1.28
   },
   {
    "text": "geler",
-   "start": 1.18,
-   "end": 1.475
+   "start": 1.28,
+   "end": 1.64
   },
   {
    "text": "quand",
-   "start": 1.475,
-   "end": 1.77
+   "start": 1.675,
+   "end": 1.76
   },
   {
    "text": "trois",
-   "start": 1.77,
-   "end": 2.065
+   "start": 1.92,
+   "end": 2.28
   },
   {
    "text": "chaudières",
-   "start": 2.065,
-   "end": 2.36
+   "start": 2.28,
+   "end": 2.58
   },
   {
    "text": "lâchent",
-   "start": 2.36,
-   "end": 2.655
+   "start": 2.58,
+   "end": 2.86
   },
   {
    "text": "ensemble",
-   "start": 2.655,
-   "end": 2.95
+   "start": 2.86,
+   "end": 2.92
   },
   {
    "text": "?",
-   "start": 4.619,
-   "end": 4.679
+   "start": 2.9,
+   "end": 2.96
   },
   {
    "text": "Le",
-   "start": 5.25,
-   "end": 5.31
+   "start": 2.98,
+   "end": 3.62
   },
   {
    "text": "premier",
-   "start": 5.25,
-   "end": 5.31
+   "start": 3.716,
+   "end": 3.96
   },
   {
    "text": "qui",
-   "start": 5.25,
-   "end": 5.31
+   "start": 3.96,
+   "end": 4.14
   },
   {
    "text": "décroche",
-   "start": 5.25,
-   "end": 5.31
+   "start": 4.14,
+   "end": 4.6
   },
   {
    "text": "?",
-   "start": 5.25,
-   "end": 5.31
+   "start": 4.6,
+   "end": 4.74
   },
   {
    "text": "Imagine",
-   "start": 7.676,
-   "end": 7.736
+   "start": 4.845,
+   "end": 5.08
   },
   {
    "text": "ce",
-   "start": 7.676,
-   "end": 7.736
+   "start": 5.08,
+   "end": 5.36
   },
   {
    "text": "matin",
-   "start": 7.676,
-   "end": 7.736
+   "start": 5.36,
+   "end": 5.64
   },
   {
    "text": "par",
-   "start": 7.676,
-   "end": 7.736
+   "start": 5.976,
+   "end": 6.06
   },
   {
    "text": "moins",
-   "start": 7.676,
-   "end": 7.736
+   "start": 6.06,
+   "end": 6.3
   },
   {
    "text": "quatre",
-   "start": 7.676,
-   "end": 7.736
+   "start": 6.435,
+   "end": 6.58
   },
   {
    "text": "degrés.",
-   "start": 7.676,
-   "end": 7.736
+   "start": 6.58,
+   "end": 6.98
   },
   {
    "text": "Et",
-   "start": 8.891,
-   "end": 8.951
+   "start": 7.126,
+   "end": 7.199
   },
   {
    "text": "la",
-   "start": 8.891,
-   "end": 8.951
+   "start": 7.199,
+   "end": 7.299
   },
   {
    "text": "cliente",
-   "start": 8.891,
-   "end": 8.951
+   "start": 7.299,
+   "end": 7.639
   },
   {
    "text": "fidèle",
-   "start": 8.891,
-   "end": 8.951
+   "start": 7.639,
+   "end": 7.899
   },
   {
    "text": "alors",
-   "start": 8.891,
-   "end": 8.951
+   "start": 7.899,
+   "end": 8.019
   },
   {
    "text": "?",
-   "start": 8.891,
-   "end": 8.951
+   "start": 8.019,
+   "end": 8.199
   },
   {
    "text": "Elle",
-   "start": 9.492,
-   "end": 9.552
+   "start": 8.345,
+   "end": 8.407
   },
   {
    "text": "attend",
-   "start": 9.492,
-   "end": 9.552
+   "start": 8.547,
+   "end": 8.627
   },
   {
    "text": "derrière",
-   "start": 9.492,
-   "end": 9.552
+   "start": 8.627,
+   "end": 8.847
   },
   {
    "text": "un",
-   "start": 9.492,
-   "end": 9.552
+   "start": 8.847,
+   "end": 9.047
   },
   {
    "text": "inconnu.",
-   "start": 9.492,
-   "end": 9.613
+   "start": 9.145,
+   "end": 9.387
   },
   {
    "text": "C'est",
-   "start": 10.108,
-   "end": 10.168
+   "start": 9.738,
+   "end": 9.798
   },
   {
    "text": "ça",
-   "start": 10.228,
-   "end": 10.388
+   "start": 9.818,
+   "end": 9.958
   },
   {
    "text": "le",
-   "start": 10.388,
-   "end": 10.508
+   "start": 9.958,
+   "end": 10.018
   },
   {
    "text": "problème",
-   "start": 10.556,
-   "end": 10.828
+   "start": 9.998,
+   "end": 10.278
   },
   {
    "text": "Marc.",
-   "start": 10.828,
-   "end": 11.068
+   "start": 10.278,
+   "end": 10.498
   },
   {
    "text": "Tu",
-   "start": 11.49,
-   "end": 11.595
+   "start": 10.824,
+   "end": 10.91
   },
   {
    "text": "subis",
-   "start": 11.595,
-   "end": 11.955
+   "start": 10.91,
+   "end": 11.23
   },
   {
    "text": "l'urgence",
-   "start": 11.943,
-   "end": 12.143
+   "start": 11.225,
+   "end": 11.443
   },
   {
    "text": "au",
-   "start": 12.395,
-   "end": 12.715
+   "start": 11.71,
+   "end": 12.05
   },
   {
    "text": "lieu",
-   "start": 12.715,
-   "end": 12.875
+   "start": 12.05,
+   "end": 12.19
   },
   {
    "text": "de",
-   "start": 12.875,
-   "end": 12.975
+   "start": 12.19,
+   "end": 12.29
   },
   {
    "text": "la",
-   "start": 13.154,
-   "end": 13.214
+   "start": 12.402,
+   "end": 12.462
   },
   {
    "text": "piloter.",
-   "start": 13.154,
-   "end": 13.515
+   "start": 12.402,
+   "end": 12.73
   },
   {
    "text": "On",
-   "start": 13.701,
-   "end": 13.818
+   "start": 12.878,
+   "end": 13.018
   },
   {
    "text": "ne",
-   "start": 13.936,
-   "end": 13.996
+   "start": 13.198,
+   "end": 13.278
   },
   {
    "text": "pilote",
-   "start": 13.936,
-   "end": 14.218
+   "start": 13.198,
+   "end": 13.518
   },
   {
    "text": "pas",
-   "start": 14.277,
-   "end": 14.378
+   "start": 13.582,
+   "end": 13.698
   },
   {
    "text": "une",
-   "start": 14.378,
-   "end": 14.478
+   "start": 13.87,
+   "end": 13.93
   },
   {
    "text": "panne.",
-   "start": 14.554,
-   "end": 14.798
+   "start": 13.87,
+   "end": 14.138
   },
   {
    "text": "Si.",
-   "start": 15.044,
-   "end": 15.228
+   "start": 14.329,
+   "end": 14.514
   },
   {
    "text": "En",
-   "start": 15.468,
-   "end": 15.528
+   "start": 14.754,
+   "end": 14.814
   },
   {
    "text": "automatisant",
-   "start": 15.528,
-   "end": 16.188
+   "start": 14.814,
+   "end": 15.414
   },
   {
    "text": "tes",
-   "start": 16.188,
-   "end": 16.308
+   "start": 15.414,
+   "end": 15.534
   },
   {
    "text": "relances",
-   "start": 16.308,
-   "end": 16.608
+   "start": 15.534,
+   "end": 15.794
   },
   {
    "text": "d'entretien.",
-   "start": 16.585,
-   "end": 16.921
+   "start": 15.763,
+   "end": 16.045
   },
   {
    "text": "Je",
-   "start": 17.276,
-   "end": 17.372
+   "start": 16.372,
+   "end": 16.487
   },
   {
    "text": "ne",
-   "start": 17.372,
-   "end": 17.472
+   "start": 16.65,
+   "end": 16.71
   },
   {
    "text": "vais",
-   "start": 17.596,
-   "end": 17.656
+   "start": 16.65,
+   "end": 16.71
   },
   {
    "text": "pas",
-   "start": 17.596,
-   "end": 17.692
+   "start": 16.65,
+   "end": 16.747
   },
   {
    "text": "appeler",
-   "start": 17.692,
-   "end": 17.852
+   "start": 16.82,
+   "end": 16.927
   },
   {
    "text": "tout",
-   "start": 17.852,
-   "end": 17.952
+   "start": 16.97,
+   "end": 17.067
   },
   {
    "text": "le",
-   "start": 17.952,
-   "end": 18.012
+   "start": 17.067,
+   "end": 17.147
   },
   {
    "text": "monde",
-   "start": 18.012,
-   "end": 18.132
+   "start": 17.147,
+   "end": 17.247
   },
   {
    "text": "en",
-   "start": 18.132,
-   "end": 18.252
+   "start": 17.247,
+   "end": 17.387
   },
   {
    "text": "été.",
-   "start": 18.385,
-   "end": 18.445
+   "start": 17.503,
+   "end": 17.563
   },
   {
    "text": "Regarde.",
-   "start": 18.704,
-   "end": 19.121
+   "start": 17.808,
+   "end": 18.165
   },
   {
    "text": "Le",
-   "start": 19.344,
-   "end": 19.441
+   "start": 18.305,
+   "end": 18.465
   },
   {
    "text": "système",
-   "start": 19.441,
-   "end": 19.741
+   "start": 18.465,
+   "end": 18.725
   },
   {
    "text": "envoie",
-   "start": 19.741,
-   "end": 20.061
+   "start": 18.725,
+   "end": 19.065
   },
   {
    "text": "un",
-   "start": 20.061,
-   "end": 20.141
+   "start": 19.065,
+   "end": 19.145
   },
   {
    "text": "message",
-   "start": 20.141,
-   "end": 20.401
+   "start": 19.145,
+   "end": 19.405
   },
   {
    "text": "au",
-   "start": 20.401,
-   "end": 20.561
+   "start": 19.405,
+   "end": 19.565
   },
   {
    "text": "bon",
-   "start": 20.561,
-   "end": 20.721
+   "start": 19.565,
+   "end": 19.725
   },
   {
    "text": "moment.",
-   "start": 20.721,
-   "end": 20.921
+   "start": 19.725,
+   "end": 19.885
   },
   {
    "text": "Et",
-   "start": 21.167,
-   "end": 21.327
+   "start": 20.135,
+   "end": 20.235
   },
   {
    "text": "mes",
-   "start": 21.327,
-   "end": 21.387
+   "start": 20.235,
+   "end": 20.335
   },
   {
    "text": "relances",
-   "start": 21.367,
-   "end": 21.667
+   "start": 20.335,
+   "end": 20.715
   },
   {
    "text": "partent",
-   "start": 21.743,
-   "end": 22.007
+   "start": 20.796,
+   "end": 21.015
   },
   {
    "text": "toutes",
-   "start": 22.042,
-   "end": 22.227
+   "start": 21.148,
+   "end": 21.215
   },
   {
    "text": "seules",
-   "start": 22.227,
-   "end": 22.387
+   "start": 21.215,
+   "end": 21.475
   },
   {
    "text": "?",
-   "start": 22.387,
-   "end": 22.447
+   "start": 21.475,
+   "end": 21.535
   },
   {
    "text": "Exactement.",
-   "start": 22.529,
-   "end": 23.146
+   "start": 21.568,
+   "end": 22.184
   },
   {
    "text": "Avant",
-   "start": 23.266,
-   "end": 23.486
+   "start": 22.324,
+   "end": 22.544
   },
   {
    "text": "que",
-   "start": 23.486,
-   "end": 23.686
+   "start": 22.656,
+   "end": 22.724
   },
   {
    "text": "le",
-   "start": 23.686,
-   "end": 23.766
+   "start": 22.724,
+   "end": 22.824
   },
   {
    "text": "froid",
-   "start": 23.766,
-   "end": 23.966
+   "start": 22.824,
+   "end": 23.004
   },
   {
    "text": "n'arrive.",
-   "start": 23.923,
-   "end": 24.168
+   "start": 22.959,
+   "end": 23.231
   },
   {
    "text": "Ça",
-   "start": 24.449,
-   "end": 24.615
+   "start": 23.581,
+   "end": 23.724
   },
   {
    "text": "m'évitera",
-   "start": 24.629,
-   "end": 24.811
+   "start": 23.718,
+   "end": 23.909
   },
   {
    "text": "de",
-   "start": 25.015,
-   "end": 25.095
+   "start": 24.084,
+   "end": 24.164
   },
   {
    "text": "finir",
-   "start": 25.095,
-   "end": 25.335
+   "start": 24.164,
+   "end": 24.444
   },
   {
    "text": "gelé.",
-   "start": 25.335,
-   "end": 25.595
+   "start": 24.444,
+   "end": 24.724
   },
   {
    "text": "Commente",
-   "start": 25.887,
-   "end": 26.223
+   "start": 24.974,
+   "end": 25.227
   },
   {
    "text": "APPEL,",
-   "start": 26.378,
-   "end": 26.703
+   "start": 25.294,
+   "end": 25.607
   },
   {
    "text": "je",
-   "start": 26.963,
-   "end": 27.063
+   "start": 25.847,
+   "end": 25.907
   },
   {
    "text": "t'explique",
-   "start": 27.06,
-   "end": 27.478
+   "start": 25.922,
+   "end": 26.095
   },
   {
    "text": "comment",
-   "start": 27.443,
-   "end": 27.643
+   "start": 26.287,
+   "end": 26.447
   },
   {
    "text": "anticiper",
-   "start": 27.807,
-   "end": 28.303
+   "start": 26.531,
+   "end": 26.967
   },
   {
    "text": "ton",
-   "start": 28.303,
-   "end": 28.403
+   "start": 26.967,
+   "end": 27.067
   },
   {
    "text": "prochain",
-   "start": 28.403,
-   "end": 28.663
+   "start": 27.067,
+   "end": 27.307
   },
   {
    "text": "rush.",
-   "start": 28.663,
-   "end": 28.863
+   "start": 27.307,
+   "end": 27.467
   }
  ]
 }
