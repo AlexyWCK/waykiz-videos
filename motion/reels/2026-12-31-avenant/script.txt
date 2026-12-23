@@ -1,0 +1,28 @@
+== s1
+MARC: POV : seize heures sur ton *chantier*, rainureuse posée, le client arrive.
+== s2
+VOLT: Il veut changer quoi *cette* fois ?
+== s3
+MARC: Déplacer trois *prises*. Et ajouter une applique.
+== s4
+VOLT: Tu as répondu quoi à ce *moment* ?
+== s5
+MARC: Je lui ai dit *d'accord*, pas de souci.
+== s6
+VOLT: Erreur *classique*, Marc. Tu travailles gratuitement.
+== s7
+MARC: Si je refuse, il va mal le *prendre*.
+== s8
+VOLT: Tu ne refuses pas. Tu *chiffres*.
+== s9
+MARC: Sans mon ordinateur, en pleine *poussière* ?
+== s10
+VOLT: Un SMS direct : modifications salon, cent cinquante *euros*.
+== s11
+MARC: Il valide par écrit avant que je *perce*.
+== s12
+VOLT: Zéro litige au moment de payer la *facture*.
+== s13
+MARC: En fait, le client se sent en *confiance*.
+== cta
+VOLT: Commente *DEVIS*, je te montre comment bloquer tout surcoût.

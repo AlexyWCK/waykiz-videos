@@ -1,0 +1,561 @@
+{
+ "text": "POV : seize heures sur ton chantier, rainureuse posée, le client arrive. Il veut changer quoi cette fois ? Déplacer trois prises. Et ajouter une applique. Tu as répondu quoi à ce moment ? Je lui ai dit d'accord, pas de souci. Erreur classique, Marc. Tu travailles gratuitement. Si je refuse, il va mal le prendre. Tu ne refuses pas. Tu chiffres. Sans mon ordinateur, en pleine poussière ? Un SMS direct : modifications salon, cent cinquante euros. Il valide par écrit avant que je perce. Zéro litige au moment de payer la facture. En fait, le client se sent en confiance. Commente DEVIS, je te montre comment bloquer tout surcoût.",
+ "duration": 33.836,
+ "segments": [
+  {
+   "text": "POV",
+   "start": 0.0,
+   "end": 0.6
+  },
+  {
+   "text": ":",
+   "start": 0.28,
+   "end": 0.56
+  },
+  {
+   "text": "seize",
+   "start": 0.86,
+   "end": 1.12
+  },
+  {
+   "text": "heures",
+   "start": 1.12,
+   "end": 1.34
+  },
+  {
+   "text": "sur",
+   "start": 1.34,
+   "end": 1.48
+  },
+  {
+   "text": "ton",
+   "start": 1.547,
+   "end": 1.64
+  },
+  {
+   "text": "chantier,",
+   "start": 1.64,
+   "end": 2.08
+  },
+  {
+   "text": "rainureuse",
+   "start": 2.38,
+   "end": 2.82
+  },
+  {
+   "text": "posée,",
+   "start": 2.901,
+   "end": 3.24
+  },
+  {
+   "text": "le",
+   "start": 4.011,
+   "end": 4.071
+  },
+  {
+   "text": "client",
+   "start": 4.011,
+   "end": 4.24
+  },
+  {
+   "text": "arrive.",
+   "start": 4.24,
+   "end": 4.6
+  },
+  {
+   "text": "Il",
+   "start": 4.96,
+   "end": 5.1
+  },
+  {
+   "text": "veut",
+   "start": 5.1,
+   "end": 5.24
+  },
+  {
+   "text": "changer",
+   "start": 5.24,
+   "end": 5.48
+  },
+  {
+   "text": "quoi",
+   "start": 5.621,
+   "end": 5.74
+  },
+  {
+   "text": "cette",
+   "start": 5.74,
+   "end": 5.92
+  },
+  {
+   "text": "fois",
+   "start": 5.92,
+   "end": 6.12
+  },
+  {
+   "text": "?",
+   "start": 6.421,
+   "end": 6.481
+  },
+  {
+   "text": "Déplacer",
+   "start": 6.503,
+   "end": 7.143
+  },
+  {
+   "text": "trois",
+   "start": 7.25,
+   "end": 7.563
+  },
+  {
+   "text": "prises.",
+   "start": 7.563,
+   "end": 7.963
+  },
+  {
+   "text": "Et",
+   "start": 8.21,
+   "end": 8.403
+  },
+  {
+   "text": "ajouter",
+   "start": 8.403,
+   "end": 8.843
+  },
+  {
+   "text": "une",
+   "start": 8.843,
+   "end": 8.983
+  },
+  {
+   "text": "applique.",
+   "start": 8.983,
+   "end": 9.303
+  },
+  {
+   "text": "Tu",
+   "start": 9.527,
+   "end": 9.625
+  },
+  {
+   "text": "as",
+   "start": 9.625,
+   "end": 9.685
+  },
+  {
+   "text": "répondu",
+   "start": 9.826,
+   "end": 10.045
+  },
+  {
+   "text": "quoi",
+   "start": 10.045,
+   "end": 10.205
+  },
+  {
+   "text": "à",
+   "start": 10.205,
+   "end": 10.345
+  },
+  {
+   "text": "ce",
+   "start": 10.345,
+   "end": 10.405
+  },
+  {
+   "text": "moment",
+   "start": 10.385,
+   "end": 10.625
+  },
+  {
+   "text": "?",
+   "start": 10.625,
+   "end": 10.745
+  },
+  {
+   "text": "Je",
+   "start": 10.821,
+   "end": 10.958
+  },
+  {
+   "text": "lui",
+   "start": 10.958,
+   "end": 11.058
+  },
+  {
+   "text": "ai",
+   "start": 11.058,
+   "end": 11.118
+  },
+  {
+   "text": "dit",
+   "start": 11.118,
+   "end": 11.218
+  },
+  {
+   "text": "d'accord,",
+   "start": 11.196,
+   "end": 11.478
+  },
+  {
+   "text": "pas",
+   "start": 11.778,
+   "end": 11.878
+  },
+  {
+   "text": "de",
+   "start": 11.878,
+   "end": 11.958
+  },
+  {
+   "text": "souci.",
+   "start": 11.958,
+   "end": 12.218
+  },
+  {
+   "text": "Erreur",
+   "start": 12.409,
+   "end": 12.869
+  },
+  {
+   "text": "classique,",
+   "start": 12.869,
+   "end": 13.409
+  },
+  {
+   "text": "Marc.",
+   "start": 13.469,
+   "end": 13.689
+  },
+  {
+   "text": "Tu",
+   "start": 14.009,
+   "end": 14.069
+  },
+  {
+   "text": "travailles",
+   "start": 14.069,
+   "end": 14.429
+  },
+  {
+   "text": "gratuitement.",
+   "start": 14.429,
+   "end": 14.949
+  },
+  {
+   "text": "Si",
+   "start": 15.19,
+   "end": 15.355
+  },
+  {
+   "text": "je",
+   "start": 15.355,
+   "end": 15.475
+  },
+  {
+   "text": "refuse,",
+   "start": 15.475,
+   "end": 15.775
+  },
+  {
+   "text": "il",
+   "start": 16.075,
+   "end": 16.135
+  },
+  {
+   "text": "va",
+   "start": 16.075,
+   "end": 16.135
+  },
+  {
+   "text": "mal",
+   "start": 16.075,
+   "end": 16.155
+  },
+  {
+   "text": "le",
+   "start": 16.155,
+   "end": 16.295
+  },
+  {
+   "text": "prendre.",
+   "start": 16.321,
+   "end": 16.535
+  },
+  {
+   "text": "Tu",
+   "start": 16.826,
+   "end": 16.903
+  },
+  {
+   "text": "ne",
+   "start": 16.903,
+   "end": 17.023
+  },
+  {
+   "text": "refuses",
+   "start": 17.023,
+   "end": 17.303
+  },
+  {
+   "text": "pas.",
+   "start": 17.455,
+   "end": 17.583
+  },
+  {
+   "text": "Tu",
+   "start": 17.883,
+   "end": 17.943
+  },
+  {
+   "text": "chiffres.",
+   "start": 17.903,
+   "end": 18.363
+  },
+  {
+   "text": "Sans",
+   "start": 18.596,
+   "end": 18.831
+  },
+  {
+   "text": "mon",
+   "start": 18.831,
+   "end": 18.991
+  },
+  {
+   "text": "ordinateur,",
+   "start": 18.991,
+   "end": 19.651
+  },
+  {
+   "text": "en",
+   "start": 19.78,
+   "end": 19.871
+  },
+  {
+   "text": "pleine",
+   "start": 19.94,
+   "end": 20.111
+  },
+  {
+   "text": "poussière",
+   "start": 20.175,
+   "end": 20.531
+  },
+  {
+   "text": "?",
+   "start": 20.531,
+   "end": 20.651
+  },
+  {
+   "text": "Un",
+   "start": 20.695,
+   "end": 20.793
+  },
+  {
+   "text": "SMS",
+   "start": 20.865,
+   "end": 21.173
+  },
+  {
+   "text": "direct",
+   "start": 21.173,
+   "end": 21.613
+  },
+  {
+   "text": ":",
+   "start": 21.633,
+   "end": 21.855
+  },
+  {
+   "text": "modifications",
+   "start": 21.932,
+   "end": 22.293
+  },
+  {
+   "text": "salon,",
+   "start": 22.293,
+   "end": 22.893
+  },
+  {
+   "text": "cent",
+   "start": 23.223,
+   "end": 23.393
+  },
+  {
+   "text": "cinquante",
+   "start": 23.393,
+   "end": 23.733
+  },
+  {
+   "text": "euros.",
+   "start": 23.733,
+   "end": 23.873
+  },
+  {
+   "text": "Il",
+   "start": 24.104,
+   "end": 24.22
+  },
+  {
+   "text": "valide",
+   "start": 24.22,
+   "end": 24.6
+  },
+  {
+   "text": "par",
+   "start": 24.637,
+   "end": 24.76
+  },
+  {
+   "text": "écrit",
+   "start": 24.76,
+   "end": 25.06
+  },
+  {
+   "text": "avant",
+   "start": 25.277,
+   "end": 25.52
+  },
+  {
+   "text": "que",
+   "start": 25.52,
+   "end": 25.7
+  },
+  {
+   "text": "je",
+   "start": 25.832,
+   "end": 25.892
+  },
+  {
+   "text": "perce.",
+   "start": 25.832,
+   "end": 25.892
+  },
+  {
+   "text": "Zéro",
+   "start": 26.389,
+   "end": 26.789
+  },
+  {
+   "text": "litige",
+   "start": 26.789,
+   "end": 27.189
+  },
+  {
+   "text": "au",
+   "start": 27.189,
+   "end": 27.269
+  },
+  {
+   "text": "moment",
+   "start": 27.269,
+   "end": 27.469
+  },
+  {
+   "text": "de",
+   "start": 27.613,
+   "end": 27.673
+  },
+  {
+   "text": "payer",
+   "start": 27.613,
+   "end": 27.769
+  },
+  {
+   "text": "la",
+   "start": 27.769,
+   "end": 27.929
+  },
+  {
+   "text": "facture.",
+   "start": 27.929,
+   "end": 28.309
+  },
+  {
+   "text": "En",
+   "start": 28.547,
+   "end": 28.671
+  },
+  {
+   "text": "fait,",
+   "start": 28.671,
+   "end": 28.811
+  },
+  {
+   "text": "le",
+   "start": 29.131,
+   "end": 29.371
+  },
+  {
+   "text": "client",
+   "start": 29.432,
+   "end": 29.671
+  },
+  {
+   "text": "se",
+   "start": 29.671,
+   "end": 29.871
+  },
+  {
+   "text": "sent",
+   "start": 29.871,
+   "end": 30.091
+  },
+  {
+   "text": "en",
+   "start": 30.211,
+   "end": 30.271
+  },
+  {
+   "text": "confiance.",
+   "start": 30.211,
+   "end": 30.471
+  },
+  {
+   "text": "Commente",
+   "start": 30.939,
+   "end": 31.292
+  },
+  {
+   "text": "DEVIS,",
+   "start": 31.44,
+   "end": 31.852
+  },
+  {
+   "text": "je",
+   "start": 32.052,
+   "end": 32.132
+  },
+  {
+   "text": "te",
+   "start": 32.132,
+   "end": 32.232
+  },
+  {
+   "text": "montre",
+   "start": 32.232,
+   "end": 32.472
+  },
+  {
+   "text": "comment",
+   "start": 32.624,
+   "end": 32.772
+  },
+  {
+   "text": "bloquer",
+   "start": 32.772,
+   "end": 33.172
+  },
+  {
+   "text": "tout",
+   "start": 33.318,
+   "end": 33.432
+  },
+  {
+   "text": "surcoût.",
+   "start": 33.432,
+   "end": 33.812
+  }
+ ]
+}
