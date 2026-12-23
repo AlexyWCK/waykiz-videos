@@ -107,7 +107,7 @@
         "on": "volt",
         "cadre": "gros_plan",
         "angle": 15,
-        "move": "avance"
+        "move": "droite"
       },
       "textes": []
     },
@@ -222,9 +222,9 @@
       ],
       "cam": {
         "on": "marc",
-        "cadre": "gros_plan",
-        "angle": -18,
-        "move": "fixe"
+        "cadre": "plan_taille",
+        "angle": -20,
+        "move": "avance"
       },
       "textes": []
     },
@@ -262,16 +262,17 @@
       "cam": {
         "on": "volt",
         "cadre": "gros_plan",
-        "angle": 10,
-        "move": "avance",
-        "punch": "classique"
+        "angle": 35,
+        "move": "gauche",
+        "punch": "classique",
+        "visee": 0.8
       },
       "textes": [
         {
           "texte": "ERREUR *CLASSIQUE*",
           "style": "tampon",
           "quand": "classique",
-          "y": 1450
+          "y": 350
         }
       ]
     },
@@ -306,10 +307,13 @@
         }
       ],
       "cam": {
-        "on": "marc",
-        "cadre": "plan_taille",
-        "angle": -18,
-        "move": "gauche"
+        "on": [
+          "marc",
+          "volt"
+        ],
+        "cadre": "deux",
+        "angle": 10,
+        "move": "descend"
       },
       "textes": []
     },
