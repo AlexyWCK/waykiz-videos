@@ -1,0 +1,591 @@
+{
+ "text": "T'as passé combien de temps à chercher ce bon sous le siège ? Vingt minutes. Et ton client attend toujours. Mon camion est un atelier, pas un bureau. Regarde cette feuille froissée sur le tableau de bord. C'est le bon de livraison des tuyaux. Une photo, et l'assistant l'envoie direct au comptable. Sans rien saisir sur l'ordinateur ce soir ? Il trie les pièces et prépare tes mails. Même les tickets du grossiste de ce matin ? Il rassemble tout dans ton résumé quotidien Telegram. Donc mon siège passager reste enfin propre ? Tu rentres pour profiter, pas pour faire du papier. Franchement, c'est ce qu'il me fallait. Commente ADMIN, je te montre comment vider ton camion.",
+ "duration": 32.549,
+ "segments": [
+  {
+   "text": "T'as",
+   "start": 0.0,
+   "end": 3.788
+  },
+  {
+   "text": "passé",
+   "start": 3.893,
+   "end": 7.575
+  },
+  {
+   "text": "combien",
+   "start": 7.925,
+   "end": 11.362
+  },
+  {
+   "text": "de",
+   "start": 9.98,
+   "end": 10.04
+  },
+  {
+   "text": "temps",
+   "start": 15.15,
+   "end": 18.938
+  },
+  {
+   "text": "à",
+   "start": 18.938,
+   "end": 22.725
+  },
+  {
+   "text": "chercher",
+   "start": 22.725,
+   "end": 26.513
+  },
+  {
+   "text": "ce",
+   "start": 30.3,
+   "end": 30.36
+  },
+  {
+   "text": "bon",
+   "start": 30.3,
+   "end": 30.36
+  },
+  {
+   "text": "sous",
+   "start": 30.37,
+   "end": 30.43
+  },
+  {
+   "text": "le",
+   "start": 30.42,
+   "end": 30.48
+  },
+  {
+   "text": "siège",
+   "start": 30.47,
+   "end": 30.53
+  },
+  {
+   "text": "?",
+   "start": 30.52,
+   "end": 30.58
+  },
+  {
+   "text": "Vingt",
+   "start": 29.165,
+   "end": 29.225
+  },
+  {
+   "text": "minutes.",
+   "start": 29.211,
+   "end": 29.271
+  },
+  {
+   "text": "Et",
+   "start": 29.211,
+   "end": 29.271
+  },
+  {
+   "text": "ton",
+   "start": 29.302,
+   "end": 29.362
+  },
+  {
+   "text": "client",
+   "start": 29.347,
+   "end": 29.407
+  },
+  {
+   "text": "attend",
+   "start": 29.393,
+   "end": 29.453
+  },
+  {
+   "text": "toujours.",
+   "start": 29.438,
+   "end": 29.498
+  },
+  {
+   "text": "Mon",
+   "start": 24.226,
+   "end": 24.386
+  },
+  {
+   "text": "camion",
+   "start": 29.536,
+   "end": 29.596
+  },
+  {
+   "text": "est",
+   "start": 29.581,
+   "end": 29.641
+  },
+  {
+   "text": "un",
+   "start": 29.626,
+   "end": 29.686
+  },
+  {
+   "text": "atelier,",
+   "start": 29.672,
+   "end": 29.732
+  },
+  {
+   "text": "pas",
+   "start": 29.717,
+   "end": 29.777
+  },
+  {
+   "text": "un",
+   "start": 29.763,
+   "end": 29.823
+  },
+  {
+   "text": "bureau.",
+   "start": 29.808,
+   "end": 29.868
+  },
+  {
+   "text": "Regarde",
+   "start": 29.853,
+   "end": 29.913
+  },
+  {
+   "text": "cette",
+   "start": 29.899,
+   "end": 29.959
+  },
+  {
+   "text": "feuille",
+   "start": 29.944,
+   "end": 30.004
+  },
+  {
+   "text": "froissée",
+   "start": 29.99,
+   "end": 30.05
+  },
+  {
+   "text": "sur",
+   "start": 30.035,
+   "end": 30.095
+  },
+  {
+   "text": "le",
+   "start": 30.08,
+   "end": 30.14
+  },
+  {
+   "text": "tableau",
+   "start": 30.126,
+   "end": 30.186
+  },
+  {
+   "text": "de",
+   "start": 30.171,
+   "end": 30.231
+  },
+  {
+   "text": "bord.",
+   "start": 30.217,
+   "end": 30.277
+  },
+  {
+   "text": "C'est",
+   "start": 30.268,
+   "end": 30.328
+  },
+  {
+   "text": "le",
+   "start": 30.313,
+   "end": 30.373
+  },
+  {
+   "text": "bon",
+   "start": 30.359,
+   "end": 30.419
+  },
+  {
+   "text": "de",
+   "start": 30.404,
+   "end": 30.464
+  },
+  {
+   "text": "livraison",
+   "start": 30.45,
+   "end": 30.51
+  },
+  {
+   "text": "des",
+   "start": 30.495,
+   "end": 30.555
+  },
+  {
+   "text": "tuyaux.",
+   "start": 30.54,
+   "end": 30.6
+  },
+  {
+   "text": "Une",
+   "start": 30.59,
+   "end": 30.65
+  },
+  {
+   "text": "photo,",
+   "start": 30.635,
+   "end": 30.695
+  },
+  {
+   "text": "et",
+   "start": 30.68,
+   "end": 30.74
+  },
+  {
+   "text": "l'assistant",
+   "start": 30.726,
+   "end": 30.786
+  },
+  {
+   "text": "l'envoie",
+   "start": 30.771,
+   "end": 30.831
+  },
+  {
+   "text": "direct",
+   "start": 30.817,
+   "end": 30.877
+  },
+  {
+   "text": "au",
+   "start": 30.862,
+   "end": 30.922
+  },
+  {
+   "text": "comptable.",
+   "start": 30.908,
+   "end": 30.968
+  },
+  {
+   "text": "Sans",
+   "start": 30.97,
+   "end": 31.03
+  },
+  {
+   "text": "rien",
+   "start": 31.015,
+   "end": 31.075
+  },
+  {
+   "text": "saisir",
+   "start": 31.061,
+   "end": 31.121
+  },
+  {
+   "text": "sur",
+   "start": 31.106,
+   "end": 31.166
+  },
+  {
+   "text": "l'ordinateur",
+   "start": 31.152,
+   "end": 31.212
+  },
+  {
+   "text": "ce",
+   "start": 31.197,
+   "end": 31.257
+  },
+  {
+   "text": "soir",
+   "start": 31.243,
+   "end": 31.303
+  },
+  {
+   "text": "?",
+   "start": 31.288,
+   "end": 31.348
+  },
+  {
+   "text": "Il",
+   "start": 29.018,
+   "end": 29.078
+  },
+  {
+   "text": "trie",
+   "start": 29.073,
+   "end": 29.133
+  },
+  {
+   "text": "les",
+   "start": 29.118,
+   "end": 29.178
+  },
+  {
+   "text": "pièces",
+   "start": 29.164,
+   "end": 29.224
+  },
+  {
+   "text": "et",
+   "start": 29.209,
+   "end": 29.269
+  },
+  {
+   "text": "prépare",
+   "start": 29.255,
+   "end": 29.315
+  },
+  {
+   "text": "tes",
+   "start": 29.3,
+   "end": 29.36
+  },
+  {
+   "text": "mails.",
+   "start": 29.345,
+   "end": 29.405
+  },
+  {
+   "text": "Même",
+   "start": 29.394,
+   "end": 29.454
+  },
+  {
+   "text": "les",
+   "start": 29.439,
+   "end": 29.499
+  },
+  {
+   "text": "tickets",
+   "start": 29.485,
+   "end": 29.545
+  },
+  {
+   "text": "du",
+   "start": 29.53,
+   "end": 29.59
+  },
+  {
+   "text": "grossiste",
+   "start": 29.575,
+   "end": 29.635
+  },
+  {
+   "text": "de",
+   "start": 29.621,
+   "end": 29.681
+  },
+  {
+   "text": "ce",
+   "start": 29.666,
+   "end": 29.726
+  },
+  {
+   "text": "matin",
+   "start": 29.712,
+   "end": 29.772
+  },
+  {
+   "text": "?",
+   "start": 29.757,
+   "end": 29.817
+  },
+  {
+   "text": "Il",
+   "start": 29.789,
+   "end": 29.849
+  },
+  {
+   "text": "rassemble",
+   "start": 29.835,
+   "end": 29.895
+  },
+  {
+   "text": "tout",
+   "start": 29.88,
+   "end": 29.94
+  },
+  {
+   "text": "dans",
+   "start": 29.925,
+   "end": 29.985
+  },
+  {
+   "text": "ton",
+   "start": 29.971,
+   "end": 30.031
+  },
+  {
+   "text": "résumé",
+   "start": 30.016,
+   "end": 30.076
+  },
+  {
+   "text": "quotidien",
+   "start": 30.062,
+   "end": 30.122
+  },
+  {
+   "text": "Telegram.",
+   "start": 30.107,
+   "end": 30.167
+  },
+  {
+   "text": "Donc",
+   "start": 30.146,
+   "end": 30.206
+  },
+  {
+   "text": "mon",
+   "start": 30.191,
+   "end": 30.251
+  },
+  {
+   "text": "siège",
+   "start": 30.237,
+   "end": 30.297
+  },
+  {
+   "text": "passager",
+   "start": 30.282,
+   "end": 30.342
+  },
+  {
+   "text": "reste",
+   "start": 30.328,
+   "end": 30.388
+  },
+  {
+   "text": "enfin",
+   "start": 30.373,
+   "end": 30.433
+  },
+  {
+   "text": "propre",
+   "start": 30.419,
+   "end": 30.479
+  },
+  {
+   "text": "?",
+   "start": 30.464,
+   "end": 30.524
+  },
+  {
+   "text": "Tu",
+   "start": 30.506,
+   "end": 30.566
+  },
+  {
+   "text": "rentres",
+   "start": 30.552,
+   "end": 30.612
+  },
+  {
+   "text": "pour",
+   "start": 30.597,
+   "end": 30.657
+  },
+  {
+   "text": "profiter,",
+   "start": 30.643,
+   "end": 30.703
+  },
+  {
+   "text": "pas",
+   "start": 30.688,
+   "end": 30.748
+  },
+  {
+   "text": "pour",
+   "start": 30.733,
+   "end": 30.793
+  },
+  {
+   "text": "faire",
+   "start": 30.779,
+   "end": 30.839
+  },
+  {
+   "text": "du",
+   "start": 30.824,
+   "end": 30.884
+  },
+  {
+   "text": "papier.",
+   "start": 30.87,
+   "end": 30.93
+  },
+  {
+   "text": "Franchement,",
+   "start": 30.912,
+   "end": 30.972
+  },
+  {
+   "text": "c'est",
+   "start": 30.957,
+   "end": 31.017
+  },
+  {
+   "text": "ce",
+   "start": 31.003,
+   "end": 31.063
+  },
+  {
+   "text": "qu'il",
+   "start": 31.048,
+   "end": 31.108
+  },
+  {
+   "text": "me",
+   "start": 31.048,
+   "end": 31.108
+  },
+  {
+   "text": "fallait.",
+   "start": 31.048,
+   "end": 31.108
+  },
+  {
+   "text": "Commente",
+   "start": 30.887,
+   "end": 30.947
+  },
+  {
+   "text": "ADMIN,",
+   "start": 30.887,
+   "end": 30.947
+  },
+  {
+   "text": "je",
+   "start": 30.887,
+   "end": 31.03
+  },
+  {
+   "text": "te",
+   "start": 31.101,
+   "end": 31.161
+  },
+  {
+   "text": "montre",
+   "start": 31.15,
+   "end": 31.39
+  },
+  {
+   "text": "comment",
+   "start": 31.506,
+   "end": 31.67
+  },
+  {
+   "text": "vider",
+   "start": 31.67,
+   "end": 32.05
+  },
+  {
+   "text": "ton",
+   "start": 32.103,
+   "end": 32.21
+  },
+  {
+   "text": "camion.",
+   "start": 32.21,
+   "end": 32.51
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+== s1
+MARC: T'as passé combien de temps à chercher ce *bon* sous le siège ?
+== s2
+VOLT: Vingt minutes. Et ton *client* attend toujours.
+== s3
+MARC: Mon *camion* est un atelier, pas un bureau.
+== s4
+VOLT: Regarde cette feuille *froissée* sur le tableau de bord.
+== s5
+MARC: C'est le *bon* de livraison des tuyaux.
+== s6
+VOLT: Une photo, et l'assistant l'envoie direct au *comptable*.
+== s7
+MARC: Sans rien *saisir* sur l'ordinateur ce soir ?
+== s8
+VOLT: Il trie les pièces et prépare tes *mails*.
+== s9
+MARC: Même les *tickets* du grossiste de ce matin ?
+== s10
+VOLT: Il rassemble tout dans ton résumé quotidien *Telegram*.
+== s11
+MARC: Donc mon *siège* passager reste enfin propre ?
+== s12
+VOLT: Tu rentres pour *profiter*, pas pour faire du papier.
+== s13
+MARC: Franchement, c'est ce qu'il me *fallait*.
+== cta
+VOLT: Commente *ADMIN*, je te montre comment vider ton *camion*.
