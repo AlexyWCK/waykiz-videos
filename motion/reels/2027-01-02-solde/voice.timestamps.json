@@ -1,0 +1,571 @@
+{
+ "text": "Tes clients sont super contents mais retardent toujours le dernier chèque ? Normal. Imagine, il est dix-sept heures, tu termines ta pompe. Et au moment du solde, le client disparaît. Il promet un virement ce soir. Si tu attends trois mille euros depuis trois semaines... Pourquoi démarrer sans acompte ? Il avait l air sympa. La sympathie ne paie pas tes fournisseurs. Je fais quoi alors ? Demande par exemple trente pour cent avant de toucher un outil. Puis des relances automatiques graduées si le paiement traîne. Plus besoin de courir après mon argent. Exactement, le système relance chaque facture à l heure. Commente APPEL, je te montre le système pour tes factures.",
+ "duration": 31.172,
+ "segments": [
+  {
+   "text": "Tes",
+   "start": 0.043,
+   "end": 0.103
+  },
+  {
+   "text": "clients",
+   "start": 0.192,
+   "end": 0.46
+  },
+  {
+   "text": "sont",
+   "start": 0.46,
+   "end": 0.72
+  },
+  {
+   "text": "super",
+   "start": 0.72,
+   "end": 1.16
+  },
+  {
+   "text": "contents",
+   "start": 1.333,
+   "end": 1.62
+  },
+  {
+   "text": "mais",
+   "start": 1.62,
+   "end": 1.88
+  },
+  {
+   "text": "retardent",
+   "start": 1.88,
+   "end": 2.52
+  },
+  {
+   "text": "toujours",
+   "start": 2.571,
+   "end": 3.1
+  },
+  {
+   "text": "le",
+   "start": 3.1,
+   "end": 3.24
+  },
+  {
+   "text": "dernier",
+   "start": 3.24,
+   "end": 3.46
+  },
+  {
+   "text": "chèque",
+   "start": 3.46,
+   "end": 3.92
+  },
+  {
+   "text": "?",
+   "start": 4.139,
+   "end": 4.199
+  },
+  {
+   "text": "Normal.",
+   "start": 4.139,
+   "end": 4.32
+  },
+  {
+   "text": "Imagine,",
+   "start": 4.723,
+   "end": 5.06
+  },
+  {
+   "text": "il",
+   "start": 5.384,
+   "end": 5.48
+  },
+  {
+   "text": "est",
+   "start": 5.48,
+   "end": 5.58
+  },
+  {
+   "text": "dix-sept",
+   "start": 5.571,
+   "end": 5.771
+  },
+  {
+   "text": "heures,",
+   "start": 6.0,
+   "end": 6.2
+  },
+  {
+   "text": "tu",
+   "start": 6.32,
+   "end": 6.4
+  },
+  {
+   "text": "termines",
+   "start": 6.4,
+   "end": 6.76
+  },
+  {
+   "text": "ta",
+   "start": 6.803,
+   "end": 6.88
+  },
+  {
+   "text": "pompe.",
+   "start": 6.92,
+   "end": 7.16
+  },
+  {
+   "text": "Et",
+   "start": 7.351,
+   "end": 7.447
+  },
+  {
+   "text": "au",
+   "start": 7.447,
+   "end": 7.567
+  },
+  {
+   "text": "moment",
+   "start": 7.567,
+   "end": 7.787
+  },
+  {
+   "text": "du",
+   "start": 7.787,
+   "end": 7.967
+  },
+  {
+   "text": "solde,",
+   "start": 7.967,
+   "end": 8.527
+  },
+  {
+   "text": "le",
+   "start": 8.737,
+   "end": 8.797
+  },
+  {
+   "text": "client",
+   "start": 8.737,
+   "end": 8.987
+  },
+  {
+   "text": "disparaît.",
+   "start": 8.987,
+   "end": 9.547
+  },
+  {
+   "text": "Il",
+   "start": 9.692,
+   "end": 9.81
+  },
+  {
+   "text": "promet",
+   "start": 9.884,
+   "end": 10.11
+  },
+  {
+   "text": "un",
+   "start": 10.11,
+   "end": 10.31
+  },
+  {
+   "text": "virement",
+   "start": 10.31,
+   "end": 10.59
+  },
+  {
+   "text": "ce",
+   "start": 10.59,
+   "end": 10.75
+  },
+  {
+   "text": "soir.",
+   "start": 10.75,
+   "end": 10.99
+  },
+  {
+   "text": "Si",
+   "start": 11.256,
+   "end": 11.416
+  },
+  {
+   "text": "tu",
+   "start": 11.416,
+   "end": 11.496
+  },
+  {
+   "text": "attends",
+   "start": 11.496,
+   "end": 11.636
+  },
+  {
+   "text": "trois",
+   "start": 11.636,
+   "end": 11.956
+  },
+  {
+   "text": "mille",
+   "start": 11.956,
+   "end": 12.136
+  },
+  {
+   "text": "euros",
+   "start": 12.136,
+   "end": 12.236
+  },
+  {
+   "text": "depuis",
+   "start": 12.236,
+   "end": 12.456
+  },
+  {
+   "text": "trois",
+   "start": 12.547,
+   "end": 12.836
+  },
+  {
+   "text": "semaines...",
+   "start": 12.836,
+   "end": 13.296
+  },
+  {
+   "text": "Pourquoi",
+   "start": 13.325,
+   "end": 13.585
+  },
+  {
+   "text": "démarrer",
+   "start": 13.585,
+   "end": 14.005
+  },
+  {
+   "text": "sans",
+   "start": 14.005,
+   "end": 14.205
+  },
+  {
+   "text": "acompte",
+   "start": 14.205,
+   "end": 14.705
+  },
+  {
+   "text": "?",
+   "start": 14.705,
+   "end": 14.765
+  },
+  {
+   "text": "Il",
+   "start": 14.834,
+   "end": 14.929
+  },
+  {
+   "text": "avait",
+   "start": 14.929,
+   "end": 15.049
+  },
+  {
+   "text": "l",
+   "start": 15.049,
+   "end": 15.149
+  },
+  {
+   "text": "air",
+   "start": 15.149,
+   "end": 15.209
+  },
+  {
+   "text": "sympa.",
+   "start": 15.189,
+   "end": 15.509
+  },
+  {
+   "text": "La",
+   "start": 15.688,
+   "end": 15.805
+  },
+  {
+   "text": "sympathie",
+   "start": 15.805,
+   "end": 16.285
+  },
+  {
+   "text": "ne",
+   "start": 16.413,
+   "end": 16.473
+  },
+  {
+   "text": "paie",
+   "start": 16.413,
+   "end": 16.565
+  },
+  {
+   "text": "pas",
+   "start": 16.565,
+   "end": 16.725
+  },
+  {
+   "text": "tes",
+   "start": 16.776,
+   "end": 16.865
+  },
+  {
+   "text": "fournisseurs.",
+   "start": 16.865,
+   "end": 17.365
+  },
+  {
+   "text": "Je",
+   "start": 17.553,
+   "end": 17.613
+  },
+  {
+   "text": "fais",
+   "start": 17.607,
+   "end": 17.698
+  },
+  {
+   "text": "quoi",
+   "start": 17.698,
+   "end": 17.844
+  },
+  {
+   "text": "alors",
+   "start": 17.844,
+   "end": 18.044
+  },
+  {
+   "text": "?",
+   "start": 18.044,
+   "end": 18.317
+  },
+  {
+   "text": "Demande",
+   "start": 18.271,
+   "end": 18.591
+  },
+  {
+   "text": "par",
+   "start": 18.591,
+   "end": 18.711
+  },
+  {
+   "text": "exemple",
+   "start": 18.711,
+   "end": 18.951
+  },
+  {
+   "text": "trente",
+   "start": 19.039,
+   "end": 19.511
+  },
+  {
+   "text": "pour",
+   "start": 19.593,
+   "end": 19.711
+  },
+  {
+   "text": "cent",
+   "start": 19.711,
+   "end": 19.891
+  },
+  {
+   "text": "avant",
+   "start": 19.977,
+   "end": 20.171
+  },
+  {
+   "text": "de",
+   "start": 20.171,
+   "end": 20.351
+  },
+  {
+   "text": "toucher",
+   "start": 20.351,
+   "end": 20.631
+  },
+  {
+   "text": "un",
+   "start": 20.631,
+   "end": 20.711
+  },
+  {
+   "text": "outil.",
+   "start": 20.809,
+   "end": 20.951
+  },
+  {
+   "text": "Puis",
+   "start": 21.044,
+   "end": 21.207
+  },
+  {
+   "text": "des",
+   "start": 21.501,
+   "end": 21.662
+  },
+  {
+   "text": "relances",
+   "start": 21.662,
+   "end": 21.88
+  },
+  {
+   "text": "automatiques",
+   "start": 21.88,
+   "end": 22.089
+  },
+  {
+   "text": "graduées",
+   "start": 22.298,
+   "end": 22.935
+  },
+  {
+   "text": "si",
+   "start": 23.08,
+   "end": 23.207
+  },
+  {
+   "text": "le",
+   "start": 23.207,
+   "end": 23.316
+  },
+  {
+   "text": "paiement",
+   "start": 23.316,
+   "end": 23.498
+  },
+  {
+   "text": "traîne.",
+   "start": 23.498,
+   "end": 23.771
+  },
+  {
+   "text": "Plus",
+   "start": 24.024,
+   "end": 24.524
+  },
+  {
+   "text": "besoin",
+   "start": 24.524,
+   "end": 24.784
+  },
+  {
+   "text": "de",
+   "start": 24.784,
+   "end": 24.844
+  },
+  {
+   "text": "courir",
+   "start": 24.844,
+   "end": 25.084
+  },
+  {
+   "text": "après",
+   "start": 25.084,
+   "end": 25.224
+  },
+  {
+   "text": "mon",
+   "start": 25.224,
+   "end": 25.384
+  },
+  {
+   "text": "argent.",
+   "start": 25.384,
+   "end": 25.604
+  },
+  {
+   "text": "Exactement,",
+   "start": 25.996,
+   "end": 26.433
+  },
+  {
+   "text": "le",
+   "start": 25.996,
+   "end": 26.682
+  },
+  {
+   "text": "système",
+   "start": 26.682,
+   "end": 26.982
+  },
+  {
+   "text": "relance",
+   "start": 26.982,
+   "end": 27.442
+  },
+  {
+   "text": "chaque",
+   "start": 27.542,
+   "end": 27.742
+  },
+  {
+   "text": "facture",
+   "start": 27.798,
+   "end": 28.202
+  },
+  {
+   "text": "à",
+   "start": 28.202,
+   "end": 28.282
+  },
+  {
+   "text": "l",
+   "start": 28.282,
+   "end": 28.342
+  },
+  {
+   "text": "heure.",
+   "start": 28.302,
+   "end": 28.442
+  },
+  {
+   "text": "Commente",
+   "start": 28.617,
+   "end": 28.933
+  },
+  {
+   "text": "APPEL,",
+   "start": 29.215,
+   "end": 29.573
+  },
+  {
+   "text": "je",
+   "start": 29.813,
+   "end": 29.873
+  },
+  {
+   "text": "te",
+   "start": 29.853,
+   "end": 29.953
+  },
+  {
+   "text": "montre",
+   "start": 29.953,
+   "end": 30.113
+  },
+  {
+   "text": "le",
+   "start": 30.113,
+   "end": 30.253
+  },
+  {
+   "text": "système",
+   "start": 30.253,
+   "end": 30.493
+  },
+  {
+   "text": "pour",
+   "start": 30.493,
+   "end": 30.653
+  },
+  {
+   "text": "tes",
+   "start": 30.653,
+   "end": 30.753
+  },
+  {
+   "text": "factures.",
+   "start": 30.753,
+   "end": 31.073
+  }
+ ]
+}

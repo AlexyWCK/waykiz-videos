@@ -1,0 +1,29 @@
+== s1
+MARC: Tes clients sont super contents mais retardent toujours le dernier *chèque* ? Normal.
+== s2
+VOLT: Imagine, il est dix-sept heures, tu termines ta *pompe*.
+== s3
+MARC: Et au moment du solde, le client *disparaît*.
+== s4
+VOLT: Il promet un virement ce *soir*.
+== s5
+MARC: Si tu attends trois mille euros depuis trois *semaines*...
+== s6
+VOLT: Pourquoi démarrer sans *acompte* ?
+== s7
+MARC: Il avait l air *sympa*.
+== s8
+VOLT: La sympathie ne paie pas tes *fournisseurs*.
+== s9
+MARC: Je fais *quoi* alors ?
+== s10
+VOLT: Demande par exemple trente pour cent avant de toucher un *outil*.
+== s11
+VOLT: Puis des relances automatiques graduées si le paiement *traîne*.
+== s12
+MARC: Plus besoin de courir après mon *argent*.
+== s13
+VOLT: Exactement, le système relance chaque facture à l *heure*.
+== cta
+VOLT: Commente *APPEL*,
+je te montre le système pour tes *factures*.
