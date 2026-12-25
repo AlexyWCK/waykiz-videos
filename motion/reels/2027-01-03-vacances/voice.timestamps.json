@@ -1,0 +1,516 @@
+{
+ "text": "Si tu décroches ce coup de fil vendredi soir, adieu tes vacances. Le client veut que tu passes samedi matin avant ton départ. Si je refuse il part, si j'y vais adieu le repos. Ne décroche pas. Un SMS part tout de suite avec un lien. Le répondeur fait fuir les gens, Volt. Pas un vocal. Un SMS envoyé dans la minute. Il peut caler un devis ou un rappel à mon retour ? Exactement. Il est rassuré et ne va pas ailleurs. Mes vacances sont sauvées, et mes chantiers m'attendent au retour. Commente APPEL, je te montre comment partir l'esprit tranquille.",
+ "duration": 29.064,
+ "segments": [
+  {
+   "text": "Si",
+   "start": 0.043,
+   "end": 0.72
+  },
+  {
+   "text": "tu",
+   "start": 0.8,
+   "end": 0.9
+  },
+  {
+   "text": "décroches",
+   "start": 0.9,
+   "end": 1.4
+  },
+  {
+   "text": "ce",
+   "start": 1.4,
+   "end": 1.56
+  },
+  {
+   "text": "coup",
+   "start": 1.589,
+   "end": 1.68
+  },
+  {
+   "text": "de",
+   "start": 1.68,
+   "end": 1.76
+  },
+  {
+   "text": "fil",
+   "start": 1.76,
+   "end": 1.92
+  },
+  {
+   "text": "vendredi",
+   "start": 1.92,
+   "end": 2.38
+  },
+  {
+   "text": "soir,",
+   "start": 2.38,
+   "end": 2.54
+  },
+  {
+   "text": "adieu",
+   "start": 2.9,
+   "end": 3.44
+  },
+  {
+   "text": "tes",
+   "start": 3.659,
+   "end": 3.719
+  },
+  {
+   "text": "vacances.",
+   "start": 3.7,
+   "end": 4.24
+  },
+  {
+   "text": "Le",
+   "start": 4.523,
+   "end": 4.64
+  },
+  {
+   "text": "client",
+   "start": 4.64,
+   "end": 4.92
+  },
+  {
+   "text": "veut",
+   "start": 4.92,
+   "end": 5.1
+  },
+  {
+   "text": "que",
+   "start": 5.184,
+   "end": 5.244
+  },
+  {
+   "text": "tu",
+   "start": 5.323,
+   "end": 5.383
+  },
+  {
+   "text": "passes",
+   "start": 5.323,
+   "end": 5.44
+  },
+  {
+   "text": "samedi",
+   "start": 5.44,
+   "end": 5.84
+  },
+  {
+   "text": "matin",
+   "start": 5.84,
+   "end": 6.1
+  },
+  {
+   "text": "avant",
+   "start": 6.357,
+   "end": 6.48
+  },
+  {
+   "text": "ton",
+   "start": 6.48,
+   "end": 6.68
+  },
+  {
+   "text": "départ.",
+   "start": 6.837,
+   "end": 6.897
+  },
+  {
+   "text": "Si",
+   "start": 7.269,
+   "end": 7.565
+  },
+  {
+   "text": "je",
+   "start": 7.565,
+   "end": 7.645
+  },
+  {
+   "text": "refuse",
+   "start": 7.645,
+   "end": 7.925
+  },
+  {
+   "text": "il",
+   "start": 8.123,
+   "end": 8.183
+  },
+  {
+   "text": "part,",
+   "start": 8.123,
+   "end": 8.325
+  },
+  {
+   "text": "si",
+   "start": 8.525,
+   "end": 8.625
+  },
+  {
+   "text": "j'y",
+   "start": 8.623,
+   "end": 8.742
+  },
+  {
+   "text": "vais",
+   "start": 8.865,
+   "end": 9.065
+  },
+  {
+   "text": "adieu",
+   "start": 9.065,
+   "end": 9.765
+  },
+  {
+   "text": "le",
+   "start": 9.765,
+   "end": 9.885
+  },
+  {
+   "text": "repos.",
+   "start": 10.043,
+   "end": 10.165
+  },
+  {
+   "text": "Ne",
+   "start": 10.396,
+   "end": 10.487
+  },
+  {
+   "text": "décroche",
+   "start": 10.487,
+   "end": 10.869
+  },
+  {
+   "text": "pas.",
+   "start": 10.869,
+   "end": 11.014
+  },
+  {
+   "text": "Un",
+   "start": 11.269,
+   "end": 11.341
+  },
+  {
+   "text": "SMS",
+   "start": 11.341,
+   "end": 11.578
+  },
+  {
+   "text": "part",
+   "start": 11.899,
+   "end": 12.032
+  },
+  {
+   "text": "tout",
+   "start": 12.155,
+   "end": 12.215
+  },
+  {
+   "text": "de",
+   "start": 12.25,
+   "end": 12.323
+  },
+  {
+   "text": "suite",
+   "start": 12.323,
+   "end": 12.541
+  },
+  {
+   "text": "avec",
+   "start": 12.549,
+   "end": 13.014
+  },
+  {
+   "text": "un",
+   "start": 13.014,
+   "end": 13.196
+  },
+  {
+   "text": "lien.",
+   "start": 13.196,
+   "end": 13.323
+  },
+  {
+   "text": "Le",
+   "start": 13.555,
+   "end": 13.671
+  },
+  {
+   "text": "répondeur",
+   "start": 13.671,
+   "end": 14.051
+  },
+  {
+   "text": "fait",
+   "start": 14.051,
+   "end": 14.191
+  },
+  {
+   "text": "fuir",
+   "start": 14.191,
+   "end": 14.531
+  },
+  {
+   "text": "les",
+   "start": 14.531,
+   "end": 14.651
+  },
+  {
+   "text": "gens,",
+   "start": 14.651,
+   "end": 14.811
+  },
+  {
+   "text": "Volt.",
+   "start": 14.891,
+   "end": 15.011
+  },
+  {
+   "text": "Pas",
+   "start": 15.273,
+   "end": 15.4
+  },
+  {
+   "text": "un",
+   "start": 15.398,
+   "end": 15.518
+  },
+  {
+   "text": "vocal.",
+   "start": 15.518,
+   "end": 15.698
+  },
+  {
+   "text": "Un",
+   "start": 16.038,
+   "end": 16.138
+  },
+  {
+   "text": "SMS",
+   "start": 16.138,
+   "end": 16.438
+  },
+  {
+   "text": "envoyé",
+   "start": 16.438,
+   "end": 16.958
+  },
+  {
+   "text": "dans",
+   "start": 17.181,
+   "end": 17.338
+  },
+  {
+   "text": "la",
+   "start": 17.338,
+   "end": 17.438
+  },
+  {
+   "text": "minute.",
+   "start": 17.438,
+   "end": 17.618
+  },
+  {
+   "text": "Il",
+   "start": 17.998,
+   "end": 18.081
+  },
+  {
+   "text": "peut",
+   "start": 18.126,
+   "end": 18.201
+  },
+  {
+   "text": "caler",
+   "start": 18.393,
+   "end": 18.661
+  },
+  {
+   "text": "un",
+   "start": 18.661,
+   "end": 18.741
+  },
+  {
+   "text": "devis",
+   "start": 18.741,
+   "end": 19.201
+  },
+  {
+   "text": "ou",
+   "start": 19.201,
+   "end": 19.501
+  },
+  {
+   "text": "un",
+   "start": 19.501,
+   "end": 19.641
+  },
+  {
+   "text": "rappel",
+   "start": 19.641,
+   "end": 20.001
+  },
+  {
+   "text": "à",
+   "start": 20.001,
+   "end": 20.061
+  },
+  {
+   "text": "mon",
+   "start": 20.061,
+   "end": 20.141
+  },
+  {
+   "text": "retour",
+   "start": 20.141,
+   "end": 20.321
+  },
+  {
+   "text": "?",
+   "start": 20.321,
+   "end": 20.541
+  },
+  {
+   "text": "Exactement.",
+   "start": 21.002,
+   "end": 21.322
+  },
+  {
+   "text": "Il",
+   "start": 21.482,
+   "end": 21.562
+  },
+  {
+   "text": "est",
+   "start": 21.562,
+   "end": 21.662
+  },
+  {
+   "text": "rassuré",
+   "start": 21.662,
+   "end": 22.182
+  },
+  {
+   "text": "et",
+   "start": 22.341,
+   "end": 22.402
+  },
+  {
+   "text": "ne",
+   "start": 22.402,
+   "end": 22.522
+  },
+  {
+   "text": "va",
+   "start": 22.693,
+   "end": 22.753
+  },
+  {
+   "text": "pas",
+   "start": 22.693,
+   "end": 22.782
+  },
+  {
+   "text": "ailleurs.",
+   "start": 22.782,
+   "end": 23.022
+  },
+  {
+   "text": "Mes",
+   "start": 23.751,
+   "end": 23.841
+  },
+  {
+   "text": "vacances",
+   "start": 23.841,
+   "end": 24.221
+  },
+  {
+   "text": "sont",
+   "start": 24.221,
+   "end": 24.341
+  },
+  {
+   "text": "sauvées,",
+   "start": 24.341,
+   "end": 24.761
+  },
+  {
+   "text": "et",
+   "start": 24.921,
+   "end": 24.981
+  },
+  {
+   "text": "mes",
+   "start": 24.961,
+   "end": 25.061
+  },
+  {
+   "text": "chantiers",
+   "start": 25.061,
+   "end": 25.501
+  },
+  {
+   "text": "m'attendent",
+   "start": 25.471,
+   "end": 25.644
+  },
+  {
+   "text": "au",
+   "start": 25.821,
+   "end": 25.881
+  },
+  {
+   "text": "retour.",
+   "start": 25.821,
+   "end": 25.901
+  },
+  {
+   "text": "Commente",
+   "start": 26.293,
+   "end": 26.594
+  },
+  {
+   "text": "APPEL,",
+   "start": 26.805,
+   "end": 27.154
+  },
+  {
+   "text": "je",
+   "start": 27.394,
+   "end": 27.514
+  },
+  {
+   "text": "te",
+   "start": 27.514,
+   "end": 27.614
+  },
+  {
+   "text": "montre",
+   "start": 27.614,
+   "end": 27.834
+  },
+  {
+   "text": "comment",
+   "start": 27.914,
+   "end": 28.014
+  },
+  {
+   "text": "partir",
+   "start": 28.014,
+   "end": 28.314
+  },
+  {
+   "text": "l'esprit",
+   "start": 28.303,
+   "end": 28.458
+  },
+  {
+   "text": "tranquille.",
+   "start": 28.634,
+   "end": 28.974
+  }
+ ]
+}

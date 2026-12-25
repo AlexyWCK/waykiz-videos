@@ -105,6 +105,8 @@ import r_2027_01_01_admin_words from "./2027-01-01-admin/words.json";
 import r_2027_01_01_admin_config from "./2027-01-01-admin/reel.json";
 import r_2027_01_02_solde_words from "./2027-01-02-solde/words.json";
 import r_2027_01_02_solde_config from "./2027-01-02-solde/reel.json";
+import r_2027_01_03_vacances_words from "./2027-01-03-vacances/words.json";
+import r_2027_01_03_vacances_config from "./2027-01-03-vacances/reel.json";
 import r_2d_appel_3_raisons_words from "./2d-appel-3-raisons/words.json";
 import r_2d_appel_3_raisons_config from "./2d-appel-3-raisons/reel.json";
 import r_2d_reponse_avis_words from "./2d-reponse-avis/words.json";
@@ -180,6 +182,7 @@ export const reels: Record<string, Reel> = {
   "2026-12-31-avenant": { scenes: {}, words: r_2026_12_31_avenant_words as WordsData, config: r_2026_12_31_avenant_config as ReelConfig },
   "2027-01-01-admin": { scenes: {}, words: r_2027_01_01_admin_words as WordsData, config: r_2027_01_01_admin_config as ReelConfig },
   "2027-01-02-solde": { scenes: {}, words: r_2027_01_02_solde_words as WordsData, config: r_2027_01_02_solde_config as ReelConfig },
+  "2027-01-03-vacances": { scenes: {}, words: r_2027_01_03_vacances_words as WordsData, config: r_2027_01_03_vacances_config as ReelConfig },
   "2d-appel-3-raisons": { scenes: {}, words: r_2d_appel_3_raisons_words as WordsData, config: r_2d_appel_3_raisons_config as ReelConfig },
   "2d-reponse-avis": { scenes: {}, words: r_2d_reponse_avis_words as WordsData, config: r_2d_reponse_avis_config as ReelConfig },
   "avis-concurrent": { scenes: {}, words: r_avis_concurrent_words as WordsData, config: r_avis_concurrent_config as ReelConfig },

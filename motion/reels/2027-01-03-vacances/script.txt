@@ -1,0 +1,21 @@
+== s1
+MARC: Si tu décroches ce coup de fil vendredi soir, adieu tes *vacances*.
+== s2
+VOLT: Le client veut que tu passes samedi matin avant ton *départ*.
+== s3
+MARC: Si je refuse il part, si j'y vais adieu le *repos*.
+== s4
+VOLT: Ne décroche pas. Un SMS part tout de suite avec un *lien*.
+== s5
+MARC: Le répondeur fait fuir les gens, *Volt*.
+== s6
+VOLT: Pas un vocal. Un SMS envoyé dans la *minute*.
+== s7
+MARC: Il peut caler un devis ou un rappel à mon *retour* ?
+== s8
+VOLT: Exactement. Il est rassuré et ne va pas *ailleurs*.
+== s9
+MARC: Mes vacances sont sauvées, et mes chantiers m'attendent au *retour*.
+== cta
+VOLT: Commente *APPEL*,
+je te montre comment partir l'esprit *tranquille*.
