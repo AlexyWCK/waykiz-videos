@@ -1,0 +1,26 @@
+== s1
+VOLT: Oublier cette photo ce soir peut te faire rater des *devis*.
+== s2
+MARC: Ma chaufferie est *nickel*. Pourquoi la prendre ?
+== s3
+VOLT: Sur Google, ton cuivre propre reste *invisible*.
+== s4
+MARC: Mes clients marchent au bouche-à-*oreille*.
+== s5
+VOLT: Quand le voisin cherche un *plombier* ?
+== s6
+MARC: Il voit mes trente ans de *métier*.
+== s7
+VOLT: Non. Vingt photos chez ton concurrent, zéro chez *toi*.
+== s8
+MARC: Mais son travail est *bâclé* !
+== s9
+VOLT: Peut-être, mais ses clients voient et *notent*.
+== s10
+MARC: Quand je déclare mon chantier *terminé*...
+== s11
+VOLT: Un SMS part automatiquement pour demander un *avis*.
+== s12
+MARC: Je sors le téléphone avant de *partir*.
+== cta
+VOLT: Commente *AVIS*, on l'installe sur tes *chantiers*.
