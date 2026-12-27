@@ -218,7 +218,7 @@
       ],
       "cam": {
         "on": "marc",
-        "cadre": "gros_plan",
+        "cadre": "plan_taille",
         "angle": -15,
         "move": "avance"
       },
@@ -292,8 +292,8 @@
       ],
       "cam": {
         "on": "marc",
-        "cadre": "gros_plan",
-        "angle": -10,
+        "cadre": "plan_taille",
+        "angle": -25,
         "move": "monte"
       },
       "textes": []
