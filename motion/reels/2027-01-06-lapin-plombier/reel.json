@@ -21,7 +21,7 @@
   "theme": {
     "handover": 0.05,
     "caption": {
-      "top": 200,
+      "top": 1250,
       "size": 50,
       "weight": 700
     }
