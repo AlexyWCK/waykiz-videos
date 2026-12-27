@@ -111,6 +111,8 @@ import r_2027_01_04_photo_words from "./2027-01-04-photo/words.json";
 import r_2027_01_04_photo_config from "./2027-01-04-photo/reel.json";
 import r_2027_01_05_depannage_words from "./2027-01-05-depannage/words.json";
 import r_2027_01_05_depannage_config from "./2027-01-05-depannage/reel.json";
+import r_2027_01_06_lapin_plombier_words from "./2027-01-06-lapin-plombier/words.json";
+import r_2027_01_06_lapin_plombier_config from "./2027-01-06-lapin-plombier/reel.json";
 import r_2d_appel_3_raisons_words from "./2d-appel-3-raisons/words.json";
 import r_2d_appel_3_raisons_config from "./2d-appel-3-raisons/reel.json";
 import r_2d_reponse_avis_words from "./2d-reponse-avis/words.json";
@@ -189,6 +191,7 @@ export const reels: Record<string, Reel> = {
   "2027-01-03-vacances": { scenes: {}, words: r_2027_01_03_vacances_words as WordsData, config: r_2027_01_03_vacances_config as ReelConfig },
   "2027-01-04-photo": { scenes: {}, words: r_2027_01_04_photo_words as WordsData, config: r_2027_01_04_photo_config as ReelConfig },
   "2027-01-05-depannage": { scenes: {}, words: r_2027_01_05_depannage_words as WordsData, config: r_2027_01_05_depannage_config as ReelConfig },
+  "2027-01-06-lapin-plombier": { scenes: {}, words: r_2027_01_06_lapin_plombier_words as WordsData, config: r_2027_01_06_lapin_plombier_config as ReelConfig },
   "2d-appel-3-raisons": { scenes: {}, words: r_2d_appel_3_raisons_words as WordsData, config: r_2d_appel_3_raisons_config as ReelConfig },
   "2d-reponse-avis": { scenes: {}, words: r_2d_reponse_avis_words as WordsData, config: r_2d_reponse_avis_config as ReelConfig },
   "avis-concurrent": { scenes: {}, words: r_avis_concurrent_words as WordsData, config: r_avis_concurrent_config as ReelConfig },

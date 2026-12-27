@@ -1,0 +1,30 @@
+== s1
+MARC: Ton client t'a posé un lapin ce matin ? C'est *ta* faute.
+== s2
+VOLT: Doucement Marc. Huit heures devant un portail *fermé*, ça agace.
+== s3
+MARC: Quarante minutes de route pour un chauffe-eau en *panne* !
+== s4
+VOLT: Sur son répondeur, tu as laissé *quoi* ?
+== s5
+MARC: Rien. Matinée *fichue*.
+== s6
+VOLT: Il n'est pas malhonnête. Il a juste *oublié*.
+== s7
+MARC: On n'oublie pas le plombier avec l'eau *froide* !
+== s8
+VOLT: Sans rappel automatique, le client *zappe*.
+== s9
+MARC: Je ne passerai pas mes soirées à *rappeler*.
+== s10
+VOLT: Regarde. Le système s'en charge *tout* seul.
+== s11
+VOLT: SMS la veille et deux heures *avant*.
+== s12
+MARC: S'il annule, il prévient avant la *route* ?
+== s13
+VOLT: En un clic. Fini le portail *bloqué*.
+== s14
+MARC: Demain, mon café reste au *chaud*.
+== cta
+VOLT: Écris *APPEL* en commentaire pour bloquer les rendez-vous.
