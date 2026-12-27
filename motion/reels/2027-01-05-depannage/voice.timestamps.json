@@ -1,0 +1,611 @@
+{
+ "text": "C'est juste un petit dépannage rapide, ça vous prendra dix minutes. Dix minutes qui durent trois heures. Il est dix-sept heures, je suis encore sur le tableau de Moreau. Et tu as encore dit oui. Si je refuse, il appelle le suivant. Et si tu acceptes, tu plantes ton gros chantier. Alors je fais quoi ? Je laisse tomber les urgences ? Non, tu les verrouilles. Deux créneaux fixes par semaine. Mardi matin et jeudi après-midi. Rien d'autre. Mais le client qui appelle le lundi ? Tu lui proposes ton créneau ou le numéro d'un confrère. C'est net. Ça évite de courir partout. Et Moreau aura son courant ce soir. Commente APPEL, je t'envoie mon modèle de réponse pour tes délais.",
+ "duration": 32.305,
+ "segments": [
+  {
+   "text": "C'est",
+   "start": 0.043,
+   "end": 0.12
+  },
+  {
+   "text": "juste",
+   "start": 0.24,
+   "end": 0.42
+  },
+  {
+   "text": "un",
+   "start": 0.501,
+   "end": 0.62
+  },
+  {
+   "text": "petit",
+   "start": 0.62,
+   "end": 0.78
+  },
+  {
+   "text": "dépannage",
+   "start": 0.78,
+   "end": 1.28
+  },
+  {
+   "text": "rapide,",
+   "start": 1.28,
+   "end": 1.88
+  },
+  {
+   "text": "ça",
+   "start": 2.16,
+   "end": 2.3
+  },
+  {
+   "text": "vous",
+   "start": 2.3,
+   "end": 2.42
+  },
+  {
+   "text": "prendra",
+   "start": 2.475,
+   "end": 2.78
+  },
+  {
+   "text": "dix",
+   "start": 2.78,
+   "end": 3.04
+  },
+  {
+   "text": "minutes.",
+   "start": 3.04,
+   "end": 3.32
+  },
+  {
+   "text": "Dix",
+   "start": 3.813,
+   "end": 4.2
+  },
+  {
+   "text": "minutes",
+   "start": 4.2,
+   "end": 4.5
+  },
+  {
+   "text": "qui",
+   "start": 4.56,
+   "end": 4.74
+  },
+  {
+   "text": "durent",
+   "start": 4.74,
+   "end": 5.06
+  },
+  {
+   "text": "trois",
+   "start": 5.06,
+   "end": 5.36
+  },
+  {
+   "text": "heures.",
+   "start": 5.36,
+   "end": 5.52
+  },
+  {
+   "text": "Il",
+   "start": 5.785,
+   "end": 5.878
+  },
+  {
+   "text": "est",
+   "start": 5.878,
+   "end": 5.998
+  },
+  {
+   "text": "dix-sept",
+   "start": 5.969,
+   "end": 6.206
+  },
+  {
+   "text": "heures,",
+   "start": 6.478,
+   "end": 6.698
+  },
+  {
+   "text": "je",
+   "start": 6.838,
+   "end": 6.898
+  },
+  {
+   "text": "suis",
+   "start": 6.878,
+   "end": 7.018
+  },
+  {
+   "text": "encore",
+   "start": 7.018,
+   "end": 7.158
+  },
+  {
+   "text": "sur",
+   "start": 7.158,
+   "end": 7.378
+  },
+  {
+   "text": "le",
+   "start": 7.502,
+   "end": 7.562
+  },
+  {
+   "text": "tableau",
+   "start": 7.502,
+   "end": 7.758
+  },
+  {
+   "text": "de",
+   "start": 7.758,
+   "end": 7.818
+  },
+  {
+   "text": "Moreau.",
+   "start": 7.798,
+   "end": 8.178
+  },
+  {
+   "text": "Et",
+   "start": 8.389,
+   "end": 8.525
+  },
+  {
+   "text": "tu",
+   "start": 8.56,
+   "end": 8.705
+  },
+  {
+   "text": "as",
+   "start": 8.705,
+   "end": 8.805
+  },
+  {
+   "text": "encore",
+   "start": 8.805,
+   "end": 8.965
+  },
+  {
+   "text": "dit",
+   "start": 8.965,
+   "end": 9.205
+  },
+  {
+   "text": "oui.",
+   "start": 9.205,
+   "end": 9.365
+  },
+  {
+   "text": "Si",
+   "start": 9.62,
+   "end": 9.766
+  },
+  {
+   "text": "je",
+   "start": 9.766,
+   "end": 9.866
+  },
+  {
+   "text": "refuse,",
+   "start": 9.866,
+   "end": 10.206
+  },
+  {
+   "text": "il",
+   "start": 10.442,
+   "end": 10.502
+  },
+  {
+   "text": "appelle",
+   "start": 10.442,
+   "end": 10.506
+  },
+  {
+   "text": "le",
+   "start": 10.506,
+   "end": 10.646
+  },
+  {
+   "text": "suivant.",
+   "start": 10.646,
+   "end": 10.986
+  },
+  {
+   "text": "Et",
+   "start": 11.242,
+   "end": 11.402
+  },
+  {
+   "text": "si",
+   "start": 11.402,
+   "end": 11.582
+  },
+  {
+   "text": "tu",
+   "start": 11.637,
+   "end": 11.742
+  },
+  {
+   "text": "acceptes,",
+   "start": 11.742,
+   "end": 12.242
+  },
+  {
+   "text": "tu",
+   "start": 12.48,
+   "end": 12.54
+  },
+  {
+   "text": "plantes",
+   "start": 12.48,
+   "end": 12.782
+  },
+  {
+   "text": "ton",
+   "start": 12.8,
+   "end": 12.902
+  },
+  {
+   "text": "gros",
+   "start": 12.902,
+   "end": 13.102
+  },
+  {
+   "text": "chantier.",
+   "start": 13.102,
+   "end": 13.502
+  },
+  {
+   "text": "Alors",
+   "start": 13.706,
+   "end": 13.813
+  },
+  {
+   "text": "je",
+   "start": 13.813,
+   "end": 13.933
+  },
+  {
+   "text": "fais",
+   "start": 13.933,
+   "end": 14.013
+  },
+  {
+   "text": "quoi",
+   "start": 14.013,
+   "end": 14.213
+  },
+  {
+   "text": "?",
+   "start": 14.213,
+   "end": 14.393
+  },
+  {
+   "text": "Je",
+   "start": 14.393,
+   "end": 14.453
+  },
+  {
+   "text": "laisse",
+   "start": 14.393,
+   "end": 14.533
+  },
+  {
+   "text": "tomber",
+   "start": 14.57,
+   "end": 14.753
+  },
+  {
+   "text": "les",
+   "start": 14.753,
+   "end": 14.833
+  },
+  {
+   "text": "urgences",
+   "start": 14.833,
+   "end": 15.313
+  },
+  {
+   "text": "?",
+   "start": 15.313,
+   "end": 15.393
+  },
+  {
+   "text": "Non,",
+   "start": 15.529,
+   "end": 15.725
+  },
+  {
+   "text": "tu",
+   "start": 15.985,
+   "end": 16.045
+  },
+  {
+   "text": "les",
+   "start": 16.045,
+   "end": 16.205
+  },
+  {
+   "text": "verrouilles.",
+   "start": 16.205,
+   "end": 16.725
+  },
+  {
+   "text": "Deux",
+   "start": 16.805,
+   "end": 17.125
+  },
+  {
+   "text": "créneaux",
+   "start": 17.125,
+   "end": 17.405
+  },
+  {
+   "text": "fixes",
+   "start": 17.481,
+   "end": 17.605
+  },
+  {
+   "text": "par",
+   "start": 17.605,
+   "end": 17.865
+  },
+  {
+   "text": "semaine.",
+   "start": 17.865,
+   "end": 18.125
+  },
+  {
+   "text": "Mardi",
+   "start": 18.481,
+   "end": 18.721
+  },
+  {
+   "text": "matin",
+   "start": 18.721,
+   "end": 18.961
+  },
+  {
+   "text": "et",
+   "start": 18.961,
+   "end": 19.401
+  },
+  {
+   "text": "jeudi",
+   "start": 19.401,
+   "end": 19.681
+  },
+  {
+   "text": "après-midi.",
+   "start": 19.681,
+   "end": 20.035
+  },
+  {
+   "text": "Rien",
+   "start": 20.361,
+   "end": 20.501
+  },
+  {
+   "text": "d'autre.",
+   "start": 20.481,
+   "end": 20.799
+  },
+  {
+   "text": "Mais",
+   "start": 21.08,
+   "end": 21.3
+  },
+  {
+   "text": "le",
+   "start": 21.421,
+   "end": 21.481
+  },
+  {
+   "text": "client",
+   "start": 21.421,
+   "end": 21.62
+  },
+  {
+   "text": "qui",
+   "start": 21.62,
+   "end": 21.8
+  },
+  {
+   "text": "appelle",
+   "start": 21.8,
+   "end": 21.94
+  },
+  {
+   "text": "le",
+   "start": 21.94,
+   "end": 22.1
+  },
+  {
+   "text": "lundi",
+   "start": 22.1,
+   "end": 22.42
+  },
+  {
+   "text": "?",
+   "start": 22.42,
+   "end": 22.52
+  },
+  {
+   "text": "Tu",
+   "start": 22.63,
+   "end": 22.724
+  },
+  {
+   "text": "lui",
+   "start": 22.724,
+   "end": 22.844
+  },
+  {
+   "text": "proposes",
+   "start": 22.844,
+   "end": 23.204
+  },
+  {
+   "text": "ton",
+   "start": 23.248,
+   "end": 23.364
+  },
+  {
+   "text": "créneau",
+   "start": 23.364,
+   "end": 23.804
+  },
+  {
+   "text": "ou",
+   "start": 23.91,
+   "end": 24.004
+  },
+  {
+   "text": "le",
+   "start": 24.004,
+   "end": 24.104
+  },
+  {
+   "text": "numéro",
+   "start": 24.104,
+   "end": 24.384
+  },
+  {
+   "text": "d'un",
+   "start": 24.381,
+   "end": 24.481
+  },
+  {
+   "text": "confrère.",
+   "start": 24.614,
+   "end": 25.024
+  },
+  {
+   "text": "C'est",
+   "start": 25.452,
+   "end": 25.512
+  },
+  {
+   "text": "net.",
+   "start": 25.512,
+   "end": 25.672
+  },
+  {
+   "text": "Ça",
+   "start": 26.052,
+   "end": 26.212
+  },
+  {
+   "text": "évite",
+   "start": 26.212,
+   "end": 26.432
+  },
+  {
+   "text": "de",
+   "start": 26.432,
+   "end": 26.552
+  },
+  {
+   "text": "courir",
+   "start": 26.552,
+   "end": 26.812
+  },
+  {
+   "text": "partout.",
+   "start": 26.86,
+   "end": 26.952
+  },
+  {
+   "text": "Et",
+   "start": 26.987,
+   "end": 27.667
+  },
+  {
+   "text": "Moreau",
+   "start": 27.667,
+   "end": 28.107
+  },
+  {
+   "text": "aura",
+   "start": 28.107,
+   "end": 28.287
+  },
+  {
+   "text": "son",
+   "start": 28.287,
+   "end": 28.447
+  },
+  {
+   "text": "courant",
+   "start": 28.447,
+   "end": 28.727
+  },
+  {
+   "text": "ce",
+   "start": 28.727,
+   "end": 28.827
+  },
+  {
+   "text": "soir.",
+   "start": 28.827,
+   "end": 29.087
+  },
+  {
+   "text": "Commente",
+   "start": 29.357,
+   "end": 29.731
+  },
+  {
+   "text": "APPEL,",
+   "start": 29.912,
+   "end": 30.271
+  },
+  {
+   "text": "je",
+   "start": 30.571,
+   "end": 30.651
+  },
+  {
+   "text": "t'envoie",
+   "start": 30.651,
+   "end": 30.805
+  },
+  {
+   "text": "mon",
+   "start": 30.971,
+   "end": 31.051
+  },
+  {
+   "text": "modèle",
+   "start": 31.051,
+   "end": 31.311
+  },
+  {
+   "text": "de",
+   "start": 31.311,
+   "end": 31.451
+  },
+  {
+   "text": "réponse",
+   "start": 31.587,
+   "end": 31.731
+  },
+  {
+   "text": "pour",
+   "start": 31.843,
+   "end": 31.951
+  },
+  {
+   "text": "tes",
+   "start": 31.951,
+   "end": 32.031
+  },
+  {
+   "text": "délais.",
+   "start": 32.031,
+   "end": 32.271
+  }
+ ]
+}

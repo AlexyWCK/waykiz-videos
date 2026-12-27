@@ -1,0 +1,28 @@
+== s1
+MARC: C'est juste un petit dépannage rapide, ça vous prendra dix minutes.
+== s2
+VOLT: Dix minutes qui durent trois heures.
+== s3
+MARC: Il est dix-sept heures, je suis encore sur le tableau de Moreau.
+== s4
+VOLT: Et tu as encore dit oui.
+== s5
+MARC: Si je refuse, il appelle le suivant.
+== s6
+VOLT: Et si tu acceptes, tu plantes ton gros chantier.
+== s7
+MARC: Alors je fais quoi ? Je laisse tomber les urgences ?
+== s8
+VOLT: Non, tu les verrouilles. Deux créneaux fixes par semaine.
+== s9
+VOLT: Mardi matin et jeudi après-midi. Rien d'autre.
+== s10
+MARC: Mais le client qui appelle le lundi ?
+== s11
+VOLT: Tu lui proposes ton créneau ou le numéro d'un confrère.
+== s12
+MARC: C'est net. Ça évite de courir partout.
+== s13
+MARC: Et Moreau aura son courant ce soir.
+== cta
+VOLT: Commente APPEL, je t'envoie mon modèle de réponse pour tes délais.
