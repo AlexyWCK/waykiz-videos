@@ -1,0 +1,1361 @@
+{
+ "duration": 33.614,
+ "words": [
+  {
+   "w": "Deux",
+   "scene": 0,
+   "block": 0,
+   "spk": "marc",
+   "start": 0.043,
+   "end": 0.32
+  },
+  {
+   "w": "devis",
+   "scene": 0,
+   "block": 0,
+   "spk": "marc",
+   "start": 0.32,
+   "end": 0.58
+  },
+  {
+   "w": "sur",
+   "scene": 0,
+   "block": 0,
+   "spk": "marc",
+   "start": 0.58,
+   "end": 0.74
+  },
+  {
+   "w": "la",
+   "scene": 0,
+   "block": 0,
+   "spk": "marc",
+   "start": 0.74,
+   "end": 0.86
+  },
+  {
+   "w": "table",
+   "scene": 0,
+   "block": 1,
+   "spk": "marc",
+   "start": 0.86,
+   "end": 1.02
+  },
+  {
+   "w": "de",
+   "scene": 0,
+   "block": 1,
+   "spk": "marc",
+   "start": 1.02,
+   "end": 1.1
+  },
+  {
+   "w": "la",
+   "scene": 0,
+   "block": 1,
+   "spk": "marc",
+   "start": 1.12,
+   "end": 1.2
+  },
+  {
+   "w": "cuisine,",
+   "scene": 0,
+   "block": 1,
+   "spk": "marc",
+   "key": true,
+   "start": 1.2,
+   "end": 1.42
+  },
+  {
+   "w": "réponds",
+   "scene": 0,
+   "block": 2,
+   "spk": "marc",
+   "start": 1.84,
+   "end": 2.2
+  },
+  {
+   "w": "exactement",
+   "scene": 0,
+   "block": 2,
+   "spk": "marc",
+   "start": 2.2,
+   "end": 2.62
+  },
+  {
+   "w": "ça.",
+   "scene": 0,
+   "block": 2,
+   "spk": "marc",
+   "start": 2.677,
+   "end": 3.04
+  },
+  {
+   "w": "Le",
+   "scene": 1,
+   "block": 3,
+   "spk": "volt",
+   "start": 3.32,
+   "end": 3.48
+  },
+  {
+   "w": "client",
+   "scene": 1,
+   "block": 3,
+   "spk": "volt",
+   "start": 3.576,
+   "end": 3.82
+  },
+  {
+   "w": "te",
+   "scene": 1,
+   "block": 3,
+   "spk": "volt",
+   "start": 3.84,
+   "end": 4.08
+  },
+  {
+   "w": "dit",
+   "scene": 1,
+   "block": 3,
+   "spk": "volt",
+   "start": 4.08,
+   "end": 4.24
+  },
+  {
+   "w": "que",
+   "scene": 1,
+   "block": 4,
+   "spk": "volt",
+   "start": 4.301,
+   "end": 4.4
+  },
+  {
+   "w": "l'autre",
+   "scene": 1,
+   "block": 4,
+   "spk": "volt",
+   "start": 4.4,
+   "end": 4.66
+  },
+  {
+   "w": "est",
+   "scene": 1,
+   "block": 4,
+   "spk": "volt",
+   "start": 4.66,
+   "end": 4.82
+  },
+  {
+   "w": "moins",
+   "scene": 1,
+   "block": 4,
+   "spk": "volt",
+   "start": 4.82,
+   "end": 4.9
+  },
+  {
+   "w": "cher ?",
+   "scene": 1,
+   "block": 5,
+   "spk": "volt",
+   "key": true,
+   "start": 4.9,
+   "end": 5.14
+  },
+  {
+   "w": "Imagine",
+   "scene": 2,
+   "block": 6,
+   "spk": "marc",
+   "start": 5.433,
+   "end": 5.74
+  },
+  {
+   "w": "la",
+   "scene": 2,
+   "block": 6,
+   "spk": "marc",
+   "start": 5.74,
+   "end": 5.96
+  },
+  {
+   "w": "scène.",
+   "scene": 2,
+   "block": 6,
+   "spk": "marc",
+   "start": 5.96,
+   "end": 6.16
+  },
+  {
+   "w": "Mon",
+   "scene": 2,
+   "block": 7,
+   "spk": "marc",
+   "start": 6.46,
+   "end": 6.56
+  },
+  {
+   "w": "devis",
+   "scene": 2,
+   "block": 7,
+   "spk": "marc",
+   "start": 6.56,
+   "end": 6.86
+  },
+  {
+   "w": "de",
+   "scene": 2,
+   "block": 7,
+   "spk": "marc",
+   "start": 6.86,
+   "end": 6.94
+  },
+  {
+   "w": "tableau",
+   "scene": 2,
+   "block": 7,
+   "spk": "marc",
+   "start": 6.94,
+   "end": 7.22
+  },
+  {
+   "w": "face",
+   "scene": 2,
+   "block": 8,
+   "spk": "marc",
+   "start": 7.22,
+   "end": 7.46
+  },
+  {
+   "w": "au",
+   "scene": 2,
+   "block": 8,
+   "spk": "marc",
+   "start": 7.46,
+   "end": 7.54
+  },
+  {
+   "w": "sien.",
+   "scene": 2,
+   "block": 8,
+   "spk": "marc",
+   "key": true,
+   "start": 7.52,
+   "end": 7.66
+  },
+  {
+   "w": "Tu",
+   "scene": 3,
+   "block": 9,
+   "spk": "volt",
+   "start": 7.877,
+   "end": 8.066
+  },
+  {
+   "w": "baisses",
+   "scene": 3,
+   "block": 9,
+   "spk": "volt",
+   "start": 8.066,
+   "end": 8.306
+  },
+  {
+   "w": "ton",
+   "scene": 3,
+   "block": 9,
+   "spk": "volt",
+   "start": 8.306,
+   "end": 8.426
+  },
+  {
+   "w": "prix ?",
+   "scene": 3,
+   "block": 9,
+   "spk": "volt",
+   "key": true,
+   "start": 8.426,
+   "end": 8.566
+  },
+  {
+   "w": "Surtout",
+   "scene": 4,
+   "block": 10,
+   "spk": "marc",
+   "start": 8.92,
+   "end": 9.16
+  },
+  {
+   "w": "pas.",
+   "scene": 4,
+   "block": 10,
+   "spk": "marc",
+   "start": 9.16,
+   "end": 9.36
+  },
+  {
+   "w": "Je",
+   "scene": 4,
+   "block": 11,
+   "spk": "marc",
+   "start": 9.56,
+   "end": 9.68
+  },
+  {
+   "w": "demande",
+   "scene": 4,
+   "block": 11,
+   "spk": "marc",
+   "start": 9.68,
+   "end": 9.9
+  },
+  {
+   "w": "la",
+   "scene": 4,
+   "block": 11,
+   "spk": "marc",
+   "start": 9.9,
+   "end": 10.08
+  },
+  {
+   "w": "marque",
+   "scene": 4,
+   "block": 11,
+   "spk": "marc",
+   "start": 10.08,
+   "end": 10.34
+  },
+  {
+   "w": "des",
+   "scene": 4,
+   "block": 12,
+   "spk": "marc",
+   "start": 10.34,
+   "end": 10.48
+  },
+  {
+   "w": "disjoncteurs.",
+   "scene": 4,
+   "block": 12,
+   "spk": "marc",
+   "key": true,
+   "start": 10.48,
+   "end": 10.98
+  },
+  {
+   "w": "Et",
+   "scene": 5,
+   "block": 13,
+   "spk": "volt",
+   "start": 11.155,
+   "end": 11.312
+  },
+  {
+   "w": "s'il",
+   "scene": 5,
+   "block": 13,
+   "spk": "volt",
+   "start": 11.32,
+   "end": 11.56
+  },
+  {
+   "w": "répond",
+   "scene": 5,
+   "block": 13,
+   "spk": "volt",
+   "start": 11.552,
+   "end": 11.812
+  },
+  {
+   "w": "que",
+   "scene": 5,
+   "block": 13,
+   "spk": "volt",
+   "start": 11.812,
+   "end": 12.012
+  },
+  {
+   "w": "c'est",
+   "scene": 5,
+   "block": 14,
+   "spk": "volt",
+   "start": 12.02,
+   "end": 12.22
+  },
+  {
+   "w": "du",
+   "scene": 5,
+   "block": 14,
+   "spk": "volt",
+   "start": 12.212,
+   "end": 12.292
+  },
+  {
+   "w": "matériel",
+   "scene": 5,
+   "block": 14,
+   "spk": "volt",
+   "start": 12.292,
+   "end": 12.732
+  },
+  {
+   "w": "premier",
+   "scene": 5,
+   "block": 15,
+   "spk": "volt",
+   "start": 12.755,
+   "end": 12.912
+  },
+  {
+   "w": "prix ?",
+   "scene": 5,
+   "block": 15,
+   "spk": "volt",
+   "key": true,
+   "start": 12.912,
+   "end": 13.132
+  },
+  {
+   "w": "Je",
+   "scene": 6,
+   "block": 16,
+   "spk": "marc",
+   "start": 13.357,
+   "end": 13.477
+  },
+  {
+   "w": "lui",
+   "scene": 6,
+   "block": 16,
+   "spk": "marc",
+   "start": 13.477,
+   "end": 13.577
+  },
+  {
+   "w": "montre",
+   "scene": 6,
+   "block": 16,
+   "spk": "marc",
+   "start": 13.577,
+   "end": 13.817
+  },
+  {
+   "w": "la",
+   "scene": 6,
+   "block": 16,
+   "spk": "marc",
+   "start": 13.817,
+   "end": 13.977
+  },
+  {
+   "w": "différence",
+   "scene": 6,
+   "block": 17,
+   "spk": "marc",
+   "start": 13.977,
+   "end": 14.397
+  },
+  {
+   "w": "de",
+   "scene": 6,
+   "block": 17,
+   "spk": "marc",
+   "start": 14.397,
+   "end": 14.657
+  },
+  {
+   "w": "sécurité.",
+   "scene": 6,
+   "block": 17,
+   "spk": "marc",
+   "key": true,
+   "start": 14.66,
+   "end": 15.04
+  },
+  {
+   "w": "Il",
+   "scene": 7,
+   "block": 18,
+   "spk": "volt",
+   "start": 15.297,
+   "end": 15.434
+  },
+  {
+   "w": "compare",
+   "scene": 7,
+   "block": 18,
+   "spk": "volt",
+   "start": 15.489,
+   "end": 15.714
+  },
+  {
+   "w": "le",
+   "scene": 7,
+   "block": 18,
+   "spk": "volt",
+   "start": 15.714,
+   "end": 15.874
+  },
+  {
+   "w": "tarif,",
+   "scene": 7,
+   "block": 18,
+   "spk": "volt",
+   "start": 15.874,
+   "end": 16.214
+  },
+  {
+   "w": "pas",
+   "scene": 7,
+   "block": 19,
+   "spk": "volt",
+   "start": 16.454,
+   "end": 16.574
+  },
+  {
+   "w": "la",
+   "scene": 7,
+   "block": 19,
+   "spk": "volt",
+   "start": 16.574,
+   "end": 16.654
+  },
+  {
+   "w": "protection.",
+   "scene": 7,
+   "block": 19,
+   "spk": "volt",
+   "key": true,
+   "start": 16.654,
+   "end": 16.974
+  },
+  {
+   "w": "Exactement.",
+   "scene": 8,
+   "block": 20,
+   "spk": "marc",
+   "start": 17.32,
+   "end": 17.84
+  },
+  {
+   "w": "Le",
+   "scene": 8,
+   "block": 20,
+   "spk": "marc",
+   "start": 17.997,
+   "end": 18.098
+  },
+  {
+   "w": "problème,",
+   "scene": 8,
+   "block": 21,
+   "spk": "marc",
+   "start": 18.098,
+   "end": 18.398
+  },
+  {
+   "w": "c'est",
+   "scene": 8,
+   "block": 21,
+   "spk": "marc",
+   "start": 18.56,
+   "end": 18.76
+  },
+  {
+   "w": "la",
+   "scene": 8,
+   "block": 21,
+   "spk": "marc",
+   "start": 18.76,
+   "end": 18.9
+  },
+  {
+   "w": "clarté.",
+   "scene": 8,
+   "block": 21,
+   "spk": "marc",
+   "key": true,
+   "start": 18.974,
+   "end": 19.298
+  },
+  {
+   "w": "Et",
+   "scene": 9,
+   "block": 22,
+   "spk": "volt",
+   "start": 19.532,
+   "end": 19.623
+  },
+  {
+   "w": "nos",
+   "scene": 9,
+   "block": 22,
+   "spk": "volt",
+   "start": 19.623,
+   "end": 19.732
+  },
+  {
+   "w": "relances",
+   "scene": 9,
+   "block": 22,
+   "spk": "volt",
+   "start": 19.732,
+   "end": 19.986
+  },
+  {
+   "w": "automatiques",
+   "scene": 9,
+   "block": 23,
+   "spk": "volt",
+   "start": 19.986,
+   "end": 20.441
+  },
+  {
+   "w": "font",
+   "scene": 9,
+   "block": 23,
+   "spk": "volt",
+   "start": 20.441,
+   "end": 20.586
+  },
+  {
+   "w": "le",
+   "scene": 9,
+   "block": 23,
+   "spk": "volt",
+   "start": 20.586,
+   "end": 20.677
+  },
+  {
+   "w": "reste.",
+   "scene": 9,
+   "block": 23,
+   "spk": "volt",
+   "key": true,
+   "start": 20.677,
+   "end": 20.859
+  },
+  {
+   "w": "Deux",
+   "scene": 10,
+   "block": 24,
+   "spk": "marc",
+   "start": 21.171,
+   "end": 21.371
+  },
+  {
+   "w": "jours",
+   "scene": 10,
+   "block": 24,
+   "spk": "marc",
+   "start": 21.371,
+   "end": 21.451
+  },
+  {
+   "w": "après,",
+   "scene": 10,
+   "block": 24,
+   "spk": "marc",
+   "key": true,
+   "start": 21.451,
+   "end": 21.671
+  },
+  {
+   "w": "il",
+   "scene": 10,
+   "block": 25,
+   "spk": "marc",
+   "start": 21.911,
+   "end": 22.051
+  },
+  {
+   "w": "reçoit",
+   "scene": 10,
+   "block": 25,
+   "spk": "marc",
+   "start": 22.051,
+   "end": 22.431
+  },
+  {
+   "w": "le",
+   "scene": 10,
+   "block": 25,
+   "spk": "marc",
+   "start": 22.431,
+   "end": 22.491
+  },
+  {
+   "w": "détail",
+   "scene": 10,
+   "block": 25,
+   "spk": "marc",
+   "start": 22.491,
+   "end": 22.891
+  },
+  {
+   "w": "des",
+   "scene": 10,
+   "block": 26,
+   "spk": "marc",
+   "start": 22.891,
+   "end": 23.051
+  },
+  {
+   "w": "garanties",
+   "scene": 10,
+   "block": 26,
+   "spk": "marc",
+   "start": 23.051,
+   "end": 23.451
+  },
+  {
+   "w": "par",
+   "scene": 10,
+   "block": 26,
+   "spk": "marc",
+   "start": 23.451,
+   "end": 23.551
+  },
+  {
+   "w": "message.",
+   "scene": 10,
+   "block": 26,
+   "spk": "marc",
+   "start": 23.56,
+   "end": 23.86
+  },
+  {
+   "w": "Des",
+   "scene": 11,
+   "block": 27,
+   "spk": "volt",
+   "start": 24.133,
+   "end": 24.313
+  },
+  {
+   "w": "relances",
+   "scene": 11,
+   "block": 27,
+   "spk": "volt",
+   "start": 24.313,
+   "end": 24.673
+  },
+  {
+   "w": "à",
+   "scene": 11,
+   "block": 27,
+   "spk": "volt",
+   "start": 24.673,
+   "end": 24.773
+  },
+  {
+   "w": "deux,",
+   "scene": 11,
+   "block": 27,
+   "spk": "volt",
+   "start": 24.858,
+   "end": 24.993
+  },
+  {
+   "w": "sept",
+   "scene": 11,
+   "block": 28,
+   "spk": "volt",
+   "start": 25.213,
+   "end": 25.473
+  },
+  {
+   "w": "et",
+   "scene": 11,
+   "block": 28,
+   "spk": "volt",
+   "start": 25.498,
+   "end": 25.793
+  },
+  {
+   "w": "quinze",
+   "scene": 11,
+   "block": 28,
+   "spk": "volt",
+   "start": 25.793,
+   "end": 26.073
+  },
+  {
+   "w": "jours.",
+   "scene": 11,
+   "block": 28,
+   "spk": "volt",
+   "key": true,
+   "start": 26.073,
+   "end": 26.133
+  },
+  {
+   "w": "Tu",
+   "scene": 12,
+   "block": 29,
+   "spk": "marc",
+   "start": 26.452,
+   "end": 26.513
+  },
+  {
+   "w": "défends",
+   "scene": 12,
+   "block": 29,
+   "spk": "marc",
+   "start": 26.513,
+   "end": 26.953
+  },
+  {
+   "w": "ta",
+   "scene": 12,
+   "block": 29,
+   "spk": "marc",
+   "start": 26.964,
+   "end": 27.073
+  },
+  {
+   "w": "marge",
+   "scene": 12,
+   "block": 29,
+   "spk": "marc",
+   "start": 27.073,
+   "end": 27.393
+  },
+  {
+   "w": "sans",
+   "scene": 12,
+   "block": 30,
+   "spk": "marc",
+   "start": 27.433,
+   "end": 27.633
+  },
+  {
+   "w": "baisser",
+   "scene": 12,
+   "block": 30,
+   "spk": "marc",
+   "start": 27.633,
+   "end": 27.993
+  },
+  {
+   "w": "d'un",
+   "scene": 12,
+   "block": 30,
+   "spk": "marc",
+   "start": 27.94,
+   "end": 28.22
+  },
+  {
+   "w": "seul",
+   "scene": 12,
+   "block": 30,
+   "spk": "marc",
+   "start": 28.193,
+   "end": 28.373
+  },
+  {
+   "w": "centime.",
+   "scene": 12,
+   "block": 31,
+   "spk": "marc",
+   "key": true,
+   "start": 28.373,
+   "end": 28.773
+  },
+  {
+   "w": "Et",
+   "scene": 13,
+   "block": 32,
+   "spk": "volt",
+   "start": 28.78,
+   "end": 28.98
+  },
+  {
+   "w": "le",
+   "scene": 13,
+   "block": 32,
+   "spk": "volt",
+   "start": 28.98,
+   "end": 29.06
+  },
+  {
+   "w": "client",
+   "scene": 13,
+   "block": 32,
+   "spk": "volt",
+   "start": 29.06,
+   "end": 29.34
+  },
+  {
+   "w": "comprend",
+   "scene": 13,
+   "block": 32,
+   "spk": "volt",
+   "start": 29.34,
+   "end": 29.66
+  },
+  {
+   "w": "enfin",
+   "scene": 13,
+   "block": 33,
+   "spk": "volt",
+   "start": 29.66,
+   "end": 30.1
+  },
+  {
+   "w": "la",
+   "scene": 13,
+   "block": 33,
+   "spk": "volt",
+   "start": 30.109,
+   "end": 30.269
+  },
+  {
+   "w": "valeur",
+   "scene": 13,
+   "block": 33,
+   "spk": "volt",
+   "start": 30.269,
+   "end": 30.469
+  },
+  {
+   "w": "de",
+   "scene": 13,
+   "block": 33,
+   "spk": "volt",
+   "start": 30.544,
+   "end": 30.629
+  },
+  {
+   "w": "ton",
+   "scene": 13,
+   "block": 34,
+   "spk": "volt",
+   "start": 30.64,
+   "end": 30.729
+  },
+  {
+   "w": "travail.",
+   "scene": 13,
+   "block": 34,
+   "spk": "volt",
+   "key": true,
+   "start": 30.729,
+   "end": 31.049
+  },
+  {
+   "w": "Commente",
+   "scene": 14,
+   "block": 35,
+   "spk": "volt",
+   "start": 31.176,
+   "end": 31.493
+  },
+  {
+   "w": "DEVIS,",
+   "scene": 14,
+   "block": 35,
+   "spk": "volt",
+   "key": true,
+   "start": 31.493,
+   "end": 32.18
+  },
+  {
+   "w": "je",
+   "scene": 14,
+   "block": 36,
+   "spk": "volt",
+   "start": 32.18,
+   "end": 32.23
+  },
+  {
+   "w": "t'installe",
+   "scene": 14,
+   "block": 36,
+   "spk": "volt",
+   "start": 32.2,
+   "end": 32.56
+  },
+  {
+   "w": "le",
+   "scene": 14,
+   "block": 36,
+   "spk": "volt",
+   "start": 32.553,
+   "end": 32.673
+  },
+  {
+   "w": "même",
+   "scene": 14,
+   "block": 36,
+   "spk": "volt",
+   "start": 32.673,
+   "end": 32.833
+  },
+  {
+   "w": "système",
+   "scene": 14,
+   "block": 37,
+   "spk": "volt",
+   "start": 32.833,
+   "end": 33.133
+  },
+  {
+   "w": "chez",
+   "scene": 14,
+   "block": 37,
+   "spk": "volt",
+   "start": 33.133,
+   "end": 33.353
+  },
+  {
+   "w": "toi.",
+   "scene": 14,
+   "block": 37,
+   "spk": "volt",
+   "key": true,
+   "start": 33.353,
+   "end": 33.513
+  }
+ ],
+ "blocks": [
+  [
+   0,
+   1,
+   2,
+   3
+  ],
+  [
+   4,
+   5,
+   6,
+   7
+  ],
+  [
+   8,
+   9,
+   10
+  ],
+  [
+   11,
+   12,
+   13,
+   14
+  ],
+  [
+   15,
+   16,
+   17,
+   18
+  ],
+  [
+   19
+  ],
+  [
+   20,
+   21,
+   22
+  ],
+  [
+   23,
+   24,
+   25,
+   26
+  ],
+  [
+   27,
+   28,
+   29
+  ],
+  [
+   30,
+   31,
+   32,
+   33
+  ],
+  [
+   34,
+   35
+  ],
+  [
+   36,
+   37,
+   38,
+   39
+  ],
+  [
+   40,
+   41
+  ],
+  [
+   42,
+   43,
+   44,
+   45
+  ],
+  [
+   46,
+   47,
+   48
+  ],
+  [
+   49,
+   50
+  ],
+  [
+   51,
+   52,
+   53,
+   54
+  ],
+  [
+   55,
+   56,
+   57
+  ],
+  [
+   58,
+   59,
+   60,
+   61
+  ],
+  [
+   62,
+   63,
+   64
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   67,
+   68,
+   69,
+   70
+  ],
+  [
+   71,
+   72,
+   73
+  ],
+  [
+   74,
+   75,
+   76,
+   77
+  ],
+  [
+   78,
+   79,
+   80
+  ],
+  [
+   81,
+   82,
+   83,
+   84
+  ],
+  [
+   85,
+   86,
+   87,
+   88
+  ],
+  [
+   89,
+   90,
+   91,
+   92
+  ],
+  [
+   93,
+   94,
+   95,
+   96
+  ],
+  [
+   97,
+   98,
+   99,
+   100
+  ],
+  [
+   101,
+   102,
+   103,
+   104
+  ],
+  [
+   105
+  ],
+  [
+   106,
+   107,
+   108,
+   109
+  ],
+  [
+   110,
+   111,
+   112,
+   113
+  ],
+  [
+   114,
+   115
+  ],
+  [
+   116,
+   117
+  ],
+  [
+   118,
+   119,
+   120,
+   121
+  ],
+  [
+   122,
+   123,
+   124
+  ]
+ ],
+ "slots": [
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top",
+  "top"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "firstWord": 0,
+   "from": 0.0,
+   "to": 3.24
+  },
+  {
+   "id": "s2",
+   "firstWord": 11,
+   "from": 3.24,
+   "to": 5.353
+  },
+  {
+   "id": "s3",
+   "firstWord": 20,
+   "from": 5.353,
+   "to": 7.797
+  },
+  {
+   "id": "s4",
+   "firstWord": 30,
+   "from": 7.797,
+   "to": 8.84
+  },
+  {
+   "id": "s5",
+   "firstWord": 34,
+   "from": 8.84,
+   "to": 11.075
+  },
+  {
+   "id": "s6",
+   "firstWord": 42,
+   "from": 11.075,
+   "to": 13.277
+  },
+  {
+   "id": "s7",
+   "firstWord": 51,
+   "from": 13.277,
+   "to": 15.217
+  },
+  {
+   "id": "s8",
+   "firstWord": 58,
+   "from": 15.217,
+   "to": 17.24
+  },
+  {
+   "id": "s9",
+   "firstWord": 65,
+   "from": 17.24,
+   "to": 19.452
+  },
+  {
+   "id": "s10",
+   "firstWord": 71,
+   "from": 19.452,
+   "to": 21.091
+  },
+  {
+   "id": "s11",
+   "firstWord": 78,
+   "from": 21.091,
+   "to": 24.053
+  },
+  {
+   "id": "s12",
+   "firstWord": 89,
+   "from": 24.053,
+   "to": 26.372
+  },
+  {
+   "id": "s13",
+   "firstWord": 97,
+   "from": 26.372,
+   "to": 28.7
+  },
+  {
+   "id": "s14",
+   "firstWord": 106,
+   "from": 28.7,
+   "to": 31.096
+  },
+  {
+   "id": "cta",
+   "firstWord": 116,
+   "from": 31.096,
+   "to": 33.813
+  }
+ ],
+ "synchro": {
+  "mots_cales": 121,
+  "mots": 125,
+  "taux": 0.968
+ }
+}

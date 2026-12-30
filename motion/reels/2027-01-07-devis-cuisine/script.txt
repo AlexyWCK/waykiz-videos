@@ -1,0 +1,33 @@
+== s1
+MARC: Deux devis sur la table de la *cuisine*,
+réponds exactement ça.
+== s2
+VOLT: Le client te dit que l'autre est moins *cher* ?
+== s3
+MARC: Imagine la scène. Mon devis de tableau face au *sien*.
+== s4
+VOLT: Tu baisses ton *prix* ?
+== s5
+MARC: Surtout pas. Je demande la marque des *disjoncteurs*.
+== s6
+VOLT: Et s'il répond que c'est du matériel premier *prix* ?
+== s7
+MARC: Je lui montre la différence de *sécurité*.
+== s8
+VOLT: Il compare le tarif, pas la *protection*.
+== s9
+MARC: Exactement. Le problème, c'est la *clarté*.
+== s10
+VOLT: Et nos relances automatiques font le *reste*.
+== s11
+MARC: Deux jours *après*,
+il reçoit le détail des garanties par message.
+== s12
+VOLT: Des relances à deux, sept et quinze *jours*.
+== s13
+MARC: Tu défends ta marge sans baisser d'un seul *centime*.
+== s14
+VOLT: Et le client comprend enfin la valeur de ton *travail*.
+== cta
+VOLT: Commente *DEVIS*,
+je t'installe le même système chez *toi*.

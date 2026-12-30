@@ -1,0 +1,646 @@
+{
+ "text": "Deux devis sur la table de la cuisine, réponds exactement ça. Le client te dit que l'autre est moins cher ? Imagine la scène. Mon devis de tableau face au sien. Tu baisses ton prix ? Surtout pas. Je demande la marque des disjoncteurs. Et s'il répond que c'est du matériel premier prix ? Je lui montre la différence de sécurité. Il compare le tarif, pas la protection. Exactement. Le problème, c'est la clarté. Et nos relances automatiques font le reste. Deux jours après, il reçoit le détail des garanties par message. Des relances à deux, sept et quinze jours. Tu défends ta marge sans baisser d'un seul centime. Et le client comprend enfin la valeur de ton travail. Commente DEVIS, je t'installe le même système chez toi.",
+ "duration": 33.614,
+ "segments": [
+  {
+   "text": "Deux",
+   "start": 0.043,
+   "end": 0.32
+  },
+  {
+   "text": "devis",
+   "start": 0.32,
+   "end": 0.58
+  },
+  {
+   "text": "sur",
+   "start": 0.58,
+   "end": 0.74
+  },
+  {
+   "text": "la",
+   "start": 0.896,
+   "end": 0.956
+  },
+  {
+   "text": "table",
+   "start": 0.896,
+   "end": 1.02
+  },
+  {
+   "text": "de",
+   "start": 1.02,
+   "end": 1.1
+  },
+  {
+   "text": "la",
+   "start": 1.237,
+   "end": 1.297
+  },
+  {
+   "text": "cuisine,",
+   "start": 1.237,
+   "end": 1.44
+  },
+  {
+   "text": "réponds",
+   "start": 1.84,
+   "end": 2.2
+  },
+  {
+   "text": "exactement",
+   "start": 2.2,
+   "end": 2.62
+  },
+  {
+   "text": "ça.",
+   "start": 2.677,
+   "end": 3.04
+  },
+  {
+   "text": "Le",
+   "start": 3.32,
+   "end": 3.48
+  },
+  {
+   "text": "client",
+   "start": 3.576,
+   "end": 3.82
+  },
+  {
+   "text": "te",
+   "start": 3.981,
+   "end": 4.08
+  },
+  {
+   "text": "dit",
+   "start": 4.08,
+   "end": 4.24
+  },
+  {
+   "text": "que",
+   "start": 4.301,
+   "end": 4.4
+  },
+  {
+   "text": "l'autre",
+   "start": 4.4,
+   "end": 4.53
+  },
+  {
+   "text": "est",
+   "start": 4.66,
+   "end": 4.82
+  },
+  {
+   "text": "moins",
+   "start": 4.82,
+   "end": 4.9
+  },
+  {
+   "text": "cher",
+   "start": 4.9,
+   "end": 5.14
+  },
+  {
+   "text": "?",
+   "start": 5.14,
+   "end": 5.36
+  },
+  {
+   "text": "Imagine",
+   "start": 5.433,
+   "end": 5.74
+  },
+  {
+   "text": "la",
+   "start": 5.74,
+   "end": 5.96
+  },
+  {
+   "text": "scène.",
+   "start": 5.96,
+   "end": 6.16
+  },
+  {
+   "text": "Mon",
+   "start": 6.46,
+   "end": 6.56
+  },
+  {
+   "text": "devis",
+   "start": 6.56,
+   "end": 6.9
+  },
+  {
+   "text": "de",
+   "start": 6.969,
+   "end": 7.029
+  },
+  {
+   "text": "tableau",
+   "start": 6.969,
+   "end": 7.22
+  },
+  {
+   "text": "face",
+   "start": 7.22,
+   "end": 7.36
+  },
+  {
+   "text": "au",
+   "start": 7.36,
+   "end": 7.52
+  },
+  {
+   "text": "sien.",
+   "start": 7.52,
+   "end": 7.66
+  },
+  {
+   "text": "Tu",
+   "start": 7.877,
+   "end": 8.066
+  },
+  {
+   "text": "baisses",
+   "start": 8.066,
+   "end": 8.306
+  },
+  {
+   "text": "ton",
+   "start": 8.306,
+   "end": 8.426
+  },
+  {
+   "text": "prix",
+   "start": 8.426,
+   "end": 8.566
+  },
+  {
+   "text": "?",
+   "start": 8.566,
+   "end": 8.766
+  },
+  {
+   "text": "Surtout",
+   "start": 8.84,
+   "end": 9.22
+  },
+  {
+   "text": "pas.",
+   "start": 9.246,
+   "end": 9.36
+  },
+  {
+   "text": "Je",
+   "start": 9.56,
+   "end": 9.68
+  },
+  {
+   "text": "demande",
+   "start": 9.68,
+   "end": 9.9
+  },
+  {
+   "text": "la",
+   "start": 9.9,
+   "end": 10.08
+  },
+  {
+   "text": "marque",
+   "start": 10.08,
+   "end": 10.34
+  },
+  {
+   "text": "des",
+   "start": 10.34,
+   "end": 10.48
+  },
+  {
+   "text": "disjoncteurs.",
+   "start": 10.48,
+   "end": 10.98
+  },
+  {
+   "text": "Et",
+   "start": 11.155,
+   "end": 11.312
+  },
+  {
+   "text": "s'il",
+   "start": 11.312,
+   "end": 11.43
+  },
+  {
+   "text": "répond",
+   "start": 11.552,
+   "end": 11.812
+  },
+  {
+   "text": "que",
+   "start": 11.812,
+   "end": 12.012
+  },
+  {
+   "text": "c'est",
+   "start": 12.003,
+   "end": 12.094
+  },
+  {
+   "text": "du",
+   "start": 12.212,
+   "end": 12.292
+  },
+  {
+   "text": "matériel",
+   "start": 12.292,
+   "end": 12.732
+  },
+  {
+   "text": "premier",
+   "start": 12.755,
+   "end": 12.912
+  },
+  {
+   "text": "prix",
+   "start": 12.912,
+   "end": 13.132
+  },
+  {
+   "text": "?",
+   "start": 13.132,
+   "end": 13.292
+  },
+  {
+   "text": "Je",
+   "start": 13.357,
+   "end": 13.477
+  },
+  {
+   "text": "lui",
+   "start": 13.477,
+   "end": 13.577
+  },
+  {
+   "text": "montre",
+   "start": 13.577,
+   "end": 13.817
+  },
+  {
+   "text": "la",
+   "start": 13.817,
+   "end": 13.977
+  },
+  {
+   "text": "différence",
+   "start": 13.977,
+   "end": 14.397
+  },
+  {
+   "text": "de",
+   "start": 14.397,
+   "end": 14.657
+  },
+  {
+   "text": "sécurité.",
+   "start": 14.657,
+   "end": 14.877
+  },
+  {
+   "text": "Il",
+   "start": 15.297,
+   "end": 15.434
+  },
+  {
+   "text": "compare",
+   "start": 15.489,
+   "end": 15.714
+  },
+  {
+   "text": "le",
+   "start": 15.714,
+   "end": 15.874
+  },
+  {
+   "text": "tarif,",
+   "start": 15.874,
+   "end": 16.214
+  },
+  {
+   "text": "pas",
+   "start": 16.454,
+   "end": 16.574
+  },
+  {
+   "text": "la",
+   "start": 16.574,
+   "end": 16.654
+  },
+  {
+   "text": "protection.",
+   "start": 16.654,
+   "end": 16.974
+  },
+  {
+   "text": "Exactement.",
+   "start": 17.433,
+   "end": 17.833
+  },
+  {
+   "text": "Le",
+   "start": 17.997,
+   "end": 18.098
+  },
+  {
+   "text": "problème,",
+   "start": 18.098,
+   "end": 18.398
+  },
+  {
+   "text": "c'est",
+   "start": 18.594,
+   "end": 18.654
+  },
+  {
+   "text": "la",
+   "start": 18.914,
+   "end": 18.974
+  },
+  {
+   "text": "clarté.",
+   "start": 18.914,
+   "end": 19.298
+  },
+  {
+   "text": "Et",
+   "start": 19.532,
+   "end": 19.623
+  },
+  {
+   "text": "nos",
+   "start": 19.623,
+   "end": 19.732
+  },
+  {
+   "text": "relances",
+   "start": 19.732,
+   "end": 19.986
+  },
+  {
+   "text": "automatiques",
+   "start": 19.986,
+   "end": 20.441
+  },
+  {
+   "text": "font",
+   "start": 20.441,
+   "end": 20.586
+  },
+  {
+   "text": "le",
+   "start": 20.586,
+   "end": 20.677
+  },
+  {
+   "text": "reste.",
+   "start": 20.677,
+   "end": 20.859
+  },
+  {
+   "text": "Deux",
+   "start": 21.171,
+   "end": 21.371
+  },
+  {
+   "text": "jours",
+   "start": 21.371,
+   "end": 21.451
+  },
+  {
+   "text": "après,",
+   "start": 21.451,
+   "end": 21.671
+  },
+  {
+   "text": "il",
+   "start": 21.911,
+   "end": 22.051
+  },
+  {
+   "text": "reçoit",
+   "start": 22.051,
+   "end": 22.431
+  },
+  {
+   "text": "le",
+   "start": 22.431,
+   "end": 22.491
+  },
+  {
+   "text": "détail",
+   "start": 22.471,
+   "end": 22.891
+  },
+  {
+   "text": "des",
+   "start": 22.891,
+   "end": 23.051
+  },
+  {
+   "text": "garanties",
+   "start": 23.051,
+   "end": 23.451
+  },
+  {
+   "text": "par",
+   "start": 23.451,
+   "end": 23.551
+  },
+  {
+   "text": "message.",
+   "start": 23.551,
+   "end": 23.771
+  },
+  {
+   "text": "Des",
+   "start": 24.133,
+   "end": 24.313
+  },
+  {
+   "text": "relances",
+   "start": 24.313,
+   "end": 24.673
+  },
+  {
+   "text": "à",
+   "start": 24.673,
+   "end": 24.773
+  },
+  {
+   "text": "deux,",
+   "start": 24.858,
+   "end": 24.993
+  },
+  {
+   "text": "sept",
+   "start": 25.213,
+   "end": 25.473
+  },
+  {
+   "text": "et",
+   "start": 25.498,
+   "end": 25.793
+  },
+  {
+   "text": "quinze",
+   "start": 25.793,
+   "end": 26.073
+  },
+  {
+   "text": "jours.",
+   "start": 26.073,
+   "end": 26.133
+  },
+  {
+   "text": "Tu",
+   "start": 26.452,
+   "end": 26.513
+  },
+  {
+   "text": "défends",
+   "start": 26.513,
+   "end": 26.953
+  },
+  {
+   "text": "ta",
+   "start": 26.964,
+   "end": 27.073
+  },
+  {
+   "text": "marge",
+   "start": 27.073,
+   "end": 27.393
+  },
+  {
+   "text": "sans",
+   "start": 27.433,
+   "end": 27.633
+  },
+  {
+   "text": "baisser",
+   "start": 27.633,
+   "end": 27.993
+  },
+  {
+   "text": "d'un",
+   "start": 27.971,
+   "end": 28.09
+  },
+  {
+   "text": "seul",
+   "start": 28.193,
+   "end": 28.373
+  },
+  {
+   "text": "centime.",
+   "start": 28.373,
+   "end": 28.773
+  },
+  {
+   "text": "Et",
+   "start": 28.869,
+   "end": 28.989
+  },
+  {
+   "text": "le",
+   "start": 29.125,
+   "end": 29.185
+  },
+  {
+   "text": "client",
+   "start": 29.125,
+   "end": 29.329
+  },
+  {
+   "text": "comprend",
+   "start": 29.424,
+   "end": 29.629
+  },
+  {
+   "text": "enfin",
+   "start": 29.808,
+   "end": 30.109
+  },
+  {
+   "text": "la",
+   "start": 30.109,
+   "end": 30.269
+  },
+  {
+   "text": "valeur",
+   "start": 30.269,
+   "end": 30.469
+  },
+  {
+   "text": "de",
+   "start": 30.544,
+   "end": 30.629
+  },
+  {
+   "text": "ton",
+   "start": 30.64,
+   "end": 30.729
+  },
+  {
+   "text": "travail.",
+   "start": 30.729,
+   "end": 31.049
+  },
+  {
+   "text": "Commente",
+   "start": 31.176,
+   "end": 31.493
+  },
+  {
+   "text": "DEVIS,",
+   "start": 31.581,
+   "end": 31.953
+  },
+  {
+   "text": "je",
+   "start": 32.221,
+   "end": 32.281
+  },
+  {
+   "text": "t'installe",
+   "start": 32.221,
+   "end": 32.369
+  },
+  {
+   "text": "le",
+   "start": 32.553,
+   "end": 32.673
+  },
+  {
+   "text": "même",
+   "start": 32.673,
+   "end": 32.833
+  },
+  {
+   "text": "système",
+   "start": 32.833,
+   "end": 33.133
+  },
+  {
+   "text": "chez",
+   "start": 33.133,
+   "end": 33.353
+  },
+  {
+   "text": "toi.",
+   "start": 33.353,
+   "end": 33.513
+  }
+ ]
+}
