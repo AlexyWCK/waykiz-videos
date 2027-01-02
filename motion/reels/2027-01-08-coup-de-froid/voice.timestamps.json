@@ -1,0 +1,501 @@
+{
+ "text": "Premier coup de froid dehors, et voilà ton planning complètement explosé d'urgences. C'est bon pour le chiffre, non ? Dix-huit heures, cave glaciale, filtre bouché depuis deux ans. Et le client est content ? Il râle, et trois chantiers sont bloqués. Pourquoi pas en septembre ? Personne n'y pense quand il fait beau. Envoie un SMS automatique avant le gel. Pour l'entretien annuel ? Oui, avec un lien de réservation en un clic. Et ils réservent vraiment ? Imagine quarante révisions calées au calme, zéro panique. Fini de passer mes soirées à dépanner. Commente APPEL, je sécurise ton hiver.",
+ "duration": 27.921,
+ "segments": [
+  {
+   "text": "Premier",
+   "start": 0.36,
+   "end": 0.42
+  },
+  {
+   "text": "coup",
+   "start": 0.36,
+   "end": 0.56
+  },
+  {
+   "text": "de",
+   "start": 0.56,
+   "end": 0.66
+  },
+  {
+   "text": "froid",
+   "start": 0.66,
+   "end": 0.78
+  },
+  {
+   "text": "dehors,",
+   "start": 0.78,
+   "end": 1.18
+  },
+  {
+   "text": "et",
+   "start": 1.42,
+   "end": 1.48
+  },
+  {
+   "text": "voilà",
+   "start": 1.42,
+   "end": 1.72
+  },
+  {
+   "text": "ton",
+   "start": 1.813,
+   "end": 1.9
+  },
+  {
+   "text": "planning",
+   "start": 2.016,
+   "end": 2.18
+  },
+  {
+   "text": "complètement",
+   "start": 2.18,
+   "end": 2.96
+  },
+  {
+   "text": "explosé",
+   "start": 3.061,
+   "end": 3.7
+  },
+  {
+   "text": "d'urgences.",
+   "start": 3.7,
+   "end": 4.04
+  },
+  {
+   "text": "C'est",
+   "start": 4.66,
+   "end": 4.72
+  },
+  {
+   "text": "bon",
+   "start": 4.715,
+   "end": 4.842
+  },
+  {
+   "text": "pour",
+   "start": 4.842,
+   "end": 4.969
+  },
+  {
+   "text": "le",
+   "start": 4.969,
+   "end": 5.06
+  },
+  {
+   "text": "chiffre,",
+   "start": 5.06,
+   "end": 5.26
+  },
+  {
+   "text": "non",
+   "start": 5.737,
+   "end": 5.797
+  },
+  {
+   "text": "?",
+   "start": 6.2,
+   "end": 6.26
+  },
+  {
+   "text": "Dix-huit",
+   "start": 6.292,
+   "end": 6.352
+  },
+  {
+   "text": "heures,",
+   "start": 6.292,
+   "end": 6.555
+  },
+  {
+   "text": "cave",
+   "start": 6.81,
+   "end": 6.955
+  },
+  {
+   "text": "glaciale,",
+   "start": 6.955,
+   "end": 7.465
+  },
+  {
+   "text": "filtre",
+   "start": 7.792,
+   "end": 8.01
+  },
+  {
+   "text": "bouché",
+   "start": 8.01,
+   "end": 8.446
+  },
+  {
+   "text": "depuis",
+   "start": 8.543,
+   "end": 8.603
+  },
+  {
+   "text": "deux",
+   "start": 8.592,
+   "end": 8.883
+  },
+  {
+   "text": "ans.",
+   "start": 8.883,
+   "end": 9.083
+  },
+  {
+   "text": "Et",
+   "start": 9.301,
+   "end": 9.401
+  },
+  {
+   "text": "le",
+   "start": 9.493,
+   "end": 9.553
+  },
+  {
+   "text": "client",
+   "start": 9.493,
+   "end": 9.681
+  },
+  {
+   "text": "est",
+   "start": 9.681,
+   "end": 9.841
+  },
+  {
+   "text": "content",
+   "start": 9.841,
+   "end": 9.981
+  },
+  {
+   "text": "?",
+   "start": 9.981,
+   "end": 10.181
+  },
+  {
+   "text": "Il",
+   "start": 10.258,
+   "end": 10.396
+  },
+  {
+   "text": "râle,",
+   "start": 10.396,
+   "end": 10.756
+  },
+  {
+   "text": "et",
+   "start": 10.984,
+   "end": 11.076
+  },
+  {
+   "text": "trois",
+   "start": 11.122,
+   "end": 11.376
+  },
+  {
+   "text": "chantiers",
+   "start": 11.376,
+   "end": 11.616
+  },
+  {
+   "text": "sont",
+   "start": 11.616,
+   "end": 11.716
+  },
+  {
+   "text": "bloqués.",
+   "start": 11.716,
+   "end": 11.996
+  },
+  {
+   "text": "Pourquoi",
+   "start": 12.199,
+   "end": 12.354
+  },
+  {
+   "text": "pas",
+   "start": 12.444,
+   "end": 12.514
+  },
+  {
+   "text": "en",
+   "start": 12.514,
+   "end": 12.574
+  },
+  {
+   "text": "septembre",
+   "start": 12.574,
+   "end": 12.994
+  },
+  {
+   "text": "?",
+   "start": 12.994,
+   "end": 13.134
+  },
+  {
+   "text": "Personne",
+   "start": 13.292,
+   "end": 13.704
+  },
+  {
+   "text": "n'y",
+   "start": 13.826,
+   "end": 13.886
+  },
+  {
+   "text": "pense",
+   "start": 13.826,
+   "end": 13.944
+  },
+  {
+   "text": "quand",
+   "start": 13.944,
+   "end": 14.144
+  },
+  {
+   "text": "il",
+   "start": 14.144,
+   "end": 14.284
+  },
+  {
+   "text": "fait",
+   "start": 14.284,
+   "end": 14.404
+  },
+  {
+   "text": "beau.",
+   "start": 14.404,
+   "end": 14.604
+  },
+  {
+   "text": "Envoie",
+   "start": 14.858,
+   "end": 15.185
+  },
+  {
+   "text": "un",
+   "start": 15.185,
+   "end": 15.265
+  },
+  {
+   "text": "SMS",
+   "start": 15.265,
+   "end": 15.505
+  },
+  {
+   "text": "automatique",
+   "start": 15.505,
+   "end": 16.085
+  },
+  {
+   "text": "avant",
+   "start": 16.085,
+   "end": 16.225
+  },
+  {
+   "text": "le",
+   "start": 16.225,
+   "end": 16.365
+  },
+  {
+   "text": "gel.",
+   "start": 16.365,
+   "end": 16.465
+  },
+  {
+   "text": "Pour",
+   "start": 16.769,
+   "end": 16.886
+  },
+  {
+   "text": "l'entretien",
+   "start": 16.89,
+   "end": 17.09
+  },
+  {
+   "text": "annuel",
+   "start": 17.326,
+   "end": 17.526
+  },
+  {
+   "text": "?",
+   "start": 17.526,
+   "end": 17.626
+  },
+  {
+   "text": "Oui,",
+   "start": 18.023,
+   "end": 18.083
+  },
+  {
+   "text": "avec",
+   "start": 18.024,
+   "end": 18.151
+  },
+  {
+   "text": "un",
+   "start": 18.151,
+   "end": 18.333
+  },
+  {
+   "text": "lien",
+   "start": 18.333,
+   "end": 18.442
+  },
+  {
+   "text": "de",
+   "start": 18.442,
+   "end": 18.533
+  },
+  {
+   "text": "réservation",
+   "start": 18.533,
+   "end": 18.879
+  },
+  {
+   "text": "en",
+   "start": 18.879,
+   "end": 19.133
+  },
+  {
+   "text": "un",
+   "start": 19.133,
+   "end": 19.242
+  },
+  {
+   "text": "clic.",
+   "start": 19.242,
+   "end": 19.37
+  },
+  {
+   "text": "Et",
+   "start": 19.688,
+   "end": 19.875
+  },
+  {
+   "text": "ils",
+   "start": 19.875,
+   "end": 19.935
+  },
+  {
+   "text": "réservent",
+   "start": 19.935,
+   "end": 20.275
+  },
+  {
+   "text": "vraiment",
+   "start": 20.275,
+   "end": 20.395
+  },
+  {
+   "text": "?",
+   "start": 20.395,
+   "end": 20.555
+  },
+  {
+   "text": "Imagine",
+   "start": 20.696,
+   "end": 20.95
+  },
+  {
+   "text": "quarante",
+   "start": 20.95,
+   "end": 21.605
+  },
+  {
+   "text": "révisions",
+   "start": 21.605,
+   "end": 22.005
+  },
+  {
+   "text": "calées",
+   "start": 22.081,
+   "end": 22.296
+  },
+  {
+   "text": "au",
+   "start": 22.412,
+   "end": 22.496
+  },
+  {
+   "text": "calme,",
+   "start": 22.668,
+   "end": 22.986
+  },
+  {
+   "text": "zéro",
+   "start": 23.168,
+   "end": 23.496
+  },
+  {
+   "text": "panique.",
+   "start": 23.585,
+   "end": 23.859
+  },
+  {
+   "text": "Fini",
+   "start": 24.033,
+   "end": 24.533
+  },
+  {
+   "text": "de",
+   "start": 24.609,
+   "end": 24.669
+  },
+  {
+   "text": "passer",
+   "start": 24.609,
+   "end": 24.773
+  },
+  {
+   "text": "mes",
+   "start": 24.773,
+   "end": 24.933
+  },
+  {
+   "text": "soirées",
+   "start": 24.933,
+   "end": 25.253
+  },
+  {
+   "text": "à",
+   "start": 25.253,
+   "end": 25.313
+  },
+  {
+   "text": "dépanner.",
+   "start": 25.419,
+   "end": 25.493
+  },
+  {
+   "text": "Commente",
+   "start": 25.821,
+   "end": 26.143
+  },
+  {
+   "text": "APPEL,",
+   "start": 26.312,
+   "end": 26.643
+  },
+  {
+   "text": "je",
+   "start": 26.903,
+   "end": 26.983
+  },
+  {
+   "text": "sécurise",
+   "start": 26.983,
+   "end": 27.483
+  },
+  {
+   "text": "ton",
+   "start": 27.483,
+   "end": 27.603
+  },
+  {
+   "text": "hiver.",
+   "start": 27.603,
+   "end": 27.743
+  }
+ ]
+}

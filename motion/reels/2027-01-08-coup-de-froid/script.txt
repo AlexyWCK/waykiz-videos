@@ -1,0 +1,29 @@
+== s1
+MARC: Premier coup de froid dehors, et voilà ton *planning* complètement explosé d'urgences.
+== s2
+VOLT: C'est bon pour le *chiffre*, non ?
+== s3
+MARC: Dix-huit heures, cave glaciale, filtre bouché depuis deux *ans*.
+== s4
+VOLT: Et le client est *content* ?
+== s5
+MARC: Il râle, et trois chantiers sont *bloqués*.
+== s6
+VOLT: Pourquoi pas en *septembre* ?
+== s7
+MARC: Personne n'y pense quand il fait *beau*.
+== s8
+VOLT: Envoie un SMS automatique avant le *gel*.
+== s9
+MARC: Pour l'entretien *annuel* ?
+== s10
+VOLT: Oui, avec un lien de réservation en un *clic*.
+== s11
+MARC: Et ils réservent *vraiment* ?
+== s12
+VOLT: Imagine quarante révisions calées au calme, zéro *panique*.
+== s13
+MARC: Fini de passer mes soirées à *dépanner*.
+== cta
+VOLT: Commente *APPEL*,
+je sécurise ton *hiver*.
